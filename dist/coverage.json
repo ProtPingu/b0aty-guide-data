@@ -8,13 +8,13 @@
   "stepsWithDestination": 421,
   "stepsWithQuestTag": 421,
   "itemMentions": 2316,
-  "itemsResolved": 2000,
+  "itemsResolved": 2003,
   "pct": {
     "target": 52.53,
     "targetIds": 30.35,
     "targetPoints": 33.17,
     "destination": 14.32,
     "questTag": 14.32,
-    "items": 86.36
+    "items": 86.49
   }
 }
