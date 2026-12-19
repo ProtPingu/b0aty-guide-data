@@ -12,7 +12,7 @@ Sorted by step count, so the top of each table is where the value is.
 
 ## Navigation destinations
 
-141 unresolved of 216 distinct, covering 189 of 458 nav steps.
+140 unresolved of 215 distinct, covering 188 of 457 nav steps.
 
 Quest Helper candidates are whole-word matches against its step
 descriptions. `xN` is how many QH steps use that point. Where a name has
@@ -108,7 +108,6 @@ copy: "Burthorpe" appears at 19 different coordinates.
 | 1 | `Lumbridge Swamp Dungeon` | Lumbridge Swamp Caves (dungeon) | — | Head to Lumbridge Swamp Dungeon |
 | 1 | `Lunar Spellbook` | — | `2158,3864,0` ×1 — Activate the lunar spellbook for NPC Contact. Either | Teleport to POH -> Lunar Spellbook |
 | 1 | `Mad Eadger` | Kandarin Headgear (teleport) | — | Head to Mad Eadger at the top of Trollheim and continue Eadger's Ruse  |
-| 1 | `Magic` | — | `3050,9840,0` ×4 — Go to the north east of the Dwarven Mines and use th<br>`1585,3821,0` ×2 — Climb up the stairs in the Tower of Magic in Arceuus<br>`1868,6430,0` ×2 — Kill radiant sanguisphera with Protect from Magic on<br>*(+55 more distinct points)* | Head North-West to [[Magic combat tutor]] & drop Air & Mind Runes and  |
 | 1 | `Martin the Master Gardener Continue Fairy Tale Part I` | — | — | Return to [[Martin the Master Gardener]] & Continue Fairy Tale Part I  |
 | 1 | `Minecart (North-East)` | Wine Cellar (dungeon) | — | Blessing -> Minecart (North-East) -> Farming Guild (2) |
 | 1 | `Minigame` | — | `3289,2800,0` ×2 — Enter the Pyramid plunder minigame. If you don't see<br>`1934,4427,3` ×2 — Talk to the guardian mummy to start the minigame. If<br>`2896,3529,0` ×1 — Talk to Denulth in Burthorpe. You can get there with<br>*(+4 more distinct points)* | Return to Minigame teleport location and take the green portal east to |
@@ -165,7 +164,7 @@ copy: "Burthorpe" appears at 19 different coordinates.
 
 ## Quest and diary tags
 
-88 tags do not match RuneLite's `Quest` enum and are not diary tags.
+90 tags do not match RuneLite's `Quest` enum and are not diary tags.
 
 Some of these are not quests at all (`[35% fire weakness - bring fire runes]`)
 and should stay unresolved. Only map the ones that are genuinely quests.
@@ -196,6 +195,7 @@ and should stay unresolved. Only map the ones that are genuinely quests.
 | 1 | `66 Cooking should be banked in raw food. (If it's not banked, a good way to finish it is buying grapes from the RFD chest and making wine) Feel free to get this whenever for Awowogei. You can burn the snake so get atleast 3x materials` | — |
 | 1 | `70 Construction` | — |
 | 1 | `70 Herblore` | — |
+| 1 | `A Shell of a Friend` | — |
 | 1 | `Ascent of Acreuus` | The Ascent of Arceuus |
 | 1 | `Black Knight's Fortress` | Black Knights' Fortress |
 | 1 | `Black Knights Fortress, Temple of Ikov` | Black Knights' Fortress |
@@ -230,6 +230,7 @@ and should stay unresolved. Only map the ones that are genuinely quests.
 | 1 | `Lamps on Herblore` | — |
 | 1 | `Legend' Quest` | Legends' Quest; Heroes' Quest |
 | 1 | `Log out after 10 seconds after you get the boost` | — |
+| 1 | `MEP2 Item` | — |
 | 1 | `Merlins Crystal` | Merlin's Crystal |
 | 1 | `Mourning's End Pt 1` | Mourning's End Part I; Mourning's End Part II |
 | 1 | `Mournings End pt 2` | Mourning's End Part I; Mourning's End Part II |
