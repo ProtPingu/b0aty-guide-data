@@ -236,6 +236,14 @@ VEHICLE_KINDS = {
 }
 
 
+def route_endpoints(route: dict) -> list[str]:
+    # Ignore a trailing variable check only for matching. Keep the source label
+    # intact and preserve ordinary parenthetical qualifiers in place names.
+    label = re.sub(r"\s+\([A-Z][A-Z0-9_]*/\d+\s*[<>=!]+\s*\d+:[^()]*\)\s*$",
+                   "", route.get("label") or "")
+    return [part.strip() for part in label.split(",")]
+
+
 def travel_for(text: str, transports: dict, entities: dict, aliases: dict | None = None,
                crossings: dict | None = None) -> dict | None:
     """The vehicle a travelling step means, or None.
@@ -325,7 +333,7 @@ def travel_for(text: str, transports: dict, entities: dict, aliases: dict | None
 
     named = [r for r in routes
              if r.get("kind") in allowed
-             and any(squash(part) == key for part in (r.get("label") or "").split(","))]
+             and any(squash(part) == key for part in route_endpoints(r))]
     if not named:
         return None
 
@@ -871,8 +879,7 @@ def check_crossings(crossings: dict, transports: dict, entities: dict,
     for place, kind in sorted(crossings.items()):
         offered = set()
         for route in routes:
-            parts = [part.strip() for part in (route.get("label") or "").split(",")]
-            if place in parts:
+            if place in route_endpoints(route):
                 offered.add(route.get("kind"))
         if not offered:
             problems.append(f"{place!r}: not an endpoint of any route -- check the spelling")

@@ -5,6 +5,12 @@
 #   a1b2c3d4e5:
 #     target: {name: "Foo", kind: npc, ids: [123], points: [[3200,3200,0]], confidence: manual}
 steps:
+  # Bank 26: neither quest proves the second objective (egg or outlaw).
+  ee16ae4463: {questStopUnresolved: true}
+  c293f64c10: {questStopUnresolved: true}
+  # WOTW 12: agreed to meet Betty at her uncle's house near Tithe Farm.
+  c38bc19b8b:
+    questStopValue: 12
   # Author requested concurrent reminders, not interruption of Quest Helper.
   # TheGrandTree.loadSteps: 80 is the shipyard/foreman stage; 100 is Anita/key
   # and invasion-plan retrieval; 110 begins delivery of the obtained plans.

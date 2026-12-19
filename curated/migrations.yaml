@@ -1,0 +1,5 @@
+# Reviewed replacements by old step ID. Null requires a fresh check.
+01a6d43184: null        # Bank 162: 667,000 -> 677,627 Woodcutting XP
+bfdc38ea11: null        # Bank 79: Adamant axe -> best usable axe
+6435a7d67c: 9cb4c6cee8  # Bank 174: Butterfly net renamed Insect net
+7c396bee61: ea173ac709  # Bank 179: same net alternatives

@@ -15,7 +15,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "pipeline"))
 
-from merge_curated import travel_for  # noqa: E402
+from merge_curated import check_crossings, route_endpoints, travel_for  # noqa: E402
 
 GUIDE = json.loads(
     (ROOT / "dist" / "guide.json").read_text(encoding="utf-8"))
@@ -24,6 +24,32 @@ ENTITIES = json.loads((ROOT / "build/entities.json").read_text(encoding="utf-8")
 
 STEPS = {step["id"]: (section["slug"], step)
          for section in GUIDE["sections"] for step in section["steps"]}
+
+
+@pytest.mark.parametrize("suffix", [
+    "",
+    " (DEAL_QUEST/600 > 1: reached Braindeath Island in Rum Deal)",
+])
+def test_exact_boat_endpoints(suffix):
+    label = "Port Phasmatys, Braindeath Island" + suffix
+    island = [2162, 5114, 1]
+    route = {"kind": "boats", "label": label, "origin": [3680, 3536, 0],
+             "destination": island, "id": 601, "action": "Talk-to Pirate Pete"}
+    transports = {"routes": [route]}
+    entities = {"Braindeath Island": {"points": [island]}}
+    crossings = {"Braindeath Island": "boats"}
+    assert route_endpoints(route) == ["Port Phasmatys", "Braindeath Island"]
+    assert check_crossings(crossings, transports, entities) == []
+    travel = travel_for("Head to Braindeath Island", transports, entities, {}, crossings)
+    assert travel["destination"] == island
+    assert route["label"] == label
+    errors = check_crossings({"Braindeath": "boats"}, transports, entities)
+    assert "not an endpoint" in errors[0]
+
+
+def test_parenthetical_place_name_is_not_a_condition():
+    name = "Ancient Cavern (Baxtorian Falls Whirlpool)"
+    assert route_endpoints({"label": name}) == [name]
 
 
 @pytest.fixture(scope="module")

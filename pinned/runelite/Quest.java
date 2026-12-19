@@ -232,6 +232,7 @@ public enum Quest
 	SHADOWS_OF_CUSTODIA(5190, "Shadows of Custodia"),
 	SCRAMBLED(5191, "Scrambled!"),
 	VALE_TOTEMS(5194, "Vale Totems"),
+	THE_WRITINGS_ON_THE_WALL(17231, "The Writing's on the Wall"),
 	PANDEMONIUM(7103, "Pandemonium"),
 	PRYING_TIMES(7104, "Prying Times"),
 	CURRENT_AFFAIRS(7105, "Current Affairs"),

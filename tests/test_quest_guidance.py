@@ -17,7 +17,7 @@ STEPS = {step["id"]: step for section in GUIDE["sections"] for step in section["
 
 
 @pytest.mark.parametrize("step_id", [
-    "79d4eff1dd",   # Complete Restless Ghost      -> the NPC called Restless ghost
+    "c293f64c10",   # Complete Restless Ghost while here -> the NPC called Restless ghost
     "0bba902149",   # Complete Children of the Sun  -> an NPC called Children
     "a228b3bf51",   # Start Shadow of the Storm     -> an item called Shadow
     "3d92fafbd3",   # Complete Shadow of the Storm

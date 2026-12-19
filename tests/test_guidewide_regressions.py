@@ -20,7 +20,7 @@ def artifacts():
 def test_every_shipped_helper_and_diary_branch_survives_merge_and_emit():
     result = inventory(*artifacts())
     assert not result['issues'], result['issues']
-    assert result['steps'] == 2925
+    assert result['steps'] == 2939
     # 13970 until the Lily Pad Labour Dispute alias, 2026-09-11. That step
     # named a quest we held sixteen Quest Helper steps for and linked to none
     # of them; linking it shipped those instructions, hence +18.
@@ -43,7 +43,8 @@ def test_every_shipped_helper_and_diary_branch_survives_merge_and_emit():
     # were read through loadStep(), Recipe for Disaster's subquests were
     # matched to their folders, and steps declared in a quest's subfolders or
     # reached through a dotted field (Path of Glouphrie) became visible.
-    assert result['instructions'] == 14816
+    # Revision 15438092 adds Clock Tower, Pandemonium and The Writing's on the Wall.
+    assert result['instructions'] == 15079
 
 
 def test_inventory_detects_lost_nested_branches_not_just_total_counts():

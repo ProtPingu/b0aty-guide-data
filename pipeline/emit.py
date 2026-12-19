@@ -11,10 +11,8 @@ Migration matching compares removed step text against added step text within the
 same section, above a high similarity threshold. This is fuzzy, and it is the
 only fuzzy match in the pipeline.
 
-It is acceptable here because of what a mistake costs. Everywhere else a wrong
-match writes false game data that the plugin then shows as fact. Here a wrong
-match restores one checkbox to the wrong step -- visible, harmless, and undone by
-the player clicking it. The rule is about consequences, not about the technique.
+Similar wording can hide a changed objective. Reviewed replacements and
+explicit suppressions in curated/migrations.yaml take priority over inference.
 """
 from __future__ import annotations
 
@@ -27,9 +25,12 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import yaml
+
 REPO = Path(__file__).resolve().parent.parent
 SCHEMA_VERSION = 1
 MIGRATION_THRESHOLD = 0.85
+REVIEWED = yaml.safe_load((REPO / "curated/migrations.yaml").read_text(encoding="utf-8"))
 
 
 # How far apart a set of coordinates may be and still describe one place.
@@ -125,16 +126,23 @@ def build_migrations(previous: dict | None, current: dict) -> dict[str, str]:
     migrations: dict[str, str] = {}
 
     for slug, old_steps in before.items():
-        new_steps = after.get(slug)
-        if not new_steps:
-            continue
+        new_steps = after.get(slug, {})
         removed = {i: v for i, v in old_steps.items() if i not in new_steps}
         added = {i: v for i, v in new_steps.items() if i not in old_steps}
-        if not removed or not added:
-            continue
 
+        # Reserve reviewed replacements before any similarity match. Never
+        # fall back to a guessed replacement for a reviewed source ID.
         available = dict(added)
+        for old_id in sorted(removed.keys() & REVIEWED.keys()):
+            target = REVIEWED[old_id]
+            if target is not None:
+                if target not in available:
+                    raise ValueError(f"{slug}: invalid or duplicate migration {old_id} -> {target}")
+                migrations[old_id] = target
+                del available[target]
         for old_id, (old_text, old_ordinal) in removed.items():
+            if old_id in REVIEWED:
+                continue
             best_id, best_score = None, 0.0
             for new_id, (new_text, new_ordinal) in available.items():
                 if not match_quality(old_text, new_text, abs(new_ordinal - old_ordinal)):
@@ -244,7 +252,9 @@ def main() -> int:
         previous = json.loads(previous_path.read_text(encoding="utf-8"))
 
     migrations = build_migrations(previous, payload)
-    carried = (previous or {}).get("migrations", {})
+    # A rerun may start with a guide emitted before a suppression was reviewed.
+    carried = {k: v for k, v in (previous or {}).get("migrations", {}).items()
+               if k not in REVIEWED or REVIEWED[k] is not None}
     # Keep old mappings alive: a player who skipped several releases still needs
     # the chain from their saved id to the current one.
     combined = {**carried, **migrations}
