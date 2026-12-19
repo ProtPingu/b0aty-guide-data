@@ -1,20 +1,20 @@
 {
-  "totalSteps": 2925,
+  "totalSteps": 2939,
   "sections": 236,
   "episodes": 26,
-  "stepsWithTarget": 1536,
-  "stepsWithTargetIds": 887,
-  "stepsWithTargetPoints": 970,
+  "stepsWithTarget": 1544,
+  "stepsWithTargetIds": 892,
+  "stepsWithTargetPoints": 975,
   "stepsWithDestination": 421,
   "stepsWithQuestTag": 421,
-  "itemMentions": 2312,
-  "itemsResolved": 2001,
+  "itemMentions": 2316,
+  "itemsResolved": 2000,
   "pct": {
-    "target": 52.51,
-    "targetIds": 30.32,
-    "targetPoints": 33.16,
-    "destination": 14.39,
-    "questTag": 14.39,
-    "items": 86.55
+    "target": 52.53,
+    "targetIds": 30.35,
+    "targetPoints": 33.17,
+    "destination": 14.32,
+    "questTag": 14.32,
+    "items": 86.36
   }
 }
