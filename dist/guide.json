@@ -31278,10 +31278,13 @@
        ]
       },
       {
-       "name": "Chaps",
-       "ids": []
+       "name": "studded chaps",
+       "ids": [
+        1097
+       ]
       }
      ],
+     "acquires": true,
      "tags": [
       {
        "tag": "Black Knights Fortress, Temple of Ikov"
@@ -34260,6 +34263,16 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 4458,
+        "varbitName": "ARDOUGNE_DIARY_EASY_COMPLETE",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -48769,8 +48782,10 @@
        ]
       },
       {
-       "name": "Chaps",
-       "ids": []
+       "name": "studded chaps",
+       "ids": [
+        1097
+       ]
       },
       {
        "name": "Coif",
@@ -48814,6 +48829,7 @@
       }
      ],
      "withdraw": true,
+     "acquires": true,
      "spawns": [
       {
        "name": "Boots of Lightness",
@@ -49007,7 +49023,13 @@
      "ordinal": 15,
      "depth": 1,
      "kind": "step",
-     "text": "Equip your studded chaps"
+     "text": "Equip your studded chaps",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1097
+      ]
+     }
     },
     {
      "id": "307023bdde",
@@ -49601,8 +49623,10 @@
        ]
       },
       {
-       "name": "Chaps",
-       "ids": []
+       "name": "studded chaps",
+       "ids": [
+        1097
+       ]
       },
       {
        "name": "Coins",
@@ -67893,6 +67917,16 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 7929,
+        "varbitName": "KOUREND_EASY_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -71029,6 +71063,16 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 3577,
+        "varbitName": "ATJUN_EASY_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -78986,6 +79030,21 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 4523,
+        "varbitName": "DESERT_EASY_REWARD",
+        "value": 1
+       },
+       {
+        "varbit": 4524,
+        "varbitName": "DESERT_MEDIUM_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -80996,6 +81055,16 @@
       "confidence": "wiki-exact",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 4520,
+        "varbitName": "VARROCK_MEDIUM_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      },
      "tags": [
       {
@@ -83644,9 +83713,13 @@
      "kind": "step",
      "text": "Complete Falador Easy Diary [Lamp on Herblore]",
      "completion": {
-      "varbit": 4503,
-      "varbitName": "FALADOR_EASY_REWARD",
-      "varbitValue": 1,
+      "varbits": [
+       {
+        "varbit": 4503,
+        "varbitName": "FALADOR_EASY_REWARD",
+        "value": 1
+       }
+      ],
       "kind": "diary"
      }
     },
@@ -83731,9 +83804,13 @@
      "kind": "step",
      "text": "Complete Morytania Easy Diary [Lamp on Herblore]",
      "completion": {
-      "varbit": 4527,
-      "varbitName": "MORYTANIA_EASY_REWARD",
-      "varbitValue": 1,
+      "varbits": [
+       {
+        "varbit": 4527,
+        "varbitName": "MORYTANIA_EASY_REWARD",
+        "value": 1
+       }
+      ],
       "kind": "diary"
      }
     },
@@ -83794,9 +83871,13 @@
      "kind": "step",
      "text": "Complete Lumbridge Easy Diary [Lamp on Herblore]",
      "completion": {
-      "varbit": 4535,
-      "varbitName": "LUMBRIDGE_EASY_REWARD",
-      "varbitValue": 1,
+      "varbits": [
+       {
+        "varbit": 4535,
+        "varbitName": "LUMBRIDGE_EASY_REWARD",
+        "value": 1
+       }
+      ],
       "kind": "diary"
      }
     }
@@ -97708,6 +97789,16 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 7930,
+        "varbitName": "KOUREND_MEDIUM_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -105585,9 +105676,13 @@
      "kind": "step",
      "text": "Complete the Karamja Hard Diary",
      "completion": {
-      "varbit": 3610,
-      "varbitName": "ATJUN_HARD_REWARD",
-      "varbitValue": 1,
+      "varbits": [
+       {
+        "varbit": 3610,
+        "varbitName": "ATJUN_HARD_REWARD",
+        "value": 1
+       }
+      ],
       "kind": "diary"
      }
     },
@@ -107146,6 +107241,21 @@
       "confidence": "wiki-redirect",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 4528,
+        "varbitName": "MORYTANIA_MEDIUM_REWARD",
+        "value": 1
+       },
+       {
+        "varbit": 4529,
+        "varbitName": "MORYTANIA_HARD_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -107553,9 +107663,13 @@
      "kind": "step",
      "text": "Complete Desert Hard Diary at Jarr (Lamp on Herblore)",
      "completion": {
-      "varbit": 4525,
-      "varbitName": "DESERT_HARD_REWARD",
-      "varbitValue": 1,
+      "varbits": [
+       {
+        "varbit": 4525,
+        "varbitName": "DESERT_HARD_REWARD",
+        "value": 1
+       }
+      ],
       "kind": "diary"
      }
     },
@@ -109159,6 +109273,16 @@
       "confidence": "wiki-exact",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "completion": {
+      "varbits": [
+       {
+        "varbit": 7931,
+        "varbitName": "KOUREND_HARD_REWARD",
+        "value": 1
+       }
+      ],
+      "kind": "diary"
      }
     },
     {
@@ -736729,6 +736853,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "afbcb95b95d3476e",
- "generatedAt": "2026-12-19T23:24:59+00:00"
+ "contentHash": "0d71e2673986f6db",
+ "generatedAt": "2026-12-19T23:49:56+00:00"
 }

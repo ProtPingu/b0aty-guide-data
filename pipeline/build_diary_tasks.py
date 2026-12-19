@@ -44,22 +44,35 @@ RE_CONDITION = re.compile(r"(\w+)\.setDisplayCondition\(\s*(\w+)\s*\)")
 
 
 def completion_signals(source: Path, ids: dict) -> dict:
-    """Extract diary reward state exactly as QuestHelperQuest tests completion."""
+    """Extract each diary tier's two game states, by tier title.
+
+    ``reward`` is the reward-claimed varbit, exactly as QuestHelperQuest tests
+    a diary's completion. ``done`` is the tier's tasks-finished varbit,
+    ``<REGION>_DIARY_<TIER>_COMPLETE``, read as 1 the way RuneLite's own Daily
+    Tasks plugin reads it. It is derived from Quest Helper's constant name and
+    kept only when that exact constant exists: Karamja's easy to hard tiers
+    have none, and stay without one rather than borrowing another region's.
+    """
     info = source / "src/main/java/com/questhelper/questinfo"
     quest_text = (info / "QuestHelperQuest.java").read_text(encoding="utf-8")
     bit_text = (info / "QuestVarbits.java").read_text(encoding="utf-8")
     bits = dict(re.findall(r"(ACHIEVEMENT_DIARY_\w+)\(VarbitID\.(\w+)\)", bit_text))
+    varbits = ids.get("varbit", {})
     signals = {}
     for title, constant, value in re.findall(
             r'"([^"\n]+ Diary)"\s*,\s*QuestVarbits\.(ACHIEVEMENT_DIARY_\w+)\s*,\s*(\d+)\s*,\s*QuestDetails\.Type\.ACHIEVEMENT_DIARY', quest_text):
         bit = bits.get(constant)
-        number = ids.get("varbit", {}).get(bit)
+        number = varbits.get(bit)
         if not isinstance(number, int) or int(value) <= 0:
             continue
+        row = {"title": title, "reward": {"varbit": number, "varbitName": bit, "value": int(value)}}
+        region, _, tier = constant.removeprefix("ACHIEVEMENT_DIARY_").rpartition("_")
+        done = f"{region}_DIARY_{tier}_COMPLETE"
+        if isinstance(varbits.get(done), int):
+            row["done"] = {"varbit": varbits[done], "varbitName": done, "value": 1}
         # Source enum gives the region and tier, including Lumbridge's short
         # regional name. No prose similarity or guessed numeric identifiers.
         short = constant.removeprefix("ACHIEVEMENT_DIARY_").replace("_", " ").title() + " Diary"
-        row = {"varbit": number, "varbitName": bit, "varbitValue": int(value), "title": title}
         for name in {title, short}:
             if name in signals and signals[name] != row:
                 raise ValueError(f"ambiguous diary completion: {name}")
@@ -67,16 +80,42 @@ def completion_signals(source: Path, ids: dict) -> dict:
     return signals
 
 
+TIER = r"(?:Easy|Medium|Hard|Elite)"
+# "Desert Easy & Medium diary": one region, one or two tiers.
+TIERS = (r"(?P<region>[A-Za-z][A-Za-z'& ]*?) (?P<first>" + TIER + r")"
+         r"(?:\s*(?:&|and)\s*(?P<second>" + TIER + r"))? Diar(?:y|ies)")
+# The guide's three ways of ending a tier. Each must be the whole step:
+# anything after the diary name is more work, and the step stays manual.
+RE_COMPLETE = re.compile(r"Complete (?:the )?" + TIERS + r"(?: at [A-Za-z]+)?", re.I)
+RE_CLAIM = re.compile(r"Talk to [^.,;]+? (?:to|and|&) complete (?:both )?" + TIERS, re.I)
+RE_LAST_TASK = re.compile(r"(?!Talk to\b)[^.,;]+? to complete (?:the )?" + TIERS, re.I)
+RE_TRAILING_NOTE = re.compile(r"\s*(?:\[[^\]]*\]|\([^()]*\))\s*$")
+
+
 def whole_diary(text: str, signals: dict) -> dict | None:
-    """Whole-diary commands only, never a task or an extra action after it."""
-    text = re.sub(r"\s*(?:\[[^\]]*\]|\([^()]*\))\s*$", "", text).strip()
-    match = re.fullmatch(r"Complete (?:the )?(.+? Diary)(?: at [A-Za-z]+)?", text, re.I)
-    if not match:
+    """Whole-tier commands only, never a single task or an extra action after it.
+
+    "Complete X Diary" and "Talk to <npc> ... complete X Diary" end when the
+    reward is claimed. "<last task> to complete X Diary" ends when the tier's
+    tasks are done, before anyone is spoken to. Two tiers need both.
+    """
+    text = text.strip()
+    while RE_TRAILING_NOTE.search(text):
+        text = RE_TRAILING_NOTE.sub("", text).strip()
+    for pattern, state in ((RE_COMPLETE, "reward"), (RE_CLAIM, "reward"), (RE_LAST_TASK, "done")):
+        match = pattern.fullmatch(text)
+        if match:
+            break
+    else:
         return None
-    rows = [row for title, row in signals.items() if title.casefold() == match[1].casefold()]
-    if not rows or any(row != rows[0] for row in rows):
-        return None
-    return {k: v for k, v in rows[0].items() if k != "title"}
+    conditions = []
+    for tier in filter(None, (match["first"], match["second"])):
+        title = f"{match['region'].strip()} {tier} Diary".casefold()
+        rows = [row for name, row in signals.items() if name.casefold() == title]
+        if not rows or any(row != rows[0] for row in rows) or state not in rows[0]:
+            return None
+        conditions.append(rows[0][state])
+    return {"varbits": conditions}
 
 
 def main() -> int:

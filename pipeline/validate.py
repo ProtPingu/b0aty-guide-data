@@ -98,18 +98,23 @@ SCHEMA = {
                                 "completion": {
                                     "type": "object",
                                     "properties": {
-                                        "varbit": {"type": "integer", "minimum": 1},
-                                        "varbitValue": {"type": "integer", "minimum": 1},
+                                        # Every listed varbit must hold its value: a
+                                        # step ending two diary tiers needs both.
+                                        "varbits": {"type": "array", "minItems": 1, "items": {
+                                            "type": "object", "required": ["varbit", "varbitName", "value"],
+                                            "additionalProperties": False,
+                                            "properties": {"varbit": {"type": "integer", "minimum": 1},
+                                                           "varbitName": {"type": "string", "minLength": 1},
+                                                           "value": {"type": "integer", "minimum": 1}}}},
                                         "varplayer": {"type": "integer", "minimum": 1},
                                         "bit": {"type": "integer", "minimum": 0, "maximum": 31},
                                         "skill": {"type": "string", "minLength": 1},
                                         "level": {"type": "integer", "minimum": 1, "maximum": 99},
                                     },
-                                    "dependentRequired": {"varbit": ["varbitValue"], "varbitValue": ["varbit"],
-                                                          "varplayer": ["bit"], "bit": ["varplayer"],
+                                    "dependentRequired": {"varplayer": ["bit"], "bit": ["varplayer"],
                                                           "skill": ["level"], "level": ["skill"]},
                                     "anyOf": [{"required": ["varplayer", "bit"]},
-                                              {"required": ["varbit", "varbitValue"]},
+                                              {"required": ["varbits"]},
                                               {"required": ["skill", "level"]}],
                                 },
                                 "collects": {"type": "boolean"},

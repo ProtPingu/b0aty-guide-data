@@ -1860,7 +1860,7 @@ def main() -> int:
 
             if completion:
                 parts = []
-                if "bit" in completion or "varbit" in completion:
+                if "bit" in completion or "varbits" in completion:
                     parts.append("diary")
                 if "skill" in completion:
                     parts.append("skill")

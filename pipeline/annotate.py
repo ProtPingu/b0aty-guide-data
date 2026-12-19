@@ -404,6 +404,20 @@ RE_NOT_AN_ITEM = re.compile(
 RE_LEADING_COUNT = re.compile(r"^(\d{1,5})\+?\s*x?\s+", re.I)
 
 
+# Armour pieces that are never an item by themselves, so a bare one in a list
+# can only mean the material just named. "Coif", "Boots" and "Gloves" are
+# items on their own and are deliberately absent.
+PIECES = r"Chaps|Body|Vambs|Vambraces|Chainbody|Platebody|Platelegs|Plateskirt|Full helm|Med helm|Kiteshield|Sq shield"
+RE_BARE_PIECE = re.compile(PIECES, re.I)
+RE_ARMOUR_PIECE = re.compile(r"(?P<material>[A-Za-z][A-Za-z' ]{0,20}?)\s+(?P<piece>" + PIECES + r")", re.I)
+RE_DHIDE = re.compile(r"\bd\s*['\- ]?hide\b", re.I)
+
+
+def piece_name(piece: str) -> str:
+    """The item-name spelling of a piece: the guide writes "Vambs"."""
+    return "vambraces" if piece.lower() == "vambs" else piece.lower()
+
+
 def split_item_list(blob: str) -> list[dict]:
     """`Coins, 15 Pineapples & 5x Food (23 Slots)` -> [{name, count?}, ...].
 
@@ -421,7 +435,7 @@ def split_item_list(blob: str) -> list[dict]:
     blob = re.sub(r"(?<!\d)\+", "&", blob)
     parts = re.split(r",|&|\band\b", blob)
     items: list[str] = []
-    hide_colour = None
+    material = None
     for part in parts:
         part = re.sub(r"\(.*?\)", " ", part)
         part = part.strip(" .;:")
@@ -462,16 +476,21 @@ def split_item_list(blob: str) -> list[dict]:
             continue
         if not re.search(r"[A-Za-z]", part):
             continue
-        full_hide = re.fullmatch(r"(Green|Blue|Red|Black)\s+[Dd]\s*[\' -]?hide\s+(Chaps|Body|Vambs|Vambraces)", part, re.I)
-        if full_hide:
-            hide_colour = full_hide[1].lower()
-            suffix = "vambraces" if full_hide[2].lower() == "vambs" else full_hide[2].lower()
-            part = f"{hide_colour} d'hide {suffix}"
-        elif hide_colour and re.fullmatch(r"Vambs|Vambraces|Chaps|Body", part, re.I):
-            suffix = "vambraces" if part.lower() == "vambs" else part.lower()
-            part = f"{hide_colour} d'hide {suffix}"
+        # "Studded Body & Chaps", "Green D hide Chaps & Vambs": a bare armour
+        # piece shares the material of the piece written just before it. Only
+        # pieces that are never an item on their own inherit -- "Coif" is a
+        # real item and is left alone -- and the chain breaks at anything else.
+        # The built name still has to resolve exactly; if it does not, it stays
+        # unresolved like the bare piece would have.
+        full_piece = RE_ARMOUR_PIECE.fullmatch(part)
+        if full_piece:
+            material = RE_DHIDE.sub("d'hide", full_piece["material"]).lower()
+            if "d'hide" in material:
+                part = f"{material} {piece_name(full_piece['piece'])}"
+        elif material and RE_BARE_PIECE.fullmatch(part):
+            part = f"{material} {piece_name(part)}"
         else:
-            hide_colour = None
+            material = None
         for name in expand_slashes(part):
             items.append({"name": name, "count": count} if count != 1 else {"name": name})
     return items
