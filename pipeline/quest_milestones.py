@@ -121,6 +121,9 @@ def item_index(quest: dict) -> dict[str, dict[tuple[int, ...], str]]:
 
 def resolve_stop_items(phrase: str, quest: dict) -> list[dict] | None:
     index = item_index(quest)
+    # A separate travel note can follow the item sentence, e.g. (Ardy Cloack -> DLQ).
+    # Keep parenthetical item qualifiers and additional requirements intact.
+    phrase = re.sub(r"\.\s+\([A-Za-z ]+ -> [A-Z]{3}\)\s*$", "", phrase)
     phrase = re.sub(r"\s*\[[^\]]*\]\s*$", "", phrase).strip().rstrip(".! ")
 
     def resolve(part):

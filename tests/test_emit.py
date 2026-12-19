@@ -39,6 +39,48 @@ def test_no_migrations_when_nothing_changed():
     assert build_migrations(doc, doc) == {}
 
 
+@pytest.mark.parametrize("slug,old,new", [
+    ("bank-162", "01a6d43184", "d219744d6b"),
+    ("bank-79", "bfdc38ea11", "d272ffe2e1"),
+])
+def test_suppression_beats_even_an_exact_text_match(slug, old, new):
+    before = guide_doc(slug, [(old, "Otherwise identical instruction")])
+    after = guide_doc(slug, [(new, "Otherwise identical instruction")])
+    assert build_migrations(before, after) == {}
+
+
+def test_reviewed_net_replacement_is_reserved_before_similarity_matching():
+    before = guide_doc("bank-174", [
+        ("aaaaaaaaaa", "Withdraw: Dramen Staff & Insect Net"),
+        ("6435a7d67c", "Withdraw: Dramen Staff & Butterfly Net")])
+    after = guide_doc("bank-174", [("9cb4c6cee8", "Withdraw: Dramen Staff & Insect Net")])
+    assert build_migrations(before, after) == {"6435a7d67c": "9cb4c6cee8"}
+    with pytest.raises(ValueError, match="invalid or duplicate migration"):
+        build_migrations(before, guide_doc("bank-174", []))
+
+
+def test_reviewed_migrations_survive_both_sync_passes(tmp_path, monkeypatch):
+    from pipeline import emit
+
+    out = tmp_path / "guide.json"
+    prior = guide_doc("bank-179", [("7c396bee61", "Withdraw: Coins, Butterfly net/Magic Net")])
+    prior["migrations"] = {"01a6d43184": "d219744d6b", "bfdc38ea11": "d272ffe2e1",
+                           "aaaaaaaaaa": "7c396bee61"}
+    out.write_text(json.dumps(prior), encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["emit.py", "--out", str(out)])
+    for _ in range(2):
+        assert emit.main() == 0
+        assert json.loads(out.read_text(encoding="utf-8"))["migrations"] == {
+            "7c396bee61": "ea173ac709", "aaaaaaaaaa": "ea173ac709"}
+
+
+def test_shipped_reviewed_migrations(guide):
+    moves = guide["migrations"]
+    assert moves["6435a7d67c"] == "9cb4c6cee8"
+    assert moves["7c396bee61"] == "ea173ac709"
+    assert not moves.keys() & {"01a6d43184", "bfdc38ea11", "0243de3927", "686b60182a", "79d4eff1dd"}
+
+
 def test_reworded_step_migrates():
     before = guide_doc("bank-1", [("aaaaaaaaaa", "Talk to Bob in Lumbridge")])
     after = guide_doc("bank-1", [("bbbbbbbbbb", "Talk to Bob in Lumbridge castle")])

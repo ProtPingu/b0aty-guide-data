@@ -12,6 +12,23 @@ GUIDE = json.loads((ROOT / "dist/guide.json").read_text(encoding="utf-8"))
 STEPS = {s["id"]: s for section in GUIDE["sections"] for s in section["steps"]}
 
 
+def test_bank_60_stops_at_tithe_farm_then_finishes_the_same_quest():
+    start, finish = STEPS["c38bc19b8b"], STEPS["1603cd8ca5"]
+    key = "thewritingsonthewall"
+    assert start["questHelper"] == finish["questHelper"] == key
+    assert start["questStopValue"] == 12 and not start.get("questCompletes")
+    assert finish["questCompletes"] and not finish.get("questStopValue")
+    helper = GUIDE["questHelpers"][key]
+    assert helper["var"] == {"kind": "varbit", "id": 16800, "constant": "WOTW"}
+    stages = helper["steps"]
+    assert set(stages) == {str(i) for i in range(0, 47, 2)}
+    assert stages["12"]["point"] == [1784, 3519, 0]
+    assert sum(len(s.get("whenIn", [])) for s in stages.values()) == 93
+    assert all(len(s.get("whenIn", [])) == s.get("branches", 0) for s in stages.values())
+    assert stages["20"]["whenIn"][0]["when"] == {"zone": [[1745, 9933, 0, 1750, 9938, 0]]}
+    assert stages["40"]["whenIn"][0]["when"] == {"open": 0x03dd_0003}
+
+
 @pytest.mark.parametrize("step_id,value", [
     ("fe0dcd380a", 9), ("7563452209", 3), ("6a8042b855", 100),
     ("9eb23a8187", 14), ("08c9e5d5ae", 40), ("a9c99f5511", 5),
@@ -64,9 +81,25 @@ def test_unproven_goals_stay_manual_without_later_visit_fallback():
     # subquests (Dwarf, Evil Dave, Lumbridge) were linked to their helpers once
     # the subquest folders were matched. Nothing proves where each stops, so
     # they stay manual rather than guessing a stage.
+    # Two combined Bank 26 objectives also require a manual check.
     assert {s["id"] for s in STEPS.values() if s.get("questStopUnresolved")} == {
+        "ee16ae4463", "c293f64c10",
         "d19c49ef79", "2958f3ab85", "2d909c6747", "78e673faa3",
         "a1c10cb5fd", "3e6fad26d1", "f5668b9684"}
+
+
+@pytest.mark.parametrize("step_id,helper", [
+    ("ee16ae4463", "sheepshearer"), ("c293f64c10", "therestlessghost"),
+])
+def test_bank_26_combined_objectives_keep_guidance_but_wait_for_manual_check(step_id, helper):
+    step = STEPS[step_id]
+    assert step["questHelper"] == helper and step["questStep"]
+    assert step["questStopUnresolved"] is True
+    assert not any(step.get(field) for field in (
+        "questCompletes", "questDoneAt", "questDoneAtPanel", "questStartOnly",
+        "questStopValue", "questStopCondition", "questStopItems", "completion",
+        "arrivesAt", "acquires", "inventoryAction"))
+    assert step_id not in GUIDE["migrations"].values()
 
 
 @pytest.mark.parametrize("condition", [

@@ -46,6 +46,14 @@ def test_continuation_does_not_guess_across_context_boundaries(barrier):
     assert attach_continuations(doc) == 0
 
 
+def test_route_note_after_item_sentence_preserves_the_exact_goal():
+    quest = {"items": [{"name": "Strange implement", "id": 4619}]}
+    assert resolve_stop_items("strange implement. (Ardy Cloack -> DLQ)", quest) == [
+        {"name": "Strange implement", "count": 1, "ids": [4619]}]
+    assert resolve_stop_items("strange implement (damaged)", quest) is None
+    assert resolve_stop_items("strange implement. (Also bring a key)", quest) is None
+
+
 def test_named_items_use_authoritative_ids_quantities_and_all_goals():
     quest = {"items": [{"name": "Captain's book", "ids": [0, 2]},
                        {"name": "Key", "id": 3}]}

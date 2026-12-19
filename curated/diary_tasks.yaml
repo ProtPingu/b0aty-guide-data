@@ -377,8 +377,8 @@ tasks:
   1ae6eb43b4: {varplayer: ARDOUNGE_ACHIEVEMENT_DIARY, bit: 2}  # Sell Silk
   # Check Probita for Pets [Ardougne Easy Diary]
   32f66a521a: {varplayer: ARDOUNGE_ACHIEVEMENT_DIARY, bit: 12}  # Pet Insurance
-  # Trade Aleck [Ardougne Easy Diary] and buy Butterfly Net, 10x Buttefly Jar, 3x Bird Snare, 1x Teasing Stick, 8x Box Traps
-  878eff54ac: {varplayer: ARDOUNGE_ACHIEVEMENT_DIARY, bit: 11}  # Aleck's Hunter Emporium
+  # Trade Aleck [Ardougne Easy Diary] and buy Insect Net, 10x Buttefly Jar, 3x Bird Snare, 1x Teasing Stick, 8x Box Traps
+  106f2bd18c: {varplayer: ARDOUNGE_ACHIEVEMENT_DIARY, bit: 11}  # Aleck's Hunter Emporium
   # Have Sword Merchant Identify Sword [Ardougne Easy Diary] (If this fails you hit 1/100 go get another lad hop to)
   b7acbb8e0b: {varplayer: ARDOUNGE_ACHIEVEMENT_DIARY, bit: 7}  # Identify Sword
   # Teleport to Essence Mine via right click Wizard Cromperty [Ardougne Easy Diary]
