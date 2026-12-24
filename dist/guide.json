@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "sourcePage": "Guide:B0aty HCIM Guide V3",
- "sourceRevid": 15438092,
- "sourceRevisionAt": "2026-12-19T21:40:07Z",
+ "sourceRevid": 15439830,
+ "sourceRevisionAt": "2026-12-23T06:41:26Z",
  "episodes": [
   {
    "ordinal": 1,
@@ -68736,11 +68736,11 @@
    ],
    "steps": [
     {
-     "id": "6546fd2a97",
+     "id": "6e8ad272d9",
      "ordinal": 0,
      "depth": 1,
      "kind": "step",
-     "text": "Withdraw: Teleport Runes, Death Runes, Fishing Rod, 5x Fishing Bait, Harralander Potion (unf), Scorpion cage, Antidragon fire Shield, Super antipoison, Sunbeam Ale, games necklace, 1x Harralander, 2x Guam leaves, Marrentill, Cup of Tea (or loot one there), Bowl, Commorb, Damaged Soul Bearer, Cat, Amulet of Catspeak",
+     "text": "Withdraw: Teleport Runes, Coins, Death Runes, Fishing Rod, 5x Fishing Bait, Harralander Potion (unf), Scorpion cage, Antidragon fire Shield, Super antipoison, Sunbeam Ale, games necklace, 1x Harralander, 2x Guam leaves, Marrentill, Cup of Tea (or loot one there), Bowl, Commorb, Damaged Soul Bearer, Cat, Amulet of Catspeak",
      "items": [
       {
        "name": "Teleport Runes",
@@ -68758,6 +68758,12 @@
         555
        ],
        "collection": "Law Runes, AIR_RUNE, EARTH_RUNE, FIRE_RUNE, WATER_RUNE"
+      },
+      {
+       "name": "Coins",
+       "ids": [
+        995
+       ]
       },
       {
        "name": "Death Runes",
@@ -71263,7 +71269,9 @@
       },
       {
        "name": "Masterthief Armband",
-       "ids": []
+       "ids": [
+        1579
+       ]
       },
       {
        "name": "Fire Feather",
@@ -71305,6 +71313,7 @@
       }
      ],
      "withdraw": true,
+     "acquires": true,
      "inventorySlots": 26
     },
     {
@@ -76777,11 +76786,11 @@
      ]
     },
     {
-     "id": "92f27598b6",
+     "id": "e811d748ed",
      "ordinal": 6,
      "depth": 1,
      "kind": "step",
-     "text": "If you get Gout Tuber before 100% Favour, you can kill Jungle Spiders for 100% Favour",
+     "text": "If you get Gout Tuber before 100% Favour, you can kill Jungle Spiders for 100% Favour (Claim sticks at least once or no favor lad)",
      "target": {
       "name": "Jungle Spiders",
       "names": [
@@ -97839,11 +97848,11 @@
      "text": "Run north and then east towards bloodvelds and Kill a greater demon with Darklight (2 CA points) (Don't get alfie'd by the iron dragons)"
     },
     {
-     "id": "89ed8164a0",
+     "id": "3d0a92c7d0",
      "ordinal": 8,
      "depth": 2,
      "kind": "step",
-     "text": "Run back to the entrance of the catacombs and run west, Kill a hellhound (1 Point)"
+     "text": "Run back to the entrance of the catacombs and run west"
     },
     {
      "id": "544c53d873",
@@ -736851,8 +736860,11 @@
   "bbf537cfaf": "a70fe40932",
   "6435a7d67c": "9cb4c6cee8",
   "7c396bee61": "ea173ac709",
-  "366fc46af3": "024da5ddc7"
+  "366fc46af3": "024da5ddc7",
+  "6546fd2a97": "6e8ad272d9",
+  "92f27598b6": "e811d748ed",
+  "89ed8164a0": "3d0a92c7d0"
  },
- "contentHash": "0d71e2673986f6db",
- "generatedAt": "2026-12-19T23:49:56+00:00"
+ "contentHash": "e65c863403a30a64",
+ "generatedAt": "2026-12-24T12:37:42+00:00"
 }
