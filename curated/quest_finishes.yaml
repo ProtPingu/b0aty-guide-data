@@ -1,0 +1,47 @@
+# Steps that are over only when the game reports the whole quest complete.
+#
+# The guide's last step for a quest gets this by rule. These are the ones the
+# rule cannot see: no quest named in a form it reads, two quests in one line,
+# or a part of Recipe for Disaster. Names are RuneLite Quest constants.
+#
+# manual: the line asks for something else as well that nothing can check, so
+# the step says to complete the quest but is ticked by hand.
+finishes:
+  "69d4b21d2d": {quests: [ERNEST_THE_CHICKEN, VAMPYRE_SLAYER]}
+  "2875cdccf2": {quests: [RUM_DEAL, CABIN_FEVER]}
+  "70db9ae3de": {quests: [ALFRED_GRIMHANDS_BARCRAWL]}
+  "1eece49f9c": {quests: [ENTER_THE_ABYSS]}
+  "d7919b0a1b": {quests: [SHIELD_OF_ARRAV]}
+  "dc46d12897": {quests: [IN_SEARCH_OF_THE_MYREQUE]}
+  "1f5c564cbe": {quests: [HIS_FAITHFUL_SERVANTS]}
+  "e533e09336": {quests: [PANDEMONIUM]}
+  "18344cea10": {quests: [ETHICALLY_ACQUIRED_ANTIQUITIES]}
+  # Recipe for Disaster: a guest is a quest of its own, over once fed.
+  "e572f21d0b": {quests: [RECIPE_FOR_DISASTER__WARTFACE__BENTNOZE]}
+  "1d48a09f1b": {quests: [RECIPE_FOR_DISASTER__SKRACH_UGLOGWEE]}
+  "4ee97df1d2": {quests: [RECIPE_FOR_DISASTER__PIRATE_PETE, RECIPE_FOR_DISASTER__EVIL_DAVE]}
+  "d6803a20ef": {quests: [RECIPE_FOR_DISASTER__LUMBRIDGE_GUIDE]}
+  "e5b39a57aa": {quests: [RECIPE_FOR_DISASTER__SIR_AMIK_VARZE]}
+  "274e2ef5e1": {quests: [RECIPE_FOR_DISASTER]}
+  # The egg is checked by item_goals.yaml.
+  "ee16ae4463": {quests: [SHEEP_SHEARER]}
+  # Also an outlaw to defeat.
+  "c293f64c10": {quests: [THE_RESTLESS_GHOST], manual: true}
+  # Also four lamps to use.
+  "ad25a5c3c8": {quests: [MUDFOOTS_BIG_ADVENTURE], manual: true}
+  # Also equipment to drop.
+  "4e73db2b56": {quests: [THE_BIRDS_AND_THE_WASPS], manual: true}
+# The guide's last mention of a quest that does not end it.
+notFinishes:
+  "93f85f9f89": one bar of the Barcrawl; the card is handed in at 70db9ae3de
+  "9a246c5cb2": a trip through the Abyss, not the miniquest
+  "c5f5d0dbcf": an ingredient for Sir Amik Varze
+# In RuneLite 1.13.10, but newer than the Quest.java this build reads.
+newer: [MUDFOOTS_BIG_ADVENTURE, THE_BIRDS_AND_THE_WASPS]
+# Quest Helper's name for a quest, where it is not the game's.
+helpers:
+  deserttreasure: DESERT_TREASURE_I
+  perilousmoon: PERILOUS_MOONS
+  recipefordisasterdwarf: RECIPE_FOR_DISASTER__MOUNTAIN_DWARF
+  recipefordisasterstart: RECIPE_FOR_DISASTER
+  shieldofarravphoenixgang: SHIELD_OF_ARRAV

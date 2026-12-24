@@ -1,0 +1,1425 @@
+# What the game shows once a step is done, for steps nothing else can vouch for. Read by hand, checked twice.
+# at: [x, y, plane, reach]; talk: anybody whose finished conversation counts; have, wear, gone: items; every key has to hold.
+steps:
+  # Head East & Start X Marks the Spot on Veos (2,1) & complete the first step (Install Quest Helper plug in on Runelite)
+  "e2deed373e": {"var": {"kind": "varbit", "id": 8063, "value": 3}}
+  # Go down south staircase twice (Right-Click 'Bottom-floor')
+  "39fa224085": {"at": [[3206, 3208, 0, 25]]}
+  # Fill the jug & bowl on the sink in the kitchen [Monk's Friend]
+  "9a570ec093": {"have": [{"name": "Jug of water", "ids": [1937]}, {"name": "Bowl of water", "ids": [1921]}]}
+  # Complete 2nd Step of X Marks The Spot
+  "09f979095a": {"var": {"kind": "varbit", "id": 8063, "value": 4}}
+  # Take Leather Gloves on the table inside his house & wield
+  "9980900ea7": {"wear": [{"name": "Leather gloves", "ids": [1059]}]}
+  # Take Leather Boots off the table & wield
+  "a778106253": {"wear": [{"name": "Leather boots", "ids": [1061]}]}
+  # Complete 3rd Step of X Marks the Spot
+  "2ebb9f4a37": {"var": {"kind": "varbit", "id": 8063, "value": 5}}
+  # Complete 4th Step of X Marks the Spot
+  "043bd17410": {"var": {"kind": "varbit", "id": 8063, "value": 6}}
+  # Open Minimap & follow the path South-West to Shayzien
+  "a2f6e1e60a": {"at": [[1560, 3586, 0, 8]]}
+  # Use your Feather on the Enchanted scroll in your inventory
+  "9f351f5a5a": {"have": [{"name": "Enchanted quill", "ids": [21260]}]}
+  # Head west to the General store, Talk to Jennifer_(Shayzien) for Client of Kourend (3,2)
+  "fbcec19516": {"talk": ["Jennifer"]}
+  # On a non-PvP world, use the Soul Wars minigame teleport, take the Edgeville portal and head south-west to the Stronghold of Security. If the teleport 
+  "fc8df693ad": {"at": [[3081, 3421, 0, 10]]}
+  # Once you have 10,000GP from Floor 3, leave via the ropes
+  "b2738b149e": {"have": [{"name": "Coins", "ids": [995], "count": 10000}], "at": [[3081, 3421, 0, 8]]}
+  # Head East and buy an Air Staff from Zaff. Equip it.
+  "38e84a687c": {"wear": [{"name": "Staff of air", "ids": [1381]}]}
+  # Buy Pink Skirt, Brown Apron & Silk. Wear Brown Apron & Pink Skirt in honour of Faux
+  "ff702e072d": {"have": [{"name": "Silk", "ids": [950]}], "wear": [{"name": "Pink skirt", "ids": [1013]}, {"name": "Brown apron", "ids": [1757]}]}
+  # Head North
+  "e7e42b5eb3": {"at": [[3211, 3425, 0, 10]]}
+  # Search for book and talk to Reldo again (1)
+  "811c3bd7b5": {"have": [{"name": "Book", "ids": [757]}], "talk": ["Reldo"]}
+  # Head East and up the stairs in the Kitchen.
+  "0bb322cd46": {"at": [[3220, 3496, 1, 25]]}
+  # Enter Varrock Museum and head downstairs and talk to Orlando Smith (1) and complete the Natural History Quiz for 9 slayer and hunter and 28 kudos.
+  "b721b17da2": {"xp": {"skill": "SLAYER", "amount": 969}}
+  # Search crates for 3x Waxwood log
+  "d6dacf88c9": {"have": [{"name": "Waxwood log", "ids": [24938], "count": 3}]}
+  # Bank at Varrock East bank
+  "49d5641052": {"at": [[3254, 3420, 0, 5]]}
+  # Travel east to Regulus Cento & travel to Varlamore
+  "15227aad5e": {"at": [[1700, 3141, 0, 12]]}
+  # Open the Minimap and Head South out of the City
+  "904a520a61": {"at": [[1668, 3068, 0, 10]]}
+  # Enter Guildmaster Apatura's building and go up both ladders
+  "e03782f0a1": {"at": [[1556, 3034, 2, 25]]}
+  # Head South-West to Sunset Coast. Be careful of the aggressive NPC's along the way as they can kill you if you do not pay attention.
+  "03b96ab731": {"at": [[1530, 2983, 0, 15]]}
+  # Travel with Antonia to Aldarin
+  "3eaf3bdd31": {"at": [[1443, 2977, 0, 8]]}
+  # Use Pages on Chronicle and wield
+  "a168930db1": {"gone": [{"name": "Teleport card", "ids": [13658]}], "wear": [{"name": "Chronicle", "ids": [13660]}]}
+  # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron from the wall & wear.
+  "2d2e048246": {"have": [{"name": "Harpoon", "ids": [311]}, {"name": "Fishing bait", "ids": [313], "count": 50}, {"name": "Feather pack", "ids": [11881], "count": 10}], "wear": [{"name": "White apron", "ids": [1005, 7957]}]}
+  # Make 454 Headless Arrows
+  "7a92b7572a": {"have": [{"name": "Headless arrow", "ids": [53], "count": 454}]}
+  # Take Ship to Karamja (Seamen dressed in blue)
+  "75f2484b3d": {"at": [[2956, 3146, 0, 8]]}
+  # Talk to Luthas and ask for employment (1)
+  "567db2fbe1": {"talk": ["Luthas"]}
+  # Fill Crate with bananas and use Karamja rum on the crate
+  "cc8071e8c7": {"gone": [{"name": "Banana", "ids": [1963]}, {"name": "Karamjan rum", "ids": [431]}]}
+  # Take boat back to Port Sarim [Karamja Easy Diary]
+  "0550c457c4": {"at": [[3029, 3217, 0, 8]]}
+  # Return to Redbeard Frank
+  "ccdae77aaa": {"talk": ["Redbeard Frank"]}
+  # Milk the cow 3x by Crafting guild
+  "7267a74c3d": {"have": [{"name": "Bucket of milk", "ids": [1927], "count": 3}]}
+  # Shear a sheep by the Makeover Mage
+  "abb2c289c3": {"have": [{"name": "Wool", "ids": [1737]}]}
+  # Get a Mahogany Home Beginner Contract from Amy (try and do these whenever passing if viable (aka if Hosidius and you're nearby, detour and complete it
+  "208a36b884": {"talk": ["Amy"]}
+  # Talk with Sanfew upstairs.
+  "9455408cda": {"talk": ["Sanfew"]}
+  # Chronicle to Varrock
+  "6f4e6c292e": {"at": [[3200, 3355, 0, 10], [3213, 3424, 0, 15]]}
+  # Bank at East Bank
+  "d3faaaf8ce": {"at": [[3254, 3420, 0, 5]]}
+  # Talk to Mage of Zamorak in Wilderness [Enter the Abyss] <- The Miniquest
+  "8ea1e4a8c7": {"var": {"kind": "varplayer", "id": 492, "value": 1}}
+  # Read the Ardougne Teleport Scroll in your inventory
+  "e261d8123e": {"gone": [{"name": "Ardougne teleport scroll", "ids": [1505]}]}
+  # Bank at Ardougne South Bank
+  "403f0fa1a7": {"at": [[2654, 3284, 0, 6]]}
+  # Cook the pie North (If you burn this, just repeat the steps until you succeed)
+  "d63a02c39a": {"have": [{"name": "Redberry pie", "ids": [2325]}]}
+  # Head into Asgarnia dungeon (Chronicle is emergency teleport if you gargle)
+  "955348c2cf": {"at": [[3008, 9550, 0, 8]]}
+  # Teleport to Falador with Teletab
+  "38ce0deb14": {"at": [[2965, 3379, 0, 10]]}
+  # Use House teleport to return to Thurgo
+  "2bf8e1dfaf": {"at": [[3001, 3144, 0, 8]]}
+  # Walk back to Falador after you get the sword.
+  "83cf754325": {"have": [{"name": "Blurite sword", "ids": [667]}], "at": [[2965, 3379, 0, 20], [2977, 3342, 0, 15]]}
+  # Talk to Osman
+  "45ca4136f7": {"talk": ["Osman"]}
+  # Buy Desert Robes & wear them
+  "98144bce9f": {"wear": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Desert boots", "ids": [1837]}]}
+  # Buy atleast 1x Bronze Bars [Mournings End Pt 2]
+  "e09d7484d4": {"have": [{"name": "Bronze bar", "ids": [2349]}]}
+  # Minigame teleport to Last Man Standing/Clan Wars. Recharge Run Energy in the Free to Play portal by entering and leaving.
+  "f3aaafeb65": {"at": [[3328, 4800, 0, 63]]}
+  # Activate Thick Skin prayer & Head North through the Ardy Zoo
+  "92261e6313": {"at": [[2615, 3307, 0, 8]]}
+  # Head North hugging the Fishing Guild to avoid Moss Giants
+  "6b65923a51": {"at": [[2567, 3462, 0, 10]]}
+  # Talk to Captain Cain & unlock Barbarian Assault teleport (Skip tutorial)
+  "1db812fffe": {"talk": ["Captain Cain"]}
+  # Wield Air Staff, Gloves & Boots
+  "b4f02e1fd2": {"wear": [{"name": "Staff of air", "ids": [1381]}, {"name": "Leather gloves", "ids": [1059]}, {"name": "Leather boots", "ids": [1061]}]}
+  # Head into the pub for the Barcrawl (Bartender (Flying Horse Inn))
+  "f74f45be54": {"talk": ["Bartender"]}
+  # Head to Tree Gnome Village
+  "ab850a390d": {"at": [[2520, 3167, 0, 30]]}
+  # Bank up the ladder
+  "753ac463ce": {"at": [[2444, 3485, 1, 25]]}
+  # Trade Hudo North
+  "0adc5aec10": {"at": [[2449, 3510, 1, 5]]}
+  # Trade Gnome Waiter
+  "7a52a75fba": {"at": [[2448, 3503, 1, 3]]}
+  # Head East
+  "afab8d1a27": {"at": [[2483, 3489, 1, 7]]}
+  # Trade Heckel Funch East of Blurberry
+  "0611da40f4": {"at": [[2493, 3488, 1, 4]]}
+  # Cut the orange and lemon into slices [Recipe for Disaster]
+  "bc3925ef6c": {"have": [{"name": "Orange slices", "ids": [2112]}, {"name": "Lemon slices", "ids": [2106]}]}
+  # Make a Fruit Blast by clicking cocktail shaker [Recipe for Disaster]
+  "6e723b0117": {"have": [{"name": "Fruit blast", "ids": [2084]}]}
+  # Minigame teleport to Castle Wars
+  "7a568f589d": {"at": [[2442, 3093, 0, 10]]}
+  # Do the Barcrawl by talking to the Bartender in Dragon Inn Barcrawl step (4)
+  "202705c994": {"talk": ["Bartender"]}
+  # Right click your house tab and teleport to Outside House
+  "270146b5ba": {"at": [[2954, 3224, 0, 10]]}
+  # Head west and take the boat to Brimhaven
+  "80edcf77b1": {"at": [[2772, 3234, 0, 8]]}
+  # Head to the Bar and complete the Bartender (Dead Man's Chest) Barcrawl (4)
+  "e61ca8567b": {"talk": ["Bartender"]}
+  # Bank at Ardougne South Bank
+  "9877b106a8": {"at": [[2654, 3284, 0, 6]]}
+  # Steal cakes until 6,099 Thieving Experience (Keep 20 Bread)
+  "dde9a5b531": {"xp": {"skill": "THIEVING", "amount": 6099}}
+  # Take Boat to Ardougne & bank at the South Bank
+  "981abbf7a4": {"at": [[2654, 3284, 0, 6]]}
+  # Kill a Fire Giant inside Baxtorian Falls (use water spells)
+  "8b568d2391": {"kill": {"names": ["Fire giant"]}}
+  # Minigame Teleport to Soul Wars
+  "8bdb9e9709": {"at": [[2210, 2857, 0, 15], [2018, 5929, 0, 15]]}
+  # Head East and take Grand Exchange Shortcut
+  "fb9f9bab39": {"at": [[3142, 3513, 0, 2], [3184, 3509, 0, 12]]}
+  # Charter to Brimhaven [Karamja Medium Diary]
+  "7913b746f4": {"at": [[2760, 3238, 0, 8]]}
+  # Head West
+  "4d64f29ae5": {"at": [[2614, 3293, 0, 8]]}
+  # Take Spirit Tree from Khazard Battlefield to Gnome Stronghold (2)
+  "fb1d1c2cd0": {"at": [[2460, 3445, 0, 8]]}
+  # Continue Mudfoot at the windmill and defeat the ranger, then the mage south of the H.A.M. hideout. Use food as needed; reserve the banked shrimp for F
+  "2a443caf2c": {"kill": {"names": ["Outlaw"], "count": 2}}
+  # In Lumbridge graveyard, defeat the final outlaw with Magic or Ranged (he uses Protect from Melee). Complete Restless Ghost while here.
+  "c293f64c10": {"at": [[3245, 3200, 0, 15]], "kill": {"names": ["Outlaw"]}, "var": {"kind": "varplayer", "id": 107, "value": 5}}
+  # Bank at Draynor
+  "2cd357d1c7": {"at": [[3093, 3243, 0, 6]]}
+  # Make Dyes on Aggie (You will use these dyes later) (2 Yellow, 3 Blue, 1 Skin paste)
+  "e995f76e2d": {"have": [{"name": "Yellow dye", "ids": [1765], "count": 2}, {"name": "Blue dye", "ids": [1767], "count": 3}, {"name": "Paste", "ids": [2424]}]}
+  # Complete the Barcrawl at Port Sarim
+  "e16b7c5725": {"talk": ["Bartender"], "var": {"kind": "varplayer", "id": 77, "value": 4096}}
+  # Head to Veos and travel to Port Piscarilius
+  "998f1d445f": {"at": [[1824, 3691, 0, 10]]}
+  # Head North to the Piscarillius General Store, talk to Leenz(3,2)
+  "f2add74d89": {"talk": ["Leenz"]}
+  # Head South then Directly East along the pier to reach the Food Store;
+  "3d1c86c353": {"at": [[1830, 3722, 0, 6]]}
+  # Head west to the Minecart and travel to Lovakengj
+  "9b5321c981": {"at": [[1518, 3733, 0, 8]]}
+  # Head East and slightly North to the General Store, talk to Munty (4,2)
+  "8236b2c946": {"talk": ["Munty"]}
+  # Take Minecart to Kingstown
+  "1e63d9e284": {"at": [[1699, 3660, 0, 8]]}
+  # Walk to the Hosidius General Store, talk to Horace (3,2)
+  "1d5ae4c921": {"talk": ["Horace"]}
+  # Take Mine Cart to Arceuss and continue Client of Kourend by Activating the Mysterious Orb by the Dark Altar
+  "da29187ebe": {"have": [{"name": "Broken glass", "ids": [1469]}]}
+  # Use Lamps on Herblore
+  "b98bb4235b": {"gone": [{"name": "Antique lamp (Client of Kourend)", "ids": [21262]}]}
+  # Chronicle to Varrock
+  "c300166da4": {"at": [[3200, 3355, 0, 10], [3213, 3424, 0, 15]]}
+  # Cut trees heading towards the Digsite
+  "61de3a50d0": {"at": [[3360, 3342, 0, 10]]}
+  # Talk to Farmer Bea to start The Birds and the Wasps
+  "f9e1e31ecf": {"talk": ["Farmer Bea"]}
+  # Cut trees heading towards the Varlamore Quetzin
+  "81c5ada3f4": {"at": [[3280, 3412, 0, 8]]}
+  # Head South
+  "926b514010": {"at": [[1684, 2974, 0, 12]]}
+  # Pickpocket Constantinius in the main house for Chest Key.
+  "b0da483769": {"have": [{"name": "Chest key", "ids": [29923]}]}
+  # Search the South-western Fountain outside
+  "97da2e08fb": {"have": [{"name": "Icon", "ids": [29897]}]}
+  # Use the Icon on the Statue (Ates) on the North-East coast to unlock Pendant of Ates teleport
+  "90e5edc163": {"gone": [{"name": "Icon", "ids": [29897]}]}
+  # Minigame Teleport to Tzhaar Fight Pits
+  "2db1637f48": {"at": [[2399, 5177, 0, 10]]}
+  # Leave the Tzhaar cave
+  "ecd82562e4": {"at": [[2862, 9572, 0, 5]]}
+  # Quickly climb the Rope
+  "288a64e4f5": {"at": [[2856, 3167, 0, 6]]}
+  # Complete the Barcrawl at Musa Point
+  "2b2af62c89": {"talk": ["Zembo"], "var": {"kind": "varplayer", "id": 77, "value": 5120}}
+  # Head West to Brimhaven Agility Arena
+  "500488e3c1": {"at": [[2809, 3194, 0, 6]]}
+  # Pay to enter the Agility Arena
+  "df4ee4177c": {"at": [[2804, 9590, 3, 4]]}
+  # Cross the rope swing and Pillars South
+  "0706de56d0": {"at": [[2805, 9568, 3, 3]]}
+  # Stay until level 60 (If you want a break you can go to the Colossal Wyrm Agility Course at 50 but it is slower)
+  "a2f8207fb1": {"xp": {"skill": "AGILITY", "amount": 273742}}
+  # Charter to Catherby
+  "d2a556d2cd": {"at": [[2792, 3414, 0, 8]]}
+  # Fill the Watering Cans at Camelot Fountain
+  "37b2e9084b": {"have": [{"name": "Watering can(8)", "ids": [5340], "count": 9}]}
+  # Talk to Sir Gawain (3)
+  "78c3f80e04": {"talk": ["Sir Gawain"]}
+  # Talk to Sir Lancelot (3)
+  "f49c794833": {"talk": ["Sir Lancelot"]}
+  # Hide in the Crate by the Candle Seller
+  "1d9e645dab": {"at": [[2769, 3401, 0, 15]]}
+  # Kill Mordred (Go up and down the stairs)
+  "6c4b46e91e": {"talk": ["Morgan Le Faye"]}
+  # Train Agility to 65 at Seers Course
+  "bdafa95c32": {"xp": {"skill": "AGILITY", "amount": 449428}}
+  # Spin 4 Flax on first trip. Keep the bowstrings
+  "b42a840eeb": {"have": [{"name": "Bow string", "ids": [1777], "count": 4}]}
+  # AFTER 65 Agility:
+  "f72a450845": {"xp": {"skill": "AGILITY", "amount": 449428}}
+  # Complete the Barcrawl during the quest
+  "c5e48adb50": {"talk": ["Bartender"], "var": {"kind": "varplayer", "id": 77, "value": 5376}}
+  # Collect 15 Supercompost. Deposit in Leprechaun. Withdraw 2x Plant Cure)
+  "a8bb1ceeeb": {"have": [{"name": "Supercompost", "ids": [6034], "count": 15}, {"name": "Plant cure", "ids": [6036], "count": 2}]}
+  # Buy Khardian Headpiece, Fake Beard & 3 Empty Pots. Make desert disguise and equip
+  "b9bdbff9d8": {"have": [{"name": "Pot", "ids": [1931], "count": 3}], "wear": [{"name": "Desert disguise", "ids": [4611]}]}
+  # Wield Desert Robes
+  "4a6ca07af7": {"wear": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Desert boots", "ids": [1837]}]}
+  # Take Carpet to Pollnivneach
+  "a5f157ff18": {"at": [[3352, 3002, 0, 10], [3346, 2944, 0, 8]]}
+  # Run towards the Agility Pyramid
+  "0b17bcecb0": {"at": [[3365, 2842, 0, 15]]}
+  # Complete the Agility Pyramid until 627,000 Agility Experience
+  "35dc9b6f5a": {"xp": {"skill": "AGILITY", "amount": 627000}}
+  # Chronicle Teleport to Varrock
+  "abd696f778": {"at": [[3200, 3355, 0, 10], [3213, 3424, 0, 15]]}
+  # Bank at Varrock East Bank
+  "dce89d5787": {"at": [[3254, 3420, 0, 5]]}
+  # Talk to Haig Halen to continue Digsite (1)
+  "c473852a73": {"talk": ["Curator Haig Halen"]}
+  # After completing the quest talk to Ali Morrisane again. (2) To start Rogue Trader Runes Shop miniquest
+  "88b784b599": {"talk": ["Ali Morrisane"]}
+  # Chronicle to Varrock
+  "f18ed67900": {"at": [[3200, 3355, 0, 10], [3213, 3424, 0, 15]]}
+  # Talk to Aubury (5)
+  "ac1dee4cb0": {"talk": ["Aubury"]}
+  # Bank at Varrock East Bank
+  "8620eb2418": {"at": [[3254, 3420, 0, 5]]}
+  # Empty Vial of Water
+  "8cfe3bafda": {"have": [{"name": "Vial", "ids": [229]}], "gone": [{"name": "Vial of water", "ids": [227]}]}
+  # Pan for the Opal
+  "eb8cc73a0e": {"have": [{"name": "Opal", "ids": [1625, 1609]}]}
+  # Talk to Ali Morrisane (1,2,3)
+  "a193b9a674": {"talk": ["Ali Morrisane"]}
+  # Bank at Emir's Arena bank
+  "6c9258ed21": {"at": [[3382, 3270, 0, 6]]}
+  # Take the boat to Brimhaven & head south to Jiminua's Jungle Store
+  "9cc1d9c7a3": {"at": [[2767, 3122, 0, 8]]}
+  # Decant Antipoison [Family Crest Quest]
+  "8da11e199d": {"have": [{"name": "Antipoison(4)", "ids": [2446]}]}
+  # Kill a Jogre during Rogue’s Purse [Karamja Easy Diary]
+  "e54991dc46": {"kill": {"names": ["Jogre"]}}
+  # Teleport to Ardy after getting the corpse and restock wines (don't go into tunnels with less than 3 wines, and note that teles are unavailable briefly
+  "c45e5c742e": {"at": [[2654, 3284, 0, 6], [2617, 3333, 0, 6]]}
+  # Bank at Shilo Village
+  "905375fbf3": {"at": [[2852, 2954, 0, 8]]}
+  # Talk to Jungle Forester (1,1) to continue One Small Favor
+  "80646325ac": {"talk": ["Jungle forester"]}
+  # Head West & take the Lady of the Waves to Port Khazard [Karamja Medium Diary]
+  "0077787081": {"at": [[2680, 3150, 0, 12]]}
+  # Complete the Barcrawl in Rising Sun Inn
+  "185cc4be6d": {"talk": ["Kaylee", "Emily", "Tina"], "var": {"kind": "varplayer", "id": 77, "value": 6144}}
+  # Make a Silver Sickle
+  "30b5453a66": {"have": [{"name": "Silver sickle", "ids": [2961]}]}
+  # Run to Taverley and talk to Lady of the Lake (3)
+  "94e9398bb8": {"talk": ["The Lady of the Lake"]}
+  # Right click House Teleport spell in spellbook and chose Outside House, then head east to Port Sarim
+  "e7bf1525db": {"at": [[3013, 3247, 0, 10]]}
+  # Talk to Zamorak Mage for Scrying Orb (1,2,1,1) [Enter the Abyss]
+  "cb27f46d88": {"var": {"kind": "varplayer", "id": 492, "value": 2}}
+  # Talk to King Arthur (1)
+  "626618df18": {"talk": ["King Arthur"]}
+  # Talk to Merlin (1)
+  "2896e4d60f": {"talk": ["Merlin"]}
+  # Minigame Teleport to Last Man Standing -> Castle Wars portal
+  "1c519868ba": {"at": [[2442, 3093, 0, 12]]}
+  # Bank at Varrock East Bank
+  "b6ab570f68": {"at": [[3254, 3420, 0, 5]]}
+  # Talk to Information clerk (1)
+  "8cc19e4be3": {"talk": ["Information clerk"]}
+  # Talk to Haig Halen for Diary step & Bone Voyage (1,1)
+  "efffa921e0": {"talk": ["Curator Haig Halen"]}
+  # Bank at East Bank
+  "47f18e7c41": {"at": [[3254, 3420, 0, 5]]}
+  # Continue the Barcrawl by talking to Bartender (Jolly Boar Inn)
+  "93f85f9f89": {"talk": ["Bartender"], "var": {"kind": "varplayer", "id": 77, "value": 7680}}
+  # Talk to Barge foreman North of Digsite for Bone Voyage
+  "8a93bf5c71": {"talk": ["Barge foreman"]}
+  # Speak to Sawmill Operator (4)
+  "f511c3b362": {"talk": ["Sawmill operator"]}
+  # Teleport to Varrock and speak to King Roald
+  "fee910ab7c": {"talk": ["King Roald"]}
+  # Telegrab the Pickled brain
+  "6e23d9e741": {"have": [{"name": "Pickled brain", "ids": [4199]}]}
+  # Bank at Canafis Bank
+  "be3dca368c": {"at": [[3512, 3480, 0, 4]]}
+  # Bank at Upstairs of the Castle
+  "9b0100720a": {"at": [[3209, 3219, 2, 25]]}
+  # Start RFD (1,2,1,1)
+  "7e7a31c1b6": {"talk": ["Cook"]}
+  # Bank at Draynor
+  "c8492ffd5e": {"at": [[3093, 3243, 0, 6]]}
+  # Safespot the Tree Spirit behind a mushroom
+  "dd150d74fd": {"kill": {"names": ["Tree spirit"]}}
+  # Bank at Draynor
+  "a305ea6fd0": {"at": [[3093, 3243, 0, 6]]}
+  # Bank Upstairs
+  "cb67377acd": {"at": [[3209, 3219, 2, 25]]}
+  # Thieve HAM members until Buttons & Rusty Sword. OPTIONAL: Keep Opal & any other items you feel may be useful later.
+  "834fad4212": {"have": [{"name": "Buttons", "ids": [688]}, {"name": "Rusty sword", "ids": [686]}]}
+  # Harvest some mighty fine potatoes north of the cows and fill both Sacks with the taters [Enlightened Journey][Mournings End Pt 2]
+  "e876c05caa": {"have": [{"name": "Potatoes(10)", "ids": [5438], "count": 2}]}
+  # Bank at South Bank
+  "6f835c117c": {"at": [[2654, 3284, 0, 6]]}
+  # Bank at Camelot Bank
+  "c968ec1f36": {"at": [[2725, 3492, 0, 7]]}
+  # Start Elemental Workshop I
+  "7ab077e9e9": {"var": {"kind": "varplayer", "id": 299, "value": 2}}
+  # Make Iron Spit on Anvil upstairs before entering the workshop [Recipe for Disaster]
+  "b686936248": {"have": [{"name": "Iron spit", "ids": [7225]}]}
+  # Minigame teleport to Fishing Trawler
+  "c4d270096e": {"at": [[2658, 3157, 0, 12], [2669, 3161, 0, 8]]}
+  # Logout or hop worlds to leave the Trawler after finishing the diary step
+  "0e54c238bc": {"at": [[2658, 3230, 0, 20]]}
+  # Talk to Two-pints for Ardougne Cloak (1)
+  "dd75dff43e": {"have": [{"name": "Ardougne cloak 1", "ids": [13121]}], "talk": ["Two-pints"]}
+  # Trade cat in for 200 Death Runes by using it on a Civilian
+  "4f815e118d": {"have": [{"name": "Death rune", "ids": [560], "count": 200}], "talk": ["Civilian"]}
+  # Chronicle
+  "a1be7a0dd7": {"at": [[3201, 3355, 0, 8]]}
+  # Bank at Varrock West Bank
+  "5fde493358": {"at": [[3185, 3440, 0, 6]]}
+  # Use Spice on Bait
+  "c0df5fdeb4": {"have": [{"name": "Spicy maggots", "ids": [7513]}]}
+  # Use Dye on Orange Slices
+  "75b95bdf33": {"have": [{"name": "Dyed orange", "ids": [7514]}]}
+  # Ardy Cloak
+  "88dcffcc22": {"at": [[2606, 3221, 0, 10]]}
+  # Fill Bucket with water & use on bread
+  "ee1340502a": {"have": [{"name": "Soggy bread", "ids": [7512]}]}
+  # Bank at West Bank
+  "36ce842a17": {"at": [[2946, 3368, 0, 6]]}
+  # Make Blurite Bar at Falador furnace
+  "1f243fc133": {"have": [{"name": "Blurite bar", "ids": [9467]}]}
+  # Ardy Cloak -> BLS
+  "b953fa6d6e": {"at": [[1295, 3493, 0, 8]]}
+  # Use Antique Lamp on Farming
+  "72399c1e0a": {"gone": [{"name": "Antique lamp (Ardougne easy diary)", "ids": [13145]}]}
+  # Ardy Cloak -> CIS
+  "f836c369f7": {"at": [[1639, 3868, 0, 8]]}
+  # Take Minecart to Hosidius West
+  "e623d7ad76": {"at": [[1655, 3543, 0, 6]]}
+  # Teleport to House
+  "d578788d47": {"house": true}
+  # Make 5x Clockwork Mechanisms [Birdhouse Runs]
+  "4c98815324": {"have": [{"name": "Clockwork", "ids": [8792], "count": 5}]}
+  # Bank at East Bank
+  "bbc7d51ea6": {"at": [[3254, 3420, 0, 5]]}
+  # Make 4 regular Birdhouses
+  "7b1278431b": {"have": [{"name": "Bird house", "ids": [21512], "count": 4}]}
+  # Use the Magic Mushtree from House on the Hill to get back to Mushroom Meadow.
+  "cf754c2010": {"at": [[3676, 3871, 0, 8]]}
+  # Take rope shortcut up towards Volcanic Mine
+  "b016d364dd": {"at": [[3784, 3821, 0, 4]]}
+  # Take Mushtree to Mushroom Meadow
+  "9ea3afd8be": {"at": [[3676, 3871, 0, 8]]}
+  # Bank at the small island North of Fossil Island
+  "0f91d8d057": {"at": [[3766, 3899, 0, 6]]}
+  # Make 8 Ultracompost with Volcanic Ash (Keep this supply topped up when needed)
+  "e7f464bc7e": {"have": [{"name": "Ultracompost", "ids": [21483], "count": 8}]}
+  # Ardougne Cape Teleport->DKS
+  "753eedac7d": {"at": [[2744, 3719, 0, 8]]}
+  # Minigame teleport to Giants Foundry
+  "211827b42f": {"at": [[3361, 3150, 0, 12]]}
+  # Minigame Teleport to Blast Furnace
+  "ee06dbb86a": {"at": [[2932, 10189, 0, 12]]}
+  # Blast Furnace 5 Silver Bars, 10 Iron Bars, 12 Steel Bars
+  "0c1369906e": {"have": [{"name": "Silver bar", "ids": [2355], "count": 5}, {"name": "Iron bar", "ids": [2351], "count": 10}, {"name": "Steel bar", "ids": [2353], "count": 12}]}
+  # Ardy Cloak -> DKR
+  "67a822a65d": {"at": [[3129, 3496, 0, 8]]}
+  # String both and enchant one into Amulet of Magic
+  "53448c6751": {"have": [{"name": "Amulet of magic", "ids": [1727]}, {"name": "Sapphire amulet", "ids": [1694]}]}
+  # Take boat to Brimhaven
+  "fcfa1d779a": {"at": [[2772, 3234, 0, 8]]}
+  # Take the Shilo Village cart system to Shilo Village
+  "d07170c357": {"at": [[2834, 2952, 0, 8]]}
+  # Ardy Cloak -> CKR
+  "848916d648": {"at": [[2801, 3003, 0, 8]]}
+  # Ardy Cloak->AKR
+  "5836ecf997": {"at": [[1826, 3539, 0, 8]]}
+  # Fill Bowl with Water. Use both Nettles on bowls.
+  "c80a0ab461": {"have": [{"name": "Nettle-water", "ids": [4237], "count": 2}]}
+  # Enter Cooks Guild
+  "40803d88d2": {"at": [[3143, 3449, 0, 4]]}
+  # Use 2x Nettle Tea on Range upstairs
+  "1879a4c177": {"have": [{"name": "Nettle tea", "ids": [4239], "count": 2}]}
+  # Use the sack on a hay bale [Morytania Easy Diary]
+  "4c0ce28b50": {"have": [{"name": "Hay sack", "ids": [6057]}]}
+  # Talk to Mary (Kebos Lowlands) after the quest to tan the Hide into Soft Leather
+  "febea15e01": {"have": [{"name": "Leather", "ids": [1741]}]}
+  # Talk to Galahad again and complete dialogue (3) [Kandarian Easy Diary]
+  "dd4e94ace1": {"talk": ["Galahad", "Sir Galahad"]}
+  # Cross Rope Swing to Moss Giant Island [Karamja Easy Diary]
+  "74813e384c": {"at": [[2696, 3208, 0, 8]]}
+  # Flinch Black Knight titan
+  "45c8e39e46": {"kill": {"names": ["Black Knight Titan"]}}
+  # After Finding Percival use Fairy Ring BJR to return
+  "b8b84c5ed6": {"at": [[2650, 4730, 0, 15]]}
+  # Bank at Camelot Bank
+  "c141255267": {"at": [[2725, 3492, 0, 7]]}
+  # Bank at Catherby
+  "71e1c241e1": {"at": [[2809, 3441, 0, 6]]}
+  # Fill the buckets and make 2x Soft Clay. Refill the Buckets
+  "7d14780c0e": {"have": [{"name": "Soft clay", "ids": [1761], "count": 2}, {"name": "Bucket of water", "ids": [1929], "count": 4}]}
+  # Smith a Bullseye Lantern
+  "88e43726ce": {"have": [{"name": "Bullseye lantern (unf)", "ids": [4544]}]}
+  # Bank at West Bank
+  "16bb108fcf": {"at": [[3185, 3440, 0, 6]]}
+  # Enter the Dwarven Mines using the ladder
+  "375bd02bd7": {"at": [[3019, 9850, 0, 8]]}
+  # Teleport to Emir's Arena using the Duelling Ring
+  "758a247c1e": {"at": [[3315, 3235, 0, 12]]}
+  # Digsite Pendant -> Digsite
+  "6677116748": {"at": [[3339, 3445, 0, 10]]}
+  # Talk to Curator Haig Halen, pickpocket him and open the display case
+  "61f682ce39": {"have": [{"name": "Statuette", "ids": [4618]}]}
+  # Teleport to Emir's Arena and run to Shantay Pass (You can also ardy cloak -> fairy ring DLQ)
+  "bdbea1e76c": {"at": [[3304, 3123, 0, 10]]}
+  # Teleport & Bank at Camelot
+  "f654c25733": {"at": [[2725, 3492, 0, 7]]}
+  # Chronicle
+  "4b818b035a": {"at": [[3201, 3355, 0, 8]]}
+  # Head North-East of Falador
+  "95ccb066b5": {"at": [[3002, 3436, 0, 8]]}
+  # Head West around Ice Mountain and go towards the Mind Altar
+  "db9589788b": {"at": [[2981, 3513, 0, 8]]}
+  # Telegrab a Skull from the Wilderness (Next to the Oak tree) [Mournings End Pt 2]
+  "a7ef6555a7": {"have": [{"name": "Skull", "ids": [964]}]}
+  # Head to Black Knights Fortress
+  "d029e2b05f": {"at": [[3016, 3514, 0, 8]]}
+  # Bank at West Bank
+  "5e8e115274": {"at": [[2946, 3368, 0, 6]]}
+  # Head to Taverley Dungeon
+  "5ae130b250": {"at": [[2884, 3398, 0, 6], [2884, 9798, 0, 10]]}
+  # Bank at Catherby
+  "99ac3d8c0a": {"at": [[2809, 3441, 0, 6]]}
+  # Fletch the Iron Arrows
+  "9610b884d1": {"have": [{"name": "Iron arrow", "ids": [884], "count": 2100}]}
+  # Fairy Ring - AJR
+  "c0184e45f3": {"at": [[2780, 3613, 0, 8]]}
+  # Talk to Mord Gunnars to start Fremennik Isles (3)
+  "50f6da1ee4": {"talk": ["Mord Gunnars"]}
+  # Ardy Cloak -> DKS
+  "7ab7487b97": {"at": [[2744, 3719, 0, 8]]}
+  # Travel Dwarven Ferryman
+  "e9e1ed3b9b": {"at": [[2837, 10143, 0, 6]]}
+  # Take boat to Keldagrim
+  "14d3c3c5e0": {"at": [[2892, 10225, 0, 8]]}
+  # Ardy Cloak -> CIR
+  "a0aa33e4ae": {"at": [[1302, 3762, 0, 8]]}
+  # Minigame Teleport to Giants Foundry
+  "7b3df2e09c": {"at": [[3361, 3150, 0, 12]]}
+  # Make Swords until until 731,000 Smithing XP. You will need to repeat the Mithril Claw & Steel Warhammer/Battleaxe steps to maintain. You should profit
+  "90ced4b5c5": {"xp": {"skill": "SMITHING", "amount": 731000}}
+  # Fill a bucket up before you quench your sword as the beginning (Ice Gloves optional)
+  "c9ad4ceafc": {"have": [{"name": "Bucket of water", "ids": [1929]}]}
+  # Teleport to Essence Mine [Enter the Abyss]
+  "a73a85396c": {"at": [[2911, 4832, 0, 30]]}
+  # For 3 pieces of black clothing, dye your desert shirt and robe black
+  "dfadc7d575": {"have": [{"name": "Black desert shirt", "ids": [6750]}, {"name": "Black desert robe", "ids": [6752]}]}
+  # Talk to Kaylee (2) [Recipe for Disaster]
+  "37ae9cfc04": {"var": {"kind": "varbit", "id": 1891, "value": 1}}
+  # Complete Dwarf RFD step when heading to Goblin Village until Rock Cake -- Don't forget the cake ingredients if you banked (Telegrab the Rock Cake)
+  "a1c10cb5fd": {"have": [{"name": "Dwarven rock cake", "ids": [7509, 7510]}]}
+  # Bank at South Bank
+  "2bb9ae19dc": {"at": [[2654, 3284, 0, 6]]}
+  # Enter the Temple of Ikov (dungeon) via the entrence south of the Ranging Guild
+  "44f8e3912a": {"at": [[2677, 9805, 0, 6]]}
+  # Use the lever on the lever bracket in the entrance room
+  "32affd6943": {"gone": [{"name": "Lever", "ids": [83]}]}
+  # Search the chests for Ice Arrows only need a few you won’t use them since you'll be using knives
+  "c3cebc90bd": {"have": [{"name": "Ice arrows", "ids": [78]}]}
+  # Return back to the entry room when you have some ice arrows
+  "98e83f4357": {"at": [[2677, 9805, 0, 6]]}
+  # Equip your studded chaps
+  "ca834b66e4": {"wear": [{"name": "Studded chaps", "ids": [1097]}]}
+  # Try to enter the far north door. Be prepared to fight Lesarkus, kill him using your knives
+  "307023bdde": {"kill": {"names": ["Fire Warrior of Lesarkus"]}}
+  # Unequip your pendant of Lucien at Gaurdians of Armadyl and talk (1,1,3,1)
+  "568e82aefa": {"talk": ["Guardian of Armadyl"]}
+  # Bank at West Bank
+  "f2586e8199": {"at": [[3185, 3440, 0, 6]]}
+  # Bank at Grand Exchange
+  "d07883bef5": {"at": [[3165, 3490, 0, 8]]}
+  # Kill an Ice Fiend
+  "c8b3021bf3": {"kill": {"names": ["Icefiend"]}}
+  # Ardy Cloak -> ALQ
+  "736bffc49e": {"at": [[3597, 3495, 0, 8]]}
+  # Use 2 ectotokens to enter Port Phasmatys
+  "bc399a32a1": {"at": [[3660, 3500, 0, 7], [3660, 3485, 0, 7]]}
+  # Worship the Buckets and collect 20 Ecto tokens from the Ghost Disciples (Drop Empty Buckets+ Pots (Keep 2 Pots))
+  "6487442209": {"have": [{"name": "Ecto-token", "ids": [4278], "count": 20}], "talk": ["Ghost disciple"]}
+  # Talk to Necrovarus
+  "12dcf63ace": {"talk": ["Necrovarus"]}
+  # Go back into port phasmatys and Talk to Velorina again. (1) If doing the optional A Shell of a Friend, bank here for food and check the quest requirem
+  "64ed9ae50c": {"talk": ["Velorina"]}
+  # WALK West to The Old Crone & go through every dialogue option. You should get a new ghost speak amulet and a toy ship.
+  "7ad14178c2": {"have": [{"name": "Model ship", "ids": [4253, 4254]}], "talk": ["Old crone", "Old Crone"]}
+  # Repair the ship
+  "8d53d08731": {"have": [{"name": "Model ship (repaired)", "ids": [4254]}]}
+  # Return the toy ship to the son called Old Man in return for a key
+  "444d998c06": {"have": [{"name": "Chest key", "ids": [4273]}]}
+  # Use Bucket of Slime on the Bedsheet
+  "07c9b6868c": {"have": [{"name": "Bedsheet (slimed)", "ids": [4285]}]}
+  # Head West
+  "6b47913c6e": {"at": [[3463, 3558, 0, 8]]}
+  # Train Slayer to level 40 with a Bone Crossbow. This is good to do now for extra Hitpoints for some harder quests coming up.
+  "05d346571c": {"xp": {"skill": "SLAYER", "amount": 37224}}
+  # Go to the Estate agent and move your house to Pollnivneach
+  "cc9791cbe7": {"talk": ["Estate agent", "Estate Agent"]}
+  # Ardy Cloak -> BIQ
+  "95dfbee09b": {"at": [[3251, 3095, 0, 8]]}
+  # Teleport Outside POH
+  "55f8186735": {"at": [[3340, 3004, 0, 8]]}
+  # Ardy Cloak -> DLQ
+  "e4ef6bb1d7": {"at": [[3423, 3016, 0, 8]]}
+  # Head West
+  "5e7c27b6b1": {"at": [[3411, 2886, 0, 8], [3326, 2845, 0, 12]]}
+  # Bank at South Bank
+  "564e129e72": {"at": [[2654, 3284, 0, 6]]}
+  # Ardy Cloak -> CKS
+  "ff44455429": {"at": [[3447, 3470, 0, 8]]}
+  # Head south go through the gate and enter the swamp
+  "37d8d7efea": {"at": [[3443, 3450, 0, 7]]}
+  # Fill your Druid pouch with at least 6 Mort myre fungus
+  "25d0b6853b": {"have": [{"name": "Druid pouch", "ids": [2958], "count": 6}]}
+  # Talk to Vanstrom Klause (1) [In Search of Myreque]
+  "82f20bd0b8": {"var": {"kind": "varplayer", "id": 387, "value": 5}}
+  # Ardy Cloak -> BIP
+  "057b0147a1": {"at": [[3410, 3324, 0, 8]]}
+  # Talk to Cyreg Paddlehorn (2,2,3,3,1)
+  "5a220aa27e": {"talk": ["Cyreg Paddlehorn"]}
+  # Ardy Cloak -> BKR
+  "918d2cfead": {"at": [[3469, 3431, 0, 8]]}
+  # Run South East and take the Rowboat to Mort'ton
+  "d2d06e7c90": {"at": [[3522, 3285, 0, 6]]}
+  # Talk to Strange Old Man to start His Faithful Servants
+  "2288d02b9b": {"talk": ["Strange Old Man"]}
+  # Kill Ahrim with protect from magic, bring jangerberries to restore 1 prayer point if you get drained and 1-tick/lazy flick.
+  "0f5b549d5e": {"kill": {"names": ["Ahrim the Blighted"]}}
+  # Open Crypt doors to force spawn the Melee brothers. Safespot approprietly until all 4 are dead.
+  "47373a5494": {"kill": {"names": ["Dharok the Wretched", "Guthan the Infested", "Torag the Corrupted", "Verac the Defiled"], "count": 4}}
+  # Ardy Cloak -> DLQ
+  "d266c91ad3": {"at": [[3423, 3016, 0, 8]]}
+  # Ardy Cloak -> BIP
+  "da29bf483f": {"at": [[3410, 3324, 0, 8]]}
+  # Take boat to Rimmington
+  "0ea91b969b": {"at": [[2915, 3225, 0, 8]]}
+  # Head to Falador Allotment Patch
+  "1d6ef48b42": {"at": [[3053, 3305, 0, 10]]}
+  # Head South to Lady Lumbridge
+  "ddb354456f": {"at": [[3047, 3205, 0, 5], [3048, 3208, 1, 6]]}
+  # Discover the wall for Diary [Karamja Medium Diary]
+  "a6a48aaae7": {"at": [[2836, 9596, 0, 3]]}
+  # Minigame teleport to Soul Wars (If spider bops you, just teleport anywhere)
+  "234bc89809": {"at": [[2209, 2855, 0, 25], [2018, 5929, 0, 20]]}
+  # Ectophial
+  "e7b81553af": {"at": [[3660, 3522, 0, 10]]}
+  # Head to Morytania Allotment Patch
+  "da93fed6f6": {"at": [[3600, 3524, 0, 10]]}
+  # Head to Ardougne Allotment Patch
+  "3cd02edcc5": {"at": [[2667, 3375, 0, 10]]}
+  # Head to Catherby Allotment Patch
+  "6c58fbed3d": {"at": [[2810, 3464, 0, 10]]}
+  # Bank at Catherby
+  "88ed061ba9": {"at": [[2809, 3441, 0, 5]]}
+  # Blow 2x Fishbowl [Kandarin Easy Diary][Recipe for Disaster]
+  "a4845a93b1": {"have": [{"name": "Fishbowl", "ids": [6667, 6668, 6669], "count": 2}]}
+  # Head east towards the fishing shop and Fill the Fishbowl at the sink
+  "ea614e3eef": {"have": [{"name": "Fishbowl (water)", "ids": [6668]}]}
+  # Use Seaweed on Fishbowl
+  "c9ce6364c4": {"have": [{"name": "Fishbowl (seaweed)", "ids": [6669]}]}
+  # Talk to Harry (2,1)
+  "517a7f4c7b": {"talk": ["Harry"]}
+  # Talk to Caleb (1,2,1)
+  "30ade459b3": {"talk": ["Caleb"]}
+  # Talk again (1)
+  "9942dc10c0": {"talk": ["Caleb"]}
+  # And talk again
+  "cc8d626dea": {"talk": ["Caleb"]}
+  # Head south and enter the Dwarven Mine
+  "f6d7a3a570": {"at": [[3058, 9776, 0, 8], [3020, 9850, 0, 8]]}
+  # Wield the Initiate
+  "dca7eb7d4e": {"wear": [{"name": "Initiate sallet", "ids": [5574]}, {"name": "Initiate hauberk", "ids": [5575]}, {"name": "Initiate cuisse", "ids": [5576]}]}
+  # Teleport to Burthrope
+  "cd41e53d5e": {"at": [[2899, 3553, 0, 12]]}
+  # Teleport to Burthorpe
+  "50e975b93d": {"at": [[2899, 3553, 0, 12]]}
+  # When you receive the IOU from Harold make sure to read it
+  "2050a1e115": {"have": [{"name": "Combination", "ids": [3102]}]}
+  # Ectophial
+  "b060e2bfba": {"at": [[3660, 3522, 0, 10]]}
+  # Plant all the seeds
+  "e987c45346": {"gone": [{"name": "Delphinium seed", "ids": [6457]}, {"name": "Orchid seed (pink)", "ids": [6458]}, {"name": "Orchid seed (yellow)", "ids": [6459]}, {"name": "Snowdrop seed", "ids": [6460]}, {"name": "Vine seed", "ids": [6456]}, {"name": "White rose seed", "ids": [6453]}, {"name": "Red rose seed", "ids": [6454]}, {"name": "Pink rose seed", "ids": [6455]}, {"name": "White tree sapling", "ids": [6464]}]}
+  # Bank at East Bank
+  "9e42700ffd": {"at": [[3254, 3420, 0, 5]]}
+  # Minigame teleport to Soul Wars
+  "0fdb57185c": {"at": [[2209, 2855, 0, 25], [2018, 5929, 0, 20]]}
+  # Take portal to Edgeville
+  "c27e9a6541": {"at": [[3083, 3474, 0, 8]]}
+  # Kill Chronozon
+  "3a3ca44272": {"kill": {"names": ["Chronozon"]}}
+  # Bank at Ardy South Bank
+  "ef1797eb36": {"at": [[2654, 3284, 0, 5]]}
+  # Make the Family Crest
+  "8600524ce8": {"have": [{"name": "Family crest", "ids": [782]}]}
+  # Ardy Cloak -> AKQ
+  "50ec200ab7": {"at": [[2319, 3619, 0, 8]]}
+  # Ardy Cloak -> AKQ
+  "009e03d8cc": {"at": [[2319, 3619, 0, 8]]}
+  # Ardy Cloak -> AKQ
+  "9653ae6d98": {"at": [[2319, 3619, 0, 8]]}
+  # Head South
+  "721a4d73fe": {"at": [[2725, 3771, 0, 12]]}
+  # Travel Dwarven Ferryman
+  "0b85ce01f7": {"at": [[2837, 10143, 0, 5]]}
+  # Ardy Cloak -> AKQ
+  "a3685c32d2": {"at": [[2319, 3619, 0, 8]]}
+  # Ardy Cloak -> DKS
+  "2592fb298c": {"at": [[2744, 3719, 0, 8]]}
+  # Bank at the West bank
+  "157ecc6f92": {"at": [[2838, 10210, 0, 6]]}
+  # Make a Golden Helmet on the anvil next to you
+  "685c1b8c8a": {"have": [{"name": "Gold helmet", "ids": [4567]}]}
+  # Bank at East Bank
+  "d6e153e990": {"at": [[3254, 3420, 0, 5]]}
+  # Head to Varrock Sewer
+  "fe2c3c25d6": {"at": [[3237, 9858, 0, 6]]}
+  # Talk to Jimmy Dazzler (Ratcatchers)
+  "e42d1c5192": {"talk": ["Jimmy Dazzler"]}
+  # Talk to Jimmy Dazzler (Ratcatchers)
+  "7f6339ccca": {"talk": ["Jimmy Dazzler"]}
+  # Ardy Cloak -> AKS
+  "b336388751": {"at": [[2571, 2956, 0, 8]]}
+  # Take boat to Ruins of Unkah (South of Al Kharid bank)
+  "307f434975": {"at": [[3148, 2843, 0, 8]]}
+  # Minigame teleport to Burthorpe Games Room and go upstairs
+  "b9d0e73998": {"at": [[2894, 3563, 0, 4]]}
+  # Use Lantern Lense on Bullseye Lantern
+  "51eec2d0f2": {"have": [{"name": "Bullseye lantern (empty)", "ids": [4546]}]}
+  # Minigame Teleport to Tithe Farm
+  "63631569d8": {"at": [[1792, 3501, 0, 15]]}
+  # Head North
+  "a3d25a63e8": {"at": [[1782, 3572, 0, 10]]}
+  # Ardy Cloak -> CIS
+  "41f55c96ef": {"at": [[1639, 3868, 0, 8]]}
+  # Head South to Library
+  "89197964ef": {"at": [[1632, 3808, 0, 25]]}
+  # Head South
+  "b6837d5516": {"at": [[1698, 3742, 0, 8], [1706, 3799, 2, 8]]}
+  # Talk to Councillor Andrews (2)
+  "529f4bfebd": {"talk": ["Councillor Andrews"]}
+  # Games necklace -> Wintertodt
+  "7bd517c791": {"at": [[1631, 3940, 0, 12]]}
+  # Take Mincart to Lovakengj (7)
+  "6c93c12b8a": {"at": [[1518, 3733, 0, 8]]}
+  # Head West
+  "f80f23b996": {"at": [[1483, 3748, 0, 10]]}
+  # Return to Minecart & take to Shayzien East (B)
+  "9b754b6954": {"at": [[1590, 3620, 0, 8]]}
+  # Talk to Phileas Rimor (2,1) [Tales of the Righteous]
+  "22aad7ff3b": {"talk": ["Phileas Rimor"]}
+  # Games necklace -> Wintertodt
+  "743fc9e66d": {"at": [[1631, 3940, 0, 12]]}
+  # Take Mincart to Arceuus (1)
+  "f5156bebda": {"at": [[1670, 3833, 0, 8]]}
+  # Exit by entering the portal and teleport with Istoria
+  "7c43bff238": {"at": [[1632, 3808, 0, 25]]}
+  # Head South
+  "6a275bf1ea": {"at": [[1698, 3742, 0, 8], [1706, 3799, 2, 8]]}
+  # Games necklace -> Wintertodt
+  "7554b00a7d": {"at": [[1631, 3940, 0, 12]]}
+  # Take Minecart to Lovakenj (7)
+  "eba1900bb6": {"at": [[1518, 3733, 0, 8]]}
+  # Head North
+  "4c51eb2e80": {"at": [[1438, 3868, 0, 14]]}
+  # Ardy Cloak -> CIR
+  "66f40a22eb": {"at": [[1302, 3762, 0, 8]]}
+  # Ardy Cloak -> CIS
+  "55cf4475ee": {"at": [[1639, 3868, 0, 8]]}
+  # Minecart -> Shayzien East (B)
+  "0a5b793a83": {"at": [[1590, 3620, 0, 8]]}
+  # Games necklace -> Wintertodt
+  "0179d493a5": {"at": [[1631, 3940, 0, 12]]}
+  # Take Minecart to Mount Quidermortum (8)
+  "219dbfd1dc": {"at": [[1255, 3548, 0, 8]]}
+  # Talk to Mountain Guide to unlock shortcut
+  "9c4f033076": {"talk": ["Mountain Guide"]}
+  # Ardy Cloak -> DJR
+  "465a542b82": {"at": [[1455, 3658, 0, 8]]}
+  # Kharedst's Memoirs -> Piscarillius (2)
+  "aa47464ec4": {"at": [[1804, 3748, 0, 15]]}
+  # Teleport to POH (Should be Hosidius)
+  "e8e18a1aa0": {"house": true}
+  # Head West
+  "419f47af5d": {"at": [[1369, 3639, 0, 10]]}
+  # Use Lamp on Herblore (If not 30, clean herbs in the bank. If you weren’t doing farm runs you’ve gargled)
+  "9cc328e867": {"gone": [{"name": "Antique lamp (easy diary)", "ids": [13145]}]}
+  # Crush the Unicorn Horn & use Weeds on Pot
+  "4cde9fab46": {"have": [{"name": "Unicorn horn dust", "ids": [235]}, {"name": "Pot of weeds", "ids": [6771]}]}
+  # Teleport to Kourend Woodland using Rada's blessing
+  "dd13d05969": {"at": [[1554, 3456, 0, 10]]}
+  # Head North-West
+  "651f6aa3d5": {"at": [[1484, 3505, 0, 8]]}
+  # Talk to Historian in Museum to obtain 2x 1,000XP Lamps. Use both on Herblore. Clean herbs in bank for 25.
+  "31b65edb5d": {"talk": ["Historian Minas"], "xp": {"skill": "HERBLORE", "amount": 7842}}
+  # Minigame teleport to Blast Furnace
+  "a4f4f688b8": {"at": [[2934, 10184, 0, 12]]}
+  # Talk to Caleb for Cooking gauntlets
+  "02783d4a46": {"have": [{"name": "Cooking gauntlets", "ids": [775]}]}
+  # Teleport to Burthorpe
+  "d2cea59d22": {"at": [[2899, 3553, 0, 12]]}
+  # Teleport to Ardy->Rimmington Boat
+  "41a54db7cb": {"at": [[2915, 3225, 0, 8]]}
+  # Fill a bowl on the pump
+  "2df942727f": {"have": [{"name": "Bowl of water", "ids": [1921]}]}
+  # Head West to Taverley Dungeon
+  "1227d07c73": {"at": [[2884, 3398, 0, 8], [2884, 9798, 0, 8]]}
+  # Talk to Explorer to receive Dusty Key
+  "2e41998958": {"have": [{"name": "Dusty key", "ids": [1590]}]}
+  # Return to the Blue Dragons via Dusty Key gate
+  "b42dde421e": {"at": [[2916, 9801, 0, 6]]}
+  # Go northwest to the black dragons and kill one using safe spot and water blast. (Combat Achievement)
+  "bc57ec5a99": {"kill": {"names": ["Black dragon"]}}
+  # Bank at Camelot Bank
+  "e9f134c9f6": {"at": [[2725, 3492, 0, 6]]}
+  # Teleport to Emir's Arena using the Duelling Ring
+  "b1b9699568": {"at": [[3315, 3235, 0, 12]]}
+  # Take Glider to White Wolf Mountain
+  "3b29756bff": {"at": [[2850, 3498, 0, 10]]}
+  # Head to the Ice Queen
+  "ff7d6f7945": {"at": [[2866, 9954, 0, 8]]}
+  # Kill the Ice Queen for Ice gloves (You can 'safespot' between 2 Stalagmites to the east or fight her behind the Throne so no Warriors are attacking)
+  "a7a284f149": {"have": [{"name": "Ice gloves", "ids": [1580]}], "kill": {"names": ["Ice Queen"]}}
+  # Take Boat to Rimmington
+  "b268d25558": {"at": [[2915, 3225, 0, 8]]}
+  # Talk Again (1,1,1)
+  "00c54cd4b0": {"talk": ["Auguste"]}
+  # Talk Again (1,1,1)
+  "0afa66bc4a": {"talk": ["Auguste"]}
+  # Teleport to Varrock [You will need to buy black armour if Black Arm gang]
+  "5f492c909b": {"at": [[3213, 3424, 0, 20]]}
+  # Once you have Pete's Candlestick
+  "55e80408af": {"have": [{"name": "Pete's candlestick", "ids": [1577]}]}
+  # Once you have Masterthief Armband, Fire Feather & Lava Eel
+  "58dcc005d2": {"have": [{"name": "Thieves' armband", "ids": [1579]}, {"name": "Fire feather", "ids": [1583]}, {"name": "Lava eel", "ids": [2149]}]}
+  # Teleport to Burthorpe
+  "d69e8e7a48": {"at": [[2899, 3553, 0, 12]]}
+  # Bank at Rogue's Denn
+  "8bc3e61c83": {"at": [[3042, 4972, 1, 6]]}
+  # Teleport to Burthorpe
+  "4bd289b840": {"at": [[2899, 3553, 0, 12]]}
+  # Ardy Cloak -> CIP
+  "b6c8eab691": {"at": [[2513, 3884, 0, 8]]}
+  # Bank at Etceteria
+  "e9bc9f7f34": {"at": [[2620, 3895, 0, 5]]}
+  # Talking to Competition Judge
+  "1e7d8f0f47": {"talk": ["Competition Judge"]}
+  # Equip bronze arrows you receive and use Ogre Bow to shoot the target 10x for Archery ticket [Mournings End Pt 2]
+  "168d59ec77": {"have": [{"name": "Archery ticket", "ids": [1464]}]}
+  # Ardy cloak teleport and head to Port Khazard
+  "38eddfa4d6": {"at": [[2673, 3150, 0, 15]]}
+  # Ardy Cloak -> AKS
+  "a766bc9523": {"at": [[2571, 2956, 0, 8]]}
+  # Fill 3 Toads up [Recipe for Disaster]
+  "a6989f85c6": {"have": [{"name": "Bloated toad", "ids": [2875], "count": 3}]}
+  # Talk to Rantz again (1,2,3) [Recipe for Disaster]
+  "1e46e7c83b": {"var": {"kind": "varbit", "id": 1904, "value": 30}}
+  # Head South East
+  "05c0a98abe": {"at": [[2635, 2966, 0, 5]]}
+  # Place the toads down (Kill a chompy when it appears but you can do the next steps while waiting)
+  "ced7255b0d": {"gone": [{"name": "Bloated toad", "ids": [2875]}]}
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "fee6f6f492": {"var": {"kind": "varbit", "id": 1904, "value": 50}}
+  # Use Axe on tree twice [Recipe for Disaster]
+  "f7e5957af3": {"var": {"kind": "varbit", "id": 1904, "value": 70}}
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "a8a4772fff": {"var": {"kind": "varbit", "id": 1904, "value": 80}}
+  # Hunt a Chompy, pluck it and take raw chompy [Recipe for Disaster]
+  "dba14b8ca1": {"have": [{"name": "Raw chompy", "ids": [2876, 7230]}]}
+  # Use Iron Spit on Raw Chompy
+  "2b31e505a9": {"have": [{"name": "Skewered chompy", "ids": [7230]}]}
+  # Minigame Teleport to Fishing Trawler
+  "289d733c50": {"at": [[2658, 3157, 0, 12]]}
+  # Talk to Murphy [Recipe for Diasaster]
+  "ba00455869": {"talk": ["Murphy"]}
+  # Bank at Ardougne North Bank
+  "75fdb5effd": {"at": [[2616, 3333, 0, 5]]}
+  # Bank at West Bank
+  "53ff238006": {"at": [[3185, 3440, 0, 6]]}
+  # Make a Steak Sandwich
+  "bf25b2e80b": {"have": [{"name": "Steak sandwich", "ids": [25631]}]}
+  # Head south to H.A.M. Hideout
+  "efc6418d37": {"at": [[3149, 9652, 0, 6]]}
+  # Take Boat to Musa Point
+  "7f5be45b66": {"at": [[2956, 3146, 0, 8]]}
+  # Take Boaty to Brimhaven
+  "56aa9f923b": {"at": [[2772, 3234, 0, 8]]}
+  # Take Cart to Shilo Village
+  "984df6b70f": {"at": [[2834, 2951, 0, 8]]}
+  # Make 2 Agility Potions (3). Decant into (4) (Vial of water > Toadflax > Toad's Legs) (18 Inventory Spots)
+  "fffa2253cb": {"have": [{"name": "Agility potion(4)", "ids": [3032]}]}
+  # Ardy Cloak -> DKP
+  "68ae3ddee0": {"at": [[2900, 3111, 0, 8]]}
+  # Continue Tai Bwo Wannai Trio until you head to Cairn Isle
+  "d19c49ef79": {"have": [{"name": "Karamjan rum (sliced banana)", "ids": [3164]}, {"name": "Seaweed sandwich", "ids": [3168]}, {"name": "Marinated j' bones", "ids": [3130]}, {"name": "Karambwan vessel", "ids": [3157, 3159]}], "at": [[2778, 2990, 0, 28]]}
+  # Talk to Tinsay for 5,000 Cooking Experience
+  "67a74ae0fb": {"talk": ["Tinsay"]}
+  # Talk to Tiadeche for 5,000 Fishing Experience
+  "93b1243d73": {"talk": ["Tiadeche"]}
+  # Talk to Tamayu for 2,500 Attack/Strength XP
+  "4882630a2a": {"talk": ["Tamayu"]}
+  # Head West
+  "ee74234fdf": {"at": [[2760, 3080, 0, 8]]}
+  # Light a fire & use Skewered Chompy on it by the tree with the arrow in [Recipe for Disaster]
+  "eb25fc96ef": {"var": {"kind": "varbit", "id": 1904, "value": 90}}
+  # Take Boat to Brimhaven
+  "4431ac4c4b": {"at": [[2772, 3234, 0, 8]]}
+  # Decant the potions into 3 (4)
+  "1ae68ca0b4": {"have": [{"name": "Antipoison(4)", "ids": [2446], "count": 3}]}
+  # Take cart back to Shilo
+  "2656ac75dd": {"at": [[2834, 2951, 0, 8]]}
+  # Ardy Cloak -> DKP
+  "c95cbd8c0b": {"at": [[2900, 3111, 0, 8]]}
+  # Bank at West Bank
+  "829825de09": {"at": [[2946, 3368, 0, 5]]}
+  # Wield games necklace, Ardy Cloak + Climbing Boots
+  "4b021d0198": {"wear": [{"name": "Games necklace", "ids": [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}, {"name": "Ardougne cloak", "ids": [13121, 13122, 13123, 13124]}, {"name": "Climbing boots", "ids": [3105]}]}
+  # Ardy Cloak -> Run north to the zoo
+  "611529fedd": {"at": [[2609, 3287, 0, 10]]}
+  # Talk to Parroty Pete
+  "15651a7297": {"talk": ["Parroty Pete"]}
+  # Falador Teleport -> 10 Grain south of Doric -> Tegid (2)
+  "f5fba91320": {"have": [{"name": "Grain", "ids": [1947], "count": 10}], "talk": ["Tegid"]}
+  # Kill 4 Chickens + 1 Rooster outside Tenzing
+  "5941751f3d": {"kill": {"names": ["Chicken", "Rooster"], "count": 5}}
+  # Ardy Cloak -> BJP
+  "4456206ed8": {"at": [[2264, 2976, 0, 8]]}
+  # Head West to the teak trees
+  "6b3192454e": {"at": [[2186, 2990, 0, 6]]}
+  # Teleport to Trollheim if you can (58+ mindbomb) else Ardy Cloak -> AJR -> Secret door North-East
+  "de5ec77292": {"at": [[2890, 3679, 0, 6], [2828, 3647, 0, 4]]}
+  # After returning to Ardougne with the Hardy Gout Tubers
+  "0148d9d1f0": {"have": [{"name": "Hardy gout tubers", "ids": [9902]}], "at": [[2662, 3305, 0, 35]]}
+  # Take boat back to Brimhaven
+  "dd026a6ad3": {"at": [[2772, 3234, 0, 8]]}
+  # Head South & Enter Brimhaven Dungeon
+  "b165fc8928": {"at": [[2704, 9564, 0, 11]]}
+  # Chop the Vines [Karamja Medium Diary]
+  "0c23c9deb8": {"at": [[2684, 9564, 0, 5]]}
+  # Cross the lava [Karamja Medium Diary]
+  "44e47fe739": {"at": [[2646, 9553, 0, 4]]}
+  # Climb the stairs [Karamja Medium Diary]
+  "2c7cff6448": {"at": [[2637, 9512, 1, 8], [2637, 9512, 2, 8]]}
+  # Kill a Metal Dragon [Karamja Hard Diary]
+  "97e3842ff9": {"kill": {"names": ["Bronze dragon", "Iron dragon", "Steel dragon"]}}
+  # Make Harralander Potion (unf)
+  "08764e1b98": {"have": [{"name": "Harralander potion (unf)", "ids": [97]}]}
+  # Crush Horn
+  "476fc2af63": {"have": [{"name": "Goat horn dust", "ids": [9736]}]}
+  # Take boat to Unkah
+  "32ba081e3a": {"at": [[3148, 2843, 0, 8]]}
+  # Duelling Ring -> Emir's Arena
+  "786fdb99c2": {"at": [[3315, 3235, 0, 12]]}
+  # Minigame Teleport to Pest Control [Western Province Medium Diary]
+  "e36b2d9c28": {"at": [[2658, 2663, 0, 12]]}
+  # Take boat to Port Sarim
+  "c8a6df7fc5": {"at": [[3041, 3202, 0, 8]]}
+  # Ardy Cloak -> BIP
+  "d9c5004d34": {"at": [[3410, 3324, 0, 8]]}
+  # Bank in Tarns Lair
+  "4980af7dc2": {"at": [[3195, 4569, 0, 3]]}
+  # Create Salve Amulet (e)
+  "113eea6083": {"have": [{"name": "Salve amulet (e)", "ids": [10588]}]}
+  # Blessing > Kourend Woodland
+  "ddf0615d52": {"at": [[1554, 3456, 0, 10]]}
+  # Walk south to Land's End
+  "d96aa115bf": {"at": [[1510, 3430, 0, 15], [1504, 3399, 0, 15]]}
+  # Take boat to Port Sarim
+  "1274c67fb4": {"at": [[3055, 3245, 0, 15]]}
+  # Fill 8 Sacks with Sand
+  "4412c0e575": {"have": [{"name": "Sandbag", "ids": [9943], "count": 8}]}
+  # Take boat to Lands End
+  "3fab51df84": {"at": [[1504, 3399, 0, 15]]}
+  # Run to the cow pen and kill Brutus with nothing equipped and do not consume any food or potions. (3 Combat achievement points)
+  "4e726a07c3": {"kill": {"names": ["Brutus"]}}
+  # Bank at Draynor Bank
+  "bb7fda0a69": {"at": [[3093, 3243, 0, 6]]}
+  # Take the balloon to Taverley or Entrana [Varrock Medium Diary]
+  "f68c8cd51c": {"at": [[2808, 3354, 0, 8], [2941, 3420, 0, 8]]}
+  # Bank at West Bank
+  "6a5c5104fa": {"at": [[3185, 3440, 0, 8]]}
+  # Wield Desert Robes
+  "7edd882634": {"wear": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}]}
+  # Take the shortcuts through Stronghold of security to the 4th floor
+  "5636b97737": {"at": [[2340, 5215, 0, 30]]}
+  # Teleport to Burthorpe
+  "6c142538f7": {"at": [[2899, 3553, 0, 12]]}
+  # Ardougne Cloak -> DKS
+  "df3ce08bf6": {"at": [[2744, 3719, 0, 10]]}
+  # Travel Dwarven Ferryman
+  "14b796f5b5": {"at": [[2837, 10143, 0, 5]]}
+  # Ardy Cloak -> ALP
+  "c3fc69683f": {"at": [[2503, 3636, 0, 10]]}
+  # Ardy Cloak -> CIP
+  "0f5b4f7182": {"at": [[2513, 3884, 0, 10]]}
+  # Take boat to Relleka
+  "d9e4e2b298": {"at": [[2629, 3693, 0, 12]]}
+  # Make a Scarecrow Spear > Hay Sack > Watermelon
+  "ea7db1c6f3": {"have": [{"name": "Scarecrow", "ids": [6059]}]}
+  # Ardy Cloak -> DJR
+  "9eea2e8c37": {"at": [[1455, 3658, 0, 10]]}
+  # Kill Imps until a Mind Talisman
+  "fedc113a6c": {"have": [{"name": "Mind talisman", "ids": [1448]}]}
+  # Take Fairy Ring to CKS
+  "41e3bee498": {"at": [[3447, 3470, 0, 10]]}
+  # Ectophial
+  "44f7ddaf43": {"at": [[3660, 3522, 0, 10]]}
+  # Minigame teleport to Soul Wars > Edgeville
+  "e094f34d34": {"at": [[3083, 3474, 0, 12]]}
+  # Enter the Abyss [Eat a jangerberry for 1 prayer point to 1 tick flick melee prayer]
+  "9a246c5cb2": {"at": [[3040, 4832, 0, 32]]}
+  # Ardy Cloak -> CKS
+  "7d8869521e": {"at": [[3447, 3470, 0, 10]]}
+  # Teleport to Ardougne and Head West
+  "c17dd0c102": {"at": [[2614, 3293, 0, 8]]}
+  # Attack Kalrag while standing in the square between the 2 corpses on the east wall. If a spider hits you it is very easy to corner trap them on the cor
+  "180a93300e": {"kill": {"names": ["Kalrag"]}}
+  # Leave and take the Spirit Tree to Gnome Stronghold(2)
+  "a45623779c": {"at": [[2461, 3444, 0, 10]]}
+  # Ardy Cloak & collect the Monkey. Head back to the Grand Tree.
+  "6e40936a5b": {"have": [{"name": "Monkey", "ids": [4033]}], "at": [[2466, 3495, 0, 15], [2466, 3495, 1, 15], [2466, 3495, 2, 15], [2466, 3495, 3, 15]]}
+  # Kill the Jungle Demon with Bone Crossbow (Max hit 32)
+  "05e0a9c2e9": {"kill": {"names": ["Jungle Demon"]}}
+  # Bank at the Grand Tree
+  "741f72c239": {"at": [[2444, 3485, 1, 9]]}
+  # Bank at the South Bank
+  "212a2b4be3": {"at": [[2655, 3284, 0, 6]]}
+  # Kill an Oomlie bird for Oomlie Wrap (boatyVV)
+  "24e7d19e2c": {"have": [{"name": "Raw oomlie or wrap", "ids": [2337, 2341, 2343]}], "kill": {"names": ["Oomlie bird"]}}
+  # Kill a Death wing [Karamja Hard Diary]
+  "e9d4231b15": {"kill": {"names": ["Death wing"]}}
+  # Make 2 Golden Bowls & have them blessed (bring a prayer potion)
+  "d12b49dc7e": {"have": [{"name": "Blessed gold bowl", "ids": [722, 725, 726], "count": 2}]}
+  # Drop trick for roughly 30 Germinated Seeds
+  "20fcd003fe": {"have": [{"name": "Germinated Yommi tree seeds", "ids": [736], "count": 30}]}
+  # Bank at Legend's Guild
+  "fb23b777ed": {"at": [[2733, 3379, 2, 6]]}
+  # Teleport to Grand Exchange via spellbook > Spirit tree (2)
+  "542ba93fed": {"at": [[2461, 3444, 0, 10]]}
+  # Ardy Cloak -> CLS Fairy Ring to get to Hazelmere
+  "17e10aa339": {"at": [[2682, 3081, 0, 10]]}
+  # Take the Northern Yanille shortcut
+  "c7fc3ab962": {"at": [[2575, 3113, 0, 2]]}
+  # Head west and climb the Trellis
+  "56ce405732": {"at": [[2548, 3117, 1, 6]]}
+  # Cut webs to enter Yanille Agility Dungeon
+  "53fadafe4c": {"at": [[2569, 9525, 0, 15]]}
+  # Take the Yanille Shortcut
+  "5ca88907f1": {"at": [[2575, 3106, 0, 2]]}
+  # Head West to the Ogres
+  "256e8334f2": {"at": [[2506, 3115, 0, 12]]}
+  # Head South West of Gu-tanoth and take the hole (North of the Death Rune Spawn)
+  "1d3095760c": {"at": [[2576, 3029, 0, 6]]}
+  # Search the chest
+  "e63cde1add": {"have": [{"name": "Toban's gold", "ids": [2393]}]}
+  # Teleport to Ardougne & bank at South Bank
+  "15b99dd4e0": {"at": [[2655, 3284, 0, 6]]}
+  # Head East to Ogres
+  "96ab8f8e6d": {"at": [[2506, 3115, 0, 12]]}
+  # Return to Watchtower Wizard
+  "c2a7d5b0b9": {"talk": ["Watchtower Wizard"]}
+  # Talk again and be teleported to Port Sarim (4,1)
+  "25c52bce1c": {"at": [[3013, 3259, 0, 12]]}
+  # Stand in the doorway and use the lens on the counter
+  "ff785e243e": {"gone": [{"name": "Rose-tinted lens", "ids": [6956]}]}
+  # Take Charter boat to Brimhaven
+  "4ec153269b": {"at": [[2760, 3238, 0, 10]]}
+  # Activate Magic Orb
+  "10e96632b3": {"have": [{"name": "Magical orb (a)", "ids": [6951]}]}
+  # Continue Watchtower Quest until the Blue Dragon cutscene
+  "2958f3ab85": {"at": [[2592, 9439, 0, 31]], "var": {"kind": "varbit", "id": 3125, "value": 1}}
+  # Leave the cave to the north
+  "d9cfea0c9d": {"at": [[2524, 3035, 0, 40]]}
+  # Talk to the Watchtower Wizard
+  "5739ae3949": {"talk": ["Watchtower Wizard"]}
+  # Use Scroll to learn Watchtower Teleport
+  "d1a93d69ae": {"gone": [{"name": "Spell scroll", "ids": [2396]}]}
+  # Teleport Blessing -> Kourend Woodland
+  "bdfbd63aaa": {"at": [[1554, 3461, 0, 12]]}
+  # Bank at Yanille
+  "173117c9fc": {"at": [[2613, 3093, 0, 6]]}
+  # Ring of dueling -> Castle Wars
+  "300944f8c8": {"at": [[2440, 3090, 0, 12]]}
+  # Ardy Cloak Teleport and run east
+  "4a1405acfb": {"at": [[2643, 3217, 0, 10]]}
+  # Kill a Swordchick [Ardounge Medium Diary]
+  "cd91d25f63": {"kill": {"names": ["Swordchick"]}}
+  # Teleport to Ardougne & head to Underground Pass
+  "cee64ed8e6": {"at": [[2433, 3312, 0, 8]]}
+  # Teleport to Falador & bank at the East Bank
+  "9c21de9c1b": {"at": [[3014, 3356, 0, 7]]}
+  # Bank at Ardy South Bank
+  "c62d67f5ae": {"at": [[2655, 3284, 0, 6]]}
+  # Train Range to 60 via Slayer Tasks
+  "2bead00317": {"xp": {"skill": "RANGED", "amount": 273742}}
+  # Take boat to Brimhaven
+  "b12d725676": {"at": [[2772, 3234, 0, 12]]}
+  # Charter to Port Tyras
+  "af7dbcbceb": {"at": [[2142, 3122, 0, 12]]}
+  # Talk to Eluned to start MEP1 (1)
+  "50054863c2": {"talk": ["Eluned"]}
+  # Bank at Lletya
+  "19cf65c365": {"at": [[2352, 3162, 0, 5]]}
+  # Make Necklace of Passage > Silver bar on furnace > Enchant with emerald spell
+  "19c3f018cc": {"have": [{"name": "Necklace of passage(5)", "ids": [21146]}]}
+  # Teleport to Ferox to reset stats
+  "0f11b8af70": {"at": [[3128, 3636, 0, 5]]}
+  # Drop the Soap & Wear the Mourner top
+  "c270eeac27": {"gone": [{"name": "Tegid's soap", "ids": [6072]}], "wear": [{"name": "Mourner top", "ids": [6065]}]}
+  # Teleport Crystal to Lletya
+  "812068c3bb": {"at": [[2330, 3171, 0, 12]]}
+  # Ardy Cloak -> AKS
+  "2ddc48b98e": {"at": [[2571, 2956, 0, 10]]}
+  # Catch 3 toads & refill Ogre Bellows [Recipe for Disaster]
+  "9296b53261": {"have": [{"name": "Bloated toad", "ids": [2875], "count": 3}, {"name": "Ogre bellows (3)", "ids": [2872]}]}
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "8d7337c661": {"var": {"kind": "varbit", "id": 1904, "value": 110}}
+  # Catch and cook a Raw Jubbly [Recipe for Disaster]
+  "207cb8f91d": {"have": [{"name": "Cooked jubbly", "ids": [7568]}]}
+  # Bank at Lletya
+  "49aba9efd1": {"at": [[2352, 3162, 0, 4]]}
+  # Wear: Monk Robes, Holy Symbol, Damaged Book, for prayer bonus. Camp prayer Melee entire quest. Take 4x Karambwans & 6x Prayer Potions
+  "a9ba8c57e2": {"have": [{"name": "Cooked karambwan", "ids": [3144], "count": 4}, {"name": "Prayer potion", "ids": [2434, 139], "count": 6}], "wear": [{"name": "Monk's robe top", "ids": [544]}, {"name": "Monk's robe", "ids": [542]}, {"name": "Holy symbol", "ids": [1718]}, {"name": "Damaged book", "ids": [3839, 3841, 3843, 12607, 12609, 12611]}]}
+  # Train Woodcutting to level 68 at Teak Trees (West of BJP; AFK+3tick+2tick)
+  "f3cdcce37b": {"xp": {"skill": "WOODCUTTING", "amount": 605032}}
+  # After 60 woodcutting your Magic Log drop rate is DRASTICALLY increased. Once you get them finish 677,627 Woodcutting experience at Teak Trees
+  "d219744d6b": {"xp": {"skill": "WOODCUTTING", "amount": 677627}}
+  # Make Hangover Cure
+  "b52a76260d": {"have": [{"name": "Hangover cure", "ids": [1504]}]}
+  # Teleport to House
+  "b2d6601653": {"house": true}
+  # Boat to Rimmington
+  "38ccf297c0": {"at": [[2915, 3225, 0, 12]]}
+  # Use Sapphire on Bullseye Lantern
+  "121a3650bf": {"have": [{"name": "Sapphire lantern", "ids": [4700, 4701, 4702]}]}
+  # Ardy Cloak -> BIQ
+  "40cb6d0246": {"at": [[3251, 3095, 0, 10]]}
+  # Head to the Smokey well West of Polnivneach
+  "74190dff59": {"at": [[3310, 2962, 0, 6]]}
+  # Kill Fareed (Snare & Farcast with water spells)
+  "c57f5af3a1": {"kill": {"names": ["Fareed"]}}
+  # Ardy Cloak -> CKS
+  "1235e6c97a": {"at": [[3447, 3470, 0, 10]]}
+  # Bank at Canifis
+  "2c0c6dfb6a": {"at": [[3512, 3480, 0, 6]]}
+  # Talk to Cook (4,5,2) [Recipe for Disaster]
+  "be61343f5f": {"var": {"kind": "varbit", "id": 1910, "value": 10}}
+  # Travel to Draynor Sewers
+  "e1c28ede2f": {"at": [[3084, 9672, 0, 10], [3118, 9644, 0, 10]]}
+  # Talk to Wise Old Man (3,2,5) [Recipe for Disaster]
+  "7e8db28c65": {"var": {"kind": "varbit", "id": 1919, "value": 1}}
+  # Unlock the Balloon transport system to Castle Wars
+  "a1773903ce": {"at": [[2459, 3110, 0, 8]]}
+  # Necklace of passage > The Outpost
+  "3297ec907c": {"at": [[2430, 3349, 0, 10]]}
+  # Ardy Cloak -> CKS
+  "7ad1f09d77": {"at": [[3447, 3470, 0, 10]]}
+  # Fairy Ring -> BKR
+  "48df2a313f": {"at": [[3469, 3431, 0, 10]]}
+  # Head East & repair the bridge [In Search of Myreque]
+  "d93d009f85": {"var": {"kind": "varbit", "id": 178, "value": 1}}
+  # Ardy Cloak -> BKR
+  "1fdd5fe2a8": {"at": [[3469, 3431, 0, 10]]}
+  # Crush the garlic with pestle and mortar > Use spice and garlic on blessed silver pot containing blood
+  "2ba4b976a5": {"have": [{"name": "Blessed pot (blood, garlic and spice)", "ids": [4665]}]}
+  # Ardy Cloak -> CKS
+  "ee842ca075": {"at": [[3447, 3470, 0, 10]]}
+  # Head down the Southern Trapdoor
+  "b0162f401e": {"at": [[3477, 9845, 0, 12]]}
+  # Camulet -> Enakhrah
+  "b946317253": {"at": [[3105, 9315, 2, 12], [3191, 2924, 0, 12]]}
+  # Head to Bandit Camp
+  "744d5d87ac": {"at": [[3171, 2979, 0, 12]]}
+  # Bank at North Bank
+  "771d1b504f": {"at": [[2617, 3333, 0, 5]]}
+  # Head to Rasolo
+  "d0f6849f3c": {"at": [[2535, 3431, 0, 8]]}
+  # Safespot Damis on a Bat or a Rat (Use Curse to aggro) in the North-East corner
+  "04d6697082": {"have": [{"name": "Shadow diamond", "ids": [4673]}]}
+  # Make 6x Restore Potions & decant them
+  "15741e2ec4": {"have": [{"name": "Restore potion(4)", "ids": [2430], "count": 4}]}
+  # Camulet
+  "224233b909": {"at": [[3105, 9315, 2, 12], [3191, 2924, 0, 12]]}
+  # Bank at Edgeville
+  "d8f07e080c": {"at": [[3094, 3494, 0, 7]]}
+  # Complete Evil Dave RFD until you have the correct Stew
+  "3e6fad26d1": {"have": [{"name": "Spicy stew", "ids": [7479]}], "var": {"kind": "varbit", "id": 1878, "value": 4}}
+  # Bank at Edgeville
+  "30a19b3fe1": {"at": [[3094, 3494, 0, 7]]}
+  # Camulet
+  "ec97b9d685": {"at": [[3105, 9315, 2, 12], [3191, 2924, 0, 12]]}
+  # Talk to Cook (3)
+  "a32ad4015d": {"talk": ["Cook"]}
+  # Bank at RFD Chest
+  "0247d2a03b": {"at": [[3219, 9623, 0, 5]]}
+  # Ardy Cloak -> DIS
+  "ef134e4e03": {"at": [[3108, 3149, 0, 10]]}
+  # Complete Lumbridge RFD until you have the raw Cake
+  "f5668b9684": {"have": [{"name": "Raw guide cake", "ids": [7543]}]}
+  # Fairy Ring -> Zanaris
+  "5d84b98fe5": {"at": [[2412, 4434, 0, 20]]}
+  # Use the Sweetcorn at the Windmill to make Cornflour [Recipe for Disaster]
+  "abc4b64d21": {"have": [{"name": "Pot of cornflour", "ids": [7468]}]}
+  # Use the Raw Chicken on the Shrine North-East [Recipe for Disaster]
+  "97701afb03": {"at": [[2464, 4384, 0, 31]]}
+  # Kill the Evil Chicken [Recipe for Disaster]
+  "c5f5d0dbcf": {"have": [{"name": "Evil chicken's egg", "ids": [7477]}]}
+  # Safespot & kill a Black Dragon
+  "8fa06b9788": {"kill": {"names": ["Black dragon"]}}
+  # Bank at RFD Chest
+  "cf60535a6f": {"at": [[3219, 9623, 0, 5]]}
+  # Use Ibans to kill Glod
+  "8d8e5153b1": {"kill": {"names": ["Glod"]}}
+  # Blessing -> Minecart (North-East) -> Farming Guild (2)
+  "9442cacc4c": {"at": [[1218, 3737, 0, 10]]}
+  # Enter the Catacombs
+  "a681a9cc8d": {"at": [[1666, 10050, 0, 12]]}
+  # Run north and then east towards bloodvelds and Kill a greater demon with Darklight (2 CA points) (Don't get alfie'd by the iron dragons)
+  "ee83cc5009": {"kill": {"names": ["Greater demon"]}}
+  # Run back to the entrance of the catacombs and run west, Kill a hellhound (1 Point)
+  "89ed8164a0": {"kill": {"names": ["Hellhound"]}}
+  # Use Strong Tea on Mage of Zamorak (1)
+  "f689d02257": {"talk": ["Mage of Zamorak"]}
+  # Accept being teleported to the Abyss
+  "d083c8eb0c": {"at": [[3039, 4834, 0, 30]]}
+  # Talk to Dark Mage
+  "8589e518f4": {"talk": ["Dark Mage"]}
+  # Enter Fire Altar
+  "ebe3371532": {"at": [[2584, 4837, 0, 15]]}
+  # Leave Fire Altar
+  "0f6f111c17": {"at": [[3310, 3252, 0, 8]]}
+  # Talk to Wizard Persten
+  "b877b993c4": {"talk": ["Wizard Persten"]}
+  # Complete 1-2 Guardians of the Rift minigame until 35 RuneCrafting
+  "7601c7460e": {"xp": {"skill": "RUNECRAFT", "amount": 22406}}
+  # 70 Construction - Teak Logs from Kingdom. Use Butler in POH for planks. Mahogany homes until 70. 400-600 Oak Planks -> 50, 2,300 Teak Planks 50-70 (Th
+  "65e20475e1": {"xp": {"skill": "CONSTRUCTION", "amount": 737627}}
+  # 70 Mining - 3t Sand and deposit in the grinder for future grinds. Leave for Herb Runs and use Camulet to return
+  "4bd1ef42ad": {"xp": {"skill": "MINING", "amount": 737627}}
+  # 70 Herblore - Do as many herbruns/medium farming contracts as possible. Moons will bank quite alot of the XP
+  "f8e79aa0ff": {"xp": {"skill": "HERBLORE", "amount": 737627}}
+  # 70 Farming - Should be completed passively.
+  "c8788ab8d6": {"xp": {"skill": "FARMING", "amount": 737627}}
+  # 70 Hunter - Should be completed passively with BHRs.
+  "130052f71d": {"xp": {"skill": "HUNTER", "amount": 737627}}
+  # Train Slayer to 48 with an ancient staff as your weapon on Attack Mode
+  "4867f1abe7": {"xp": {"skill": "SLAYER", "amount": 83014}}
+  # Gear: Ancient Staff, Amulet of Strength, Barrows Gloves, Climbing Boots, Berserker Helmet
+  "8e35d21b6d": {"wear": [{"name": "Ancient staff", "ids": [4675]}, {"name": "Amulet of strength", "ids": [1725, 10364]}, {"name": "Barrows gloves", "ids": [7462]}, {"name": "Climbing boots", "ids": [3105]}, {"name": "Berserker helm", "ids": [3751]}]}
+  # Ardy Cloak -> DKS
+  "7053ea0f58": {"at": [[2744, 3719, 0, 10]]}
+  # Dig by Windswept Tree
+  "a1cfad31b4": {"at": [[2696, 10120, 0, 10]]}
+  # Start Perilous Moons until you unlock Sulphur Naguas
+  "2d909c6747": {"var": {"kind": "varbit", "id": 9819, "value": 10}}
+  # Teleport to Kourend. Enter Catacombs. Head West & climb the Vine for Giants Pit
+  "12ccbdb02b": {"at": [[1461, 9879, 0, 12]]}
+  # Minigame teleport to Trouble Brewing (take an axe and tinderbox)
+  "5b90fc7545": {"at": [[3801, 3015, 0, 12]]}
+  # Kill Barbarbian Spirits in the Whirlpool for Mithril Grapple
+  "2519474046": {"have": [{"name": "Mith grapple", "ids": [9419]}]}
+  # Train Strength to 70 after 680,000 Defence Experience
+  "8b32954618": {"xp": {"skill": "STRENGTH", "amount": 737627}}
+  # Start Defender of Varrock until you unlock Armoured Zombies
+  "78e673faa3": {"var": {"kind": "varbit", "id": 9655, "value": 18}}
+  # Complete Knight Waves (flinch with Zombie Axe)
+  "412df8e7aa": {"kill": {"names": ["Sir Lancelot"]}}
+  # Salve Graveyard portal (Home teleport, recharge prayer on altar/pool, take salve graveyard portal->BKR fairy ring->Boat to barrows)
+  "6d3fbf1ec5": {"at": [[3567, 3291, 0, 15]]}
+  # Runite Bar - If crystal key open Crystal Chest in Taverley. If not/no luck, trade Rune Legs in at the Nest in Aldarin for guaranteed Runite Bar
+  "e15098bc94": {"have": [{"name": "Runite bar", "ids": [2363]}]}
+  # Make 10+ Phoenix Necklaces
+  "d43afddefd": {"have": [{"name": "Phoenix necklace", "ids": [11090], "count": 10}]}
+  # Ardy Cloak -> AJP
+  "4a1ef4dca7": {"at": [[1651, 3010, 0, 8]]}
+  # Head East towards the Sunlight Antelopes
+  "4cd0f05ab7": {"at": [[1745, 3008, 0, 14]]}
+  # Ardy Cloak -> AJP
+  "35ff7920cf": {"at": [[1651, 3010, 0, 8]]}
+  # Talk to Pellem and make Mixed Hide Top, Bottom & Boots
+  "551e628138": {"have": [{"name": "Mixed hide top", "ids": [29280]}, {"name": "Mixed hide legs", "ids": [29283]}, {"name": "Mixed hide boots", "ids": [29286]}]}
+  # Bank at Hunter Guild
+  "0adf0e0563": {"at": [[1542, 3040, 0, 6]]}
+  # Throw the Chinchompas to get 75+ Range
+  "c3d26cd490": {"xp": {"skill": "RANGED", "amount": 1210421}}
+  # Kill Royal Titans until both Prayer Scrolls
+  "65d113d650": {"have": [{"name": "Deadeye prayer scroll", "ids": [30626]}, {"name": "Mystic vigour prayer scroll", "ids": [30627]}]}
+  # Fletch Arrowshafts from Maple Logs 45-52 Fletching in similar style
+  "7ecfaf67b3": {"xp": {"skill": "FLETCHING", "amount": 123660}}
+  # Ardy Cloak -> AIS
+  "19a55e87aa": {"at": [[1429, 3324, 0, 8]]}
+  # Minigame teleport to Blast Furnace
+  "36ed2ab27c": {"at": [[2934, 10184, 0, 12]]}
+  # Minigame Teleport to Blast Furnace
+  "8f70eb8c27": {"at": [[2934, 10184, 0, 12]]}
+  # Make 3x Duelling Rings (8), 3x games necklace (8)
+  "b04d8a76bf": {"have": [{"name": "Ring of dueling(8)", "ids": [2552], "count": 3}, {"name": "Games necklace(8)", "ids": [3853], "count": 3}]}
+  # Ardy Cloak -> CIS
+  "63b42718c4": {"at": [[1639, 3868, 0, 8]]}
+  # Talk to Tyss for Arceuss Signet
+  "5a4c17e374": {"have": [{"name": "Arceuus signet", "ids": [20615]}]}
+  # Ardy Cloak -> Zanaris
+  "6459078d09": {"at": [[2412, 4434, 0, 15]]}
+  # Camulet
+  "61571ca3ec": {"at": [[3105, 9315, 0, 10], [3105, 9315, 1, 10], [3191, 2924, 0, 8]]}
+  # Talk to Eblis for an Ancient Signet
+  "ec62128b60": {"have": [{"name": "Ancient signet", "ids": [20611]}]}
+  # Ardy Cloak -> CIP
+  "51113a7e55": {"at": [[2513, 3884, 0, 8]]}
+  # Take boat to Relleka
+  "96deb8f192": {"at": [[2629, 3693, 0, 10]]}
+  # Wield Seal of Passage
+  "981e453f7b": {"wear": [{"name": "Seal of passage", "ids": [9083]}]}
+  # Bank at Lunar Bank (DO NOT DEPOSIT ALL ARMOUR SETS)
+  "179b583765": {"at": [[2101, 3919, 0, 6]]}
+  # Take Carpet to Polnivneach
+  "a98380bc24": {"at": [[3350, 3001, 0, 10]]}
+  # Take Carpet to Sophanem
+  "3669fcbf27": {"at": [[3287, 2813, 0, 10]]}
+  # Bank at Nardah
+  "c439d57f58": {"at": [[3427, 2891, 0, 6]]}
+  # Head to Pollnivneach and train thieving until 71 (Blackjack Bandits until 65 then Menaphites to 71)
+  "872968fe49": {"xp": {"skill": "THIEVING", "amount": 814445}}
+  # Take Carpet to Sophanem
+  "163697794d": {"at": [[3287, 2813, 0, 10]]}
+  # Bank at Contact! bank
+  "d9a58c5f34": {"at": [[2800, 5166, 0, 10]]}
+  # Repeat until you find a Pharaoh’s Sceptre (Roughly 4 hours)
+  "10ebcde228": {"have": [{"name": "Pharaoh's sceptre", "ids": [26945, 26948, 26950]}]}
+  # Use all Sceptre Charges so it is empty
+  "70e438a33a": {"have": [{"name": "Pharaoh's sceptre (uncharged)", "ids": [26945]}]}
+  # Teleport to Player Owned House
+  "dad5d87d1d": {"house": true}
+  # Teleport to POH -> AJP
+  "168d88c2ea": {"at": [[1651, 3010, 0, 8]]}
+  # Head to Mastering Mixology and dump a good portion of your herbs here.
+  "12ed68b4e7": {"at": [[1393, 9326, 0, 15]]}
+  # Boost if needed and make 10 Stamina Potions (4), 10 Super Restores (4), 10 Prayer Potions (4)
+  "70c7dd131d": {"have": [{"name": "Stamina potion(4)", "ids": [12625], "count": 10}, {"name": "Super restore(4)", "ids": [3024], "count": 10}, {"name": "Prayer potion(4)", "ids": [2434], "count": 10}]}
+  # Teleport to POH
+  "b24d9ca86f": {"house": true}
+  # Teleport to Castle Wars via Jewellry Box
+  "508971e160": {"at": [[2441, 3091, 0, 10]]}
+  # Teleport to POH
+  "06ab142a4d": {"house": true}
+  # Teleport to Castle Wars via Jewellry Box
+  "8cfee771f0": {"at": [[2441, 3091, 0, 10]]}
+  # Camulet
+  "cb467d5753": {"at": [[3105, 9315, 0, 10], [3105, 9315, 1, 10], [3191, 2924, 0, 8]]}
+  # Make the Dragonstone Amulet, string it and enchant it
+  "cb72c6b4b9": {"have": [{"name": "Amulet of glory", "ids": [1704]}]}
+  # Teleport to Burthorpe and head to the Heroes Guild
+  "a27371c0dc": {"at": [[2893, 3510, 0, 8], [2918, 9894, 0, 15]]}
+  # Charge the Glory Amulet in the fountain
+  "fab4fe4c13": {"have": [{"name": "Amulet of glory(4)", "ids": [1712]}]}
+  # Teleport to POH -> BLP
+  "52b7c43e1c": {"at": [[2437, 5126, 0, 8]]}
+  # Use your freshly charged Glory to teleport to Edgeville
+  "714e6c5725": {"at": [[3087, 3496, 0, 8]]}
+  # String the Amulet & enchant it for Amulet of Fury
+  "677143e8d0": {"have": [{"name": "Amulet of fury", "ids": [6585]}]}
+  # Bank at Edgeville Bank
+  "5ce90ebdd7": {"at": [[3095, 3494, 0, 5]]}
+  # Use Lamp on Herblore
+  "91ef22fe78": {"gone": [{"name": "Antique lamp (Karamja hard diary)", "ids": [11141]}]}
+  # Wield the Karamja Gloves & teleport to Gem Mine
+  "8d9804ee5a": {"wear": [{"name": "Karamja gloves 3", "ids": [11140]}], "at": [[2840, 9387, 0, 12]]}
+  # Bank at Shilo Village
+  "1d747f04ac": {"at": [[2852, 2955, 0, 6]]}
+  # Teleport on your Karamja Gloves
+  "d829ddf87d": {"at": [[2840, 9387, 0, 12]]}
+  # Minigame Teleport to Blast Furnace
+  "0169e8e6c9": {"at": [[2934, 10184, 0, 12]]}
+  # Complete the Inferno (This depends how versed you are with The Inferno with a Bowfa and no blowpipe etc. Otherwise do the Inferno whenever you feel co
+  "1fb9f1c822": {"have": [{"name": "Infernal cape", "ids": [21295]}]}
+  # Teleport to POH -> BIP
+  "5312a89edf": {"at": [[3410, 3324, 0, 8]]}
+  # Head to the Haunted Mine
+  "f06e392444": {"at": [[3446, 3240, 0, 12]]}
+  # Ectophial
+  "8797d6773f": {"at": [[3660, 3522, 0, 10]]}
+  # Crush the Silver Bar
+  "774c7db7cb": {"have": [{"name": "Silver dust", "ids": [7650]}]}
+  # Enter Port Phasmatys
+  "c122bcf9f4": {"at": [[3679, 3486, 0, 15]]}
+  # Take boat to Mos Le’Harmless
+  "b76cca1b93": {"at": [[3684, 2953, 0, 12]]}
+  # Talk to Brother Tranquility to travel to Harmony Island
+  "170a284a67": {"at": [[3800, 2840, 0, 25]]}
+  # Harvest Watermelons
+  "13df2fb2db": {"have": [{"name": "Watermelon", "ids": [5982]}]}
+  # Teleport POH -> CKS
+  "44e4bab0cd": {"at": [[3447, 3470, 0, 8]]}
+  # Teleport POH -> DLQ
+  "6afb481270": {"at": [[3423, 3016, 0, 8]]}
+  # Bank at Shantay Pass
+  "d19017e754": {"at": [[3309, 3120, 0, 8]]}
+  # Use Rope to Enter and peak at the end for a free world
+  "aa4389533a": {"at": [[3510, 9498, 2, 5]]}
+  # Teleport to POH
+  "c2c2b1d7cf": {"house": true}
+  # Teleport to Lovakenj with Book of the Dead
+  "cef80f1b8d": {"at": [[1545, 3761, 0, 10]]}
+  # Run to the Forgotten Tower
+  "29d2171a82": {"at": [[1382, 3818, 0, 10]]}
+  # Teleport to Piscarillius with Book of the Dead
+  "c9d485f389": {"at": [[1804, 3748, 0, 10]]}
+  # Teleport to Hosidius with Book of the Dead
+  "5bc5f2808e": {"at": [[1713, 3612, 0, 12]]}
+  # Teleport to Hosidius again
+  "70d01bea21": {"at": [[1713, 3612, 0, 12]]}
+  # Teleport to Shayzien
+  "5fcd60af28": {"at": [[1478, 3576, 0, 10]]}
+  # Head South
+  "27a265b8aa": {"at": [[1483, 3550, 0, 8]]}
+  # Teleport to Shayzien
+  "56d2ed3ae6": {"at": [[1478, 3576, 0, 10]]}
+  # Head North then East
+  "3e630ffd60": {"at": [[1544, 3624, 0, 10]]}
+  # House Tab to POH
+  "83a981a27d": {"house": true}
+  # Fairy ring -> DJR
+  "8824f30a43": {"at": [[1455, 3658, 0, 8]]}
+  # Bank at Shayzien Chest
+  "47f7d9f802": {"at": [[1485, 3646, 0, 6]]}
+  # Head North and kill a Lizardmen until you get a Xerics Talisman Drop. Take all Fangs. Wear the Crystal
+  "871cc229d7": {"have": [{"name": "Xeric's talisman", "ids": [13392, 13393]}]}
+  # Teleport to POH -> CIR
+  "0a6eb0c39c": {"at": [[1302, 3762, 0, 8]]}
+  # Head to the building North-East of the Quetzals
+  "3e1c1acb73": {"at": [[1712, 3163, 0, 10]]}
+  # Head back to the Trader Crewmember
+  "a655f81e90": {"at": [[1743, 3135, 0, 8]]}
+  # AJP Fairy Ring
+  "7c48d40e2c": {"at": [[1651, 3010, 0, 8]]}
+  # Teleport to Civitis Illa Fortis
+  "856e6575c5": {"at": [[1681, 3133, 0, 10]]}
+  # Head to the building North-East of the Quetzals
+  "24ab76585c": {"at": [[1712, 3163, 0, 10]]}
+  # Head South-East back to Emelio
+  "a4a2f55f15": {"at": [[1754, 3074, 0, 8]]}
+  # Head West
+  "d6b9e366ed": {"at": [[1697, 3064, 0, 8]]}
+  # AJP Fairy Ring
+  "756b99a140": {"at": [[1651, 3010, 0, 8]]}
+  # Bank at Cam Torum
+  "237e1a3070": {"at": [[1456, 9568, 1, 6]]}
+  # Bank North
+  "bccc6f575c": {"at": [[1244, 3121, 0, 6]]}
+  # Fairy Ring -> AIS
+  "1264bf2f3a": {"at": [[1429, 3324, 0, 8]]}
+  # Head North over the bridge & bank
+  "58d1db49a1": {"at": [[1416, 3353, 0, 6]]}
+  # Head West to the pub
+  "22ead61bed": {"at": [[1396, 3355, 0, 6]]}
+  # Head North-West
+  "e5e6c3a425": {"at": [[1366, 3367, 0, 6]]}
+  # Head North-East
+  "f4063c9269": {"at": [[1408, 3379, 0, 6]]}
+  # Bank North-East
+  "d3178b6dfe": {"at": [[1416, 3353, 0, 6]]}
+  # Take North Quetzal to Teklan
+  "a7009f5710": {"at": [[1226, 3091, 0, 10]]}
+  # Take the shortcut to the surface
+  "bda60f807d": {"at": [[1310, 3103, 0, 6]]}
+  # Run West & restock food & potions at the bank
+  "fe5b1247e5": {"at": [[1244, 3121, 0, 6]]}
+  # Return to the shortcut & descend
+  "ca670766a0": {"at": [[1311, 9428, 2, 6]]}
+  # Camulet to inside. Upgrade to infinite charges then camulet outside
+  "8ceb6c67e2": {"at": [[3191, 2924, 0, 8]], "talk": ["Lazim"]}
+  # Fairy ring -> BLP
+  "d79e8df5a4": {"at": [[2437, 5126, 0, 8]]}
+  # Teleport to Ape Atoll
+  "53867a2d9c": {"at": [[2796, 2791, 0, 10], [2770, 2703, 0, 10]]}

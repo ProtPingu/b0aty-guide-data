@@ -35,7 +35,8 @@ sys.path.insert(0, str(REPO))
 
 from pipeline.annotate import strip_links  # noqa: E402
 from pipeline.build_locations import normalise  # noqa: E402
-from pipeline.quest_milestones import attach_continuations, demote_before_starts, pin_explicit_milestones  # noqa: E402
+from pipeline.quest_milestones import (  # noqa: E402
+    attach_continuations, demote_before_starts, pin_conversations, pin_explicit_milestones)
 
 # How much to trust a target, best first. The plugin uses this to decide what to
 # highlight by default.
@@ -1364,6 +1365,84 @@ def pin_quest_boundaries(doc: dict, quest_steps: dict, aliases: dict) -> dict:
                     stats["questDoneAtPanel"] += 1
     return stats
 
+def apply_override(merged: dict, override: dict) -> None:
+    """A person's fields win; one set to null is taken away altogether."""
+    merged.update(override)
+    for field in [k for k, v in override.items() if v is None]:
+        merged.pop(field, None)
+
+
+SPAWN_REACH = 100
+SPAWN_NEIGHBOURS = 4
+
+
+def attach_pick_ups(doc: dict, curated: Path) -> int:
+    """Drops to mark on the ground, for steps whose own words do not list them.
+
+    Kept apart from "items": those tick a step off once carried, and "Take 1
+    extra Rotten Apple" is not done because one was already in the bag.
+    """
+    rows = dict(load_yaml(curated / "pick_ups.yaml").get("steps") or {})
+    done = 0
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            wanted = rows.pop(str(step["id"]), None)
+            if wanted:
+                step["merged"]["pickUps"] = wanted
+                done += 1
+    if rows:
+        raise SystemExit(f"pick_ups.yaml names steps the guide does not have: {sorted(rows)}")
+    return done
+
+
+def keep_nearby_spawns(doc: dict) -> int:
+    """Forget ground items that lie nowhere near the steps around them.
+
+    "Kill a giant rat and collect the Raw Rat Meat" had no place of its own, so
+    the route went to where rat meat lies on the ground: Darkmeyer, from
+    Lumbridge. A spawn is only an answer when the guide is already passing it.
+    A step that takes things out of the bank gets none: they are in the bank.
+    """
+    flat = [step["merged"] for section in doc["sections"] for step in section["steps"]
+            if step.get("merged")]
+
+    def places(merged: dict) -> list:
+        if merged.get("arrivesAt"):
+            return [merged["arrivesAt"]]
+        for field in ("target", "destination"):
+            points = (merged.get(field) or {}).get("points")
+            if points:
+                return points
+        return []
+
+    def surface(point: list) -> tuple[int, int]:
+        return point[0], point[1] - 6400 if point[1] > 6400 else point[1]
+
+    def near(a: list, b: list) -> bool:
+        (ax, ay), (bx, by) = surface(a), surface(b)
+        return max(abs(ax - bx), abs(ay - by)) <= SPAWN_REACH
+
+    known = [places(merged) for merged in flat]
+    dropped = 0
+    for i, merged in enumerate(flat):
+        if not merged.get("spawns"):
+            continue
+        around = [p for points in known[max(0, i - SPAWN_NEIGHBOURS):i + SPAWN_NEIGHBOURS + 1]
+                  for p in points]
+        kept = []
+        for spawn in [] if merged.get("withdraw") else merged["spawns"]:
+            points = [p for p in spawn["points"] if any(near(p, q) for q in around)]
+            if points:
+                kept.append({**spawn, "points": points})
+        if len(kept) < len(merged["spawns"]):
+            dropped += 1
+        if kept:
+            merged["spawns"] = kept
+        else:
+            merged.pop("spawns")
+    return dropped
+
+
 def lend_targets_forward(doc: dict) -> int:
     """Give a bare direction the target of the step that follows it.
 
@@ -1438,19 +1517,293 @@ def own_item_operands(text: str, items: list) -> list[int]:
     return sorted(ids)
 
 
-def attach_inventory_interactions(value, actions):
+def quest_item_highlights(value: dict, actions: dict, drops: dict) -> list[int]:
+    """What to ring in the inventory for one Quest Helper instruction.
+
+    Three sources, together. What its sentence says to click; what Quest Helper
+    itself marks ``.highlighted()`` on that instruction, which is exactly what
+    it rings; and what the sentence says to drop, read by a person into
+    curated/quest_drops.yaml because "it" and "all leftover discs" name nothing.
+    """
+    text = value.get("text")
+    if not isinstance(text, str):
+        return []
+    items = value.get("items") or []
+    ids = set(actions.get(text) or own_item_operands(text, items))
+    for item in items:
+        if item.get("highlight"):
+            ids.update(item.get("ids") or [])
+    ids.update(drops.get(text, ()))
+    return sorted(ids)
+
+
+# The word drawn on a ringed item, by the verb Quest Helper's sentence uses.
+ITEM_VERBS = {
+    "Use": "use put place insert pour sprinkle add feed".split(),
+    "Give": "give hand offer deliver".split(),
+    "Equip": "equip wear wield".split(),
+    **{word.capitalize(): [word] for word in (
+        "show", "plant", "read", "eat", "drink", "rub", "open", "light", "bury",
+        "fill", "empty", "clean", "drop", "throw", "play", "break")},
+}
+VERB_LABEL = {verb: label for label, verbs in ITEM_VERBS.items() for verb in verbs}
+# As a verb: at the start of a clause or after the words that lead into one.
+# "Use the empty vial" and "a clean guam" are not instructions to empty or clean.
+RE_ITEM_VERB = re.compile(
+    r"(?:^\W*|,\s*|\b(?:and|then|to|or|now|can|must|should)\s+)(" + "|".join(VERB_LABEL) + r")\b", re.I)
+
+
+def verb_for(name: str, text: str) -> str | None:
+    """The instruction's own verb for one of its items, or None.
+
+    Only where the sentence names the item, and only from the words in front of
+    it in the same clause: "Equip your ice gloves and rub the dragon token" is
+    Equip for one and Rub for the other. A sentence that never says what to do
+    with the item gets no word rather than a guessed one.
+    """
+    words = re.findall(r"[A-Za-z0-9]+", name)
+    if not words:
+        return None
+    named = re.compile(r"\b" + r"\W*".join(words) + r"(?:s|es)?\b", re.I)
+    for clause in re.split(r"[.;!?]\s+", text):
+        found = named.search(clause)
+        if not found:
+            continue
+        verbs = list(RE_ITEM_VERB.finditer(clause[:found.start()]))
+        if not verbs:
+            continue
+        word = VERB_LABEL[verbs[-1][1].casefold()]
+        # "Open the chest with the key": the chest is opened, the key is used.
+        if re.search(r"\bwith\s+(?:the|your|a|an)?\s*$", clause[:found.start()], re.I) and word != "Give":
+            return "Use"
+        return word
+    return None
+
+
+def head_noun(name: str) -> str:
+    """The last word of an item's name, without the notes Quest Helper adds to it."""
+    words = re.findall(r"[a-z0-9]+", re.split(r"[(.]", name, maxsplit=1)[0].lower())
+    return words[-1] if words else ""
+
+
+def quest_item_labels(value: dict, actions: dict, drops: dict) -> dict[str, list[int]]:
+    """Word -> the ringed items it belongs on, for one instruction."""
+    text = value.get("text")
+    if not isinstance(text, str):
+        return {}
+    said: dict[int, str] = {}
+    leading = RE_ITEM_VERB.match(text.lstrip())
+    if leading:
+        # The stage's table is the operands of the sentence's first verb.
+        for item_id in actions.get(text) or ():
+            said[item_id] = VERB_LABEL[leading[1].casefold()]
+    items = value.get("items") or []
+    # "Use the key on the chest" for the Chest key, where no other item is a key.
+    heads = [head_noun(item.get("name") or "") for item in items]
+    for item, head in zip(items, heads):
+        word = verb_for(item.get("name") or "", text)
+        if not word and len(head) > 2 and heads.count(head) == 1:
+            word = verb_for(head, text)
+        if word:
+            for item_id in item.get("ids") or []:
+                said.setdefault(item_id, word)
+    for item_id in drops.get(text, ()):
+        said[item_id] = "Drop"
+    labels: dict[str, list[int]] = {}
+    for item_id in quest_item_highlights(value, actions, drops):
+        if item_id in said:
+            labels.setdefault(said[item_id], []).append(item_id)
+    return labels
+
+
+def attach_inventory_interactions(value, actions, drops=None):
     if isinstance(value, dict):
-        text = value.get("text")
-        ids = actions.get(text) if isinstance(text, str) else None
-        if not ids and isinstance(text, str) and value.get("items"):
-            ids = own_item_operands(text, value["items"]) or None
+        ids = quest_item_highlights(value, actions, drops or {})
+        labels = quest_item_labels(value, actions, drops or {})
         if ids:
             value["inventoryHighlightIds"] = ids
+        if labels:
+            value["inventoryLabels"] = labels
         for child in list(value.values()):
-            attach_inventory_interactions(child, actions)
+            attach_inventory_interactions(child, actions, drops)
     elif isinstance(value, list):
         for child in value:
-            attach_inventory_interactions(child, actions)
+            attach_inventory_interactions(child, actions, drops)
+
+
+def attach_quest_finishes(doc: dict, curated: Path, quests: Path) -> int:
+    """`questFinish`: the quests the game must report complete to end a step.
+
+    Quest Helper's last progress value is where its instructions stop, which is
+    not always where the quest does, and it cannot speak for a step that names
+    two quests or a quest it does not know. The game's own answer covers all of
+    them. `questPart` names the quest on the steps before that, so the player
+    is told it is not finished yet.
+    """
+    known = set(re.findall(r"^\s*([A-Z][A-Z0-9_]+)\(", quests.read_text(encoding="utf-8"), re.M))
+    table = load_yaml(curated / "quest_finishes.yaml")
+    known.update(table.get("newer") or [])
+    finishes = step_keyed(table.get("finishes"))
+    not_finishes = step_keyed(table.get("notFinishes"))
+    by_name = {re.sub(r"[^A-Z0-9]", "", name): name for name in known}
+    renamed = table.get("helpers") or {}
+    named = [name for row in finishes.values() for name in row["quests"]] + list(renamed.values())
+    unknown = sorted(set(named) - known)
+    if unknown:
+        raise ValueError(f"not RuneLite quests: {unknown}")
+    steps = [step for section in doc["sections"] for step in section["steps"]]
+    stale = sorted((set(finishes) | set(not_finishes)) - {step["id"] for step in steps})
+    if stale:
+        raise ValueError(f"quest finishes for steps that no longer exist: {stale}")
+
+    def quest_of(merged: dict) -> str | None:
+        key = merged.get("questHelper") or ""
+        return renamed.get(key) or by_name.get(re.sub(r"[^A-Z0-9]", "", key.upper()))
+
+    count = 0
+    later: set[str] = set()
+    for step in reversed(steps):
+        merged = step["merged"]
+        if step["id"] in not_finishes:
+            merged.pop("questCompletes", None)
+        row = finishes.get(step["id"])
+        if row is None and merged.get("questCompletes"):
+            quest = quest_of(merged)
+            if quest is None:
+                raise ValueError(f"{step['id']} completes {merged.get('questHelper')!r}, "
+                                 "which is not a RuneLite quest")
+            row = {"quests": [quest]}
+        if row is not None:
+            merged["questFinish"] = row["quests"]
+            if row.get("manual"):
+                merged["questFinishManual"] = True
+            # The game's answer replaces every guess at where the quest ends.
+            for field in ("questDoneAt", "questDoneAtPanel", "questStartOnly"):
+                merged.pop(field, None)
+            later.update(row["quests"])
+            count += 1
+        elif merged.get("questStep") and quest_of(merged) in later:
+            merged["questPart"] = quest_of(merged)
+    return count
+
+
+def attach_diary_dialogue(doc: dict, curated: Path) -> int:
+    """Quest Helper's options for diary conversations, matched by its own step text.
+
+    Read from its source rather than carried by the quest-step extraction, which
+    keeps a diary's targets and items but not what to say.
+    """
+    said = load_yaml(curated / "diary_dialogue.yaml").get("steps") or {}
+    count = 0
+
+    def visit(node):
+        nonlocal count
+        if isinstance(node, list):
+            for item in node:
+                visit(item)
+        elif isinstance(node, dict):
+            row = said.get(node.get("text")) if "kind" in node else None
+            if row:
+                node.update(row)
+                count += 1
+            for value in list(node.values()):
+                visit(value)
+
+    visit(list(doc["diaryTasks"].values()))
+    return count
+
+
+def attach_item_goals(doc: dict, curated: Path) -> int:
+    """Steps whose end a person read off the text as "carrying this, not that".
+
+    Only for steps nothing else can finish: a quest, a diary bit or a recipe is
+    better evidence than an inventory, so naming one here is a mistake in the file.
+    """
+    goals = step_keyed(load_yaml(curated / "item_goals.yaml").get("goals"))
+    steps = {step["id"]: step for section in doc["sections"] for step in section["steps"]}
+    stale = sorted(set(goals) - set(steps))
+    if stale:
+        raise ValueError(f"item goals for steps that no longer exist: {stale}")
+    for step_id, goal in goals.items():
+        merged = steps[step_id]["merged"]
+        # Both may be asked of one step: "Complete Sheep Shearer and collect an egg".
+        taken = [k for k in ("questStep", "completion", "arrivesAt")
+                 if merged.get(k) and not (k == "questStep" and merged.get("questFinish"))]
+        if taken or (merged.get("inventoryAction") or {}).get("kind") == "recipe":
+            raise ValueError(f"{step_id} already finishes another way: {taken or 'recipe'}")
+        merged.pop("acquires", None)
+        merged["itemGoal"] = goal
+    return len(goals)
+
+
+def attach_by_step(doc: dict, curated: Path, filename: str, root: str, field: str) -> int:
+    """Hand-read facts keyed by step, copied as they are; build notes stay behind."""
+    source = load_yaml(curated / filename)
+    rows, kinds = step_keyed(source.get(root)), source.get("choices") or {}
+    steps = {step["id"]: step for section in doc["sections"] for step in section["steps"]}
+    stale = sorted(set(rows) - set(steps))
+    if stale:
+        raise ValueError(f"{filename}: steps that no longer exist: {stale}")
+    for step_id, value in rows.items():
+        if isinstance(value, dict) and value.get("open"):
+            value = {**value, "openKinds": [kinds.get(name, []) for name in value["open"]]}
+        if isinstance(value, list):
+            value = [{k: v for k, v in part.items() if k != "varbitName"} for part in value]
+        steps[step_id]["merged"][field] = value
+    return len(rows)
+
+
+def attach_item_use(doc: dict, curated: Path) -> int:
+    """Every item a step has you click, and what to use them on.
+
+    Read by hand: "Fill the jug & bowl on the sink" names two items and the
+    build only recognised the first.
+    """
+    rows = step_keyed(load_yaml(curated / "item_use.yaml").get("steps"))
+    steps = {step["id"]: step for section in doc["sections"] for step in section["steps"]}
+    stale = sorted(set(rows) - set(steps))
+    if stale:
+        raise ValueError(f"item_use.yaml: steps that no longer exist: {stale}")
+    for step_id, row in rows.items():
+        merged = steps[step_id]["merged"]
+        if row.get("highlight") and (merged.get("inventoryAction") or {}).get("kind") != "recipe":
+            merged["inventoryAction"] = {"kind": "interact", "highlightIds": sorted(
+                {i for item in row["highlight"] for i in item["ids"]})}
+        if row.get("on"):
+            on = row["on"]
+            merged["target"] = {"name": on["name"], "names": [on["name"]], "kind": on["kind"],
+                                "ids": on.get("ids") or [], "points": on["points"],
+                                "confidence": "manual", "scattered": False}
+    return len(rows)
+
+
+def attach_bank_goals(doc: dict, curated: Path) -> int:
+    """A plan that only puts things away says by itself when the step is done.
+
+    Reaching the bank used to tick "Bank at Draynor and deposit all" before
+    anything was deposited; having deposited it is the better evidence.
+    """
+    more = load_yaml(curated / "bank_plans.yaml").get("moreToDo") or {}
+    added = 0
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            merged = step["merged"]
+            plan = merged.get("bankPlan") or {}
+            if (step["id"] in more or plan.get("take") or plan.get("open") or plan.get("deposit") not in ("all", "items")
+                    or any(merged.get(k) for k in ("itemGoal", "questStep", "completion", "inventoryAction"))):
+                continue
+            merged["itemGoal"] = {"empty": True} if plan["deposit"] == "all" \
+                else {"gone": plan["items"], "deposit": True}
+            for other in ("arrivesAt", "acquires"):
+                merged.pop(other, None)
+            added += 1
+    return added
+
+
+def quest_drops(curated: Path) -> dict[str, list[int]]:
+    """Instruction text -> the items it says to drop."""
+    rows = load_yaml(curated / "quest_drops.yaml").get("drops") or []
+    return {row["text"]: row["ids"] for row in rows}
 
 
 def main() -> int:
@@ -2363,7 +2716,7 @@ def main() -> int:
             override = overrides.get(step["id"])
             if override:
                 seen_override_keys.add(step["id"])
-                merged.update(override)
+                apply_override(merged, override)
                 stats["override applied"] += 1
 
             if ann.get("buys") and "items" not in (overrides.get(step["id"]) or {}):
@@ -2430,6 +2783,9 @@ def main() -> int:
     print(f"quest item milestones {milestones['items']:3}")
     print(f"unresolved item stops {len(milestones['unresolved']):3}")
 
+    print(f"conversations ended {pin_conversations(doc, quest_steps, quest_step_aliases):5}"
+          "  (done when the quest stops wanting that npc)")
+
     print(f"explicit quest side tasks {attach_quest_side_tasks(doc):3}")
 
     # Overrides again, last. The file says "merged last, always wins" and until
@@ -2453,7 +2809,25 @@ def main() -> int:
                     step["merged"].pop("questStopItems", None)
                     step["merged"].pop("questStopUnresolved", None)
                     step["merged"].pop("questStartOnly", None)
-                step["merged"].update(override)
+                apply_override(step["merged"], override)
+    print(f"drops to mark        {attach_pick_ups(doc, args.curated):5}")
+    print(f"far ground items     {keep_nearby_spawns(doc):5}"
+          "  (lying nowhere near the steps around them)")
+    print(f"quests to complete   {attach_quest_finishes(doc, args.curated, args.quests):5}"
+          "  (waits for the game to report the quest complete)")
+    print(f"diary dialogue       {attach_diary_dialogue(doc, args.curated):5}"
+          "  (options quest-helper picks in diary conversations)")
+    print(f"item goals           {attach_item_goals(doc, args.curated):5}  (done when what is carried proves it)")
+    print(f"setup steps          {attach_by_step(doc, args.curated, 'setup_steps.yaml', 'setup', 'setup'):5}"
+          "  (slots, toggles, PIN, spellbook)")
+    print(f"bank plans           {attach_by_step(doc, args.curated, 'bank_plans.yaml', 'plans', 'bankPlan'):5}"
+          "  (what to take out and put away)")
+    print(f"  done by depositing {attach_bank_goals(doc, args.curated):5}")
+    print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
+    print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
+          "  (arrived, talked, killed, made)")
+    print(f"quest parts to run   {attach_by_step(doc, args.curated, 'quest_run.yaml', 'steps', 'questRun'):5}"
+          "  (which of quest helper's quests a step belongs to)")
     # A verified override can attach a helper that prose resolution missed.
     # Build the shipped helper set from FINAL references, not only the earlier
     # name matcher, or such a step carries a dangling key and guides nowhere.
@@ -2468,10 +2842,11 @@ def main() -> int:
     # Substitute metadata is a build-time join, not a runtime requirement.
     doc["questHelpers"] = {key: {k: v for k, v in helper.items() if k != "itemAlternatives"}
                            for key, helper in doc["questHelpers"].items()}
+    drops = quest_drops(args.curated)
     # Inventory interaction metadata is separate from NPC/object map icons and
     # from carried requirements. Read from the earlier, exact-resolution stage.
-    attach_inventory_interactions(doc["questHelpers"], action_doc.get("questActions", {}))
-    attach_inventory_interactions(doc["diaryTasks"], action_doc.get("questActions", {}))
+    attach_inventory_interactions(doc["questHelpers"], action_doc.get("questActions", {}), drops)
+    attach_inventory_interactions(doc["diaryTasks"], action_doc.get("questActions", {}), drops)
     unresolved_goals = [{"id": s["id"], "quest": s["merged"].get("questHelper"), "text": s["raw"]}
                         for section in doc["sections"] for s in section["steps"]
                         if s["merged"].get("questStopUnresolved")]

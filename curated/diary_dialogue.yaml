@@ -1,0 +1,112 @@
+# The options Quest Helper (BSD 2-Clause) picks in achievement diary conversations,
+# keyed by its own step text. Its names for the steps are in the comments.
+steps:
+  # ArdougneEasy.alecksEmporium
+  "View Aleck's Hunter Emporium in Yanille.":
+    dialogue: ["Ok, let's see what you've got!"]
+  # ArdougneEasy.identifySword
+  "Have Tindel Marchant identify a rusty sword for you. Note: there is about a 1% chance this fails and you'll need another sword and more coins.":
+    dialogue: ["Ok, I'll give it a go!"]
+  # ArdougneEasy.probitaPet
+  "Check what pets you have insured with Probita in East Ardougne (right-click her to Check).":
+    dialogue: ["What pets have I insured?"]
+    dialogueRules: [{"text": "More options...", "unless": ["What pets have I insured?"]}]
+  # ArdougneEasy.sellSilk
+  "Sell silk to the Silk trader in East Ardougne for 60 coins each.":
+    dialogue: ["120 coins.", "I'll give it to you for 60."]
+  # ArdougneEasy.essMine
+  "Have Wizard Cromperty teleport you to the Rune essence mine.":
+    dialogue: ["Can you teleport me to the Rune Essence Mine?"]
+  # ArdougneMedium.ibanUpgrade
+  "Talk to the Dark mage in West Ardougne to upgrade your staff.":
+    dialogue: ["Can you upgrade my Staff of Iban?", "Here's 200,000 coins. Please upgrade the staff."]
+  # DesertEasy.nardahHerb
+  "Have Zahur in Nardah clean a grimy herb for you.":
+    dialogue: ["Please clean all my herbs."]
+  # DesertEasy.sellArtefact
+  "Talk to Simon Templeton and sell your artefact.":
+    dialogue: ["Yes, show me the money."]
+  # DesertElite.startPyramidPlunder
+  "Talk to the guardian mummy to start the minigame.":
+    dialogue: ["I know what I'm doing - let's get on with it."]
+  # FaladorEasy.getHaircut
+  "Visit the hairdresser in west Falador for a well deserved shave.":
+    dialogue: ["I'd like a haircut please.", "I'd like a shave please."]
+  # FaladorEasy.discoverFamilyCrest
+  "Speak to Sir Renitee to find out your family crest.":
+    dialogue: ["I don't know, what can you do for me?", "Can you see if I have a family crest?", "Thanks!"]
+  # FaladorEasy.browseSarahFarmingShop
+  "Trade Sarah in the Farming Shop south of Falador and browse her goods.":
+    dialogue: ["What are you selling?"]
+  # FaladorEasy.goEntrana
+  "Deposit all your combat gear and talk to the Monk of Entrana in Port Sarim to take the boat.":
+    dialogue: ["Yes, okay, I'm ready to go."]
+  # FaladorEasy.getSecurityBook
+  "Speak to the Security Guard in the Port Sarim Jail to get a Security Book.":
+    dialogue: ["If you're a security guard, let's talk about security."]
+  # FaladorMedium.getInitiateSet
+  "Speak to Sir Tiffy Cashien to purchase a set of Initiate Armor for 20,000 Coins for a full set.":
+    dialogue: ["Can I buy some armour?"]
+  # DagRoute.moveToDagCave1
+  "Enable magic protection then climb down the ladder.":
+    dialogue: ["Climb Down."]
+  # FremennikEasy.goneToWaterbirth
+  "Speak with Jarvald to travel to Waterbirth Island.":
+    dialogue: ["What Jarvald is doing.", "Can I come?", "YES"]
+  # FremennikEasy.goneToRiverStone
+  "Speak with the Dwarven Boatman to go to Keldagrim.":
+    dialogue: ["Yes, please take me."]
+  # FremennikMedium.moveToCannon
+  "Speak with the Dwarven Ferryman to go to cross the river.":
+    dialogue: ["Yes please."]
+  # FremennikMedium.moveToArzinian
+  "Speak with Dondakan to enter the mine.":
+    dialogue: ["Can you shoot me into the rock again?"]
+  # KandarinEasy.buyStew
+  "Talk with the bartender in Seers' Village and buy a stew.":
+    dialogue: ["What do you have?", "Could I have some stew please?"]
+  # KourendEasy.boatLandsEnd
+  "Take a boat to Land's End.":
+    dialogue: ["Can you take me somewhere?", "Travel to Land's End."]
+  # KourendEasy.relocateHouse
+  "Relocate your player-owned house to Hosidius.":
+    dialogue: ["Can you move my house please?", "Hosidius (8,750)"]
+  # KourendElite.switchSpellbook
+  "Switch to the Arceuus spellbook via Tyss.":
+    dialogue: ["Can I try the magicks myself?"]
+  # KourendHard.searchSeedTable
+  "Take some logavano seeds from the table in the Tithe Farm entrance.":
+    dialogue: ["Logavano seed (level 74)"]
+  # KourendHard.talkToCaptainKhaled
+  "Talk to Captain Khaled to receive a job.":
+    dialogue: ["Looking for any help?", "I have what it takes."]
+  # KourendMedium.travelWithMemoirs
+  "Teleport to each of the five cities via the memoirs.":
+    dialogue: ["'A Dark Disposition' - Arceuus", "'Lunch by the Lancalliums' - Hosidius", "'Jewellery of Jubilation' - Lovakengj", "'History and Hearsay' - Shayzien", "'The Fisher's Flute' - Piscarilius"]
+  # KourendMedium.travelToMolchIsland
+  "Board the boaty to Molch Island.":
+    dialogue: ["Molch Island"]
+  # KourendMedium.talkToAlry
+  "Talk to Alry the Angler to receive a bird.":
+    dialogue: ["Could I have a go with your bird?"]
+  # LumbridgeEasy.sedridor
+  "Teleport to the Rune essence mine via Sedridor.":
+    dialogue: ["Can you teleport me to the Rune Essence?", "Can you teleport me to the Rune Essence Mine?"]
+  # LumbridgeEasy.hans
+  "Talk to Hans to learn your age.":
+    dialogue: ["Can you tell me how long I've been here?"]
+  # VarrockMedium.apothStr
+  "Speak with the apothecary to create a strength potion.":
+    dialogue: ["Can you make potions for me?"]
+  # WesternEasy.brimstailEssence
+  "Have Brimstail teleport you to the Essence mine":
+    dialogue: ["I need to mine some rune essence."]
+  # WesternEasy.gnomeBall
+  "Score a goal in a Gnome Ball match. Talk to the Referee to start the match.":
+    dialogue: ["Okay then, I'll have a go."]
+  # WesternMedium.gnomeDelivery
+  "Complete a delivery for the Gnome Restaurant.":
+    dialogue: ["Yes, tell me more.", "I'm ready to take a job on now."]
+  # WesternMedium.moveToStrongBase2
+  "Open the trapdoor to enter the underground of the Grand Tree.":
+    dialogue: ["Climb Down."]

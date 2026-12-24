@@ -55,3 +55,10 @@ output goes to `docs/curation-worklist.md` for a person to approve.
 ## Code
 
 Everything under `pipeline/` and `tests/` is BSD 2-Clause. See LICENSE.
+
+## Changes in this version
+
+This is a modified version of [Previn's b0aty-guide-data](https://github.com/previns/b0aty-guide-data),
+changed by Dev Pingu in December 2026. Guide text is still reproduced verbatim.
+The locations, finish rules, bank plans and item lists added in `curated/` come
+from the OSRS Wiki, Quest Helper and RuneLite's constants, as described above.

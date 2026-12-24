@@ -1,0 +1,17 @@
+# HUMAN-EDITED. Quest Helper instructions that say to drop something, and what.
+# Keyed by the instruction's exact text; ids are RuneLite ItemID. Scripts read
+# this file and must never write to it.
+#
+# Not here: Recruitment Drive's chicken, fox and grain (worn, not carried), and
+# "all leftover discs" in The Path of Glouphrie (the discs are not listed).
+drops:
+  - {quest: bigchompybirdhunting, text: "Drop the bloated toad in the clearing south of Rantz.", ids: [2875]}
+  - {quest: bigchompybirdhunting, text: "Drop another bloated toad in the clearing south of Rantz, and wait for a chompy to come.", ids: [2875]}
+  - {quest: hazeelcult, text: "Retrieve armour from the chest. If you'd like to keep a set of the armour for yourself, drop it and search the chest for more.", ids: [2405]}
+  - {quest: icthlarinslittlehelper, text: "Drop the canopic jar in the spot you took it from.", ids: [4678, 4679, 4680, 4681]}
+  - {quest: taibwowannaitrio, text: "Drop the vessel, then get another from Lubufu.", ids: [3157]}
+  - {quest: taibwowannaitrio, text: "Get a Vessel from Lubufu by asking what he uses to catch them multiple times. Drop it, and talk to him go get another, then pick up the one you dropped. You can get as many as you want but you need 2 to complete this quest.", ids: [3157]}
+  - {quest: thegolem, text: "Talk to Curator Haig in the Varrock Museum. You can drop Varmen's notes.", ids: [4616]}
+  - {quest: thegolem, text: "Enter the Uzer ruins. You can drop the Letter you just read.", ids: [4615]}
+  - {quest: whileguthixsleeps, text: "You can drop the spade, chisel and hammer now. Use the fire orb on the recessed block just next to the middle cavity to the far south, with the fire symbol next to it.", ids: [952, 1755, 2347]}
+  - {quest: zogreflesheaters, text: "The portrait drawn is wrong. Drop it and try drawing him again.", ids: [4815]}

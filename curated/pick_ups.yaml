@@ -1,0 +1,69 @@
+# Items to mark on the ground for steps whose words do not list them ("take everything").
+# Ids are RuneLite ItemID constants. Marking only: these never tick a step.
+steps:
+  # Kill a Chicken. Take Everything (Make sure you get a feather, else hop worlds and repeat)[Client of Kourend +
+  "0cd68d667b": [{"name": "Bones", "ids": [526]}, {"name": "Raw chicken", "ids": [2138]}, {"name": "Feather", "ids": [314]}]
+  # Kill a cow & take everything
+  "2e6f3bc7bc": [{"name": "Bones", "ids": [526]}, {"name": "Cowhide", "ids": [1739]}, {"name": "Raw beef", "ids": [2132]}]
+  # During Grand Tree, Kill Foreman and take bones [Demon Slayer]
+  "57ebcf3e91": [{"name": "Bones", "ids": [526]}]
+  # Kill a Zombie in Draynor Sewers. Take bones. [Lumbridge Easy Diary]
+  "fb47f086a6": [{"name": "Bones", "ids": [526]}]
+  # Kill a cow & take cowhide during or after the quest
+  "c45be6eb27": [{"name": "Cowhide", "ids": [1739]}]
+  # Safespot the Tough Guy in the Camel pen. Take the Willow Blackjack & bones [Demon Slayer]
+  "d3a0404ce3": [{"name": "Willow blackjack", "ids": [4600]}, {"name": "Bones", "ids": [526]}]
+  # Safespot the Bandit Champion over a chair. Take the bones & Adamant Scimitar[Demon Slayer]
+  "51a3288f95": [{"name": "Bones", "ids": [526]}, {"name": "Adamant scimitar", "ids": [1331]}]
+  # Kill a bat & take bones [Watchtower Quest]
+  "fa2af06591": [{"name": "Bat bones", "ids": [530]}]
+  # kill a Bat in the dungeon. Take the bones.
+  "baa3360704": [{"name": "Bat bones", "ids": [530]}]
+  # Kill 20 Blue Dragons and only take the bones
+  "a3af60e381": [{"name": "Dragon bones", "ids": [536]}]
+  # Kill a Blue Dragon with Water Blast. Take the Dragon Bone [Watchtower Quest]
+  "4f35dd7851": [{"name": "Dragon bones", "ids": [536]}]
+  # Kill a Baby Dragon. Take the Baby Dragon Bone [Mournings End Pt 2]
+  "e209d928cf": [{"name": "Babydragon bones", "ids": [534]}]
+  # Kill a Goat & take goat horn
+  "e58cb8a306": [{"name": "Desert goat horn", "ids": [9735]}]
+  # Kill 3x Unicorns as you pass (at the magic trees) and take the unicorn horns
+  "853008a6cc": [{"name": "Unicorn horn", "ids": [237]}]
+  # Kill Jail Guard & take the Jail Key [Mourning’s End Pt 2]
+  "5d653f1146": [{"name": "Jail key", "ids": [1591]}]
+  # Kill Fire Bird and take Fire Feather
+  "b31f9a7c78": [{"name": "Fire feather", "ids": [1583]}]
+  # Kill a cow and take the cowhide [Mournings End Pt 1]
+  "da3fa0139f": [{"name": "Cowhide", "ids": [1739]}]
+  # Take his bones [Demon Slayer]
+  "e1ac8b1be7": [{"name": "Bones", "ids": [526]}]
+  # Take 2x Logs & 2x ashes after cutscene
+  "86ad75cbe2": [{"name": "Logs", "ids": [1511]}, {"name": "Ashes", "ids": [592]}]
+  # Collect the Logs & fletch 2,100 Arrowshafts (hop between 2 worlds)
+  "acc8776385": [{"name": "Logs", "ids": [1511]}]
+  # Take 1 extra Rotten Apple [Mournings End Pt 1]
+  "3d1d43b1f3": [{"name": "Rotten apple", "ids": [1984]}]
+  # Take 5 extra Pigeon Cages [One Small Favour]
+  "4b7f2becde": [{"name": "Pigeon cage", "ids": [424, 425]}]
+  # Pick 3 Black mushrooms from the ground, use pestle and mortar on them, then use the vial with black dye on you
+  "39e1c8884c": [{"name": "Black mushroom", "ids": [4620]}]
+  # Collect a Swamp Toad [Western Province Easy Diary]
+  "5599edfda1": [{"name": "Swamp toad", "ids": [2150]}]
+  # Take 2x Cave nightshade during the quest [Ardougne Medium Diary]
+  "89556ab302": [{"name": "Cave nightshade", "ids": [2398]}]
+  # Collect 1x Palm leaf Drop 5x [Karamja Hard Diary]
+  "50341d72f8": [{"name": "Palm leaf", "ids": [2339]}]
+  # Collect 3x Goutweed with Protect from Missiles for 0 damage
+  "9618390073": [{"name": "Goutweed", "ids": [3261]}]
+  # Take Monk Robes (if inventory is full equip some stuff)
+  "8df8cd8325": [{"name": "Monk's robe", "ids": [542]}, {"name": "Monk's robe top", "ids": [544]}]
+  # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron from the wall & wear.
+  "2d2e048246": [{"name": "White apron", "ids": [1005]}]
+  # Kill a Jungle Spider and Collect a spider carcass (use machete on thatching spar for skewer) Cook this for Dia
+  "846b3c5a4e": [{"name": "Spider carcass", "ids": [6291]}]
+  # Dive without Apparatus and collect 2-4 Seaweed Spores while fletching Headless Arrows
+  "4acac3ac92": [{"name": "Seaweed spore", "ids": [21490]}]
+  # Collect another Lobster Pot and Iron Bar
+  "4596c32e75": [{"name": "Lobster pot", "ids": [301]}]
+  # Head North and kill a Lizardmen until you get a Xerics Talisman Drop. Take all Fangs. Wear the Crystal
+  "871cc229d7": [{"name": "Lizardman fang", "ids": [13391]}]

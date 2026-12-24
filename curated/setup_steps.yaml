@@ -1,0 +1,82 @@
+# Steps that set something up, split into the parts the game can confirm.
+#
+# order:   items that belong in the first bank slots, in this order
+# row:     items that belong anywhere in the first `within` slots
+# varbit:  the setting (RuneLite VarbitID, checked by name) and the value it ends on
+# pin:     a bank PIN, shown by the bank's own PIN settings screen
+# npc:     somebody to talk to; `said` is what they only say once it is done
+#
+# click:   the interface component to ring (RuneLite InterfaceID)
+# atBank:  done at a bank, so the nearest one is marked
+setup:
+  # Move Coins into first bank slot & Runes to the top slots. Click the lock to Always set
+  # Placeholders. Set Bank pin for Count Check randoms or delete the pin from Tutorial Island.
+  "a90bd856f8":
+    - say: "Drag your coins to the first bank slot"
+      atBank: true
+      order: [{name: "Coins", ids: [995]}]
+    - say: "Drag your runes to the top row of the bank"
+      atBank: true
+      row: [{name: "Air rune", ids: [556]}, {name: "Mind rune", ids: [558]}]
+      within: 8
+    - say: "Click the lock so the bank always sets placeholders"
+      atBank: true
+      varbit: 3755
+      varbitName: BANK_LEAVEPLACEHOLDERS
+      value: 1
+      click: 786472  # Bankmain.PLACEHOLDER
+    - say: "Talk to a banker, check your PIN settings and set a PIN only you know"
+      atBank: true
+      pin: true
+      dialogue: ["I'd like to check my PIN settings."]
+    # https://oldschool.runescape.wiki/w/Count_Check and its transcript
+    - say: "Talk to Count Check in the Lumbridge graveyard and ask to be checked"
+      npc: {name: "Count Check", names: ["Count Check"], kind: npc, ids: [7414],
+            points: [[3240, 3199, 0]], confidence: manual, scattered: false}
+      dialogue: ["Yes please."]
+      said: ["passed my checks", "pass my checks", "fail my checks", "Count Check's checks"]
+  # All Settings -> Disable level-up
+  "174485548c":
+    - say: "In All Settings, set Level-up pop-up notifications to Disabled"
+      varbit: 20157
+      varbitName: OPTION_LEVEL_UP_MESSAGE_DISABLED
+      value: 1
+  # Set your bank up with Coins in the first slot, Air Staff 2nd then Law/Fire/Earth/Water
+  # runes (...) (Make sure placeholders are on).
+  "e36df5cf3b":
+    - say: "Drag your coins to the first bank slot and your air staff to the second"
+      atBank: true
+      order: [{name: "Coins", ids: [995]}, {name: "Staff of air", ids: [1381]}]
+    - say: "Drag your law, fire, earth and water runes next to them"
+      atBank: true
+      row: [{name: "Law rune", ids: [563]}, {name: "Fire rune", ids: [554]},
+            {name: "Earth rune", ids: [557]}, {name: "Water rune", ids: [555]}]
+      within: 8
+    - say: "Click the lock so the bank always sets placeholders"
+      atBank: true
+      varbit: 3755
+      varbitName: BANK_LEAVEPLACEHOLDERS
+      value: 1
+      click: 786472
+  # Spellbook: 0 standard, 1 ancient, 2 lunar, 3 arceuus.
+  # Switch back to Regular Spellbook
+  "227606fd1d":
+    - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}
+  # Swift back to Regular Spellbook
+  "89a115e84c":
+    - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}
+  # Home teleport to Lunar Isle & return to regular Spellbook
+  "72815a4ceb":
+    - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}
+  # Change Spellbook to Lunars on Occult Altar
+  "5e9da3a998":
+    - {say: "Switch to the lunar spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 2}
+  # Change back to Regular Spellbook
+  "3641bb31ce":
+    - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}
+  # Teleport to POH -> Lunar Spellbook
+  "43e14802a7":
+    - {say: "Switch to the lunar spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 2}
+  # Teleport to POH with the Tablet & change to Regular Spellbook
+  "35b7092d8e":
+    - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}

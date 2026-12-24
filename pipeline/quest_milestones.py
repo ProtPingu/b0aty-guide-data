@@ -233,3 +233,80 @@ def pin_explicit_milestones(doc: dict, quests: dict, aliases: dict) -> dict:
                 merged.pop("questCompletes", None)
                 stats["start"] += 1
     return stats
+
+
+# "Talk to X", with at most a journey in front of it and nothing after the name.
+CONVERSATION = re.compile(
+    r"^(?:(?:head|go|return|run|walk)\b[^&,;.]*?(?:\band\b|&)\s*)?"
+    r"(?:talk|speak)\s+to\s+([^&,;.]+?)[.!]?$", re.I)
+MORE_THAN_TALKING = re.compile(
+    r"\b(?:and|then|obtain|get|until|complete|finish|kill|find|twice|beat|for|continue|help|start)\b|->",
+    re.I)
+
+
+def is_conversation(raw: str) -> bool:
+    """Whether a step is one conversation and nothing else."""
+    action = re.sub(r"\([^)]*\)|\[[^]]*\]", "", strip_links(raw)).strip()
+    said = CONVERSATION.match(action)
+    return bool(said) and not MORE_THAN_TALKING.search(said[1])
+
+
+def pin_conversations(doc: dict, quests: dict, aliases: dict) -> int:
+    """A step that is only "Talk to X" is over when the quest stops wanting X.
+
+    pin_quest_boundaries measures a step by where the guide's NEXT step for the
+    quest begins. That is right for "continue the quest" and wrong for a single
+    conversation: "Talk to Father Aereck" was due at 4, because the next step
+    naming The Restless Ghost is its last, so starting the quest ticked nothing
+    and the guide stood still in the church.
+
+    Quest Helper's own table says when the conversation is over: the first
+    progress value past it at which no instruction involves that NPC. This only
+    ever brings a boundary nearer. One that is finer already, or set by hand, or
+    read off the sidebar, is left alone.
+
+    A quest's first step is marked questStartOnly as well when it speaks to the
+    NPC the quest starts with, so a player who has already begun it is not left
+    on a conversation they cannot have again.
+    """
+    ordered: dict[str, list[dict]] = {}
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            merged = step.get("merged", {})
+            if merged.get("questHelper") and merged.get("questStep"):
+                ordered.setdefault(merged["questHelper"], []).append(step)
+
+    count = 0
+    for key, steps in ordered.items():
+        quest = quests.get(aliases.get(key, key))
+        if not quest:
+            continue
+        anchors = quest.get("anchors") or {}
+        values = sorted(int(v) for v in quest.get("steps", {}))
+        reached = 0
+        for index, step in enumerate(steps):
+            merged = step["merged"]
+            target = merged.get("target") or {}
+            present = sorted({v for i in target.get("ids") or [] for v in anchors.get(str(i), [])})
+            begins = next((v for v in present if v >= reached), None)
+            if begins is None:
+                continue
+            # Never before where the last conversation left the quest: the same
+            # NPC is met more than once, and the second visit is a later value.
+            reached = begins
+            if target.get("kind") != "npc" or not is_conversation(step["raw"]):
+                continue
+            over = next((v for v in values if v > begins and v not in present), None)
+            if over is None:
+                continue
+            due = merged.get("questDoneAt")
+            # Where this step really leaves the quest: a finer boundary stands,
+            # and the next visit has to be looked for from there.
+            reached = over if due is None or due >= over else max(begins, due)
+            if due is None or due < over or merged.get("questDoneAtPanel") is not None:
+                continue
+            merged["questDoneAt"] = over
+            if index == 0 and begins == 0:
+                merged["questStartOnly"] = True
+            count += 1
+    return count

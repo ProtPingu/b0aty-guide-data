@@ -25,6 +25,7 @@ steps:
     items:
       - {name: Swamp toads, count: 2, ids: [2150]}
   '4d95617033':
+    drops: [{name: "Glough's Key", ids: [788]}]
     questSideTaskOf: fe6303f975
     questSideTaskFrom: 110
   # RuneLite ItemID.YELLOWDYE / REDDYE; other similarly named dummy IDs are not dyes.
@@ -39,6 +40,8 @@ steps:
   '54e5f491c0':
     items:
       - {name: bananas, count: 10, ids: [1963]}
+    # [wiki] Banana tree ids; [qh] BANANATREEFULL
+    target: {name: "Banana tree", names: ["Banana Tree", "Banana tree"], kind: object, ids: [2073, 2074, 2075, 2076, 2077], points: [[2916, 3162, 0]], wikiPage: "Banana tree", confidence: manual, scattered: false}
   # RumSmugglingStep.java: karamjanRum uses ItemID.KARAMJA_RUM;
   # getRumFromCrate is the Wydin stockroom step in this guide sentence.
   '1f9257ad78':
@@ -70,6 +73,7 @@ steps:
     questStopValue: 3
   # WaterfallQuest item requirements: both tomb rewards, not quest completion.
   7976f276ec:
+    drops: [{name: "Air Staff", ids: [1381]}, {name: "Mind rune", ids: [558]}, {name: "Air rune", ids: [556]}, {name: "Earth rune", ids: [557]}, {name: "Water rune", ids: [555]}]
     questFollow: true
     questStopItems:
       - {name: "Glarial's amulet", count: 1, ids: [295]}
@@ -126,10 +130,12 @@ steps:
   8f0f335851:
     questStopValue: 90
   0e33bfd18f:
+    target: {name: "Smokin' Joe", names: ["Smokin' Joe"], kind: npc, ids: [4592], points: [[2929, 10213, 0]], confidence: manual, scattered: false}
     questStopValue: 105
   # TaiBwoWannaiTrio.getMoreVessel/pickupVessel explicitly requests two;
   # karambwanVessel.addAlternates accepts the baited vessel too.
   b370a04ca1:
+    drops: [{name: "Karambwan Vessel", ids: [3157, 3159]}]
     questStopItems:
       - {name: Karambwan Vessel, count: 2, ids: [3157, 3159]}
   # ATailOfTwoCats.doChores -> waitForPotatoesToGrow. Do not wait for grown
@@ -268,7 +274,7 @@ steps:
       name: "Black Bear"
       kind: npc
       ids: [2839]
-      points: []
+      points: [[2967, 3480, 0], [2973, 3482, 0], [2979, 3501, 0], [2966, 3456, 0]]
       confidence: manual
 
   # Travel lines that named a place the build could not place, 2026-09-08.
@@ -403,3 +409,977 @@ steps:
       ids: [12884, 12885]
       points: [[3281, 3413, 0]]
       confidence: manual
+
+  # ------------------------------------------------------------------
+  # Steps that pointed at nothing, banks 0-28. Every coordinate below was
+  # read from a named source, never estimated:
+  #   [wiki]   the OSRS Wiki page's Map / LocLine / infobox ids
+  #   [spawn]  build/item_spawns.json (the wiki's ground-spawn table)
+  #   [qh]     pinned Quest Helper data (quest_objects, qh_hints, quest_steps)
+  # ------------------------------------------------------------------
+  # Starting out: sell and buy at Lumbridge General Store. [wiki] Shop keeper (Lumbridge)
+  8a23a8f2c8:
+    sells: [{name: "Bronze Dagger", ids: [1205]}, {name: "Bronze Sword", ids: [1277]}, {name: "Wooden Shield", ids: [1171]}, {name: "Shortbow", ids: [841]}]
+    target: {name: "Shop keeper", names: ["Shop keeper"], kind: npc, ids: [2813], points: [[3211, 3247, 0]], wikiPage: "Shop keeper (Lumbridge)", confidence: manual, scattered: false}
+  # Logs on the castle's top floor. [spawn] Lumbridge Castle
+  7589a86b77:
+    items:
+      - {name: Logs, count: 4, ids: [1511]}
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3205, 3224, 2], [3205, 3226, 2], [3208, 3225, 2], [3209, 3224, 2]], places: ["Lumbridge Castle"]}
+  # South staircase, from the bank floor. [qh] SPIRALSTAIRSTOP / SPIRALSTAIRSMIDDLE
+  39fa224085:
+    target: {name: "Staircase", names: ["Staircase"], kind: object, ids: [16673, 16672], points: [[3205, 3208, 2]], confidence: manual, scattered: false}
+  # Logs by the Wizards' Tower stairs, and again after the chicken. [spawn] Wizards' Tower
+  4732db1883:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3105, 3159, 0], [3106, 3159, 0], [3106, 3160, 0]], places: ["Wizards' Tower - staircase"]}
+  b2421f6464:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3105, 3159, 0], [3106, 3159, 0], [3106, 3160, 0]], places: ["Wizards' Tower - staircase"]}
+  339e0a4859:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3105, 3159, 0], [3106, 3159, 0], [3106, 3160, 0]], places: ["Wizards' Tower - staircase"]}
+  c2c2a59ca4:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3105, 3159, 0], [3106, 3159, 0], [3106, 3160, 0]], places: ["Wizards' Tower - staircase"]}
+  # The next line takes the beer in Shayzien, so that is where the path ends. [spawn] Shayzien
+  a2f6e1e60a:
+    destination: {name: "Shayzien", points: [[1560, 3586, 0]], source: manual}
+  # [qh] SOS_DUNG_ENT_OPEN
+  5405a57b1e:
+    target: {name: "Entrance", names: ["Entrance"], kind: object, ids: [20790], points: [[3081, 3420, 0]], confidence: manual, scattered: false}
+  # [spawn] Barbarian Village
+  698efdb311:
+    spawns:
+      - {name: Beer, ids: [1917], points: [[3077, 3443, 0], [3077, 3439, 0], [3080, 3441, 0]], places: ["Barbarian Village"]}
+  # [spawn] Varrock Swordshop, upstairs
+  81e3343b7f:
+    spawns:
+      - {name: Lit candle, ids: [33], points: [[3208, 3395, 1]], places: ["Varrock Swordshop"]}
+  # [qh] VARROCK_SPIRALSTAIRS, "Get a bucket from above the Varrock Castle kitchen"
+  0bb322cd46:
+    target: {name: "Staircase", names: ["Staircase"], kind: object, ids: [11789], points: [[3219, 3497, 0]], confidence: manual, scattered: false}
+  # [spawn] Varrock Palace, first floor
+  40dc307ca8:
+    items:
+      - {name: Buckets, count: 2, ids: [1925]}
+    spawns:
+      - {name: Bucket, ids: [1925], points: [[3221, 3497, 1], [3222, 3491, 1]], places: ["Varrock Palace"]}
+  # [qh] QIP_DS_SEWER_KEY, reached through MANHOLEOPEN
+  578b1fb44c:
+    target: {name: "Rusty key", names: ["Rusty key"], kind: object, ids: [17431], points: [[3225, 9897, 0]], confidence: manual, scattered: false}
+    approach: {ids: [882, 881], point: [3237, 3458, 0], constant: MANHOLEOPEN, source: quest-helper/demonslayer}
+  # [wiki] Orlando Smith; [qh] VM_BASEMENT_WALL_STAIRS_DOWN
+  b721b17da2:
+    # His basement is off the map, so the route is the stairs and he is outlined on arrival.
+    target: {name: "Orlando Smith", names: ["Orlando Smith"], kind: npc, ids: [6001], points: [], wikiPage: "Orlando Smith", confidence: manual, scattered: false}
+    destination: {name: "Varrock Museum stairs", points: [[3256, 3452, 0]], source: manual}
+  # Old Man Yarlo's house. [spawn] Varrock - Old Man Yarlo's house
+  08e4afe002:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3244, 3398, 0], [3245, 3398, 0]], places: ["Old Man Yarlo's house"]}
+  86ad75cbe2:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3244, 3398, 0], [3245, 3398, 0]], places: ["Old Man Yarlo's house"]}
+  e7c81d37a4:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[3244, 3398, 0], [3245, 3398, 0]], places: ["Old Man Yarlo's house"]}
+  # [qh] DADDYSHOME_CRATES. No numeric id is pinned, so it is matched by name at the tile.
+  d6dacf88c9:
+    target: {name: "Crates", names: ["Crates"], kind: object, ids: [], points: [[3243, 3398, 0]], confidence: manual, scattered: false}
+  # South of the city; the next line's items are here. [spawn] Outer Fortis, Vial of water
+  904a520a61:
+    destination: {name: "Outer Fortis", points: [[1668, 3068, 0]], source: manual}
+  # [spawn] Hunter Guild
+  f16cb5535a:
+    spawns:
+      - {name: Needle, ids: [1733], points: [[1566, 3035, 0]], places: ["Hunter Guild"]}
+  # [wiki] Sunset Coast
+  03b96ab731:
+    destination: {name: "Sunset Coast", points: [[1530, 2983, 0]], source: manual}
+  # [qh] RESTLESS_GHOST_ALTAR, down WIZARDS_TOWER_LADDERTOP
+  56dfd5848b:
+    target: {name: "Altar", names: ["Altar"], kind: object, ids: [2146], points: [[3120, 9567, 0]], confidence: manual, scattered: false}
+    approach: {ids: [2147], point: [3104, 3162, 0], constant: WIZARDS_TOWER_LADDERTOP, source: quest-helper/therestlessghost}
+  # [wiki] Fishing spot (small net, bait), Musa Point
+  d36b23fa85:
+    drops: [{name: "Raw shrimps", ids: [317]}]
+    target: {name: "Fishing spot", names: ["Fishing spot"], kind: npc, ids: [1514, 1517, 1518, 1521, 1523, 1524, 1525, 1528, 1530, 1544, 3913, 7155, 7459, 7462, 7467, 7469, 7947, 14038, 14040, 14041, 14524, 15066], points: [[2924, 3181, 0], [2926, 3180, 0], [2923, 3179, 0]], wikiPage: "Fishing spot (small net, bait)", confidence: manual, scattered: false}
+  # RuneLite ObjectID.BANANACRATE; [qh] tile for "Put the Karamjan rum into the crate"
+  cc8071e8c7:
+    target: {name: "Crate", names: ["Crate"], kind: object, ids: [2072], points: [[2943, 3151, 0]], confidence: manual, scattered: false}
+  # [spawn] Rimmington - Brian's Archery Supplies
+  626ff790e1:
+    spawns:
+      - {name: Logs, ids: [1511], points: [[2958, 3205, 0], [2959, 3205, 0]], places: ["Rimmington - Brian's Archery Supplies"]}
+  # [spawn] Hobgoblin Peninsula west of the Crafting Guild
+  5fc0549ca9:
+    spawns:
+      - {name: Snape grass, ids: [231], points: [[2906, 3297, 0], [2907, 3295, 0], [2917, 3274, 0]], places: ["Hobgoblin Peninsula west of the Crafting Guild"]}
+  # [wiki] Dairy cow, Crafting Guild
+  7267a74c3d:
+    target: {name: "Dairy cow", names: ["Dairy cow", "Dairy Cow"], kind: object, ids: [8689, 60788], points: [[2923, 3285, 0], [2920, 3291, 0]], wikiPage: "Dairy cow", confidence: manual, scattered: false}
+  # [wiki] Sheep, north of the Crafting Guild (by the Makeover Mage, 2918,3322)
+  abb2c289c3:
+    target: {name: "Sheep", names: ["Sheep"], kind: npc, ids: [], points: [[2921, 3319, 0], [2923, 3325, 0], [2926, 3322, 0], [2920, 3320, 0], [2922, 3320, 0], [2920, 3318, 0], [2925, 3324, 0]], wikiPage: "Sheep", confidence: manual, scattered: false}
+  # [wiki] Aemad, East Ardougne general store: the shop this line passes
+  d46c08c74f:
+    target: {name: "Aemad", names: ["Aemad"], kind: npc, ids: [8682], points: [[2614, 3293, 0]], wikiPage: "Aemad", confidence: manual, scattered: false}
+  # RuneLite NpcID.GAMBLER1 / ARTIST1 / DRUNK1; [wiki] Chancy, Da Vinci at Rimmington
+  d9b197cd65:
+    target: {name: "Chancy/Da Vinci/Hops", names: ["Chancy", "Da Vinci", "Hops"], kind: npc, ids: [1105, 1103, 1107], points: [[2928, 3220, 0]], confidence: manual, scattered: false}
+  # [qh] FAI_TRAPDOOR, "Go down the ladder south of Port Sarim"
+  955348c2cf:
+    target: {name: "Trapdoor", names: ["Trapdoor"], kind: object, ids: [1738], points: [[3008, 3150, 0]], confidence: manual, scattered: false}
+  # Still at Shantay Pass, and Shantay stocks them. [wiki] Shantay; build/shops.json
+  e09d7484d4:
+    items:
+      - {name: Bronze bar, ids: [2349]}
+    target: {name: "Shantay", names: ["Shantay"], kind: npc, ids: [4642], points: [[3304, 3124, 0]], wikiPage: "Shantay", confidence: manual, scattered: false}
+  # [qh] "Go to Castle Wars."
+  3fff52c3f6:
+    destination: {name: "Castle Wars", points: [[2441, 3090, 0]], source: manual}
+    arrivesAt: [2441, 3090, 0]
+  # [spawn] Yanille - Frenita's Cookery Shop
+  3877df4695:
+    items:
+      - {name: Jug of water, ids: [1937]}
+    spawns:
+      - {name: Jug of water, ids: [1937], points: [[2568, 3102, 0]], places: ["Yanille - Frenita's Cookery Shop"]}
+  # [wiki] Pelters' Veg Stall: the page maps five; Yanille's is the one this bank is in
+  d53600f7ff:
+    target: {name: "Pelters' Veg Stall", names: ["Pelters' Veg Stall"], kind: place, ids: [], points: [[2606, 3102, 0]], wikiPage: "Pelters' Veg Stall", confidence: manual, scattered: false}
+    destination: {name: "Pelters' Veg Stall", points: [[2606, 3102, 0]], source: manual}
+  # [spawn] Port Khazard
+  a2388bcb10:
+    spawns:
+      - {name: Plank, ids: [960], points: [[2648, 3156, 0], [2651, 3155, 0]], places: ["Port Khazard"]}
+  813c235076:
+    spawns:
+      - {name: Plank, ids: [960], points: [[2648, 3156, 0], [2651, 3155, 0]], places: ["Port Khazard"]}
+  # Through the zoo to the church, where Sheep Herder starts. [qh] ALTAR, East Ardougne church
+  92261e6313:
+    destination: {name: "East Ardougne church", points: [[2618, 3309, 0]], source: manual}
+  # The route north ends at Captain Lawgof for Dwarf Cannon. [wiki] Captain Lawgof
+  6b65923a51:
+    destination: {name: "Captain Lawgof", points: [[2567, 3462, 0]], source: manual}
+  # [wiki] Bakery stall, Ardougne Market; [qh] CAKETHIEFSTALL
+  dde9a5b531:
+    target: {name: "Baker's stall", names: ["Baker's stall"], kind: object, ids: [11730], points: [[2655, 3311, 0], [2667, 3310, 0]], wikiPage: "Bakery stall", confidence: manual, scattered: false}
+  # [wiki] Portal (Isle of Souls); arrival is the Soul Wars Portal in Edgeville
+  2e2c15b67c:
+    target: {name: "Portal", names: ["Portal"], kind: object, ids: [40476], points: [[2205, 2858, 0]], wikiPage: "Portal (Isle of Souls)", confidence: manual, scattered: false}
+    destination: {name: "Edgeville", points: [[3083, 3474, 0]], source: manual}
+    arrivesAt: [3083, 3474, 0]
+  # [wiki] Underwall tunnel (Grand Exchange)
+  fb9f9bab39:
+    target: {name: "Underwall tunnel", names: ["Underwall tunnel"], kind: object, ids: [], points: [[3140, 3515, 0]], wikiPage: "Underwall tunnel", confidence: manual, scattered: false}
+  # The next line buys from the general store. [wiki] Aemad
+  4d64f29ae5:
+    destination: {name: "East Ardougne general store", points: [[2614, 3293, 0]], source: manual}
+  # [wiki] Captain Harlan
+  93a11ae887:
+    target: {name: "Captain Harlan", names: ["Captain Harlan"], kind: npc, ids: [16821], points: [[3218, 3238, 0]], wikiPage: "Captain Harlan", confidence: manual, scattered: false}
+  ad25a5c3c8:
+    target: {name: "Captain Harlan", names: ["Captain Harlan"], kind: npc, ids: [16821], points: [[3218, 3238, 0]], wikiPage: "Captain Harlan", confidence: manual, scattered: false}
+  # Along the pier; the next line's fish are Frankie's stock. [wiki] Frankie; build/shops.json
+  3d1c86c353:
+    target: {name: "Frankie", names: ["Frankie"], kind: npc, ids: [6963], points: [[1830, 3722, 0]], wikiPage: "Frankie", confidence: manual, scattered: false}
+  # [wiki] Fruit Stall, Hosidius
+  8075839d2e:
+    target: {name: "Fruit Stall", names: ["Fruit Stall"], kind: object, ids: [28823], points: [[1795, 3607, 0], [1801, 3607, 0], [1767, 3599, 0], [1767, 3597, 0]], wikiPage: "Fruit Stall", confidence: manual, scattered: false}
+  f48a178dd8:
+    target: {name: "Fruit Stall", names: ["Fruit Stall"], kind: object, ids: [28823], points: [[1795, 3607, 0], [1801, 3607, 0], [1767, 3599, 0], [1767, 3597, 0]], wikiPage: "Fruit Stall", confidence: manual, scattered: false}
+  # South of the druids' circle. [wiki] Jatix's Herblore Shop stocks the "Water-filled vial pack" (11879)
+  dedaf854b4:
+    items:
+      - {name: Vial of water pack, ids: [11879]}
+    target: {name: "Jatix", names: ["Jatix"], kind: npc, ids: [8532], points: [[2899, 3429, 0]], wikiPage: "Jatix", confidence: manual, scattered: false}
+  # The next line mines blurite in the ice dungeon. [qh] BLURITE_ROCK_1 via FAI_TRAPDOOR
+  a64bbadece:
+    approach: {ids: [1738], point: [3008, 3150, 0], constant: FAI_TRAPDOOR, source: quest-helper/theknightssword}
+  # ------------------------------------------------------------------
+  # Steps that pointed at nothing, bank 29 onward. Sources as above; [next] is
+  # the confirmed coordinate of the person the following line sends you to,
+  # used only where this line is the walk to them.
+  # ------------------------------------------------------------------
+  # [spawn] Sunset Coast
+  "cd4cce2c1c":
+    spawns: [{"name": "Fishing rod", "ids": [307], "points": [[1557, 2959, 0]], "places": ["Sunset Coast"]}]
+  # [spawn] Sunset Coast
+  "4596c32e75":
+    spawns: [{"name": "Lobster pot", "ids": [301], "points": [[1529, 2978, 0]], "places": ["Sunset Coast"]}, {"name": "Iron bar", "ids": [2351], "points": [[1513, 2995, 0]], "places": ["Sunset Coast"]}]
+  # [qh] MERLINCRATE_EMPTY
+  "1d9e645dab":
+    target: {"name": "Crate", "names": ["Crate"], "kind": "object", "ids": [63], "points": [[2801, 3442, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Agility Pyramid
+  "0b17bcecb0":
+    destination: {"name": "Agility Pyramid", "points": [[3365, 2842, 0]], "source": "manual"}
+  # [qh] PANNING_POINT
+  "eb8cc73a0e":
+    target: {"name": "Panning point", "names": ["Panning point"], "kind": "object", "ids": [2363], "points": [[3384, 3381, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Mage Training Arena
+  "3ee93ec9af":
+    destination: {"name": "Mage Training Arena", "points": [[3364, 3312, 0]], "source": "manual"}
+  # [wiki] Mage Training Arena
+  "d94d7cf2fe":
+    destination: {"name": "Mage Training Arena", "points": [[3364, 3312, 0]], "source": "manual"}
+  # [qh] "Charter the Lady of the Waves from south of Cairn Isle"
+  "0077787081":
+    destination: {"name": "Lady of the Waves", "points": [[2763, 2952, 0]], "source": "manual"}
+  # [wiki] Aubury
+  "44435f1187":
+    target: {"name": "Aubury", "names": ["Aubury"], "kind": "npc", "ids": [2886, 11434, 11435, 10681], "points": [[3250, 3403, 0]], "wikiPage": "Aubury", "confidence": "manual", "scattered": false}
+  # [wiki] H.A.M. Member
+  "834fad4212":
+    target: {"name": "H.A.M. Member", "names": ["H.A.M. Member"], "kind": "npc", "ids": [2540, 2541], "points": [[3165, 9629, 0], [3166, 9632, 0], [3164, 9630, 0], [3161, 9632, 0]], "wikiPage": "H.A.M. Member", "confidence": "manual", "scattered": false}
+  # [wiki] Potato, north of the Lumbridge cow field
+  "e876c05caa":
+    target: {"name": "Potato", "names": ["Potato"], "kind": "object", "ids": [], "points": [[3243, 3302, 0], [3244, 3304, 0], [3246, 3305, 0], [3248, 3306, 0], [3250, 3307, 0], [3251, 3309, 0]], "wikiPage": "Potato", "confidence": "manual", "scattered": false}
+  # [wiki] Bird house trapping, the two west pins
+  "632142c9dd":
+    destination: {"name": "Mushroom Meadow bird houses", "points": [[3677, 3882, 0], [3678, 3815, 0]], "source": "manual"}
+  # [wiki] Mycelium Transportation System, Verdant Valley pin
+  "3a3d97ba26":
+    target: {"name": "Magic Mushtree", "names": ["Magic Mushtree"], "kind": "object", "ids": [30920, 30922, 30924], "points": [[3758, 3757, 0]], "wikiPage": "Mycelium Transportation System", "confidence": "manual", "scattered": false}
+  # [wiki] Ordan; build/shops.json stocks gold ore
+  "41d1325588":
+    target: {"name": "Ordan", "names": ["Ordan"], "kind": "npc", "ids": [1560], "points": [[1936, 4966, 0]], "wikiPage": "Ordan", "confidence": "manual", "scattered": false}
+  # [wiki] Hajedy drives the cart from Brimhaven
+  "984df6b70f":
+    target: {"name": "Hajedy", "names": ["Hajedy"], "kind": "npc", "ids": [5356], "points": [[2781, 3214, 0]], "wikiPage": "Hajedy", "confidence": "manual", "scattered": false}
+  # [wiki] Hajedy drives the cart from Brimhaven
+  "d07170c357":
+    target: {"name": "Hajedy", "names": ["Hajedy"], "kind": "npc", "ids": [5356], "points": [[2781, 3214, 0]], "wikiPage": "Hajedy", "confidence": "manual", "scattered": false}
+  # [wiki] Coffer (Blast Furnace)
+  "93ead35d09":
+    target: {"name": "Coffer", "names": ["Coffer"], "kind": "object", "ids": [29328, 29329], "points": [[1946, 4957, 0]], "wikiPage": "Coffer (Blast Furnace)", "confidence": "manual", "scattered": false}
+  # [qh] "Go to the Rogues Den in Burthorpe"
+  "fa99ce6a5f":
+    destination: {"name": "Rogues' Den", "points": [[2905, 3537, 0]], "source": "manual"}
+  # [qh] "Enter the Tithe Farm."
+  "d230a48cbb":
+    destination: {"name": "Tithe Farm", "points": [[1806, 3501, 0]], "source": "manual"}
+  # [qh] TREE_ROPESWING1
+  "74813e384c":
+    target: {"name": "Ropeswing", "names": ["Ropeswing"], "kind": "object", "ids": [23568], "points": [[2708, 3209, 0]], "confidence": "manual", "scattered": false}
+  # [qh] FAI_DWARF_TRAPDOOR_DOWN
+  "375bd02bd7":
+    target: {"name": "Trapdoor", "names": ["Trapdoor"], "kind": "object", "ids": [11867], "points": [[3019, 3450, 0]], "confidence": "manual", "scattered": false}
+  # [qh] DRAGON_SLAYER_QIP_MAGIC_DOOR
+  "21bc27ca58":
+    target: {"name": "Magic door", "names": ["Magic door"], "kind": "object", "ids": [25115], "points": [[3050, 9840, 0]], "confidence": "manual", "scattered": false}
+    approach: {"ids": [11867], "point": [3019, 3450, 0], "constant": "FAI_DWARF_TRAPDOOR_DOWN", "source": "quest-helper/betweenarock"}
+  # [qh] BKFORTRESSDOOR1
+  "d029e2b05f":
+    destination: {"name": "Black Knights' Fortress", "points": [[3016, 3514, 0]], "source": "manual"}
+  # [wiki] Culinaromancer's Chest; [qh] QIP_COOK_TRAPDOOR_OPEN
+  "59a218baf5":
+    target: {"name": "Culinaromancer's Chest", "names": ["Chest", "Culinaromancer's Chest"], "kind": "object", "ids": [], "points": [[3219, 9623, 0]], "wikiPage": "Culinaromancer's Chest", "confidence": "manual", "scattered": false}
+    approach: {"ids": [14880], "point": [3209, 3216, 0], "constant": "QIP_COOK_TRAPDOOR_OPEN", "source": "quest-helper/lumbridgeanddraynor"}
+  # [qh] AHOY_TOWN_BARRIER
+  "bc399a32a1":
+    target: {"name": "Energy Barrier", "names": ["Energy Barrier"], "kind": "object", "ids": [16105], "points": [[3660, 3508, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Trader Stan's Trading Post, Port Phasmatys
+  "93a4eda3bb":
+    destination: {"name": "Port Phasmatys charter ship", "points": [[3701, 3501, 0]], "source": "manual"}
+  # [qh] AHOY_ECTOFUNTUS
+  "6487442209":
+    drops: [{name: "Bucket", ids: [1925]}, {name: "Pot", ids: [1931]}]
+    target: {"name": "Ectofuntus", "names": ["Ectofuntus"], "kind": "object", "ids": [16648], "points": [[3660, 3520, 0]], "wikiPage": "Ectofuntus", "confidence": "manual", "scattered": false}
+  # [wiki] Old crone
+  "7ad14178c2":
+    target: {"name": "Old crone", "names": ["Old crone"], "kind": "npc", "ids": [2996], "points": [[3462, 3558, 0]], "wikiPage": "Old crone", "confidence": "manual", "scattered": false}
+  # [qh] AHOY_GHOSTSHIP_LADDER, up to the mast
+  "c27ba1c0cc":
+    target: {"name": "Ladder", "names": ["Ladder"], "kind": "object", "ids": [16111], "points": [[3613, 3543, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Old man; [qh] tile
+  "444d998c06":
+    target: {"name": "Old man", "names": ["Old man"], "kind": "npc", "ids": [2997], "points": [[3616, 3543, 1]], "wikiPage": "Old man", "confidence": "manual", "scattered": false}
+  # [wiki] Malcolm; [qh] tile
+  "d73a790e9a":
+    target: {"name": "Malcolm", "names": ["Malcolm"], "kind": "npc", "ids": [4411, 4412, 4413, 4414], "points": [[3618, 3526, 0]], "wikiPage": "Malcolm", "confidence": "manual", "scattered": false}
+  # [spawn] Barbarian Village long hall
+  "88325f6a2a":
+    spawns: [{"name": "Cooked meat", "ids": [2142], "points": [[3077, 3441, 0], [3080, 3443, 0]], "places": ["Barbarian Village"]}, {"name": "Beer", "ids": [1917], "points": [[3077, 3443, 0], [3077, 3439, 0], [3080, 3441, 0]], "places": ["Barbarian Village"]}]
+  # [spawn] Edgeville Monastery
+  "8df8cd8325":
+    spawns: [{"name": "Monk's robe top", "ids": [544], "points": [[3059, 3487, 1]], "places": ["Edgeville Monastery"]}, {"name": "Monk's robe", "ids": [542], "points": [[3059, 3488, 1]], "places": ["Edgeville Monastery"]}]
+  # [qh] MORTMYRE_METALGATECLOSED
+  "37d8d7efea":
+    target: {"name": "Gate", "names": ["Gate"], "kind": "object", "ids": [3506, 3507], "points": [[3443, 3458, 0], [3444, 3458, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Swamp Boaty, the Mort Myre end
+  "d2d06e7c90":
+    target: {"name": "Swamp Boaty", "names": ["Swamp Boaty"], "kind": "object", "ids": [6970, 6969], "points": [[3498, 3377, 0]], "wikiPage": "Swamp Boaty", "confidence": "manual", "scattered": false}
+  # [next] Elstan
+  "1d6ef48b42":
+    destination: {"name": "Falador allotment patch", "points": [[3053, 3305, 0]], "source": "manual"}
+  # [next] Lyra
+  "da93fed6f6":
+    destination: {"name": "Morytania allotment patch", "points": [[3600, 3524, 0]], "source": "manual"}
+  # [next] Kragen
+  "3cd02edcc5":
+    destination: {"name": "Ardougne allotment patch", "points": [[2667, 3375, 0]], "source": "manual"}
+  # [next] Dantaera
+  "6c58fbed3d":
+    destination: {"name": "Catherby allotment patch", "points": [[2810, 3464, 0]], "source": "manual"}
+  # [qh] DRAGONSHIPGANGPLANK_ON
+  "ddb354456f":
+    target: {"name": "Gangplank", "names": ["Gangplank"], "kind": "object", "ids": [2593], "points": [[3047, 3205, 0]], "confidence": "manual", "scattered": false}
+  # [qh] STAIRS_CELLAR, by the Party Room
+  "f6d7a3a570":
+    target: {"name": "Staircase", "names": ["Staircase"], "kind": "object", "ids": [16664], "points": [[3058, 3376, 0]], "confidence": "manual", "scattered": false}
+  # [qh] OBELISK_EARTH
+  "e93e8fdbf6":
+    target: {"name": "Obelisk of Earth", "names": ["Obelisk of Earth"], "kind": "object", "ids": [2150], "points": [[3087, 9933, 0]], "confidence": "manual", "scattered": false}
+  # [qh] MANHOLEOPEN
+  "fe2c3c25d6":
+    target: {"name": "Manhole", "names": ["Manhole"], "kind": "object", "ids": [882, 881], "points": [[3237, 3458, 0]], "confidence": "manual", "scattered": false}
+  # [next] Galana
+  "89197964ef":
+    destination: {"name": "Arceuus Library", "points": [[1649, 3824, 0]], "source": "manual"}
+  # [qh] ARCEUUS_RUNESTONE_BASE_MINE
+  "5ca2ca9eba":
+    target: {"name": "Dense runestone", "names": ["Dense runestone"], "kind": "object", "ids": [8975, 8976, 8977, 8978, 8979, 8980], "points": [[1764, 3858, 0]], "wikiPage": "Dense runestone", "confidence": "manual", "scattered": false}
+  # [wiki] Historian Minas
+  "31b65edb5d":
+    target: {"name": "Historian Minas", "names": ["Historian Minas"], "kind": "npc", "ids": [1902], "points": [[3265, 3454, 1]], "wikiPage": "Historian Minas", "confidence": "manual", "scattered": false}
+  # [spawn] Taverley, south-west of Jatix's: the one north of the dungeon ladder
+  "bafc4cfbdc":
+    spawns: [{"name": "Cup of tea", "ids": [1978], "points": [[2886, 3412, 0]], "places": ["Taverley"]}]
+  # [wiki] Velrak the explorer
+  "2e41998958":
+    target: {"name": "Velrak the explorer", "names": ["Velrak the explorer"], "kind": "npc", "ids": [4925], "points": [[2931, 9686, 0]], "wikiPage": "Velrak the explorer", "confidence": "manual", "scattered": false}
+  # [wiki] Baby blue dragon, Taverley Dungeon
+  "e209d928cf":
+    target: {"name": "Baby blue dragon", "names": ["Baby blue dragon"], "kind": "npc", "ids": [241, 242, 243, 14105, 14106], "points": [[2904, 9796, 0], [2909, 9806, 0], [2911, 9797, 0], [2911, 9808, 0], [2917, 9801, 0], [2918, 9792, 0]], "wikiPage": "Baby blue dragon", "confidence": "manual", "scattered": false}
+  # [wiki] Black dragon, Taverley Dungeon
+  "bc57ec5a99":
+    target: {"name": "Black dragon", "names": ["Black dragon"], "kind": "npc", "ids": [252, 253, 254, 255, 256, 257, 258, 259], "points": [[2829, 9826, 0], [2835, 9824, 0]], "wikiPage": "Black dragon", "confidence": "manual", "scattered": false}
+  # [spawn] Entrana
+  "b6b94b9661":
+    spawns: [{"name": "Fishing rod", "ids": [307], "points": [[2860, 3335, 0]], "places": ["Entrana"]}]
+  # [qh] HAM_MULTI_TRAPDOOR / OSF_TRAPDOOR_CLOSED
+  "efc6418d37":
+    target: {"name": "Trapdoor", "names": ["Trapdoor"], "kind": "object", "ids": [5492, 5490], "points": [[3166, 3252, 0]], "confidence": "manual", "scattered": false}
+  # [qh] "Place logs over a pit north of Cairn Isle"; [wiki] Horned graahk
+  "e98db93770":
+    target: {"name": "Horned graahk", "names": ["Horned graahk"], "kind": "npc", "ids": [2909], "points": [[2770, 3003, 0]], "wikiPage": "Horned graahk", "confidence": "manual", "scattered": false}
+  # [wiki] Gem rocks, Shilo Village mine
+  "f300e52482":
+    sells: [{name: "Opal", ids: [1609, 1625]}, {name: "Jade", ids: [1611, 1627]}, {name: "Red topaz", ids: [1613, 1629]}]
+    target: {"name": "Gem rocks", "names": ["Gem rocks"], "kind": "object", "ids": [11380, 11381], "points": [[2825, 3001, 0], [2820, 2998, 0], [2825, 3003, 0], [2823, 3002, 0], [2821, 3000, 0], [2823, 2999, 0], [2821, 2998, 0]], "wikiPage": "Gem rocks", "confidence": "manual", "scattered": false}
+  # [wiki] Gem rocks, Shilo Village mine
+  "5907bf1a89":
+    target: {"name": "Gem rocks", "names": ["Gem rocks"], "kind": "object", "ids": [11380, 11381], "points": [[2825, 3001, 0], [2820, 2998, 0], [2825, 3003, 0], [2823, 3002, 0], [2821, 3000, 0], [2823, 2999, 0], [2821, 2998, 0]], "wikiPage": "Gem rocks", "confidence": "manual", "scattered": false}
+  # [next] Parroty Pete
+  "611529fedd":
+    destination: {"name": "Ardougne Zoo", "points": [[2609, 3287, 0]], "source": "manual"}
+  # [wiki] Wheat at Doric's hut
+  "f5fba91320":
+    target: {"name": "Wheat", "names": ["Wheat"], "kind": "object", "ids": [], "points": [[2956, 3442, 0], [2956, 3447, 0], [2950, 3442, 0], [2950, 3447, 0]], "wikiPage": "Grain", "confidence": "manual", "scattered": false}
+  # [wiki] Tenzing
+  "5941751f3d":
+    destination: {"name": "Tenzing's house", "points": [[2821, 3556, 0]], "source": "manual"}
+  # [qh] EADGAR_CRATE_GOUTWEED
+  "9618390073":
+    target: {"name": "Goutweed crate", "names": ["Goutweed crate"], "kind": "object", "ids": [3822], "points": [[2857, 10074, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Teak tree, Isle of Souls (west of BJP)
+  "6b3192454e":
+    target: {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [9036, 36686, 40758], "points": [[2185, 2988, 0], [2185, 2990, 0], [2187, 2992, 0]], "wikiPage": "Teak tree", "confidence": "manual", "scattered": false}
+  # [wiki] Teak tree, Isle of Souls (west of BJP)
+  "4a953b88e3":
+    target: {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [9036, 36686, 40758], "points": [[2185, 2988, 0], [2185, 2990, 0], [2187, 2992, 0]], "wikiPage": "Teak tree", "confidence": "manual", "scattered": false}
+  # [wiki] Teak tree, Isle of Souls (west of BJP)
+  "f3cdcce37b":
+    target: {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [9036, 36686, 40758], "points": [[2185, 2988, 0], [2185, 2990, 0], [2187, 2992, 0]], "wikiPage": "Teak tree", "confidence": "manual", "scattered": false}
+  # [qh] KARAM_DUNGEON_VINEBLOCKING1
+  "0c23c9deb8":
+    target: {"name": "Vines", "names": ["Vines"], "kind": "object", "ids": [21731], "points": [[2690, 9564, 0]], "wikiPage": "Vines (Brimhaven Dungeon)", "confidence": "manual", "scattered": false}
+  # [wiki] Bronze dragon and Iron dragon, Brimhaven Dungeon
+  "97e3842ff9":
+    target: {"name": "Metal dragon", "names": ["Bronze dragon", "Iron dragon"], "kind": "npc", "ids": [270, 271, 272, 273, 8080], "points": [[2731, 9482, 0], [2731, 9491, 0], [2740, 9492, 0], [2732, 9459, 0], [2714, 9460, 0]], "confidence": "manual", "scattered": false}
+  # [next] Jarr
+  "aa132fff18":
+    destination: {"name": "Shantay Pass", "points": [[3302, 3122, 0]], "source": "manual"}
+  # [wiki] Land's End
+  "d96aa115bf":
+    destination: {"name": "Land's End", "points": [[1510, 3430, 0]], "source": "manual"}
+  # [wiki] Sand pit, Entrana
+  "4412c0e575":
+    target: {"name": "Sand pit", "names": ["Sand pit"], "kind": "object", "ids": [], "points": [[2816, 3341, 0]], "wikiPage": "Sand pit", "confidence": "manual", "scattered": false}
+  # [wiki] Yrsa
+  "fb0dad997a":
+    target: {"name": "Yrsa", "names": ["Yrsa"], "kind": "npc", "ids": [3933], "points": [[2624, 3674, 0]], "wikiPage": "Yrsa", "confidence": "manual", "scattered": false}
+  # [qh] "Talk to a monkey in the pen."
+  "6e40936a5b":
+    target: {"name": "Monkey", "names": ["Monkey"], "kind": "npc", "ids": [], "points": [[2603, 3278, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Teak tree, Ape Atoll
+  "b85c439583":
+    target: {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [9036], "points": [[2773, 2698, 0], [2773, 2700, 0], [2776, 2698, 0]], "wikiPage": "Teak tree", "confidence": "manual", "scattered": false}
+  # [wiki] Dragon Inn
+  "f830715aa3":
+    destination: {"name": "Dragon Inn", "points": [[2553, 3080, 0]], "source": "manual"}
+  # [wiki] Bell (Wizards' Guild)
+  "0b65e6e6ed":
+    target: {"name": "Bell", "names": ["Bell"], "kind": "object", "ids": [6847], "points": [[2598, 3085, 0]], "wikiPage": "Bell (Wizards' Guild)", "confidence": "manual", "scattered": false}
+  # [qh] TOBANCHEST
+  "e63cde1add":
+    target: {"name": "Chest", "names": ["Chest"], "kind": "object", "ids": [2790], "points": [[2575, 3031, 0]], "confidence": "manual", "scattered": false}
+  # [spawn] Yanille Watchtower
+  "bb6aa5339a":
+    spawns: [{"name": "Lit candle", "ids": [33], "points": [[2547, 3114, 0]], "places": ["Yanille Watchtower"]}]
+  # [qh] "Stand in Betty's doorway"
+  "ff785e243e":
+    destination: {"name": "Betty's doorway", "points": [[3016, 3259, 0]], "source": "manual"}
+  # [qh] Effigy, outside the Tower of Life
+  "4a1405acfb":
+    destination: {"name": "Tower of Life", "points": [[2637, 3218, 0]], "source": "manual"}
+  # [wiki] Lletya
+  "812068c3bb":
+    destination: {"name": "Lletya", "points": [[2338, 3171, 0]], "source": "manual"}
+  # [qh] VAMPIRE_TRAP2, "Climb down into the Draynor Sewer."
+  "e1c28ede2f":
+    target: {"name": "Trapdoor", "names": ["Trapdoor"], "kind": "object", "ids": [6435], "points": [[3118, 3244, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Trapdoor (Canifis)
+  "b0162f401e":
+    target: {"name": "Trapdoor", "names": ["Trapdoor"], "kind": "object", "ids": [5055], "points": [[3495, 3464, 0]], "wikiPage": "Trapdoor (Canifis)", "confidence": "manual", "scattered": false}
+  # [wiki] Bandit Camp (Kharidian Desert)
+  "744d5d87ac":
+    destination: {"name": "Bandit Camp", "points": [[3171, 2979, 0]], "source": "manual"}
+  # [qh] FD_BANDIT_SHUTCHEST
+  "a40d0213f5":
+    target: {"name": "Chest", "names": ["Chest"], "kind": "object", "ids": [6448], "points": [[3169, 2967, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Greater demon, Catacombs of Kourend
+  "ee83cc5009":
+    target: {"name": "Greater demon", "names": ["Greater demon"], "kind": "npc", "ids": [2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032], "points": [[1686, 10097, 0], [1691, 10096, 0], [1695, 10099, 0], [1682, 10087, 0], [1689, 10088, 0], [1706, 10099, 0]], "wikiPage": "Greater demon", "confidence": "manual", "scattered": false}
+  # [wiki] Hellhound, Catacombs of Kourend
+  "89ed8164a0":
+    target: {"name": "Hellhound", "names": ["Hellhound"], "kind": "npc", "ids": [104, 105, 7256], "points": [[1639, 10060, 0], [1639, 10063, 0], [1642, 10068, 0], [1643, 10063, 0], [1645, 10071, 0], [1648, 10058, 0]], "wikiPage": "Hellhound", "confidence": "manual", "scattered": false}
+  # [wiki] Windswept tree; [qh] tile
+  "a1cfad31b4":
+    target: {"name": "Windswept tree", "names": ["Windswept tree"], "kind": "object", "ids": [18137], "points": [[2749, 3735, 0]], "wikiPage": "Windswept tree", "confidence": "manual", "scattered": false}
+  # [qh] BRUT_WHIRLPOOL
+  "2519474046":
+    target: {"name": "Whirlpool", "names": ["Whirlpool"], "kind": "object", "ids": [25274], "points": [[2512, 3508, 0], [2513, 3509, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Stonemason, Keldagrim
+  "f23396001f":
+    target: {"name": "Stonemason", "names": ["Stonemason"], "kind": "npc", "ids": [3098], "points": [[2849, 10185, 0]], "wikiPage": "Stonemason", "confidence": "manual", "scattered": false}
+  # [qh] "Enter the Pyramid plunder minigame."
+  "3ec4d756b8":
+    destination: {"name": "Pyramid Plunder", "points": [[3289, 2800, 0]], "source": "manual"}
+  # [wiki] Fountain of Heroes; [qh] LADDER_CELLAR
+  "fab4fe4c13":
+    target: {"name": "Fountain of Heroes", "names": ["Fountain of Heroes"], "kind": "object", "ids": [31880, 31881], "points": [[2918, 9894, 0]], "wikiPage": "Fountain of Heroes", "confidence": "manual", "scattered": false}
+    approach: {"ids": [17384], "point": [2892, 3507, 0], "constant": "LADDER_CELLAR", "source": "quest-helper/falador"}
+  # [wiki] Bill Teach
+  "b76cca1b93":
+    target: {"name": "Bill Teach", "names": ["Bill Teach"], "kind": "npc", "ids": [4011, 4012, 4014, 4015, 4016], "points": [[3678, 3494, 0]], "wikiPage": "Bill Teach", "confidence": "manual", "scattered": false}
+  # [qh] the Forsaken Tower, where the next line smelts
+  "29d2171a82":
+    destination: {"name": "Forsaken Tower", "points": [[1382, 3821, 0]], "source": "manual"}
+  # [wiki] Combat Ring (Shayzien)
+  "acca8df03b":
+    destination: {"name": "Shayzien Combat Ring", "points": [[1544, 3624, 0]], "source": "manual"}
+  # [qh] the empty display case of the next line
+  "3e1c1acb73":
+    destination: {"name": "Grand Museum", "points": [[1721, 3165, 0]], "source": "manual"}
+  # [qh] "Inspect the empty display case"
+  "8dd27b01b7":
+    target: {"name": "Empty display case", "names": ["Empty display case"], "kind": "object", "ids": [], "points": [[1721, 3165, 0]], "confidence": "manual", "scattered": false}
+  # [wiki] Notice board (Shadows of Custodia)
+  "22ead61bed":
+    destination: {"name": "Auburnvale pub", "points": [[1396, 3356, 0]], "source": "manual"}
+  # [wiki] Catacombs of Kourend, main entrance pin
+  "a681a9cc8d":
+    destination: {"name": "Catacombs of Kourend", "points": [[1639, 3674, 0]], "source": "manual"}
+  # [wiki] Catacombs of Kourend, main entrance pin
+  "12ccbdb02b":
+    destination: {"name": "Catacombs of Kourend", "points": [[1639, 3674, 0]], "source": "manual"}
+  # [wiki] Lassin, the Wintertodt minecart station
+  "6c93c12b8a":
+    destination: {"name": "Northern Tundras minecart", "points": [[1648, 3930, 0]], "source": "manual"}
+  # [wiki] Lassin, the Wintertodt minecart station
+  "f5156bebda":
+    destination: {"name": "Northern Tundras minecart", "points": [[1648, 3930, 0]], "source": "manual"}
+  # [qh] "Talk to the Lumbridge Cook."
+  "a32ad4015d":
+    destination: {"name": "Lumbridge Castle kitchen", "points": [[3209, 3215, 0]], "source": "manual"}
+  # [qh] "Talk to the Lumbridge Cook."
+  "7e7a31c1b6":
+    destination: {"name": "Lumbridge Castle kitchen", "points": [[3209, 3215, 0]], "source": "manual"}
+
+  # The Restless Ghost, start to skull. The guide names the people but not the
+  # quest, so neither step ticked when the quest moved. TheRestlessGhost.loadSteps:
+  # 1 talkToUrhney -> 2 speakToGhost -> 3 the skull in the Wizards' Tower.
+  # The coffin is scenery (SHUTGHOSTCOFFIN 2145, OPENGHOSTCOFFIN 15061), not the
+  # identically named item the name lookup found.
+  ce4913f789:
+    questHelper: therestlessghost
+    questStep: true
+    questStopValue: 2
+  64c83f7e13:
+    questHelper: therestlessghost
+    questStep: true
+    questStopValue: 3
+    target: {name: Coffin, names: [Coffin], kind: object, ids: [2145, 15061], points: [[3250, 3193, 0]], confidence: manual, scattered: false}
+
+  # What a step says to drop, ringed in the inventory while it is carried. Ids
+  # checked by name against RuneLite's ItemID. "Food" is the fish, cake, stew and
+  # wine this route eats. Left out on purpose, because the guide does not say
+  # which item: 4e73db2b56 (unneeded quest equipment), f161a44111 (whichever
+  # sword was identified) and acca8df03b (obsolete Shayzien sets).
+  'c5c5f87741':
+    drops: [{name: "Poisoned Sheep feed", ids: [279]}, {name: "Plague jacket", ids: [284]}, {name: "Plague trousers", ids: [285]}, {name: "Cattleprod", ids: [278]}]
+  'a1d7a37d6f':
+    drops: [{name: "Insect Repellent", ids: [28]}]
+  '145d921e52':
+    drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}]
+  '330058a62e':
+    drops: [{name: "Waterskin", ids: [1823, 1825, 1827, 1829, 1831]}, {name: "Jug", ids: [1935, 1937]}]
+  '618640148d':
+    drops: [{name: "Tinderbox", ids: [590]}]
+  'ea1e2508e3':
+    drops: [{name: "Hammer", ids: [2347]}]
+  '50e3e275f7':
+    drops: [{name: "Wolfbane", ids: [2952]}]
+  '9dfeeea6de':
+    drops: [{name: "Blurite Limbs", ids: [9422]}]
+  '9cf3457fbf':
+    drops: [{name: "Seaweed", ids: [401]}]
+  '473f58ccc1':
+    target: {name: "Fishing spot", names: ["Rod Fishing spot"], kind: npc, ids: [1526], points: [[3106, 3428, 0]], confidence: manual, scattered: false}
+    drops: [{name: "Raw trout", ids: [335]}]
+  'c1b8a7c9fb':
+    drops: [{name: "Bowl", ids: [1923]}]
+  'a67f413130':
+    drops: [{name: "Cake", ids: [1891, 1893, 1895]}]
+  'd313aeea58':
+    drops: [{name: "Bones", ids: [526]}]
+  '8ff8c8f7c4':
+    drops: [{name: "Logs", ids: [1511]}]
+  '575a74153e':
+    drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}, {name: "Studded chaps", ids: [1097]}]
+  '065ffbb4d1':
+    drops: [{name: "Thin snail meat", ids: [3369]}]
+  '9800496f4f':
+    drops: [{name: "Conductor Mould", ids: [4200]}]
+  'a5675311da':
+    drops: [{name: "Potato Cactus", ids: [3138]}]
+  'e7e6349cae':
+    drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}]
+  '700b7d7e06':
+    drops: [{name: "Giant Seaweed", ids: [21504]}]
+  '3633de9391':
+    drops: [{name: "Raw salmon", ids: [331]}]
+  '211e83a031':
+    drops: [{name: "Combat Potion", ids: [9739, 9741, 9743, 9745]}]
+  '50341d72f8':
+    drops: [{name: "Palm leaf", ids: [2339]}]
+  '9bcede6b06':
+    drops: [{name: "Bucket", ids: [1925]}]
+  'c270eeac27':
+    drops: [{name: "Tegid's soap", ids: [6072]}]
+
+  # "Keep your Tutorial Island Air & Mind Runes; buy extra ... if needed." Holding
+  # some of each is the step done. Without this it sent a new character to Aubury
+  # before the next step, which is the one that sells for the first coins.
+  a4f877a783:
+    acquires: true
+    items:
+      - {name: Air Runes, count: 1, ids: [556]}
+      - {name: Mind Runes, count: 1, ids: [558]}
+
+  # What a step says to sell, ringed the same way as the drops. Buyers checked on
+  # the wiki: Yanni Salika's Shilo Village list, and Gabooty for the three gems.
+  bf4801cd5e:
+    sells: [{name: "Eclipse red", ids: [29415]}]
+  1ae6eb43b4:
+    sells: [{name: "Silk", ids: [950]}]
+  7456a1b3b5:
+    sells: [{name: "Bone key", ids: [605]}, {name: "Stone-plaque", ids: [606]}, {name: "Tattered scroll", ids: [607]}, {name: "Crumpled scroll", ids: [608]}, {name: "Locating crystal", ids: [611, 612, 613, 614, 615]}, {name: "Beads of the Dead", ids: [616]}, {name: "Bervirius notes", ids: [624]}]
+  d88580074d:
+    sells: [{name: "Chaos rune", ids: [562]}]
+  123baf55de:
+    sells: [{name: "Chaos rune", ids: [562]}, {name: "Death rune", ids: [560]}]
+  # VampyreSlayer: Harlow hands over the stake. Bank 50 kills the Count.
+  8c44826480:
+    questStopItems:
+      - {name: Stake, count: 1, ids: [1549]}
+  # A common name matched to the wrong one of its places, 2026-12-25. Every
+  # coordinate below is Quest Helper's own step ("qh"), its diary helper
+  # ("diary") or a location line on the wiki page named ("wiki").
+  # wiki Giant rat, Lumbridge Swamp: the pins nearest the castle. The step before
+  # digs behind the castle (3203, 3169).
+  9b78ddbf34:
+    target: {name: "Giant rat", names: ["Giant rat"], kind: npc, ids: [2856, 2857, 2858, 2859, 2860, 2861, 2862, 2863, 2864, 2510, 2511, 2512], points: [[3200, 3174, 0], [3215, 3172, 0], [3215, 3177, 0], [3214, 3181, 0], [3207, 3187, 0], [3211, 3187, 0], [3201, 3189, 0], [3196, 3166, 0], [3197, 3162, 0], [3202, 3161, 0], [3189, 3159, 0], [3194, 3203, 0], [3197, 3201, 0]], wikiPage: "Giant rat", confidence: manual, scattered: true}
+  # wiki Clay rocks, Fight Arena mine: beside Port Khazard, where the step before ends.
+  c8bb85d20b:
+    target: {name: "Clay rocks", names: ["Clay rocks"], kind: object, ids: [11362, 11363], points: [[2629, 3145, 0], [2629, 3143, 0], [2630, 3143, 0], [2632, 3139, 0]], wikiPage: "Clay rocks", confidence: manual, scattered: false}
+  # wiki Fire giant, Waterfall Dungeon. Was Brimhaven Dungeon.
+  8b568d2391:
+    target: {name: "Fire giant", names: ["Fire giant"], kind: npc, ids: [2075, 2076, 2077, 2078, 2079, 2080, 2081, 2082, 2083, 2084], points: [[2565, 9887, 0], [2562, 9886, 0], [2568, 9889, 0], [2569, 9886, 0], [2573, 9895, 0], [2575, 9891, 0]], wikiPage: "Fire giant", confidence: manual, scattered: false}
+  # qh Merlin's Crystal: "Kill a Giant bat outside Keep Le Faye"; wiki Giant bat.
+  4cb0ef67d3:
+    target: {name: "Giant bat", names: ["Giant bat", "Bat"], kind: npc, ids: [2834], points: [[2759, 3401, 0], [2753, 3396, 0], [2752, 3409, 0]], wikiPage: "Giant bat", confidence: manual, scattered: false}
+  # wiki Giant bat, Coal Trucks: where the step before mines.
+  fa2af06591:
+    target: {name: "Giant bat", names: ["Giant bat", "Bat"], kind: npc, ids: [2834], points: [[2578, 3476, 0], [2571, 3481, 0], [2572, 3472, 0], [2586, 3473, 0], [2591, 3479, 0], [2592, 3484, 0]], wikiPage: "Giant bat", confidence: manual, scattered: false}
+  # wiki Giant bat, Yanille Agility Dungeon.
+  baa3360704:
+    target: {name: "Giant bat", names: ["Giant bat", "Bat"], kind: npc, ids: [2834], points: [[2599, 9485, 0], [2600, 9480, 0], [2601, 9478, 0], [2602, 9484, 0], [2607, 9485, 0], [2569, 9530, 0]], wikiPage: "Giant bat", confidence: manual, scattered: false}
+  # qh Bone Voyage: "Talk to the Sawmill Operator north east of Varrock."
+  f511c3b362:
+    target: {name: "Sawmill operator", names: ["Sawmill operator"], kind: npc, ids: [3101], points: [[3302, 3492, 0]], wikiPage: "Sawmill operator", confidence: manual, scattered: false}
+  # wiki Coal rocks, South-east Ardougne mine: beside the monastery the Ardy Cloak lands at.
+  9144b04a9d:
+    target: {name: "Coal rocks", names: ["Coal rocks"], kind: object, ids: [11366, 11367], points: [[2603, 3224, 0], [2604, 3223, 0], [2607, 3224, 0], [2608, 3223, 0]], wikiPage: "Coal rocks", confidence: manual, scattered: false}
+  # wiki Coal rocks, Coal Trucks.
+  2cf135a3ad:
+    target: {name: "Coal rocks", names: ["Coal rocks"], kind: object, ids: [11366, 11367], points: [[2588, 3482, 0], [2586, 3483, 0], [2579, 3485, 0], [2579, 3484, 0], [2575, 3481, 0], [2575, 3479, 0]], wikiPage: "Coal rocks", confidence: manual, scattered: false}
+  # diary 1198:2, "Mine five clay in the north east of the desert."
+  7aaf46d5c8:
+    target: {name: "Clay rocks", names: ["Clay rocks"], kind: object, ids: [11362, 11363], points: [[3420, 3163, 0]], wikiPage: "Clay rocks", confidence: manual, scattered: false}
+  # wiki Kharid Scorpion: one id each for the Barbarian Outpost and the Monastery.
+  9dfa1e4184:
+    target: {name: "Kharid Scorpion", names: ["Kharid Scorpion"], kind: npc, ids: [5229], points: [[2553, 3570, 0]], wikiPage: "Kharid Scorpion", confidence: manual, scattered: false}
+  # Upstairs, as the guide says.
+  39a1f3489a:
+    target: {name: "Kharid Scorpion", names: ["Kharid Scorpion"], kind: npc, ids: [5230], points: [[3058, 3488, 1]], wikiPage: "Kharid Scorpion", confidence: manual, scattered: false}
+  # qh Garden of Tranquillity: the well in Edgeville, the white tree on Ice Mountain.
+  6837d13f7c:
+    target: {name: "Well", names: ["Well"], kind: object, ids: [884], points: [[3085, 3503, 0]], wikiPage: "Well", confidence: manual, scattered: false}
+  e1bc3b4685:
+    target: {name: "White Tree", names: ["White Tree"], kind: object, ids: [9263], points: [[3008, 3498, 0]], confidence: manual, scattered: false}
+  # diary 1180:8, the Morytania flower patch west of Port Phasmatys.
+  149644e68e:
+    target: {name: "Flower Patch", names: ["Flower Patch"], kind: object, ids: [7850], points: [[3602, 3526, 0]], confidence: manual, scattered: false}
+  # diary 1182:10 wants the Gnome Stronghold; no single oak there is recorded.
+  8574dd89ed:
+    target: {name: "Oak tree", names: ["Oak tree"], kind: object, ids: [10820], points: [[2450, 3433, 0]], wikiPage: "Oak tree", confidence: manual, scattered: false}
+  # diary 1182:30, Ape Atoll. Was the Farming Guild.
+  8e7ae639f4:
+    target: {name: "Mahogany tree", names: ["Mahogany tree"], kind: object, ids: [9034], points: [[2718, 2710, 0]], wikiPage: "Mahogany tree", confidence: manual, scattered: false}
+  # diary 1182:8, "Collect a swamp toad at the Gnome Stronghold."
+  5599edfda1:
+    target: {name: "Swamp toad", names: ["Swamp toad"], kind: npc, ids: [1473, 1474], points: [[2422, 3507, 0]], wikiPage: "Swamp toad", confidence: manual, scattered: false}
+  # qh Roving Elves.
+  99d7fef5ed:
+    target: {name: "Islwyn", names: ["Islwyn"], kind: npc, ids: [7780], points: [[2207, 3159, 0]], wikiPage: "Islwyn", confidence: manual, scattered: false}
+  # wiki Bookcase (Lletya); the page of the book says only these ones hold it.
+  d0f73d7902:
+    target: {name: "Bookcase", names: ["Bookcase"], kind: object, ids: [8752, 8753, 8754], points: [[2354, 3180, 0], [2354, 3181, 0], [2351, 3177, 0], [2357, 3174, 0], [2357, 3169, 0]], wikiPage: "Bookcase (Lletya)", confidence: manual, scattered: false}
+  # wiki Orange spice: from the Hell-Rats in Evil Dave's basement, Edgeville.
+  46560eee86:
+    target: {name: "Hell-Rat", names: ["Hell-Rat"], kind: npc, ids: [4809], points: [[3076, 9881, 0]], wikiPage: "Hell-Rat", confidence: manual, scattered: false}
+  edcfb62301:
+    target: {name: "Hell-Rat", names: ["Hell-Rat"], kind: npc, ids: [4809], points: [[3076, 9881, 0]], wikiPage: "Hell-Rat", confidence: manual, scattered: false}
+  # The butler is in the player's own house, which has no place on the map.
+  4ac3723d6f:
+    target: {name: "Demon butler", names: ["Demon butler"], kind: npc, ids: [], points: [], confidence: manual, scattered: false}
+  # diary 2085:30, inside the crypt. Was Draynor Sewers.
+  2e83d09181:
+    target: {name: "Zombie", names: ["Zombie"], kind: npc, ids: [8068], points: [[1491, 9949, 3]], wikiPage: "Zombie (Shayzien Crypts)", confidence: manual, scattered: false}
+  # A guard in Civitas illa Fortis, by name; the recorded one stands in Falador.
+  3d20324967:
+    target: {name: "Guard", names: ["Guard"], kind: npc, ids: [], points: [], confidence: manual, scattered: false}
+  # diary 1181:2, the Abandoned Mine. Was the Pirates' Hideout, level 53 Wilderness.
+  eb23df1b8b:
+    target: {name: "Mithril rocks", names: ["Mithril rocks"], kind: object, ids: [20419, 11372, 11373], points: [[2806, 4439, 0]], wikiPage: "Mithril rocks", confidence: manual, scattered: false}
+  # qh Recipe for Disaster: he is at the banquet, not in Falador castle.
+  e5b39a57aa:
+    target: {name: "Sir Amik Varze", names: ["Sir Amik Varze"], kind: object, ids: [12345], points: [[1865, 5321, 0]], wikiPage: "Sir Amik Varze", confidence: manual, scattered: false}
+  # wiki Gout tuber: only from hacking jungle in the Tai Bwo Wannai Cleanup.
+  5e89ead0ee:
+    target: {name: "Dense Jungle", names: ["Dense Jungle"], kind: object, ids: [9020, 9021, 9022, 9023], points: [[2795, 3064, 0]], wikiPage: "Dense Jungle", confidence: manual, scattered: false}
+  # diary 1180:11, 1186 (Port Sarim manhole) and qh Bone Voyage's guild gate.
+  8ab22c0a86:
+    target: {name: "Altar", names: ["Altar"], kind: object, ids: [3521], points: [[3442, 9741, 1]], confidence: manual, scattered: false}
+  2c08bd661a:
+    target: {name: "Manhole", names: ["Manhole"], kind: object, ids: [10321], points: [[3018, 3232, 0]], confidence: manual, scattered: false}
+  b2db10b71f:
+    target: {name: "Gate", names: ["Gate"], kind: object, ids: [28852], points: [[1657, 3504, 0]], confidence: manual, scattered: false}
+  # qh Temple of the Eye uses the mage in Varrock, so never aim at the Wilderness one.
+  98cfaf365b:
+    target: {name: "Mage of Zamorak", names: ["Mage of Zamorak"], kind: npc, ids: [2582], points: [[3258, 3383, 0]], wikiPage: "Mage of Zamorak", confidence: manual, scattered: false}
+  f689d02257:
+    target: {name: "Mage of Zamorak", names: ["Mage of Zamorak"], kind: npc, ids: [2582], points: [[3258, 3383, 0]], wikiPage: "Mage of Zamorak", confidence: manual, scattered: false}
+
+  # Names the grammar cut short, so they matched nothing. Same sources.
+  8cb2f6d1a2:
+    target: {name: "Dying tree", names: ["Dying tree"], kind: object, ids: [3648], points: [[3308, 3495, 0]], wikiPage: "Dying tree", confidence: manual, scattered: false}
+  ced9b7d639:
+    target: {name: "Altar", names: ["Altar"], kind: object, ids: [409], points: [[2618, 3309, 0]], confidence: manual, scattered: false}
+  74b22a7500:
+    target: {name: "Fruit Stall", names: ["Fruit Stall"], kind: object, ids: [28823], points: [[1767, 3597, 0]], wikiPage: "Fruit Stall", confidence: manual, scattered: false}
+  949e07959b:
+    target: {name: "Citizen of Canifis", names: [], kind: npc, ids: [2631], points: [[3501, 3488, 0]], confidence: manual, scattered: false}
+  f19b9c6c9b:
+    target: {name: "High Priest", names: ["High Priest"], kind: npc, ids: [4062], points: [[2851, 3348, 0]], confidence: manual, scattered: false}
+  df40428d38:
+    target: {name: "High Priest", names: ["High Priest"], kind: npc, ids: [4062], points: [[2851, 3350, 0]], confidence: manual, scattered: false}
+  7330a8f51b:
+    target: {name: "High Priest", names: ["High Priest"], kind: npc, ids: [4206], points: [[3281, 2772, 0]], confidence: manual, scattered: false}
+  c2af7676be:
+    target: {name: "Tunnel entrance", names: [], kind: object, ids: [3827], points: [[3228, 3109, 0]], wikiPage: "Kalphite Lair", confidence: manual, scattered: false}
+  c9b6d8190c:
+    target: {name: "Altar", names: [], kind: object, ids: [10439], points: [[3427, 2930, 0]], confidence: manual, scattered: false}
+  dd5fbf1c0a:
+    target: {name: "Sarcophagus", names: ["Sarcophagus"], kind: object, ids: [26626], points: [[1928, 4465, 0]], confidence: manual, scattered: false}
+  574ea668e1:
+    target: {name: "Fishing spot", names: [], kind: npc, ids: [1520], points: [[2841, 3432, 0]], confidence: manual, scattered: false}
+  d5f308d73a:
+    target: {name: "Fishing spot", names: [], kind: npc, ids: [1520], points: [[2837, 3431, 0]], confidence: manual, scattered: false}
+  7347862ca1:
+    target: {name: "Iron rocks", names: ["Iron rocks"], kind: object, ids: [11364, 11365], points: [[2338, 3640, 0]], confidence: manual, scattered: false}
+  65e617129d:
+    target: {name: "Altar", names: ["Altar"], kind: object, ids: [18258], points: [[1617, 3673, 2]], confidence: manual, scattered: false}
+  300a094fee:
+    target: {name: "Fishing spot", names: [], kind: npc, ids: [8524], points: [[1267, 3706, 0]], confidence: manual, scattered: false}
+  74195dd5f5:
+    target: {name: "Lord Daquarius", names: ["Lord Daquarius"], kind: npc, ids: [4929], points: [[2891, 9681, 0]], confidence: manual, scattered: false}
+  850b89a8ba:
+    target: {name: "Cave", names: [], kind: object, ids: [26567], points: [[2874, 9846, 0]], confidence: manual, scattered: false}
+  8ea4935ce6:
+    target: {name: "Cook", names: ["Cook"], kind: npc, ids: [2895], points: [[3230, 3401, 0]], confidence: manual, scattered: false}
+  52ffccaeb3:
+    target: {name: "Fishing spot", names: [], kind: npc, ids: [1528], points: [[3267, 3148, 0]], confidence: manual, scattered: false}
+  b6c5eada6c:
+    target: {name: "White Tree", names: ["White Tree"], kind: object, ids: [9209], points: [[3230, 3475, 0]], confidence: manual, scattered: false}
+  7b91f0752d:
+    target: {name: "Gold rocks", names: ["Gold rocks"], kind: object, ids: [11370, 11371], points: [[2490, 9916, 0]], confidence: manual, scattered: false}
+  924842bb8f:
+    target: {name: "Essence impling", names: ["Essence impling", "Eclectic impling"], kind: npc, ids: [1639], points: [[2592, 4322, 0]], confidence: manual, scattered: false}
+  8c20db3ae7:
+    target: {name: "Elf", names: [], kind: npc, ids: [5295], points: [[2333, 3171, 0]], confidence: manual, scattered: false}
+  921d31e891:
+    target: {name: "Willow tree", names: ["Willow tree"], kind: object, ids: [10819], points: [[2925, 3412, 0]], confidence: manual, scattered: false}
+  462d70b316:
+    target: {name: "Guild Hunter Fox", names: ["Guild Hunter Fox"], kind: npc, ids: [12932], points: [[1623, 2982, 0]], confidence: manual, scattered: false}
+  # Not things standing anywhere: a skill, a style, a mode, a word. Null removes them.
+  9f351f5a5a: {target: null}
+  e4cb5d6ffb: {target: null}
+  b98bb4235b: {target: null}
+  72399c1e0a: {target: null}
+  c5f35ae711: {target: null}
+  84b8c6176d: {target: null}
+  406a12aea2: {target: null}
+  966bed2ea1: {target: null}
+  73751b6bd2: {target: null}
+  57a1db2f90: {target: null}
+  9cc328e867: {target: null}
+  886aea85bb: {target: null}
+  4867f1abe7: {target: null}
+  94627f8e7c: {target: null}
+  c24c4fa19d: {target: null}
+  53beca4128: {target: null}
+  866c466f9f: {target: null}
+  731cd51bbf: {target: null}
+  91ef22fe78: {target: null}
+  0ca44db793: {target: null}
+  c2da6f1ad1: {target: null}
+  d1a93d69ae: {target: null}
+
+  # Things to pick up whose spot was never given, from the wiki's own spawn table, 2026-12-25
+  # Lumbridge Swamp - Father Urhney's house
+  "9980900ea7":
+    target: {name: "Leather gloves", names: ["Leather gloves"], kind: item, ids: [1059], points: [[3148, 3177, 0]], confidence: manual, scattered: false}
+  # Wizards' Tower
+  "a778106253":
+    target: {name: "Leather boots", names: ["Leather boots"], kind: item, ids: [1061], points: [[3111, 3159, 0]], confidence: manual, scattered: false}
+  # Shayzien
+  "b179282c5e":
+    target: {name: "Beer", names: ["Beer"], kind: item, ids: [1917], points: [[1560, 3586, 0]], confidence: manual, scattered: false}
+  # Shayzien - Jennifer's General Supplies
+  "6891fc5546":
+    target: {name: "Tinderbox", names: ["Tinderbox"], kind: item, ids: [590], points: [[1521, 3591, 0]], confidence: manual, scattered: false}
+  # Varrock Palace
+  "9fce92addc":
+    target: {name: "Pie dish", names: ["Pie dish"], kind: item, ids: [2313], points: [[3222, 3494, 0]], confidence: manual, scattered: false}
+  # Varrock estate agent
+  "b83e92bdd8":
+    target: {name: "Saw", names: ["Saw"], kind: item, ids: [8794], points: [[3241, 3470, 0]], confidence: manual, scattered: false}
+  # Varrock Sawmill
+  "acc8776385":
+    target: {name: "Logs", names: ["Logs"], kind: item, ids: [1511], points: [[3302, 3502, 0], [3303, 3503, 0], [3310, 3504, 0], [3298, 3512, 0], [3300, 3508, 0], [3301, 3507, 0], [3302, 3507, 0], [3302, 3510, 0], [3310, 3503, 0]], confidence: manual, scattered: false}
+  # Varrock Sawmill
+  "5cfa279c9b":
+    target: {name: "Logs", names: ["Logs"], kind: item, ids: [1511], points: [[3302, 3502, 0], [3303, 3503, 0], [3310, 3504, 0], [3298, 3512, 0], [3300, 3508, 0], [3301, 3507, 0], [3302, 3507, 0], [3302, 3510, 0], [3310, 3503, 0]], confidence: manual, scattered: false}
+  # Hunter Guild
+  "b47483bb19":
+    target: {name: "Bucket of water", names: ["Bucket of water"], kind: item, ids: [1929], points: [[1545, 3037, 0]], confidence: manual, scattered: false}
+  # Guildmaster Apatura's quarters, top floor
+  "34ff59db82":
+    target: {name: "Eclipse red", names: ["Eclipse red"], kind: item, ids: [29415], points: [[1555, 3035, 2]], confidence: manual, scattered: false}
+  # West Ardougne - Mourner Headquarters and nearby
+  "3d1d43b1f3":
+    target: {name: "Rotten apple", names: ["Rotten apple"], kind: item, ids: [1984], points: [[2535, 3333, 0], [2549, 3332, 0]], confidence: manual, scattered: false}
+  # East Ardougne - Jerico's house
+  "4b7f2becde":
+    target: {name: "Pigeon cage", names: ["Pigeon cage"], kind: item, ids: [424, 425], points: [[2618, 3323, 0], [2618, 3324, 0], [2618, 3325, 0]], confidence: manual, scattered: false}
+  # Al Kharid Palace - eastern room
+  "3599e0b5d6":
+    target: {name: "Jug of water", names: ["Jug of water"], kind: item, ids: [1937], points: [[3302, 3170, 0]], confidence: manual, scattered: false}
+  # Draynor Village - Aggie's house
+  "5eac22e077":
+    target: {name: "Cheese", names: ["Cheese"], kind: item, ids: [1985], points: [[3083, 3260, 0]], confidence: manual, scattered: false}
+  # Kharidian Desert - north-west of the Uzer Hunter area
+  "a43f6fc3aa":
+    target: {name: "Shortbow", names: ["Shortbow"], kind: item, ids: [841], points: [[3389, 3123, 0]], confidence: manual, scattered: false}
+  # Waterbirth Island
+  "a4ab43308b":
+    target: {name: "Snape grass", names: ["Snape grass"], kind: item, ids: [231], points: [[2500, 3730, 0], [2500, 3731, 0], [2501, 3727, 0], [2501, 3729, 0], [2501, 3732, 0], [2502, 3726, 0], [2502, 3753, 0], [2502, 3756, 0], [2502, 3757, 0], [2503, 3733, 0], [2503, 3758, 0], [2503, 3759, 0], [2504, 3732, 0], [2504, 3753, 0], [2506, 3731, 0], [2525, 3751, 0], [2527, 3746, 0], [2528, 3716, 0], [2529, 3735, 0], [2531, 3735, 0], [2532, 3762, 0], [2540, 3765, 0], [2542, 3765, 0], [2546, 3763, 0], [2552, 3757, 0], [2553, 3751, 0], [2553, 3754, 0]], confidence: manual, scattered: false}
+
+  # Steps that named somebody or something but no spot, matched to the wiki's location
+  # nearest the steps around them, 2026-12-25
+  # Pickpocket a man/woman [Lumbridge Easy Diary] -- Lumbridge
+  "5ff94e818a":
+    target: {name: "Man/Woman", names: ["Man", "Woman"], kind: npc, ids: [3106, 6818, 6987, 3107, 6988, 3108, 6989, 3109, 6815, 3110, 3261, 3264, 3265, 3652, 3014, 11057, 11058, 14920, 3111, 6990, 10728, 3112, 6991, 3113, 6992, 3015, 11053, 11054, 14921], points: [[3207, 3227, 0], [3216, 3219, 0], [3217, 3236, 0], [3221, 3219, 0], [3223, 3240, 0], [3229, 3238, 0], [3231, 3207, 0], [3235, 3219, 0], [3236, 3201, 0], [3206, 3219, 1], [3209, 3215, 1]], confidence: manual, scattered: true}
+  # Kill a Chicken. Take Everything (Make sure you get a feather, else hop worlds and repeat)[ -- Wizards' Tower
+  "0cd68d667b":
+    target: {name: "Chicken", names: ["Chicken"], kind: npc, ids: [1173, 1174, 9488, 3661, 3662, 2804, 2805, 2806, 10495, 10496, 10494, 10497], points: [[3109, 9569, 0]], confidence: manual, scattered: false}
+  # Head West and pick 2 Nettles [Ghost's Ahoy][Skippy & The Mogres] -- Outer Fortis
+  "56a948d81c":
+    target: {name: "Nettles", names: ["Nettles"], kind: object, ids: [1181, 5253, 5254, 5255, 5256, 5257, 5258], points: [[1618, 3083, 0], [1615, 3082, 0], [1618, 3081, 0], [1615, 3080, 0], [1620, 3079, 0], [1616, 3077, 0], [1624, 3077, 0], [1619, 3076, 0], [1622, 3075, 0], [1619, 3074, 0], [1623, 3074, 0], [1619, 3072, 0], [1621, 3071, 0], [1624, 3071, 0]], confidence: manual, scattered: true}
+  # Pick a Cabbage [Black Knight's Fortress] -- Aldarin
+  "a1db8dedf1":
+    target: {name: "Cabbage", names: ["Cabbage"], kind: object, ids: [1161, 11494, 22301, 40310, 51835, 51836], points: [[1403, 2946, 0], [1404, 2946, 0], [1405, 2946, 0], [1403, 2945, 0], [1404, 2945, 0], [1403, 2944, 0], [1404, 2944, 0], [1405, 2944, 0], [1398, 2965, 0], [1399, 2965, 0], [1400, 2965, 0], [1399, 2964, 0], [1400, 2964, 0], [1401, 2964, 0]], confidence: manual, scattered: true}
+  # Kill a cow & take everything -- Crafting Guild
+  "2e6f3bc7bc":
+    target: {name: "cow", names: ["cow"], kind: npc, ids: [2790, 2791, 2793, 2795, 5842], points: [[2917, 3289, 0], [2920, 3285, 0], [2921, 3287, 0], [2924, 3277, 0], [2924, 3288, 0], [2925, 3282, 0], [2926, 3271, 0], [2930, 3269, 0], [2933, 3274, 0], [2936, 3274, 0]], confidence: manual, scattered: true}
+  # Mine an Iron Ore [Varrock Easy Diary] -- South-east Varrock
+  "7cf050db2d":
+    target: {name: "Iron rocks", names: ["Iron rocks"], kind: object, ids: [11364, 11365, 36203, 42833], points: [[3285, 3369, 0], [3288, 3370, 0], [3286, 3369, 0], [3285, 3368, 0]], confidence: manual, scattered: false}
+  # Mine 4x Copper Ore [Dorics Quest] -- South-east Varrock
+  "2d08376995":
+    target: {name: "Copper rocks", names: ["Copper rocks"], kind: object, ids: [10079, 10943, 11161, 37944], points: [[3282, 3369, 0], [3286, 3364, 0], [3288, 3361, 0], [3282, 3368, 0], [3287, 3365, 0], [3289, 3363, 0], [3290, 3362, 0], [3285, 3361, 0], [3287, 3361, 0]], confidence: manual, scattered: true}
+  # Pick 5 Flax [Kandarin Easy Diary][Mournings End Pt 2] -- Seers
+  "4924d37c61":
+    target: {name: "Flax", names: ["Flax"], kind: object, ids: [14896, 15075, 15076, 15077, 15078], points: [[2737, 3440, 0], [2738, 3439, 0], [2738, 3440, 0], [2738, 3441, 0], [2738, 3447, 0], [2738, 3450, 0], [2739, 3438, 0], [2739, 3439, 0], [2739, 3440, 0], [2739, 3442, 0], [2739, 3444, 0], [2739, 3449, 0], [2740, 3439, 0], [2740, 3448, 0]], confidence: manual, scattered: true}
+  # Kill a Myre Blamish Snail. Make a Snelm & take Thin Snail meat [Morytania Easy Diary] -- Mort Myre
+  "2221e400d8":
+    target: {name: "Myre Blamish Snail", names: ["Myre Blamish Snail"], kind: npc, ids: [2634, 2649], points: [[3413, 3410, 0], [3421, 3408, 0], [3423, 3408, 0], [3425, 3424, 0], [3442, 3405, 0], [3441, 3355, 0], [3411, 3361, 0], [3414, 3357, 0], [3416, 3362, 0], [3416, 3363, 0], [3416, 3371, 0], [3417, 3368, 0], [3419, 3370, 0], [3427, 3377, 0]], confidence: manual, scattered: true}
+  # Mine 10 Clay at varrock west mine -- South-west Varrock
+  "e3dd540147":
+    target: {name: "Clay rocks", names: ["Clay rocks"], kind: object, ids: [11362, 11363], points: [[3180, 3372, 0], [3183, 3377, 0], [3179, 3371, 0]], confidence: manual, scattered: false}
+  # Mine 4 Clay and make Soft Clay -- Dwarven Mine
+  "0ae1aed8de":
+    target: {name: "Clay rocks", names: ["Clay rocks"], kind: object, ids: [11362, 11363], points: [[3054, 9819, 0], [3053, 9818, 0], [3030, 9809, 0], [3028, 9808, 0], [3030, 9810, 0]], confidence: manual, scattered: false}
+  # Mine 60+ Volcanic ash from the Ash Piles as you walk towards Verdant Valley -- Fossil
+  "9ac9e8875e":
+    target: {name: "Ash pile", names: ["Ash pile"], kind: object, ids: [30985, 30986], points: [[3804, 3826, 0], [3785, 3823, 0], [3794, 3818, 0], [3812, 3818, 0], [3802, 3813, 0], [3786, 3810, 0], [3820, 3804, 0], [3818, 3791, 0], [3800, 3785, 0], [3821, 3779, 0], [3781, 3774, 0], [3794, 3773, 0], [3810, 3772, 0], [3789, 3769, 0]], confidence: manual, scattered: true}
+  # Buy Graceful Legs -- Grace
+  "6ca5d38dd5":
+    target: {name: "Grace", names: ["Grace"], kind: npc, ids: [5919], points: [[3050, 4961, 0]], confidence: manual, scattered: false}
+  # Buy Bronze, Iron, and Steel Knives before & after each completion [Temple of Ikov] -- Martin Thwait
+  "c60ec6ffb5":
+    target: {name: "Martin Thwait", names: ["Martin Thwait"], kind: npc, ids: [3193], points: [[3051, 4974, 0]], confidence: manual, scattered: false}
+  # Catch a Golden warbler [Desert Easy Diary] -- Uzer
+  "a0f9847d52":
+    target: {name: "Golden warbler", names: ["Golden warbler"], kind: npc, ids: [5551], points: [[3396, 3158, 0], [3406, 3152, 0], [3400, 3149, 0], [3408, 3147, 0], [3404, 3144, 0], [3395, 3143, 0], [3406, 3097, 0], [3402, 3095, 0], [3407, 3085, 0], [3410, 3085, 0]], confidence: manual, scattered: true}
+  # Kill 20 Blue Dragons and only take the bones -- Taverley
+  "a3af60e381":
+    target: {name: "Blue Dragons", names: ["Blue Dragons"], kind: npc, ids: [265, 266, 267, 268, 269, 5878, 5879, 5880, 5881, 5882, 14103, 14104], points: [[2897, 9797, 0], [2899, 9802, 0], [2904, 9802, 0], [2903, 9780, 0], [2903, 9786, 0], [2906, 9774, 0], [2911, 9787, 0], [2912, 9779, 0], [2920, 9784, 0]], confidence: manual, scattered: true}
+  # Return to the Blue Dragons via Dusty Key gate -- Taverley
+  "b42dde421e":
+    target: {name: "Blue Dragons", names: ["Blue Dragons"], kind: npc, ids: [265, 266, 267, 268, 269, 5878, 5879, 5880, 5881, 5882, 14103, 14104], points: [[2897, 9797, 0], [2899, 9802, 0], [2904, 9802, 0], [2903, 9780, 0], [2903, 9786, 0], [2906, 9774, 0], [2911, 9787, 0], [2912, 9779, 0], [2920, 9784, 0]], confidence: manual, scattered: true}
+  # Kill a Blue Dragon with Water Blast. Take the Dragon Bone [Watchtower Quest] -- Taverley
+  "4f35dd7851":
+    target: {name: "Blue Dragon", names: ["Blue Dragon"], kind: npc, ids: [265, 266, 267, 268, 269, 5878, 5879, 5880, 5881, 5882, 14103, 14104], points: [[2897, 9797, 0], [2899, 9802, 0], [2904, 9802, 0], [2903, 9780, 0], [2903, 9786, 0], [2906, 9774, 0], [2911, 9787, 0], [2912, 9779, 0], [2920, 9784, 0]], confidence: manual, scattered: true}
+  # Mine an iron Ore [Kourend Easy Diary] -- Karuulm
+  "39c08f0b81":
+    target: {name: "Iron rocks", names: ["Iron rocks"], kind: object, ids: [11364, 11365, 36203, 42833], points: [[1276, 3816, 0], [1279, 3815, 0], [1275, 3814, 0], [1279, 3813, 0], [1276, 3815, 0], [1280, 3814, 0]], confidence: manual, scattered: false}
+  # Head West -- Sophanem
+  "5e7c27b6b1":
+    target: {name: "Goat", names: ["Goat"], kind: npc, ids: [1795, 1796, 1792, 1793], points: [[3325, 2843, 0], [3325, 2845, 0], [3326, 2847, 0], [3327, 2844, 0]], confidence: manual, scattered: false}
+  # Kill a Goat & take goat horn -- Sophanem
+  "e58cb8a306":
+    target: {name: "Goat", names: ["Goat"], kind: npc, ids: [1795, 1796, 1792, 1793], points: [[3325, 2843, 0], [3325, 2845, 0], [3326, 2847, 0], [3327, 2844, 0]], confidence: manual, scattered: false}
+  # Mine an Iron Ore [Lumbridge Easy Diary] -- Al Kharid
+  "3bdad11884":
+    target: {name: "Iron rocks", names: ["Iron rocks"], kind: object, ids: [11364, 11365, 36203, 42833], points: [[3295, 3311, 0], [3294, 3310, 0], [3303, 3309, 0], [3304, 3301, 0], [3302, 3285, 0], [3303, 3284, 0], [3303, 3310, 0], [3295, 3309, 0], [3305, 3302, 0]], confidence: manual, scattered: true}
+  # Catch a Copper Longtail [Western Province Easy Diary] -- Piscatoris
+  "1445e7e99f":
+    target: {name: "Copper Longtail", names: ["Copper Longtail"], kind: npc, ids: [5552], points: [[2341, 3604, 0], [2345, 3601, 0], [2341, 3599, 0], [2307, 3596, 0], [2305, 3593, 0], [2309, 3593, 0], [2360, 3591, 0], [2364, 3591, 0], [2362, 3588, 0], [2310, 3587, 0], [2315, 3587, 0], [2354, 3587, 0], [2313, 3584, 0], [2352, 3584, 0]], confidence: manual, scattered: true}
+  # Catch a Cerulean Twitch [Fremennik Easy Diary] -- Rellekka
+  "1cd93640e9":
+    target: {name: "Cerulean Twitch", names: ["Cerulean Twitch"], kind: npc, ids: [5550], points: [[2723, 3836, 0], [2722, 3833, 0], [2702, 3829, 0], [2719, 3816, 0], [2717, 3804, 0], [2716, 3775, 0], [2733, 3775, 0], [2727, 3772, 0], [2740, 3770, 0], [2719, 3769, 0], [2731, 3767, 0], [2714, 3765, 0], [2736, 3765, 0]], confidence: manual, scattered: true}
+  # Buy 2x Climbing boots from Tenzing -- Tenzing
+  "78f18a86de":
+    target: {name: "Tenzing", names: ["Tenzing"], kind: npc, ids: [4094], points: [[2821, 3556, 0]], confidence: manual, scattered: false}
+  # Kill a cow and take the cowhide [Mournings End Pt 1] -- Lumbridge
+  "da3fa0139f":
+    target: {name: "cow", names: ["cow"], kind: npc, ids: [2790, 2791, 2793, 2795, 5842], points: [[3155, 3331, 0], [3156, 3342, 0], [3158, 3336, 0], [3160, 3329, 0], [3162, 3335, 0], [3164, 3340, 0], [3169, 3335, 0], [3169, 3341, 0], [3170, 3329, 0], [3173, 3332, 0], [3174, 3341, 0], [3177, 3333, 0], [3180, 3340, 0], [3182, 3329, 0]], confidence: manual, scattered: true}
+  # Kill a Jungle Spider and Collect a spider carcass (use machete on thatching spar for skewe -- Brimhaven
+  "846b3c5a4e":
+    target: {name: "Jungle Spider", names: ["Jungle Spider"], kind: npc, ids: [3020, 6267, 6271], points: [[2767, 3204, 0], [2768, 3210, 0]], confidence: manual, scattered: false}
+  # Mine a Granite [Kings Ransom][Desert Hard Diary] -- Desert Quarry
+  "47469d28b4":
+    target: {name: "Granite rocks", names: ["Granite rocks"], kind: object, ids: [11387], points: [[3172, 2920, 0], [3173, 2920, 0], [3174, 2920, 0], [3173, 2919, 0], [3178, 2919, 0], [3179, 2919, 0], [3178, 2918, 0], [3179, 2918, 0], [3166, 2916, 0], [3167, 2916, 0], [3166, 2915, 0], [3167, 2915, 0], [3167, 2911, 0], [3164, 2910, 0]], confidence: manual, scattered: true}
+  # Mine a coal [Fremennik Medium Diary] -- Rellekka
+  "ac689ffdce":
+    target: {name: "Coal rocks", names: ["Coal rocks"], kind: object, ids: [11366, 11367, 36204], points: [[2684, 3704, 0], [2683, 3702, 0], [2681, 3708, 0], [2686, 3707, 0], [2680, 3706, 0], [2685, 3706, 0], [2682, 3704, 0]], confidence: manual, scattered: false}
+  # Mine a Silver Ore -- Rellekka
+  "26e53de0a4":
+    target: {name: "Silver rocks", names: ["Silver rocks"], kind: object, ids: [11368, 11369, 36205], points: [[2685, 3702, 0], [2687, 3702, 0], [2686, 3703, 0]], confidence: manual, scattered: false}
+  # Kill Imps until a Mind Talisman -- Chasm of Fire
+  "fedc113a6c":
+    target: {name: "Imps", names: ["Imps"], kind: npc, ids: [5007, 3134], points: [[1429, 3663, 0], [1431, 3675, 0], [1432, 3672, 0], [1435, 3660, 0], [1439, 3680, 0], [1442, 3672, 0]], confidence: manual, scattered: false}
+  # Kill an Oomlie bird for Oomlie Wrap (boatyVV) -- Kharazi
+  "24e7d19e2c":
+    target: {name: "Oomlie bird", names: ["Oomlie bird"], kind: npc, ids: [2062], points: [[2936, 2910, 0], [2937, 2893, 0], [2888, 2896, 0], [2890, 2907, 0], [2904, 2892, 0], [2910, 2906, 0], [2918, 2896, 0], [2773, 2928, 0], [2776, 2934, 0], [2785, 2925, 0], [2785, 2935, 0], [2789, 2915, 0], [2791, 2931, 0], [2794, 2906, 0]], confidence: manual, scattered: true}
+  # Catch a Swamp Lizard [Morytania Medium Diary] -- Canifis
+  "cd640b4e82":
+    target: {name: "Swamp Lizard", names: ["Swamp Lizard"], kind: npc, ids: [2906], points: [[3554, 3453, 0], [3537, 3451, 0], [3552, 3450, 0], [3549, 3449, 0], [3532, 3446, 0], [3537, 3445, 0], [3558, 3444, 0], [3547, 3442, 0], [3554, 3440, 0], [3556, 3438, 0], [3549, 3437, 0], [3562, 3435, 0]], confidence: manual, scattered: true}
+  # Catch 3x Sunlight Antelopes (Keep the fur) -- Avium
+  "6e910ade30":
+    target: {name: "Sunlight antelope", names: ["Sunlight antelope"], kind: npc, ids: [13133], points: [[1735, 3008, 0], [1738, 3003, 0], [1744, 3006, 0], [1746, 3011, 0], [1749, 3016, 0], [1750, 3001, 0], [1754, 3006, 0], [1755, 3013, 0], [1741, 3015, 0]], confidence: manual, scattered: true}
+  # Head East towards the Sunlight Antelopes -- Avium
+  "4cd0f05ab7":
+    target: {name: "Sunlight Antelopes", names: ["Sunlight Antelopes"], kind: npc, ids: [13133], points: [[1735, 3008, 0], [1738, 3003, 0], [1744, 3006, 0], [1746, 3011, 0], [1749, 3016, 0], [1750, 3001, 0], [1754, 3006, 0], [1755, 3013, 0], [1741, 3015, 0]], confidence: manual, scattered: true}
+  # Go down the stairs and catch Moonlight Moths to the South -- Hunter Guild
+  "6e4283e645":
+    target: {name: "Moonlight Moths", names: ["Moonlight Moths"], kind: npc, ids: [12771, 12772, 12773], points: [[1554, 9433, 0], [1557, 9427, 0], [1562, 9441, 0], [1565, 9432, 0], [1568, 9439, 0], [1570, 9444, 0], [1573, 9441, 0], [1573, 9446, 0]], confidence: manual, scattered: false}
+  # Return to the maze & kill the ranger Locus Rider nearby [Desert Hard Diary] -- Scabaras
+  "ec624b7e93":
+    target: {name: "Locust rider", names: ["Locust rider"], kind: npc, ids: [795, 796, 800, 801], points: [[3410, 9239, 0], [3411, 9263, 0], [3418, 9224, 0], [3430, 9250, 0], [3430, 9270, 0], [3410, 9252, 0], [3411, 9229, 0], [3414, 9271, 0], [3421, 9248, 0], [3429, 9225, 0], [3430, 9242, 0]], confidence: manual, scattered: true}
+  # Buy Amylase packs from Pirate Jackie the Fruit -- Pirate Jackie the Fruit
+  "82b03daebd":
+    target: {name: "Pirate Jackie the Fruit", names: ["Pirate Jackie the Fruit"], kind: npc, ids: [7650, 7651], points: [[2809, 3193, 0]], confidence: manual, scattered: false}
+  # Mine a Lovakite Ore [Kourend Hard Diary] -- Lovakite
+  "765720f4db":
+    target: {name: "Lovakite rocks", names: ["Lovakite rocks"], kind: object, ids: [28596, 28597], points: [[1434, 3856, 0], [1423, 3855, 0], [1435, 3855, 0], [1437, 3853, 0], [1423, 3852, 0], [1438, 3852, 0], [1421, 3851, 0], [1425, 3851, 0], [1442, 3850, 0], [1448, 3850, 0], [1437, 3849, 0], [1438, 3849, 0], [1441, 3849, 0], [1440, 3846, 0]], confidence: manual, scattered: true}
+  # Collect a Cooked Meat [Mournings End Pt 2] -- Barbarian Village - Long Hall
+  "e5c6df9f31":
+    target: {name: "Cooked Meat", names: ["Cooked Meat"], kind: item, ids: [2142], points: [[3077, 3441, 0], [3080, 3443, 0]], confidence: manual, scattered: false}
+  # Collect a Doogle Leaf south of Gertrude -- Varrock - behind Gertrude's house
+  "5227d55cd4":
+    target: {name: "Doogle Leaf", names: ["Doogle Leaf"], kind: item, ids: [1573], points: [[3151, 3399, 0], [3152, 3399, 0], [3152, 3401, 0], [3156, 3401, 0], [3157, 3400, 0]], confidence: manual, scattered: false}
+  # Collect a Bucket of Water by the bank chest -- Hunter Guild
+  "7a985a8a8b":
+    target: {name: "Bucket of Water", names: ["Bucket of Water"], kind: item, ids: [1929], points: [[1545, 3037, 0]], confidence: manual, scattered: false}
+  # Collect the Empty Jug, Bowl & Knife in Lumbridge kitchen -- Lumbridge Castle kitchen
+  "60c5922778":
+    target: {name: "Empty Jug", names: ["Empty Jug"], kind: item, ids: [1935], points: [[3211, 3212, 0], [3208, 3214, 0], [3205, 3212, 0]], confidence: manual, scattered: false}
+  # Go up the stairs and collect 4x Garlic from the cupboard -- Quest Helper, Vampyre Slayer
+  "1d0e75f508":
+    target: {name: "Staircase", names: ["Staircase"], kind: object, ids: [15645], points: [[3100, 3267, 0]], confidence: manual, scattered: false}
+  # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron fr -- wiki
+  "2d2e048246":
+    target: {name: "Gerrant", names: ["Gerrant"], kind: npc, ids: [2891], points: [[3013, 3226, 0]], confidence: manual, scattered: false}
+  # Get a task from Vannaka [Varrock Medium Diary] -- wiki
+  "8d24cff641":
+    target: {name: "Vannaka", names: ["Vannaka"], kind: npc, ids: [403], points: [[3147, 9914, 0]], confidence: manual, scattered: false}
+  # Buy Karamja Rum -- wiki
+  "e5a078c259":
+    target: {name: "Zambo", names: ["Zambo"], kind: npc, ids: [13655], points: [[2927, 3145, 0]], confidence: manual, scattered: false}
+  # Take Falador Crumbling wall Shortcut [Falador Easy Diary] -- wiki
+  "e960febc98":
+    target: {name: "Crumbling wall", names: ["Crumbling wall"], kind: object, ids: [24222], points: [[2936, 3356, 0]], confidence: manual, scattered: false}
+  # Head north-east to the Gem Store & buy 9x Uncut Sapphire, 10x Uncut Emerald, and as many U -- Toci's Gem Store
+  "381733ed40":
+    target: {name: "Gem Store", names: ["Gem Store"], kind: place, ids: [], points: [[1430, 2975, 0]], confidence: manual, scattered: false}
+  # Bank at East Bank -- as other steps at this bank
+  "d3faaaf8ce":
+    target: {name: "Varrock East", names: ["Varrock East"], kind: place, ids: [], points: [[3254, 3420, 0]], confidence: manual, scattered: false}

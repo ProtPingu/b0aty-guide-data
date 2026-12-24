@@ -2,6 +2,7 @@
 import copy
 import gzip
 import json
+import yaml
 from pathlib import Path
 
 from pipeline.audit_regressions import inventory
@@ -92,17 +93,18 @@ def test_inventory_interaction_metadata_survives_stage_join_exactly():
     guide, _, _ = artifacts()
     actions = json.loads((ROOT / 'build/inventory_actions.json').read_text(encoding='utf-8'))
     found = 0
-    from pipeline.merge_curated import own_item_operands
+    from pipeline.merge_curated import quest_drops, quest_item_highlights
+    drops = quest_drops(ROOT / 'curated')
     for _, _, node in every_instruction(guide):
-        # The stage's table where it has an answer for this sentence; otherwise
-        # the step's own required items that the sentence says to use -- "put
-        # the skull back" on the coffin step, which the table never sees because
-        # its verb is not the first word. Exact either way.
-        expected = (actions['questActions'].get(node.get('text'))
-                    or own_item_operands(node.get('text') or '', node.get('items') or []))
+        # The stage's table, the step's own items its sentence says to use, what
+        # Quest Helper marks highlighted, and what it says to drop.
+        expected = quest_item_highlights(node, actions['questActions'], drops)
         assert node.get('inventoryHighlightIds', []) == (expected or [])
         found += bool(expected)
     assert found > 0
+    # Steps read by hand replace the build's reading of the sentence.
+    by_hand = yaml.safe_load((ROOT / 'curated/item_use.yaml').read_text(encoding='utf-8'))['steps']
     for section in guide['sections']:
         for step in section['steps']:
-            assert step.get('inventoryAction') == actions['actions'].get(step['id'])
+            if not (by_hand.get(step['id']) or {}).get('highlight'):
+                assert step.get('inventoryAction') == actions['actions'].get(step['id'])

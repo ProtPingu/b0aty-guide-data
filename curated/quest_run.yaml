@@ -1,0 +1,46 @@
+# Quest Helper splits Recipe for Disaster and others into parts; which part each step belongs to.
+steps:
+  # Make Iron Spit on Anvil upstairs before entering the workshop [Recipe for Disaster]
+  "b686936248": "recipefordisasterskrachuglogwee"
+  # Inspect the Goblin & Pirate [Recipe for Disaster]
+  "8dffbd7f03": "recipefordisasterwartfaceandbentnoze"
+  # Complete Goblin RFD Stage
+  "e572f21d0b": "recipefordisasterwartfaceandbentnoze"
+  # Talk to Kaylee (2) [Recipe for Disaster]
+  "37ae9cfc04": "recipefordisasterdwarf"
+  # Blow 2x Fishbowl [Kandarin Easy Diary][Recipe for Disaster]
+  "a4845a93b1": "recipefordisasterpiratepete"
+  # Exit to the kitchen and talk to the cook about Pirate Pete and go through all the options [Recipe for Disaster]
+  "8d2ac532b9": "recipefordisasterpiratepete"
+  # Talk to Rantz again (1,2,3) [Recipe for Disaster]
+  "1e46e7c83b": "recipefordisasterskrachuglogwee"
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "fee6f6f492": "recipefordisasterskrachuglogwee"
+  # Use Axe on tree twice [Recipe for Disaster]
+  "f7e5957af3": "recipefordisasterskrachuglogwee"
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "a8a4772fff": "recipefordisasterskrachuglogwee"
+  # Hunt a Chompy, pluck it and take raw chompy [Recipe for Disaster]
+  "dba14b8ca1": "recipefordisasterskrachuglogwee"
+  # Light a fire & use Skewered Chompy on it by the tree with the arrow in [Recipe for Disaster]
+  "eb25fc96ef": "recipefordisasterskrachuglogwee"
+  # Catch 3 toads & refill Ogre Bellows [Recipe for Disaster]
+  "9296b53261": "recipefordisasterskrachuglogwee"
+  # Talk to Rantz (2) [Recipe for Disaster]
+  "8d7337c661": "recipefordisasterskrachuglogwee"
+  # Catch and cook a Raw Jubbly [Recipe for Disaster]
+  "207cb8f91d": "recipefordisasterskrachuglogwee"
+  # Give the Cooked Jubbly to Skrach Uglogwee [Recipe for Disaster]
+  "1d48a09f1b": "recipefordisasterskrachuglogwee"
+  # Inspect Awowogei & Sir Amik Varze [Recipe for Disaster]
+  "1d1a442c41": "recipefordisastermonkeyambassador"
+  # Talk to Cook (4,5,2) [Recipe for Disaster]
+  "be61343f5f": "recipefordisastersiramikvarze"
+  # Talk to Wise Old Man (3,2,5) [Recipe for Disaster]
+  "7e8db28c65": "recipefordisastersiramikvarze"
+  # Use the Sweetcorn at the Windmill to make Cornflour [Recipe for Disaster]
+  "abc4b64d21": "recipefordisastersiramikvarze"
+  # Use the Raw Chicken on the Shrine North-East [Recipe for Disaster]
+  "97701afb03": "recipefordisastersiramikvarze"
+  # Kill the Evil Chicken [Recipe for Disaster]
+  "c5f5d0dbcf": "recipefordisastersiramikvarze"

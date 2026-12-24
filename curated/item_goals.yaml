@@ -1,0 +1,1284 @@
+# What the inventory looks like once a step is done, read off the guide text by a
+# person for steps no wording rule can judge: "Sell the dagger. Buy a spade."
+#
+# have:      carried or worn, in at least that count (ids are alternatives)
+# gone:      none of these carried any more: sold, dropped, used or destroyed
+# deposit:   the gone items leave by being banked
+# empty:     the inventory emptied at a bank or deposit box
+# afterBank: judged once the bank is closed
+#
+# Leave a step out when what is carried does not prove ALL of it: a talk, a kill
+# or an action that leaves no item behind, "food", "combat gear", "as many as".
+goals:
+  # Sell Bronze Dagger, Sword, Wooden Shield & Shortbow to General Store. Buy a Spade, Chisel & Hammer.
+  # bought items held, starter weapons sold
+  "8a23a8f2c8":
+    have:
+      - {name: "Spade", ids: [952]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Hammer", ids: [2347]}
+    gone:
+      - {name: "Bronze Dagger", ids: [1205]}
+      - {name: "Bronze Sword", ids: [1277]}
+      - {name: "Wooden Shield", ids: [1171]}
+      - {name: "Shortbow", ids: [841]}
+  # Bank at Lumbridge castle top floor and deposit all
+  # deposit all
+  "0cced66418":
+    empty: true
+  # Kill a Chicken. Take Everything (Make sure you get a feather, else hop worlds and repeat)[Client of Kourend + 
+  # chicken drops held; 2 bones because rat bones are already carried
+  "0cd68d667b":
+    have:
+      - {name: "Feather", ids: [314]}
+      - {name: "Raw chicken", ids: [2138]}
+      - {name: "Bones", ids: [526], count: 2}
+  # Head north to Draynor & talk to Friendly Forester and obtain Forestry kit (right click shop and buy 1)
+  # forestry kit obtained
+  "f46e24b9c3":
+    have:
+      - {name: "Forestry kit", ids: [28136]}
+  # Bank at Draynor and Deposit all
+  # deposit all
+  "b180def9e4":
+    empty: true
+  # Bank at Draynor and deposit the Garlic & Cheese
+  # garlic and cheese banked
+  "9db23d849e":
+    gone:
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Cheese", ids: [1985]}
+    deposit: true
+  # Talk to Fortunato & buy 5 Jugs of wine. Hop worlds and buy 10 in total.
+  # 10 wines in total
+  "e3eead8e86":
+    have:
+      - {name: "Jug of wine", ids: [1993], count: 10}
+  # Destroy the lamp. You can collect this later as you can't bank it.
+  # X Marks the Spot lamp (CLUEQUEST_LAMP) destroyed
+  "90957d3c70":
+    gone:
+      - {name: "Antique lamp", ids: [23072]}
+  # Bank at Varrock West Bank and deposit all
+  # deposit all
+  "acc9a2e67f":
+    empty: true
+  # Enter Varrock Sewer and take the North-West path to collect the Demon Slayer Key - Giant rat is aggressive, ma
+  # Rovin's key is already held, so a second Silverlight key is the sewer one; Traiborn's comes much later
+  "578b1fb44c":
+    have:
+      - {name: "Silverlight key", ids: [2399, 2400, 2401], count: 2}
+  # Bank at Varrock East bank and Deposit all
+  # deposit all
+  "539a109a39":
+    empty: true
+  # Take 2x Logs & 2x ashes after cutscene
+  # logs and ashes held
+  "86ad75cbe2":
+    have:
+      - {name: "Logs", ids: [1511], count: 2}
+      - {name: "Ashes", ids: [592], count: 2}
+  # Collect the Logs & fletch 2,100 Arrowshafts (hop between 2 worlds)
+  # 2,100 shafts held
+  "acc8776385":
+    have:
+      - {name: "Arrow shaft", ids: [52], count: 2100}
+  # Collect 11 Logs & make 10 into Planks. Make the 3 Waxwood Planks.
+  # 10 planks, 3 waxwood planks and the 11th log held
+  "5cfa279c9b":
+    have:
+      - {name: "Logs", ids: [1511]}
+      - {name: "Plank", ids: [960], count: 10}
+      - {name: "Waxwood plank", ids: [24939], count: 3}
+  # Take the 3x Logs, Rope, Pestle & Mortar & Vial of Water
+  # all listed items held
+  "39482bfeb1":
+    have:
+      - {name: "Logs", ids: [1511], count: 3}
+      - {name: "Rope", ids: [954]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Vial of water", ids: [227]}
+  # Head West and pick 2 Nettles [Ghost's Ahoy][Skippy & The Mogres]
+  # 2 nettles held
+  "56a948d81c":
+    have:
+      - {name: "Nettles", ids: [4241], count: 2}
+  # Deposit all in the bank chest
+  # deposit all
+  "f664c6d0ab":
+    empty: true
+  # Loot 28 Eclipse Reds (hop worlds)
+  # 28 Eclipse Reds held
+  "34ff59db82":
+    have:
+      - {name: "Eclipse red", ids: [29415], count: 28}
+  # Deposit all.
+  # deposit all
+  "76fb593638":
+    empty: true
+  # Loot Fly Fishing Rod, Lobster Pot, 3x Iron Bar (hop worlds), Big Fishing Net & Feather
+  # all listed loot held
+  "cadc3a1bed":
+    have:
+      - {name: "Fly fishing rod", ids: [309]}
+      - {name: "Lobster pot", ids: [301]}
+      - {name: "Iron bar", ids: [2351], count: 3}
+      - {name: "Big fishing net", ids: [305]}
+      - {name: "Feather", ids: [314]}
+  # Pick a Cabbage [Black Knight's Fortress]
+  # cabbage held
+  "a1db8dedf1":
+    have:
+      - {name: "Cabbage", ids: [1965]}
+  # Bank South and Deposit all
+  # deposit all
+  "e22b15d474":
+    empty: true
+  # Head West and trade Antonius and sell all 28 at once.
+  # all Eclipse Reds sold
+  "bf4801cd5e":
+    gone:
+      - {name: "Eclipse red", ids: [29415]}
+  # Head East after selling Eclipse reds and buy 3 Sunbeam ales from the Bartender in the pub. These give you a +1
+  # 3 ales held
+  "dcccfc8512":
+    have:
+      - {name: "Sunbeam ale", ids: [29409], count: 3}
+  # Head South to Mistrock & deposit all there
+  # deposit all
+  "f8567f1dfa":
+    empty: true
+  # Bank at Mistrock and deposit all.
+  # deposit all
+  "4cc38e4ead":
+    empty: true
+  # Withdraw: Coins, Research Notes (2 inventory Slots) / Bronze pickaxe not needed
+  # withdrawal held once bank closed
+  "133f34c1ac":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Research notes", ids: [291]}
+    afterBank: true
+  # Head North to Draynor and Deposit all
+  # deposit all
+  "3619528dc8":
+    empty: true
+  # Fish Raw Shrimps [Karamja Easy Diary] Drop Shrimps
+  # raw shrimps caught then dropped
+  "d36b23fa85":
+    gone:
+      - {name: "Raw shrimps", ids: [317]}
+  # Buy moulds: Ring, Amulet, 2x Necklace, Bracelet, Sickle, Tiara, 3x Needle & 50 Thread (from Rommik in Rimmingt
+  # all moulds, needles and thread held
+  "2bb623aec6":
+    have:
+      - {name: "Ring mould", ids: [1592]}
+      - {name: "Amulet mould", ids: [1595]}
+      - {name: "Necklace mould", ids: [1597], count: 2}
+      - {name: "Bracelet mould", ids: [11065]}
+      - {name: "Sickle mould", ids: [2976]}
+      - {name: "Tiara mould", ids: [5523]}
+      - {name: "Needle", ids: [1733], count: 3}
+      - {name: "Thread", ids: [1734], count: 50}
+  # Kill a cow & take everything
+  # all three cow drops held
+  "2e6f3bc7bc":
+    have:
+      - {name: "Cowhide", ids: [1739]}
+      - {name: "Raw beef", ids: [2132]}
+      - {name: "Bones", ids: [526]}
+  # Bank at Falador West Bank and deposit all
+  # deposit all
+  "8d7ce7cbb8":
+    empty: true
+  # Withdraw: Coins, Mind Runes, Raw Rat/Chicken/Beef, 10x Wines, Empty Bucket, Chest Key, Cheese (18 Inventory Sl
+  # withdrawal held; 18 slots matches one of each raw meat
+  "2d0a43e7c7":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Raw rat meat", ids: [2134]}
+      - {name: "Raw chicken", ids: [2138]}
+      - {name: "Raw beef", ids: [2132]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Bucket", ids: [1925]}
+      - {name: "Chest key", ids: [432]}
+      - {name: "Cheese", ids: [1985]}
+    afterBank: true
+  # Take 1 extra Rotten Apple [Mournings End Pt 1]
+  # quest apple is already used up, so one held is the extra
+  "3d1d43b1f3":
+    have:
+      - {name: "Rotten apple", ids: [1984]}
+  # Take 5 extra Pigeon Cages [One Small Favour]
+  # 5 full pigeon cages held
+  "4b7f2becde":
+    have:
+      - {name: "Pigeon cage", ids: [424], count: 5}
+  # Withdraw: Coins, Pie Dish, Pickaxe, 2x Iron Bars, 5x House Teleport Tablet, 1x Falador Teleport Tablet, 15 Win
+  # withdrawal held; 27 slots leaves exactly 4 for the sample and three vials
+  "2103964e56":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pie dish", ids: [2313]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Iron bar", ids: [2351], count: 2}
+      - {name: "Teleport to house", ids: [8013], count: 5}
+      - {name: "Falador teleport", ids: [8009]}
+      - {name: "Jug of wine", ids: [1993], count: 15}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Plague sample", ids: [418]}
+      - {name: "Liquid honey", ids: [416]}
+      - {name: "Ethenea", ids: [415]}
+      - {name: "Sulphuric broline", ids: [417]}
+    afterBank: true
+  # Trade Wydin and buy Flour and Redberries and make an Uncooked berry pie
+  # uncooked berry pie is the end product
+  "82820d8d9a":
+    have:
+      - {name: "Uncooked berry pie", ids: [2321]}
+  # Deposit all
+  # deposit all
+  "f2c761badf":
+    empty: true
+  # Buy 1x Waterskin (4) & 1 Shantay Pass
+  # full waterskin and pass held
+  "7d794cbb18":
+    have:
+      - {name: "Waterskin(4)", ids: [1823]}
+      - {name: "Shantay pass", ids: [1854]}
+  # Take his bones [Demon Slayer]
+  # captain's bones held; none carried from the bank
+  "e1ac8b1be7":
+    have:
+      - {name: "Bones", ids: [526]}
+  # Bank at Shantay pass and deposit all
+  # deposit all
+  "e667e011e9":
+    empty: true
+  # Head North and take Jug of Water [Monk's Friend]
+  # jug of water held
+  "3877df4695":
+    have:
+      - {name: "Jug of water", ids: [1937]}
+  # Bank at Yanille and Deposit all
+  # deposit all
+  "0392ed3642":
+    empty: true
+  # Deposit all at Bank Chest
+  # deposit all
+  "4466f81dc0":
+    empty: true
+  # Deposit Inventory
+  # deposit inventory
+  "e948386515":
+    empty: true
+  # Bank at Ardougne North bank. Deposit all.
+  # deposit all
+  "abc6277e02":
+    empty: true
+  # Drop Poisoned Sheep feed, Plague robes & cattleprod once done.
+  # sheep herder items dropped
+  "c5c5f87741":
+    gone:
+      - {name: "Poisoned sheep feed", ids: [279]}
+      - {name: "Plague jacket", ids: [284]}
+      - {name: "Plague trousers", ids: [285]}
+      - {name: "Cattleprod", ids: [278]}
+  # Deposit all
+  # deposit all
+  "7673ce2d62":
+    empty: true
+  # Withdraw: Mind Runes, Air Staff, Leather Gloves+Boots, Coins, 6x Logs, Rope, Barcrawl Card, 10x Wines (20 Inve
+  # withdrawal held once bank closed
+  "1fd71f849d":
+    have:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Leather boots", ids: [1061]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Logs", ids: [1511], count: 6}
+      - {name: "Rope", ids: [954]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+    afterBank: true
+  # Bank west and deposit all
+  # deposit all
+  "3a05ee84c0":
+    empty: true
+  # Withdraw: House Teleport, Coins, Mind Runes, Rope, Bark sample, Barcrawl Card, Translation book, 10 Wine (17 I
+  # withdrawal held once bank closed
+  "35c2a4bbe1":
+    have:
+      - {name: "Teleport to house", ids: [8013]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Bark sample", ids: [783]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Translation book", ids: [784]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+    afterBank: true
+  # Bank at Ardougne North Bank. Deposit everything
+  # deposit everything
+  "203fbc05be":
+    empty: true
+  # Withdraw: 10x Wines, Air Staff, Mind/6xAir/6xEarth/All Water Runes, Glarials Pebble, Rope (17 Inventory Slots)
+  # withdrawal held once bank closed
+  "d7670bdda2":
+    have:
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Air rune", ids: [556], count: 6}
+      - {name: "Earth rune", ids: [557], count: 6}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Glarial's pebble", ids: [294]}
+      - {name: "Rope", ids: [954]}
+    afterBank: true
+  # Withdraw: Coins, Mind Runes, Air Staff, Water Runes, Ghostspeak Amulet, Chronicle, Leather Gloves+Boots, Wizar
+  # withdrawal held once bank closed
+  "bb79307bc6":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Leather boots", ids: [1061]}
+      - {name: "Wizard hat", ids: [1017]}
+      - {name: "Pink skirt", ids: [1013]}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+    afterBank: true
+  # During Grand Tree, Kill Foreman and take bones [Demon Slayer]
+  # bones plus the Foreman's lumber order
+  "57ebcf3e91":
+    have:
+      - {name: "Bones", ids: [526]}
+      - {name: "Lumber order", ids: [787]}
+  # Return to Ardougne & deposit the Pineapples & bones in the South Bank
+  # pineapples and bones banked
+  "f09af68477":
+    gone:
+      - {name: "Pineapple", ids: [2114]}
+      - {name: "Bones", ids: [526]}
+    deposit: true
+  # When you go talk to Anita, take 2 Swamp toads [Tai Bwo Wannai Trio]
+  # 2 swamp toads held
+  "30f3fe36a6":
+    have:
+      - {name: "Swamp toad", ids: [2150], count: 2}
+  # Drop Glough's Key after getting the Invasion Plans
+  # key was carried and dropped
+  "4d95617033":
+    gone:
+      - {name: "Glough's key", ids: [788]}
+  # Bank and deposit inventory
+  # deposit inventory
+  "3371040a18":
+    empty: true
+  # Deposit All
+  # deposit all
+  "4ce70b4860":
+    empty: true
+  # Bank the fish
+  # fish bought in the previous step banked
+  "7ab1b91c9b":
+    gone:
+      - {name: "Raw sea bass", ids: [363]}
+      - {name: "Swordfish", ids: [371, 373]}
+      - {name: "Raw cod", ids: [341]}
+      - {name: "Raw sardine", ids: [327]}
+    deposit: true
+  # Bank West side of the Square and deposit everything
+  # deposit everything
+  "5b9c678cda":
+    empty: true
+  # Mine 4x Copper Ore [Dorics Quest]
+  # 4 copper ore held
+  "2d08376995":
+    have:
+      - {name: "Copper ore", ids: [436], count: 4}
+  # Collect another Lobster Pot and Iron Bar
+  # both held; earlier ones were banked
+  "4596c32e75":
+    have:
+      - {name: "Lobster pot", ids: [301]}
+      - {name: "Iron bar", ids: [2351]}
+  # Go downstairs into the wine cellar and through the book cases and Talk to Costumer to get Costume Needle
+  # costume needle received from the Costumer
+  "2251d490f3":
+    have:
+      - {name: "Costume needle", ids: [29920]}
+  # Bank and deposit all
+  # deposit all
+  "756bf79c93":
+    empty: true
+  # Withdraw: Coins, Chronicle, Barcrawl Card, all Wines
+  # withdrawal held once bank closed
+  "3044bb563b":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Jug of wine", ids: [1993]}
+    afterBank: true
+  # Collect a Bucket of Wax at the Bees [Merlin's Crystal] (Drop Insect Repellant)
+  # wax held, repellent dropped
+  "a1d7a37d6f":
+    have:
+      - {name: "Bucket of wax", ids: [30]}
+    gone:
+      - {name: "Insect repellent", ids: [28]}
+  # Bank at Camelot Bank. Deposit All
+  # deposit all
+  "c92d767f9f":
+    empty: true
+  # Kill a cow & take cowhide during or after the quest
+  # cowhide held
+  "c45be6eb27":
+    have:
+      - {name: "Cowhide", ids: [1739]}
+  # Withdraw: Coins, Desert Robes/boots (buy new ones from Shantay Pass), Chronicle
+  # withdrawal held once bank closed
+  "a3fe20d925":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Desert shirt", ids: [1833]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Desert boots", ids: [1837]}
+      - {name: "Chronicle", ids: [13660]}
+    afterBank: true
+  # Drop Waterskins/Jugs
+  # waterskins and jugs dropped
+  "330058a62e":
+    gone:
+      - {name: "Waterskin", ids: [1823, 1825, 1827, 1829, 1831]}
+      - {name: "Jug", ids: [1935, 1937]}
+  # Withdraw: Coins, Chaos Runes, Air Staff, Leather Gloves, 10x Empty Bucket, Barcrawl, Unstamped Letter (16 Inve
+  # withdrawal held once bank closed
+  "766bab6c6a":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Bucket", ids: [1925], count: 10}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Unstamped letter", ids: [682]}
+    afterBank: true
+  # Safespot the Tough Guy in the Camel pen. Take the Willow Blackjack & bones [Demon Slayer]
+  # Tough Guy's blackjack and bones held
+  "d3a0404ce3":
+    have:
+      - {name: "Willow blackjack", ids: [4600]}
+      - {name: "Bones", ids: [526]}
+  # Safespot the Bandit Champion over a chair. Take the bones & Adamant Scimitar[Demon Slayer]
+  # scimitar held; 2 bones because the Tough Guy's are already carried
+  "51a3288f95":
+    have:
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Bones", ids: [526], count: 2}
+  # After you obtain Specimen Jar during quest, search Specimen tray until you obtain Charcoal
+  # specimen jar and charcoal held
+  "ecdea202d8":
+    have:
+      - {name: "Specimen jar", ids: [669]}
+      - {name: "Charcoal", ids: [973]}
+  # Withdraw: Coins, Willow Blackjack, 2 Law, 2 Water, 23x Wines
+  # every withdrawn item pinned
+  "85d2f03916":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Willow blackjack", ids: [4600]}
+      - {name: "Law rune", ids: [563], count: 2}
+      - {name: "Water rune", ids: [555], count: 2}
+      - {name: "Jug of wine", ids: [1993], count: 23}
+    afterBank: true
+  # Light Candle & Drop Tinderbox
+  # lit candle held and tinderbox dropped
+  "618640148d":
+    have:
+      - {name: "Lit candle", ids: [33]}
+    gone:
+      - {name: "Tinderbox", ids: [590]}
+  # Buy 5,300 Feathers from the Shilo Village fishing shop. Go up the ladder and buy a ticket from Seravel (1)
+  # both purchases held
+  "c2f0c7016e":
+    have:
+      - {name: "Feather", ids: [314], count: 5300}
+      - {name: "Ship ticket", ids: [621]}
+  # Collect 4x Super Antipoison (1) and decant into 4 dose potion
+  # the decanted 4-dose potion is the end result
+  "afac0c296d":
+    have:
+      - {name: "Super antipoison(4)", ids: [2448]}
+  # Mine a limestone as you pass
+  # mined limestone held
+  "4fb6ab3456":
+    have:
+      - {name: "Limestone", ids: [3211]}
+  # Take Wolf Bones. Drop Wolfbane
+  # bones taken, Wolfbane dropped
+  "50e3e275f7":
+    have:
+      - {name: "Wolf bones", ids: [2859]}
+    gone:
+      - {name: "Wolfbane", ids: [2952]}
+  # Withdraw: Steel Axe, Guam, 15 Swamp Tar, Pestle & Mortar, Tinderbox, (5 Inventory Slots)
+  # every withdrawn item pinned
+  "6b8a3c6e61":
+    have:
+      - {name: "Steel axe", ids: [1353]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Tinderbox", ids: [590]}
+    afterBank: true
+  # Buy at least 4x Jute seeds, 1x Marigold seeds, 6x Onion seeds, 6x Cabbage seeds for [Kandarin Easy Diary and G
+  # explicit 'at least' amounts of each seed
+  "6cb4b9782f":
+    have:
+      - {name: "Jute seed", ids: [5306], count: 4}
+      - {name: "Marigold seed", ids: [5096]}
+      - {name: "Onion seed", ids: [5319], count: 6}
+      - {name: "Cabbage seed", ids: [5324], count: 6}
+  # Chop 5 Branches [Fremennik Trials/RFD]
+  # Lost City tree, so dramen branches; 3692 in items is the wrong branch
+  "cbc043c1d6":
+    have:
+      - {name: "Dramen branch", ids: [771], count: 5}
+  # Deposit 15 Pineapple into compost bin
+  # pineapples leave the inventory into the compost bin; bank does not count
+  "47ddb1b24e":
+    gone:
+      - {name: "Pineapple", ids: [2114]}
+  # Withdraw at Varrock east bank: Plague Sample, Touch Paper. Bank the bows
+  # two items withdrawn and both bow types banked
+  "9722f4dc74":
+    have:
+      - {name: "Plague sample", ids: [418]}
+      - {name: "Touch paper", ids: [419]}
+    gone:
+      - {name: "Oak longbow", ids: [845]}
+      - {name: "Willow longbow", ids: [847]}
+    deposit: true
+    afterBank: true
+  # You take a spade from the ground during Ernest the Chicken, dig the skull
+  # the skull is only obtained by digging it up
+  "479173d76b":
+    have:
+      - {name: "Draynor skull", ids: [7408]}
+  # Bank at Zanaris, Deposit all
+  # deposit all, nothing after
+  "b11622c2c6":
+    empty: true
+  # Withdraw: Pickaxe, Guam, 15 Swamp Tar, Pestle & Mortar, Small Fishing Net, Swamp Paste
+  # every withdrawn item pinned, any pickaxe
+  "70b5f57a9d":
+    have:
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Swamp paste", ids: [1941]}
+    afterBank: true
+  # Withdraw: Best usable Axe (Rune at 41+ Woodcutting, otherwise Adamant), Guam, 15 Tar, Pestle & Mortar (4 Inven
+  # text names the two axe choices; the rest is pinned
+  "bf7a3208b4":
+    have:
+      - {name: "Rune or adamant axe", ids: [1359, 1357]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+    afterBank: true
+  # Take cat out of ardy south bank
+  # grown or overgrown cat taken from bank; kittens excluded
+  "892b55ba86":
+    have:
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568, 1569, 1570, 1571, 1572]}
+    afterBank: true
+  # Get new Kitten from Gertrude
+  # any colour of new kitten held
+  "a9ed1072d5":
+    have:
+      - {name: "Pet kitten", ids: [1555, 1556, 1557, 1558, 1559, 1560]}
+  # Bank anywhere and deposit all.
+  # deposit all, nothing after
+  "f10e1e4e78":
+    empty: true
+  # Dive without Apparatus and collect 2-4 Seaweed Spores while fletching Headless Arrows
+  # The text also names fletching Headless Arrows, which the proposal left out. Requiring at least one headless arrow covers it; a later step in the same bank says to fletch the rest, so the full amount is not needed here.
+  "4acac3ac92":
+    have:
+      - {name: "Seaweed spore", ids: [21490], count: 2}
+      - {name: "Headless arrow", ids: [53]}
+  # Trade Saro & buy Adamant Chainbody South[Song of the Elves]
+  # purchase held; 'South' is the shop location
+  "a9137777f9":
+    have:
+      - {name: "Adamant chainbody", ids: [1111]}
+  # Buy 77 Steel & Iron Warhammers from Vigr [Giants Foundry]
+  # strict reading, 77 of each, proves it under either reading
+  "9bc4aae2ed":
+    have:
+      - {name: "Steel warhammer", ids: [1339], count: 77}
+      - {name: "Iron warhammer", ids: [1335], count: 77}
+  # Buy Adamant and Rune Pickaxe from Tati
+  # both pickaxes held
+  "b5d098f550":
+    have:
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Rune pickaxe", ids: [1275]}
+  # Buy 100 Gold from Blast Furnace
+  # Blast Furnace shop sells ore, so gold ore
+  "41d1325588":
+    have:
+      - {name: "Gold ore", ids: [444], count: 100}
+  # Withdraw: 3 Oak Logs, Wool, 10 nails, Hammer, Chisel, Bucket of Water
+  # every withdrawn item pinned, any metal nails
+  "23936ff03d":
+    have:
+      - {name: "Oak logs", ids: [1521], count: 3}
+      - {name: "Wool", ids: [1737]}
+      - {name: "Nails", ids: [4819, 4820, 1539, 4821, 4822, 4823, 4824], count: 10}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Bucket of water", ids: [1929]}
+    afterBank: true
+  # Withdraw: Guam, Pestle & Mortar, 15 Swamp Tar, Feathers, Fly Fishing Rod (5 Inventory slots)
+  # every withdrawn item pinned
+  "14b6b4929e":
+    have:
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Feather", ids: [314]}
+      - {name: "Fly fishing rod", ids: [309]}
+    afterBank: true
+  # Bank all the fish
+  # fish caught were trout and salmon; none left, raw or cooked
+  "91d1d5bca2":
+    gone:
+      - {name: "Trout and salmon", ids: [335, 331, 333, 329]}
+    deposit: true
+  # Kill a bat & take bones [Watchtower Quest]
+  # bones come from the killed bat
+  "fa2af06591":
+    have:
+      - {name: "Bat bones", ids: [530]}
+  # Mine a Gold Ore to complete Karamja Easy Diary
+  # mined ore held
+  "03c7e6fba6":
+    have:
+      - {name: "Gold ore", ids: [444]}
+  # Deposit Bullseye Lantern
+  # lantern in any state banked
+  "227100ff02":
+    gone:
+      - {name: "Bullseye lantern", ids: [4548, 4550, 4546, 4544]}
+    deposit: true
+  # Mine 4 Clay and make Soft Clay
+  # soft clay is the end result
+  "0ae1aed8de":
+    have:
+      - {name: "Soft clay", ids: [1761], count: 4}
+  # Withdraw: Rune Axe, Guam, Pestle & Mortar, 15 Swamp Tar
+  # every withdrawn item pinned
+  "c1cb78be05":
+    have:
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+    afterBank: true
+  # Buy Black Full Helmet & Plate legs [Heroes Quest/Kings Ransom]
+  # both purchases held
+  "f511359989":
+    have:
+      - {name: "Black full helm", ids: [1165]}
+      - {name: "Black platelegs", ids: [1077]}
+  # Kill 20 Blue Dragons and only take the bones
+  # one guaranteed bone per dragon, so 20 bones means 20 kills
+  "a3af60e381":
+    have:
+      - {name: "Dragon bones", ids: [536], count: 20}
+  # Withdraw: Scorpion Cage, Coins, Ardy Cloak, Dramen Staff, Pickaxe, games necklace, Nulodion Notes, Ammo Mould 
+  # every withdrawn item pinned
+  "42498d5c26":
+    have:
+      - {name: "Scorpion cage", ids: [456, 457, 458, 459, 460, 461, 462, 463]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124, 20760]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Games necklace", ids: [3867, 3865, 3863, 3861, 3859, 3857, 3855, 3853]}
+      - {name: "Nulodion's notes", ids: [3]}
+      - {name: "Ammo mould", ids: [4]}
+    afterBank: true
+  # Catch the Scorpion right after going through the gate where there's an Agility icon on the minimap (use the ca
+  # cage id shows the Barbarian Outpost scorpion is caught
+  "9dfa1e4184":
+    have:
+      - {name: "Scorpion cage with the Outpost scorpion", ids: [458, 460, 461, 463]}
+  # Buy a Runite & Mithril Spear from Mount Karuulm Weapon Shop
+  # both spears held
+  "c73c10d0d2":
+    have:
+      - {name: "Rune spear", ids: [1247, 1261, 5714, 5728, 3175]}
+      - {name: "Mithril spear", ids: [1243, 1257, 3173, 5710, 5724]}
+  # Buy 150 Steel Warhammers & Battleaxes by Konar(150 total. DO NOT need 150 of each)[Giants Foundry]
+  # text says 150 total across the two
+  "bbcac55061":
+    have:
+      - {name: "Steel warhammers and battleaxes", ids: [1339, 1365], count: 150}
+  # Pick the bones back up
+  # 25 withdrawn and 3 dropped, so 25 again only after picking them up
+  "c665fb95cb":
+    have:
+      - {name: "Bones", ids: [526], count: 25}
+  # Pick 3 Black mushrooms from the ground, use pestle and mortar on them, then use the vial with black dye on you
+  # The proposal accepted an unground black mushroom (4620) as the third item, but the text says to use the pestle and mortar on all 3 mushrooms. Only the finished dye (4622) or the dyed Silverlight (6745) proves the third was processed.
+  "39e1c8884c":
+    have:
+      - {name: "Black desert shirt", ids: [6750]}
+      - {name: "Black desert robe", ids: [6752]}
+      - {name: "Third black dye or dyed Silverlight", ids: [4622, 6745]}
+  # Buy from Culinoromancer Chest: 2x Bucket of Milk, Flour, Egg, 4x Cheese, 1x Grapes
+  # all purchases held
+  "59a218baf5":
+    have:
+      - {name: "Bucket of milk", ids: [1927], count: 2}
+      - {name: "Pot of flour", ids: [1933]}
+      - {name: "Egg", ids: [1944]}
+      - {name: "Cheese", ids: [1985], count: 4}
+      - {name: "Grapes", ids: [1987]}
+  # Cross the bridge in the north room and pick up the lever while weighing less than 0kg
+  # Temple of Ikov lever is only across the bridge
+  "6be12ac325":
+    have:
+      - {name: "Lever", ids: [83]}
+  # Withdraw: 1 Law, 3 Air, 1 Fire Rune, Karambawns, 20 Limpwurt Roots, (I hope you were farming them lad)
+  # every withdrawn item pinned
+  "abd2d106d7":
+    have:
+      - {name: "Law rune", ids: [563]}
+      - {name: "Air rune", ids: [556], count: 3}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Cooked karambwan", ids: [3144]}
+      - {name: "Limpwurt root", ids: [225], count: 20}
+    afterBank: true
+  # Bank at Port Phasmatys and deposit all
+  # deposit all, nothing after
+  "715847aad4":
+    empty: true
+  # Get the Obsidian Star
+  # made from the obsidian amulet, so it proves the step under either reading
+  "14a4021e4b":
+    have:
+      - {name: "Star amulet", ids: [4183]}
+  # Return to the farm and buy 2 undead chickens for 20 ecto tokens [Animal Magnetism]
+  # both chickens held
+  "d73a790e9a":
+    have:
+      - {name: "Undead chicken", ids: [10487], count: 2}
+  # Bank at Port Phasmatys and deposit all
+  # deposit all, nothing after
+  "ce5f98f9e4":
+    empty: true
+  # Talk to Necrovarus Take the key he drops & open the door upstairs for his robes
+  # robes are behind the door the key opens
+  "874cd6b5f1":
+    have:
+      - {name: "Mystical robes", ids: [4247]}
+  # Withdraw: Coins, Remaining Dragon Bones, Pots, Ectophial, Ghostspeak Amulet
+  # all pinned; unstated amounts accepted once bank is closed
+  "bbb6983c02":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Dragon bones", ids: [536]}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+    afterBank: true
+  # Drop Conductor Mould
+  # pure drop; making the conductor keeps the mould
+  "9800496f4f":
+    gone:
+      - {name: "Conductor mould", ids: [4200]}
+  # Buy Steel & Mithril Full Helmet [Song of the Elves][Warriors Guild]
+  # both helmets held
+  "a2f566ee57":
+    have:
+      - {name: "Steel full helm", ids: [1157]}
+      - {name: "Mithril full helm", ids: [1159]}
+  # Catch the Scorpion, it should be upstairs around the ladder [Scorpion Catcher] (Use the cage on the scorpion)
+  # cage id shows the Monastery scorpion is caught
+  "39a1f3489a":
+    have:
+      - {name: "Scorpion cage with the Monastery scorpion", ids: [459, 461, 462, 463]}
+  # Take Monk Robes (if inventory is full equip some stuff)
+  # both robe pieces carried or worn
+  "8df8cd8325":
+    have:
+      - {name: "Monk's robe top", ids: [544]}
+      - {name: "Monk's robe", ids: [542]}
+  # Kill a Goat & take goat horn
+  # horn only comes from the killed goat
+  "e58cb8a306":
+    have:
+      - {name: "Desert goat horn", ids: [9735]}
+  # Once you get teleported into Sophanem Enter Pyramid Plunder & loot any Artefact [Desert Easy Diary]
+  # any artefact carried proves entering and looting
+  "78afc1e28f":
+    have:
+      - {name: "Pyramid Plunder artefact", ids: [9026, 9028, 9030, 9032, 9034, 9036, 9038, 9040, 9042]}
+  # Withdraw the first map piece and combine the three map pieces [Dragon Slayer]
+  # combined map proves all three pieces were joined
+  "fddf27bc2c":
+    have:
+      - {name: "Crandor map", ids: [1538]}
+    afterBank: true
+  # Drop 3x Food to withdraw Seed Dibber/Rake/Ultracompost from Tool Leprechaun
+  # tools not in this trip's withdraw, so holding all three means leprechaun was used
+  "e7e6349cae":
+    have:
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Ultracompost", ids: [21483]}
+  # Pick up some Red Spider Eggs [Varrock Medium Diary]
+  # 'some' = at least one; one is needed for the strength potion diary
+  "b26b65a8eb":
+    have:
+      - {name: "Red spiders' eggs", ids: [223]}
+  # Pick the Marigold
+  # harvested marigolds carried
+  "b68fbb32da":
+    have:
+      - {name: "Marigolds", ids: [6010]}
+  # Withdraw: Coins, Dueling Ring, a knife, log or axe, ardy cloak, dramen staff.
+  # all items pinned; log and axe are alternatives
+  "ed83e08038":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2566, 2564, 2562, 2560, 2558, 2556, 2554, 2552]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Log or axe", ids: [1511, 1521, 1519, 1517, 1515, 1513, 6333, 6332, 23673, 28220, 20011, 25110, 25066, 13241, 25371, 13242, 25378, 6739, 28217, 1359, 28214, 23279, 1357, 28211, 1355, 28208, 1361, 28205, 1353, 28202, 1349, 28199, 1351, 28196]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124, 20760]}
+      - {name: "Dramen staff", ids: [772]}
+    afterBank: true
+  # Grab a barb-tailed harpoon quickly before heading to tempoross. Run south and set dead-fall trap. 100% chance 
+  # harpoon obtained from the deadfall trap
+  "37e1948129":
+    have:
+      - {name: "Barb-tail harpoon", ids: [10129]}
+  # Withdraw: Rope, 3x Bucket, Harpoon or barb-tailed harpoon if you grabbed one in previous step, Hammer
+  # all items pinned; either harpoon counts
+  "e04fee62bd":
+    have:
+      - {name: "Rope", ids: [954]}
+      - {name: "Bucket", ids: [1925], count: 3}
+      - {name: "Harpoon or barb-tail harpoon", ids: [311, 10129]}
+      - {name: "Hammer", ids: [2347]}
+    afterBank: true
+  # Buy Shantay Pass, 6x Waterskin (4) & 15 Empty bucket packs from Shantay Guard (Ruins of Unkah)
+  # all purchases carried
+  "7b5c1ae13b":
+    have:
+      - {name: "Shantay pass", ids: [1854]}
+      - {name: "Waterskin(4)", ids: [1823], count: 6}
+      - {name: "Empty bucket pack", ids: [22660], count: 15}
+  # Deposit the buckets on Drew
+  # buckets carried then gone outside a bank = handed to Drew
+  "a4bb180b0b":
+    gone:
+      - {name: "Bucket", ids: [1925]}
+  # Take all 5 Coloured Balls [Death Plateau]
+  # one of each of the five Death Plateau balls
+  "62a11e7cd0":
+    have:
+      - {name: "Red stone ball", ids: [3109]}
+      - {name: "Blue stone ball", ids: [3110]}
+      - {name: "Yellow stone ball", ids: [3111]}
+      - {name: "Purple stone ball", ids: [3112]}
+      - {name: "Green stone ball", ids: [3113]}
+  # Mine 1x Essence Block & convert it to a dark essence Block
+  # converted block proves mining and converting
+  "5ca2ca9eba":
+    have:
+      - {name: "Dark essence block", ids: [13446]}
+  # Kill 3x Unicorns as you pass (at the magic trees) and take the unicorn horns
+  # three horns = three unicorns killed; none withdrawn before
+  "853008a6cc":
+    have:
+      - {name: "Unicorn horn", ids: [237], count: 3}
+  # Kill Jail Guard & take the Jail Key [Mourning’s End Pt 2]
+  # key drops from the jail guard
+  "5d653f1146":
+    have:
+      - {name: "Jail key", ids: [1591]}
+  # Kill a Blue Dragon with Water Blast. Take the Dragon Bone [Watchtower Quest]
+  # bones from the blue dragon; none withdrawn for this trip
+  "4f35dd7851":
+    have:
+      - {name: "Dragon bones", ids: [536]}
+  # Kill a Baby Dragon. Take the Baby Dragon Bone [Mournings End Pt 2]
+  # bones from the baby dragon
+  "e209d928cf":
+    have:
+      - {name: "Babydragon bones", ids: [534]}
+  # Kill Fire Bird and take Fire Feather
+  # feather only comes from the bird
+  "b31f9a7c78":
+    have:
+      - {name: "Fire feather", ids: [1583]}
+  # Buy Black platebody from Horvik and buy Black full helm & Black platelegs from Valaine
+  # all three bought pieces carried
+  "d6a4cc2fa8":
+    have:
+      - {name: "Black platebody", ids: [1125]}
+      - {name: "Black full helm", ids: [1165]}
+      - {name: "Black platelegs", ids: [1077]}
+  # Withdraw: Oak longbow, Iron Bar, Ardy Cloak, Dramen Staff, Coins, Logs, Any ring (Keep 1 gold ring), Rake, Run
+  # all items pinned; ring limited to plain gold/gem rings so a worn utility ring does not count
+  "18beeff068":
+    have:
+      - {name: "Oak longbow", ids: [845]}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124, 20760]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Logs", ids: [1511]}
+      - {name: "Any plain ring", ids: [1635, 1637, 1639, 1641, 1643]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Rune pickaxe", ids: [1275]}
+    afterBank: true
+  # Buy Steel, Black Platebody from Horvik [Song of the Elves][Kings Ransom]
+  # both platebodies bought and carried
+  "0240312545":
+    have:
+      - {name: "Steel platebody", ids: [1119]}
+      - {name: "Black platebody", ids: [1125]}
+  # Bank and Deposit steel and black platebody and grab a fly fishing rod + feathers
+  # platebodies banked, rod and feathers taken
+  "1626004298":
+    have:
+      - {name: "Fly fishing rod", ids: [309]}
+      - {name: "Feather", ids: [314]}
+    gone:
+      - {name: "Steel platebody", ids: [1119]}
+      - {name: "Black platebody", ids: [1125]}
+    deposit: true
+    afterBank: true
+  # Kill a cow and take the cowhide [Mournings End Pt 1]
+  # cowhide from the cow; none withdrawn before
+  "da3fa0139f":
+    have:
+      - {name: "Cowhide", ids: [1739]}
+  # Pick Banana. Use Knife on Banana. Use Banana on Rum.
+  # final product proves pick, slice and use
+  "abc929ee83":
+    have:
+      - {name: "Karamjan rum with sliced banana", ids: [3164]}
+  # Withdraw: Pickaxe, Guam, Swamp Tar, Pestle & Mortar, Chisel (5 Inventory Slots)
+  # all five items pinned
+  "a93d585baf":
+    have:
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Chisel", ids: [1755]}
+    afterBank: true
+  # Mine Gem Rocks until 4x Red Topaz [Karamja Medium Diary][Legends Quest]
+  # four topaz carried
+  "d6858085ad":
+    have:
+      - {name: "Red topaz (cut or uncut)", ids: [1629, 1613], count: 4}
+  # Mine Gem Rocks until 5x+ Jades [Necklaces of Passage][Legends Quest]
+  # explicit lower bound of five jades
+  "557c9d0247":
+    have:
+      - {name: "Jade (cut or uncut)", ids: [1627, 1611], count: 5}
+  # Withdraw: Karamja Rum, Knife, Mithril Spear, All Karambwanji, Pestle & Mortar, 4x Logs, Skewered Chompy, Tinde
+  # every item pinned; karambwanji corrected to raw, rum may already hold the banana
+  "e7aae9b9ef":
+    have:
+      - {name: "Karamjan rum", ids: [431, 3164]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Mithril spear", ids: [1243]}
+      - {name: "Raw karambwanji", ids: [3150]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Logs", ids: [1511], count: 4}
+      - {name: "Skewered chompy", ids: [7230]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Toadflax", ids: [2998], count: 2}
+      - {name: "Swamp toad", ids: [2150], count: 2}
+      - {name: "Dorgeshuun (bone) crossbow", ids: [8880]}
+      - {name: "Bone bolts", ids: [8882]}
+      - {name: "Jogre bones", ids: [3125]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124, 20760]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ring of dueling", ids: [2566, 2564, 2562, 2560, 2558, 2556, 2554, 2552]}
+      - {name: "Teasing stick", ids: [10029]}
+      - {name: "Karambwan vessel", ids: [3157, 3159], count: 2}
+    afterBank: true
+  # Kill a Jungle Spider and Collect a spider carcass (use machete on thatching spar for skewer) Cook this for Dia
+  # cooked spider proves carcass, skewer and cooking
+  "846b3c5a4e":
+    have:
+      - {name: "Cooked spider on stick", ids: [6297]}
+  # Cut Dense Forest until Gout Tuber (These roll the highest Gout Tuber:Time chance)[You can also do this wheneve
+  # step ends when the tuber is obtained
+  "5e89ead0ee":
+    have:
+      - {name: "Gout tuber", ids: [6311]}
+  # Eat the fish pie & catch a Karambwan [Karamja Medium Diary]
+  # karambwan caught and pie eaten
+  "2ed96347f7":
+    have:
+      - {name: "Raw karambwan", ids: [3142]}
+    gone:
+      - {name: "Fish pie", ids: [7188, 7190]}
+  # Cut the pineapple into chunks
+  # chunks prove the cut
+  "94ed34eec7":
+    have:
+      - {name: "Pineapple chunks", ids: [2116]}
+  # USE the pineapple chunks on the vodka and use the vodka pineapple chunks on the Aviary Hatch to get a Drunk pa
+  # parrot is the end product
+  "20760950d4":
+    have:
+      - {name: "Drunk parrot", ids: [3266]}
+  # Collect 3x Goutweed with Protect from Missiles for 0 damage
+  # three goutweed carried
+  "9618390073":
+    have:
+      - {name: "Goutweed", ids: [3261], count: 3}
+  # From Jossik get a Unholy book, then buy Book of War & Book of Law
+  # Jossik hands out damaged versions; all three carried
+  "69468277d0":
+    have:
+      - {name: "Unholy book (damaged or complete)", ids: [3841, 3842]}
+      - {name: "Book of war (damaged or complete)", ids: [12607, 12608]}
+      - {name: "Book of law (damaged or complete)", ids: [12609, 12610]}
+  # Mine a Silver Ore
+  # ore mined; none withdrawn for this trip
+  "26e53de0a4":
+    have:
+      - {name: "Silver ore", ids: [442]}
+  # Get a pet Rock from Askeladden
+  # rock carried
+  "2a35f2b23c":
+    have:
+      - {name: "Pet rock", ids: [3695]}
+  # Buy 2x beer in the Dragon's Inn
+  # two beers carried
+  "f830715aa3":
+    have:
+      - {name: "Beer", ids: [1917], count: 2}
+  # kill a Bat in the dungeon. Take the bones.
+  # bones from the bat; none withdrawn for this trip
+  "baa3360704":
+    have:
+      - {name: "Bat bones", ids: [530]}
+  # Use Redberries on bottled water, then use whiteberries to get pink dye
+  # dye is the end product
+  "197e305c9f":
+    have:
+      - {name: "Pink dye", ids: [6955]}
+  # Get the Wizards Head
+  # head carried
+  "5d19f7c985":
+    have:
+      - {name: "Wizard's head", ids: [6957]}
+  # Talk to Arianwyn until you get the Elf Teleport Crystal
+  # Step ends when the teleport crystal is received; none is carried before
+  "8c35813f1d":
+    have:
+      - {name: "Teleport crystal", ids: [6099, 6100, 6101, 6102, 13102]}
+  # Use all dyes on Empty Ogre Bellows & catch 4 coloured toads
+  # One toad of each colour proves all four dyes were used on the bellows
+  "f7b962a71c":
+    have:
+      - {name: "Red toad", ids: [6090]}
+      - {name: "Blue toad", ids: [6089]}
+      - {name: "Yellow toad", ids: [6091]}
+      - {name: "Green toad", ids: [6092]}
+  # Search the Bookcases behind Arianwyn and take a copy of Prifddinas' history [MEP2 Item]
+  # The book is taken from the bookcase
+  "d0f73d7902":
+    have:
+      - {name: "Prifddinas' history", ids: [6073]}
+  # Grind the Cod/Kelp & Crab Meat. Cut the bread into Chunks
+  # All four processed ingredients exist; knife on bread makes breadcrumbs
+  "5662938196":
+    have:
+      - {name: "Ground cod", ids: [7528]}
+      - {name: "Ground kelp", ids: [7517]}
+      - {name: "Ground crab meat", ids: [7527]}
+      - {name: "Breadcrumbs", ids: [7515]}
+  # Make & cook a fish cake
+  # The cooked fishcake is the result of making and cooking
+  "8a3d5b9192":
+    have:
+      - {name: "Cooked fishcake", ids: [7530]}
+  # Drop Bucket
+  # Pure drop step
+  "9bcede6b06":
+    gone:
+      - {name: "Bucket", ids: [1925]}
+  # Make an Amulet of strength & Buy Rune Gloves
+  # Amulet made and gloves bought
+  "d6c8048f9c":
+    have:
+      - {name: "Amulet of strength", ids: [1725]}
+      - {name: "Rune gloves", ids: [7460]}
+  # Catch Gourmet implings until Chef's Delight
+  # Step ends when Chef's delight is looted; only the normal version is in the gourmet impling table
+  "0242483bc8":
+    have:
+      - {name: "Chef's delight", ids: [5755]}
+  # Catch 3x Sunlight Antelopes (Keep the fur)
+  # Three kept furs prove three catches
+  "6e910ade30":
+    have:
+      - {name: "Sunlight antelope fur", ids: [29177], count: 3}
+  # Withdraw: Coins, Insect net/Magic Net
+  # Withdraw list fully pinned; either net satisfies it
+  "ea173ac709":
+    have:
+      - {name: "Coins", ids: [995]}
+      - {name: "Butterfly net / Magic butterfly net", ids: [10010, 11259]}
+    afterBank: true
+  # Trade Baba Yaga & buy Lunar Signet & 11,000 Astrals Runes
+  # Both purchases held
+  "54ef7495dc":
+    have:
+      - {name: "Lunar signet", ids: [20613]}
+      - {name: "Astral rune", ids: [9075], count: 11000}
+  # Bank at Castle Wars via your Jewellery box and withdraw: 10x Limestone Bricks, Magic Stone, 5000 Blood & Soul 
+  # Withdraw list fully pinned
+  "866237080a":
+    have:
+      - {name: "Limestone brick", ids: [3420], count: 10}
+      - {name: "Magic stone", ids: [8788]}
+      - {name: "Blood rune", ids: [565], count: 5000}
+      - {name: "Soul rune", ids: [566], count: 5000}
+      - {name: "Arceuus signet", ids: [20615]}
+    afterBank: true
+  # Withdraw: Wily Cat, Stews, Pharaoh’s Sceptre, Ancient Signet, Lunar Signet, 10000 Astral Runes, Hammer, Crysta
+  # Withdraw list fully pinned; plain stew is what the spice is added to
+  "a7d72c520d":
+    have:
+      - {name: "Wily cat", ids: [6555, 6556, 6557, 6558, 6559, 6560, 7585]}
+      - {name: "Stew", ids: [2003]}
+      - {name: "Pharaoh's sceptre", ids: [9044, 9046, 9048, 9050, 13074, 13075, 13076, 13077, 13078, 26945]}
+      - {name: "Ancient signet", ids: [20611]}
+      - {name: "Lunar signet", ids: [20613]}
+      - {name: "Astral rune", ids: [9075], count: 10000}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Crystal saw", ids: [9625]}
+    afterBank: true
+  # Withdraw: 10x Prayer Potions (4), 10x Super Restores (4) & 2x Marble Blocks
+  # Withdraw list fully pinned, 4-dose only
+  "a05d05ba3c":
+    have:
+      - {name: "Prayer potion(4)", ids: [2434], count: 10}
+      - {name: "Super restore(4)", ids: [3024], count: 10}
+      - {name: "Marble block", ids: [8786], count: 2}
+    afterBank: true
+  # Withdraw: Pickaxe, Varrock Armour 2, Desert Robe Bottom & Boots, Camulet, Knife, Teak Log, Astral, Fire, Water
+  # Withdraw list fully pinned
+  "26ff2b1388":
+    have:
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Varrock armour 2", ids: [13105]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Desert boots", ids: [1837]}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Teak logs", ids: [6333]}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Rune pouch", ids: [12791, 24416, 27281, 27509]}
+      - {name: "Waterskin", ids: [1831, 1829, 1827, 1825, 1823], count: 3}
+    afterBank: true
+  # Sell 29,000 Chaos Runes for Tokkul & buy an Onyx (wear the Karamja Gloves so they cost 260,000 Tokkul
+  # Uncut onyx bought and the chaos runes sold
+  "d88580074d":
+    have:
+      - {name: "Uncut onyx", ids: [6571]}
+    gone:
+      - {name: "Chaos rune", ids: [562]}
+  # Cut the onyx
+  # Cut onyx held, uncut one gone
+  "8a9f27f955":
+    have:
+      - {name: "Onyx", ids: [6573]}
+    gone:
+      - {name: "Uncut onyx", ids: [6571]}
+  # When you get it, teleport to Edgeville and make the Onyx Amulet of the Furnace
+  # The amulet can only be held after it is made
+  "ae0dd1a2a6":
+    have:
+      - {name: "Onyx amulet", ids: [6579, 6581]}
+  # Buy and smelt 150+ Silver Bars
+  # Explicit lower bound of 150 bars
+  "bbc941258d":
+    have:
+      - {name: "Silver bar", ids: [2355], count: 150}
+  # Withdraw: Air Staff, Law Runes, Earth Runes, Coins, Noted Soft Clay
+  # Withdraw list fully pinned; any air-providing staff serves
+  "fb862fe1f9":
+    have:
+      - {name: "Air staff", ids: [1397, 1405, 1381, 11998, 12000, 20736, 20739, 20730, 20733]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Soft clay", ids: [1761]}
+    afterBank: true
+  # Kill Soldiers from (Tier 1) -> (Tier 5). Drop the obsolete sets when upgraded
+  # Full tier 5 set held and every tier 1-4 piece gone
+  "acca8df03b":
+    have:
+      - {name: "Shayzien gloves (5)", ids: [13377]}
+      - {name: "Shayzien boots (5)", ids: [13378]}
+      - {name: "Shayzien helm (5)", ids: [13379]}
+      - {name: "Shayzien greaves (5)", ids: [13380]}
+      - {name: "Shayzien body (5)", ids: [13381]}
+    gone:
+      - {name: "Shayzien armour (1)", ids: [13357, 13358, 13359, 13360, 13361]}
+      - {name: "Shayzien armour (2)", ids: [13362, 13363, 13364, 13365, 13366]}
+      - {name: "Shayzien armour (3)", ids: [13367, 13368, 13369, 13370, 13371]}
+      - {name: "Shayzien armour (4)", ids: [13372, 13373, 13374, 13375, 13376]}
+  # Kill Frost Nagua’s until you get Pendant of Ates (OPTIONAL: Glacial Temotli’s)
+  # 'Kill Frost Nagua's until you get Pendant of Ates' ends with the drop, which the wiki confirms is an untradeable drop received as the inert version. It is not carried before. The bracketed Glacial Temotli part is explicitly optional and separate.
+  "54d01adb3e":
+    have:
+      - {name: "Pendant of ates", ids: [29892, 29893]}
+  # Withdraw: Adamant Pickaxe, Knife, Teak Log, 1Mil Coins, Camulet, 3x waterskin, Humidify Runes
+  # Withdraw list fully pinned; Humidify costs 1 astral, 3 water, 1 fire
+  "08787d6a5f":
+    have:
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Teak logs", ids: [6333]}
+      - {name: "Coins", ids: [995], count: 1000000}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Waterskin", ids: [1831, 1829, 1827, 1825, 1823], count: 3}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Water rune", ids: [555], count: 3}
+      - {name: "Fire rune", ids: [554]}
+    afterBank: true
+  # Complete Sheep Shearer (1,1) and collect an egg from the nearby chicken coop
+  # egg held; the quest itself is checked by quest_finishes.yaml
+  "ee16ae4463":
+    have:
+      - {name: "Egg", ids: [1944]}

@@ -34,6 +34,97 @@ INVENTORY_ACTION = {
     "then": {"required": ["source", "count", "consumed", "produced"]},
 }
 
+NAMED_ITEMS = {
+    "type": "array", "minItems": 1,
+    "items": {
+        "type": "object", "required": ["name", "ids"], "additionalProperties": False,
+        "properties": {
+            "name": {"type": "string", "minLength": 1},
+            "ids": {"type": "array", "minItems": 1, "uniqueItems": True,
+                    "items": {"type": "integer", "minimum": 0}},
+        },
+    },
+}
+
+ITEM_GOAL = {
+    "type": "object", "additionalProperties": False,
+    "properties": {
+        "have": {"type": "array", "minItems": 1, "items": {
+            "type": "object", "required": ["name", "ids"], "additionalProperties": False,
+            "properties": {**NAMED_ITEMS["items"]["properties"],
+                           "count": {"type": "integer", "minimum": 1}}}},
+        "gone": NAMED_ITEMS,
+        "deposit": {"const": True}, "empty": {"const": True}, "afterBank": {"const": True},
+    },
+    "anyOf": [{"required": ["have"]}, {"required": ["gone"]}, {"required": ["empty"]}],
+    "dependentRequired": {"deposit": ["gone"]},
+}
+
+COUNTED_ITEM = {
+    "type": "object", "required": ["name", "ids"], "additionalProperties": False,
+    "properties": {**NAMED_ITEMS["items"]["properties"], "count": {"type": "integer", "minimum": 1},
+                   "all": {"const": True}, "noted": {"const": True}, "optional": {"const": True}},
+    "not": {"required": ["count", "all"]},
+}
+
+BANK_PLAN = {
+    "type": "object", "additionalProperties": False,
+    "properties": {
+        "take": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
+        "open": {"type": "array", "minItems": 1, "uniqueItems": True,
+                 "items": {"type": "string", "minLength": 1}},
+        "openKinds": {"type": "array", "items": {"type": "array", "uniqueItems": True, "items": {
+            "enum": ["runes", "food", "potions", "gear"]}}},
+        "loadout": {"const": True},
+        "deposit": {"enum": ["all", "except", "items"]},
+        "items": NAMED_ITEMS,
+    },
+    "anyOf": [{"required": ["take"]}, {"required": ["open"]}, {"required": ["deposit"]},
+              {"required": ["loadout"]}],
+    "dependentRequired": {"open": ["openKinds"], "openKinds": ["open"]},
+    "if": {"properties": {"deposit": {"enum": ["except", "items"]}}, "required": ["deposit"]},
+    "then": {"required": ["items"]}, "else": {"not": {"required": ["items"]}},
+}
+
+NAMES = {"type": "array", "minItems": 1, "uniqueItems": True, "items": {"type": "string", "minLength": 1}}
+
+# What the game shows once a step is done; see curated/done_when.yaml.
+DONE_WHEN = {
+    "type": "object", "additionalProperties": False, "minProperties": 1,
+    "properties": {
+        "at": {"type": "array", "minItems": 1, "items": {
+            "type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "integer", "minimum": 0}}},
+        "talk": NAMES,
+        "kill": {"type": "object", "required": ["names"], "additionalProperties": False,
+                 "properties": {"names": NAMES, "count": {"type": "integer", "minimum": 1}}},
+        "have": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
+        "wear": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
+        "gone": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
+        "xp": {"type": "object", "required": ["skill", "amount"], "additionalProperties": False,
+               "properties": {"skill": {"type": "string", "pattern": "^[A-Z]+$"},
+                              "amount": {"type": "integer", "minimum": 1, "maximum": 200000000}}},
+        "var": {"type": "object", "required": ["kind", "id", "value"], "additionalProperties": False,
+                "properties": {"kind": {"enum": ["varbit", "varplayer"]},
+                               "id": {"type": "integer", "minimum": 1},
+                               "value": {"type": "integer", "minimum": 1}}},
+        "house": {"const": True},
+    },
+}
+
+SETUP = {"type": "array", "minItems": 1, "items": {
+    "type": "object", "required": ["say"], "additionalProperties": False,
+    "properties": {
+        "say": {"type": "string", "minLength": 1}, "atBank": {"const": True},
+        "order": NAMED_ITEMS, "row": NAMED_ITEMS, "within": {"type": "integer", "minimum": 1, "maximum": 8},
+        "varbit": {"type": "integer", "minimum": 1}, "value": {"type": "integer", "minimum": 0},
+        "pin": {"const": True}, "click": {"type": "integer", "minimum": 1}, "npc": {"type": "object"},
+        "dialogue": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "said": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    },
+    "dependentRequired": {"row": ["within"], "varbit": ["value"], "npc": ["said"]},
+    "oneOf": [{"required": [kind]} for kind in ("order", "row", "varbit", "pin", "npc")],
+}}
+
 SCHEMA = {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "type": "object",
@@ -94,6 +185,15 @@ SCHEMA = {
                                 "kind": {"enum": ["step", "note", "trailing-note"]},
                                 "text": {"type": "string", "minLength": 1},
                                 "inventoryAction": INVENTORY_ACTION,
+                                # Items the step says to drop or sell, ringed while carried.
+                                "drops": NAMED_ITEMS,
+                                "pickUps": NAMED_ITEMS,
+                                "sells": NAMED_ITEMS,
+                                "itemGoal": ITEM_GOAL,
+                                "bankPlan": BANK_PLAN,
+                                "setup": SETUP,
+                                "doneWhen": DONE_WHEN,
+                                "questRun": {"type": "string", "pattern": "^[a-z0-9]+$"},
                                 "completionManual": {"type": "boolean"},
                                 "completion": {
                                     "type": "object",
@@ -124,6 +224,10 @@ SCHEMA = {
                                 "questStopValue": {"type": "integer", "minimum": 1},
                                 "questStopCondition": {"type": "object"},
                                 "questStopUnresolved": {"type": "boolean"},
+                                "questFinish": {"type": "array", "minItems": 1, "uniqueItems": True,
+                                                "items": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]+$"}},
+                                "questFinishManual": {"const": True},
+                                "questPart": {"type": "string", "pattern": "^[A-Z][A-Z0-9_]+$"},
                                 "questStopItems": {
                                     "type": "array", "minItems": 1,
                                     "items": {

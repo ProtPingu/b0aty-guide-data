@@ -1,0 +1,390 @@
+# Every item a step has you click, and the thing or person they are used on. Read by hand, checked twice.
+steps:
+  # Fill the jug & bowl on the sink in the kitchen [Monk's Friend]
+  "9a570ec093": {"highlight": [{"name": "Jug", "ids": [1935]}, {"name": "Bowl", "ids": [1923]}], "on": {"name": "Sink", "kind": "object", "ids": [14868], "points": [[3205, 3215, 0]]}}
+  # Take Leather Gloves on the table inside his house & wield
+  "9980900ea7": {"highlight": [{"name": "Leather gloves", "ids": [1059]}]}
+  # Take Leather Boots off the table & wield
+  "a778106253": {"highlight": [{"name": "Leather boots", "ids": [1061]}]}
+  # Use your Feather on the Enchanted scroll in your inventory
+  "9f351f5a5a": {"highlight": [{"name": "Feather", "ids": [314]}, {"name": "Enchanted scroll", "ids": [21259]}]}
+  # On Floor 3, Spider max is 7 so if you take 3 or more damage, drink a wine before going through the door to avoid being stacked. Take the east doors.
+  "3c394b81d3": {"highlight": [{"name": "Jug of wine", "ids": [1993]}]}
+  # Catablepon Max is 9 so drink on any damage.
+  "0d2ffd5660": {"highlight": [{"name": "Jug of wine", "ids": [1993]}]}
+  # Head East and buy an Air Staff from Zaff. Equip it.
+  "38e84a687c": {"highlight": [{"name": "Staff of air", "ids": [1381]}]}
+  # Buy Pink Skirt, Brown Apron & Silk. Wear Brown Apron & Pink Skirt in honour of Faux
+  "ff702e072d": {"highlight": [{"name": "Pink skirt", "ids": [1013]}, {"name": "Brown apron", "ids": [1757]}]}
+  # Collect both buckets and fill one up downstairs. Use Bucket of Water on drain outside then refill it.
+  "40dc307ca8": {"highlight": [{"name": "Bucket", "ids": [1925]}, {"name": "Bucket of water", "ids": [1929]}], "on": {"name": "Sink", "kind": "object", "ids": [7422], "points": [[3224, 3495, 0]]}}
+  # Light both logs in the house right next to the rune shop.
+  "08e4afe002": {"highlight": [{"name": "Tinderbox", "ids": [590]}]}
+  # Light 1 log & take the 1x log
+  "e7c81d37a4": {"highlight": [{"name": "Tinderbox", "ids": [590]}, {"name": "Logs", "ids": [1511]}]}
+  # Use Pages on Chronicle and wield
+  "a168930db1": {"highlight": [{"name": "Teleport card", "ids": [13658]}, {"name": "Chronicle", "ids": [13660]}]}
+  # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron from the wall & wear.
+  "2d2e048246": {"highlight": [{"name": "White apron", "ids": [1005, 7957]}]}
+  # Make 454 Headless Arrows
+  "7a92b7572a": {"highlight": [{"name": "Arrow shaft", "ids": [52]}, {"name": "Feather", "ids": [314]}, {"name": "Feather pack", "ids": [11881]}]}
+  # Fill Crate with bananas and use Karamja rum on the crate
+  "cc8071e8c7": {"highlight": [{"name": "Banana", "ids": [1963]}, {"name": "Karamjan rum", "ids": [431]}]}
+  # Read the Ardougne Teleport Scroll in your inventory
+  "e261d8123e": {"highlight": [{"name": "Ardougne teleport scroll", "ids": [1505]}]}
+  # Cook the pie North (If you burn this, just repeat the steps until you succeed)
+  "d63a02c39a": {"highlight": [{"name": "Uncooked berry pie", "ids": [2321]}], "on": {"name": "Range", "kind": "object", "ids": [26181], "points": [[3019, 3237, 0]]}}
+  # Use House teleport to return to Thurgo
+  "2bf8e1dfaf": {"highlight": [{"name": "Teleport to house (tablet)", "ids": [8013]}]}
+  # Buy Desert Robes & wear them
+  "98144bce9f": {"highlight": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Desert boots", "ids": [1837]}]}
+  # Wield Air Staff, Gloves & Boots
+  "b4f02e1fd2": {"highlight": [{"name": "Staff of air", "ids": [1381]}, {"name": "Leather gloves", "ids": [1059]}, {"name": "Leather boots", "ids": [1061]}]}
+  # Make Dyes on Aggie (You will use these dyes later) (2 Yellow, 3 Blue, 1 Skin paste)
+  "e995f76e2d": {"highlight": [{"name": "Onion", "ids": [1957]}, {"name": "Woad leaf", "ids": [1793]}, {"name": "Redberries", "ids": [1951]}, {"name": "Ashes", "ids": [592]}, {"name": "Pot of flour", "ids": [1933]}, {"name": "Bucket of water", "ids": [1929]}]}
+  # Use Lamps on Herblore
+  "b98bb4235b": {"highlight": [{"name": "Antique lamp (Client of Kourend)", "ids": [21262]}]}
+  # Finish 15 Woodcutting & light all the logs
+  "a9cdb086d4": {"highlight": [{"name": "Tinderbox", "ids": [590]}, {"name": "Logs", "ids": [1511]}]}
+  # Use the Icon on the Statue (Ates) on the North-East coast to unlock Pendant of Ates teleport
+  "90e5edc163": {"highlight": [{"name": "Icon", "ids": [29897]}]}
+  # Fill the Watering Cans at Camelot Fountain
+  "37b2e9084b": {"highlight": [{"name": "Watering can (not full)", "ids": [5331, 5333, 5334, 5335, 5336, 5337, 5338, 5339]}], "on": {"name": "Fountain", "kind": "object", "ids": [879, 60681], "points": [[2757, 3497, 0], [2771, 3479, 0], [2766, 3479, 0], [2761, 3479, 0], [2766, 3484, 0], [2766, 3487, 0], [2750, 3484, 0], [2750, 3487, 0], [2771, 3515, 0]]}}
+  # Spin 4 Flax on first trip. Keep the bowstrings
+  "b42a840eeb": {"highlight": [{"name": "Flax", "ids": [1779]}], "on": {"name": "Spinning wheel", "kind": "object", "ids": [25824], "points": [[2710, 3471, 1]]}}
+  # Collect 15 Supercompost. Deposit in Leprechaun. Withdraw 2x Plant Cure)
+  "a8bb1ceeeb": {"highlight": [{"name": "Bucket", "ids": [1925]}], "on": {"name": "Compost Bin", "kind": "object", "ids": [7837], "points": [[2804, 3464, 0]]}}
+  # Buy Khardian Headpiece, Fake Beard & 3 Empty Pots. Make desert disguise and equip
+  "b9bdbff9d8": {"highlight": [{"name": "Kharidian headpiece", "ids": [4591]}, {"name": "Fake beard", "ids": [4593]}, {"name": "Desert disguise", "ids": [4611]}]}
+  # Wield Desert Robes
+  "4a6ca07af7": {"highlight": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Desert boots", "ids": [1837]}]}
+  # Empty Vial of Water
+  "8cfe3bafda": {"highlight": [{"name": "Vial of water", "ids": [227]}]}
+  # Light Candle & Drop Tinderbox
+  "618640148d": {"highlight": [{"name": "Tinderbox", "ids": [590]}, {"name": "Candle", "ids": [36]}]}
+  # Make a Silver Sickle
+  "30b5453a66": {"highlight": [{"name": "Silver ore", "ids": [442]}, {"name": "Silver bar", "ids": [2355]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2976, 3369, 0]]}}
+  # Head to the Museum, Take the Cleaning Kit and clean Uncleaned finds until you obtain a Ruby Necklace & the 5 unique items. (You should get 78 Kudos)
+  "260db8bd4e": {"highlight": [{"name": "Uncleaned find", "ids": [11175]}], "on": {"name": "Specimen table", "kind": "object", "ids": [24556], "points": [[3259, 3444, 0], [3261, 3443, 0]]}}
+  # Talk to Historian Minas to obtain 103 Kudos. Use lamps on Herblore
+  "29625e03a2": {"highlight": [{"name": "Antique lamp (Varrock Museum)", "ids": [11185, 11186, 11187, 11188, 11189, 28820]}]}
+  # There is a triple Log + 2x branch spot North-West of Tree Grotto. Fill your Druidic Pouch here with all your prayer points
+  "0a86c2fe7b": {"highlight": [{"name": "Silver sickle (b)", "ids": [2963]}, {"name": "Druid pouch", "ids": [2957, 2958]}]}
+  # Take as many bones as possible & bury to replace with better items
+  "82d8a63cd8": {"highlight": [{"name": "Bones", "ids": [526]}]}
+  # Harvest some mighty fine potatoes north of the cows and fill both Sacks with the taters [Enlightened Journey][Mournings End Pt 2]
+  "e876c05caa": {"highlight": [{"name": "Potato", "ids": [1942]}, {"name": "Empty sack", "ids": [5418]}]}
+  # Use Spice on Bait
+  "c0df5fdeb4": {"highlight": [{"name": "Gnome spice", "ids": [2169]}, {"name": "Fishing bait", "ids": [313]}]}
+  # Use Dye on Orange Slices
+  "75b95bdf33": {"highlight": [{"name": "Purple dye", "ids": [1773]}, {"name": "Orange slices", "ids": [2112]}]}
+  # Fill Bucket with water & use on bread
+  "ee1340502a": {"highlight": [{"name": "Bucket", "ids": [1925]}, {"name": "Bucket of water", "ids": [1929]}, {"name": "Bread", "ids": [2309]}], "on": {"name": "Waterpump", "kind": "object", "ids": [24004], "points": [[2947, 3382, 0]]}}
+  # Make Blurite Bar at Falador furnace
+  "1f243fc133": {"highlight": [{"name": "Blurite ore", "ids": [668]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2976, 3369, 0]]}}
+  # Use Antique Lamp on Farming
+  "72399c1e0a": {"highlight": [{"name": "Antique lamp (Ardougne easy diary)", "ids": [13145]}]}
+  # Make 5x Clockwork Mechanisms [Birdhouse Runs]
+  "4c98815324": {"highlight": [{"name": "Steel bar", "ids": [2353]}]}
+  # Make 4 regular Birdhouses
+  "7b1278431b": {"highlight": [{"name": "Logs", "ids": [1511]}, {"name": "Clockwork", "ids": [8792]}]}
+  # Place 2x Birdhouse West
+  "632142c9dd": {"highlight": [{"name": "Bird house", "ids": [21512]}, {"name": "Barley seed", "ids": [5305]}], "on": {"name": "Space", "kind": "object", "ids": [30565, 30566], "points": [[3677, 3882, 0], [3679, 3815, 0]]}}
+  # Use the Magic Mushtree from House on the Hill to get back to Mushroom Meadow.
+  "cf754c2010": {"on": {"name": "Magic Mushtree", "kind": "object", "ids": [30920, 30922, 30924], "points": [[3764, 3880, 1]]}}
+  # Unlock Verdant Valley Mushtree & place 2x Birdhouse
+  "3a3d97ba26": {"highlight": [{"name": "Bird house", "ids": [21512]}, {"name": "Barley seed", "ids": [5305]}]}
+  # Make 8 Ultracompost with Volcanic Ash (Keep this supply topped up when needed)
+  "e7f464bc7e": {"highlight": [{"name": "Volcanic ash", "ids": [21622]}, {"name": "Supercompost", "ids": [6034]}]}
+  # Plant 2x Seaweed Spores & use 2x Ultracompost
+  "ab30bd2684": {"highlight": [{"name": "Seaweed spore", "ids": [21490]}, {"name": "Ultracompost", "ids": [21483]}], "on": {"name": "Seaweed patch", "kind": "object", "ids": [30500, 30501], "points": [[3733, 10273, 1], [3733, 10267, 1]]}}
+  # Fletch the rest of your Headless Arrows while looting more Seaweed Spores
+  "99d7845597": {"highlight": [{"name": "Arrow shaft", "ids": [52]}, {"name": "Feather", "ids": [314]}]}
+  # Make 11 swords after Quest (7 Steel and 7 Iron warhammers per sword, these are in the bank)
+  "a6d74ba584": {"highlight": [{"name": "Steel warhammer", "ids": [1339]}, {"name": "Iron warhammer", "ids": [1335]}], "on": {"name": "Crucible", "kind": "object", "ids": [43864, 44611, 44622, 44623, 44624], "points": [[3374, 11489, 0]]}}
+  # String both and enchant one into Amulet of Magic
+  "53448c6751": {"highlight": [{"name": "Sapphire amulet (u)", "ids": [1675]}, {"name": "Ball of wool", "ids": [1759]}, {"name": "Sapphire amulet", "ids": [1694]}]}
+  # Make 5+ games necklaces/5 Rings of Recoil/All Duelling Rings/All Ruby Necklaces [Keep 2 Rubies(leave them uncut to not mess up)]
+  "793c0c81a5": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Sapphire", "ids": [1607]}, {"name": "Emerald", "ids": [1605]}, {"name": "Ruby", "ids": [1603]}], "on": {"name": "Furnace", "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]]}}
+  # Enchant all these
+  "27d6666738": {"highlight": [{"name": "Sapphire necklace", "ids": [1656]}, {"name": "Sapphire ring", "ids": [1637]}, {"name": "Emerald ring", "ids": [1639]}, {"name": "Ruby necklace", "ids": [1660]}]}
+  # Use Digsite Pendant on the Strange Machinery at House on the Hill
+  "ccef7d2113": {"highlight": [{"name": "Digsite pendant", "ids": [11190, 11191, 11192, 11193, 11194]}], "on": {"name": "Strange Machine", "kind": "object", "ids": [30943], "points": [[3763, 3865, 1]]}}
+  # Use a games necklace to Games Room or Minigame Teleport
+  "0f30887b3b": {"highlight": [{"name": "Games necklace", "ids": [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}]}
+  # Cook all Trout then Salmon while recharging energy (You want 32 Cooking)
+  "21254b418f": {"highlight": [{"name": "Raw trout", "ids": [335]}, {"name": "Raw salmon", "ids": [331]}], "on": {"name": "Fire", "kind": "object", "ids": [43475], "points": [[3043, 4973, 1]]}}
+  # Boost from 51 Farming using Garden pies to plant level 54 seeds. One full pie lets you plant 25 seeds. Continue with bank 74 to stock on garden pies
+  "6a4f35847d": {"highlight": [{"name": "Garden pie", "ids": [7178, 7180]}, {"name": "Bologano seed", "ids": [13424]}]}
+  # Fill Bowl with Water. Use both Nettles on bowls.
+  "c80a0ab461": {"highlight": [{"name": "Bowl", "ids": [1923]}, {"name": "Bowl of water", "ids": [1921]}, {"name": "Nettles", "ids": [4241]}]}
+  # Use 2x Nettle Tea on Range upstairs
+  "1879a4c177": {"highlight": [{"name": "Nettle-water", "ids": [4237]}]}
+  # Boost with pie for Medium Contract. Thieve Masterfarmers for the correct Seeds and plant them
+  "3a9b832262": {"highlight": [{"name": "Garden pie", "ids": [7178, 7180]}]}
+  # Plant a Whiteberry Bush & Potato Cactus ASAP
+  "060c574610": {"highlight": [{"name": "Whiteberry seed", "ids": [5105]}, {"name": "Potato cactus seed", "ids": [22873]}]}
+  # Plant Hespori asap with Garden Pie. When this is fully grown the next day come in, pray magic (You may not have protect magic prayer unlocked yet by t
+  "10ee9647cc": {"highlight": [{"name": "Garden pie", "ids": [7178, 7180]}, {"name": "Hespori seed", "ids": [22875]}]}
+  # Plant Belladonnas for Seren Fight
+  "50a0f1f260": {"highlight": [{"name": "Belladonna seed", "ids": [5281]}], "on": {"name": "Belladonna patch", "kind": "object", "ids": [7572], "points": [[3087, 3355, 0]]}}
+  # Plant Strawberries at Ardougne Patch
+  "59653a0852": {"highlight": [{"name": "Strawberry seed", "ids": [5323]}], "on": {"name": "Allotment", "kind": "object", "ids": [8554, 8555], "points": [[2669, 3378, 0], [2667, 3371, 0]]}}
+  # Use the sack on a hay bale [Morytania Easy Diary]
+  "4c0ce28b50": {"highlight": [{"name": "Empty sack", "ids": [5418]}], "on": {"name": "Hay bale", "kind": "object", "ids": [8713], "points": [[1245, 3696, 0], [1238, 3703, 0], [1242, 3706, 0], [1253, 3693, 0], [1254, 3693, 0], [1255, 3687, 0]]}}
+  # Fill the buckets and make 2x Soft Clay. Refill the Buckets
+  "7d14780c0e": {"highlight": [{"name": "Bucket", "ids": [1925]}, {"name": "Bucket of water", "ids": [1929]}, {"name": "Clay", "ids": [434]}]}
+  # Smith a Bullseye Lantern
+  "88e43726ce": {"highlight": [{"name": "Steel bar", "ids": [2353]}]}
+  # Use Sunbeam Ale to use 70 Agility Shortcut
+  "6730d3353d": {"highlight": [{"name": "Sunbeam ale", "ids": [29409]}], "on": {"name": "Obstacle pipe", "kind": "object", "ids": [16509], "points": [[2888, 9799, 0]]}}
+  # Fletch the Iron Arrows
+  "9610b884d1": {"highlight": [{"name": "Headless arrow", "ids": [53]}, {"name": "Iron arrowtips", "ids": [40]}]}
+  # Fletch Dramen Staff during Warrior Challenge. Die to 4th form (1t attacks)
+  "c16f9ce4f3": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Dramen branch", "ids": [771]}]}
+  # Make Swords until until 731,000 Smithing XP. You will need to repeat the Mithril Claw & Steel Warhammer/Battleaxe steps to maintain. You should profit
+  "90ced4b5c5": {"highlight": [{"name": "Mithril claws", "ids": [3099]}, {"name": "Steel warhammer", "ids": [1339]}, {"name": "Steel battleaxe", "ids": [1365]}], "on": {"name": "Crucible", "kind": "object", "ids": [43864, 44611, 44622, 44623, 44624], "points": [[3374, 11489, 0]]}}
+  # Use 14 Mithril Claws and 7 B-Axes or War Hammers per inv.
+  "582b252eb3": {"highlight": [{"name": "Mithril claws", "ids": [3099]}, {"name": "Steel warhammer", "ids": [1339]}, {"name": "Steel battleaxe", "ids": [1365]}], "on": {"name": "Crucible", "kind": "object", "ids": [43864, 44611, 44622, 44623, 44624], "points": [[3374, 11489, 0]]}}
+  # Fill a bucket up before you quench your sword as the beginning (Ice Gloves optional)
+  "c9ad4ceafc": {"highlight": [{"name": "Bucket", "ids": [1925]}]}
+  # For 3 pieces of black clothing, dye your desert shirt and robe black
+  "dfadc7d575": {"highlight": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Black dye", "ids": [4622]}]}
+  # Check Recoil has over 20 charges. (Make sure you have a 2nd in inventory)
+  "3c4b215188": {"highlight": [{"name": "Ring of recoil", "ids": [2550]}]}
+  # Use the lever on the lever bracket in the entrance room
+  "32affd6943": {"highlight": [{"name": "Lever", "ids": [83]}], "on": {"name": "Lever bracket", "kind": "object", "ids": [86], "points": [[2671, 9804, 0]]}}
+  # Equip your studded chaps
+  "ca834b66e4": {"highlight": [{"name": "Studded chaps", "ids": [1097]}]}
+  # Use Knife on Tree for 2x Bucket of Sap [Eyes of Glouphrie][Ichthlarin’s Little Helper]
+  "1b4e264147": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Bucket", "ids": [1925]}]}
+  # Read Dwarven Lore [Between a Rock]
+  "e0dff8c370": {"highlight": [{"name": "Dwarven lore", "ids": [4568]}]}
+  # Worship the Buckets and collect 20 Ecto tokens from the Ghost Disciples (Drop Empty Buckets+ Pots (Keep 2 Pots))
+  "6487442209": {"highlight": [{"name": "Dragon bones", "ids": [536]}, {"name": "Bucket of slime", "ids": [4286]}, {"name": "Dragon bonemeal", "ids": [4261]}]}
+  # Repair the ship
+  "8d53d08731": {"highlight": [{"name": "Model ship", "ids": [4253]}, {"name": "Silk", "ids": [950]}]}
+  # Head to the wrecked ship and dye the toy ship to match the wrecked ship (If you get bad rng here you may need a bad combination of dyes)
+  "c27ba1c0cc": {"highlight": [{"name": "Model ship (repaired)", "ids": [4254]}, {"name": "Red dye", "ids": [1763]}, {"name": "Yellow dye", "ids": [1765]}, {"name": "Blue dye", "ids": [1767]}]}
+  # Use Decapitated Head on the Pickled Brain [Creature of Fenkenstrain]
+  "0420166e40": {"highlight": [{"name": "Decapitated head", "ids": [4197]}, {"name": "Pickled brain", "ids": [4199]}]}
+  # Use Bucket of Slime on the Bedsheet
+  "07c9b6868c": {"highlight": [{"name": "Bucket of slime", "ids": [4286]}, {"name": "Bedsheet", "ids": [4284]}]}
+  # Use the Runite Spear on Stab/Slash/Crush for Golems. Safespot & Flinch them
+  "84b8c6176d": {"highlight": [{"name": "Rune spear", "ids": [1247, 1261, 5714, 5728, 3175]}]}
+  # Plant Bittercap Mushroom in the patch (If this isn’t in your seed vault, return to this step when you get one from a contract). Keep 1x Weeds. Farm th
+  "4c904facec": {"highlight": [{"name": "Mushroom spore", "ids": [5282]}], "on": {"name": "Mushroom patch", "kind": "object", "ids": [8337], "points": [[3452, 3473, 0]]}}
+  # Fill your Druid pouch with at least 6 Mort myre fungus
+  "25d0b6853b": {"highlight": [{"name": "Silver sickle (b)", "ids": [2963, 22433, 24693]}, {"name": "Druid pouch", "ids": [2957, 2958]}, {"name": "Mort myre fungus", "ids": [2970]}]}
+  # Use Compost on Empty Plant Pots (North of the Picnic Bench) [Garden of Tranquility]
+  "8d9cc00dba": {"highlight": [{"name": "Compost", "ids": [6032]}], "on": {"name": "Plantpot", "kind": "object", "ids": [9197, 9198], "points": [[3229, 3486, 0], [3231, 3486, 0]]}}
+  # Use Ring of Chaos on Edgeville Well [Garden of Tranquility]
+  "6837d13f7c": {"highlight": [{"name": "Ring of charos", "ids": [4202, 6465]}]}
+  # Head east towards the fishing shop and Fill the Fishbowl at the sink
+  "ea614e3eef": {"highlight": [{"name": "Empty fishbowl", "ids": [6667]}], "on": {"name": "Sink", "kind": "object", "ids": [874], "points": [[2830, 3441, 0]]}}
+  # Use Seaweed on Fishbowl
+  "c9ce6364c4": {"highlight": [{"name": "Seaweed", "ids": [401]}, {"name": "Fishbowl (water)", "ids": [6668]}]}
+  # Wield the Initiate
+  "dca7eb7d4e": {"highlight": [{"name": "Initiate sallet", "ids": [5574]}, {"name": "Initiate hauberk", "ids": [5575]}, {"name": "Initiate cuisse", "ids": [5576]}]}
+  # Use Plant Cure on the Vine [Garden of Tranquility]
+  "ec3510625c": {"highlight": [{"name": "Plant cure", "ids": [6036]}], "on": {"name": "Diseased Grapevines", "kind": "object", "ids": [9254], "points": [[2915, 3534, 0]]}}
+  # When you receive the IOU from Harold make sure to read it
+  "2050a1e115": {"highlight": [{"name": "Iou", "ids": [3103]}]}
+  # Use Plant Cure on Vines to get Vine Seeds [Garden of Tranquility]
+  "4a25bbcd05": {"highlight": [{"name": "Plant cure (strong)", "ids": [6468]}], "on": {"name": "Diseased Grapevines", "kind": "object", "ids": [9254], "points": [[2915, 3534, 0]]}}
+  # Use Trolley on Statue & push it North. Place it Correctly in Varrock [Garden of Tranquility]
+  "460d1939d9": {"highlight": [{"name": "Trolley", "ids": [6478]}], "on": {"name": "Statue of Saradomin", "kind": "object", "ids": [9250], "points": [[2965, 3381, 0]]}}
+  # Plant all the seeds
+  "e987c45346": {"highlight": [{"name": "Delphinium seed", "ids": [6457]}, {"name": "Orchid seed (pink)", "ids": [6458]}, {"name": "Orchid seed (yellow)", "ids": [6459]}, {"name": "Snowdrop seed", "ids": [6460]}, {"name": "Vine seed", "ids": [6456]}, {"name": "White rose seed", "ids": [6453]}, {"name": "Red rose seed", "ids": [6454]}, {"name": "Pink rose seed", "ids": [6455]}, {"name": "White tree sapling", "ids": [6464]}]}
+  # Make the Family Crest
+  "8600524ce8": {"highlight": [{"name": "Crest part", "ids": [779]}, {"name": "Crest part", "ids": [780]}, {"name": "Crest part", "ids": [781]}]}
+  # Use Gold Bar on him [Between a Rock]
+  "f35dc16881": {"highlight": [{"name": "Gold bar", "ids": [2357]}], "on": {"name": "Dondakan the Dwarf", "kind": "npc", "ids": [4890, 4892, 4891], "points": [[2824, 10168, 0]]}}
+  # Read Dwarven Lore (1) [Between a Rock]
+  "76aaa70b9a": {"highlight": [{"name": "Dwarven lore", "ids": [4568]}]}
+  # Make a Golden Helmet on the anvil next to you
+  "685c1b8c8a": {"highlight": [{"name": "Gold bar", "ids": [2357]}], "on": {"name": "Anvil", "kind": "object", "ids": [6150], "points": [[2869, 10202, 0]]}}
+  # Use Contact on the Commorb (1) [Wanted!]
+  "4f4257fa13": {"highlight": [{"name": "Commorb", "ids": [6635]}]}
+  # Use Trolley on Statue and place in Varrock [Garden of Tranquility]
+  "dcc0604e35": {"highlight": [{"name": "Trolley", "ids": [6478]}], "on": {"name": "Statue", "kind": "object", "ids": [9251], "points": [[3231, 3217, 0]]}}
+  # Read Directions to the Mansion & catch the rats (Ratcatchers)
+  "0496bee6b3": {"highlight": [{"name": "Directions", "ids": [6770]}]}
+  # Cook Giant Seaweed into Soda Ash
+  "9edcf10e11": {"highlight": [{"name": "Giant seaweed", "ids": [21504]}], "on": {"name": "Fire", "kind": "object", "ids": [43475], "points": [[3043, 4973, 1]]}}
+  # Drop 3x Inventories of Giant Seaweed. Pick 1 up then left click 'Cook fire' to instantly turn it into 6 Soda Ash. Bank at 24 & repeat
+  "700b7d7e06": {"highlight": [{"name": "Giant seaweed", "ids": [21504]}], "on": {"name": "Fire", "kind": "object", "ids": [43475], "points": [[3043, 4973, 1]]}}
+  # Craft 14/14 on the Furnace until 0 energy then blow them recharging energy. Repeat
+  "e286a51a2d": {"highlight": [{"name": "Bucket of sand", "ids": [1783]}, {"name": "Soda ash", "ids": [1781]}, {"name": "Molten glass", "ids": [1775]}, {"name": "Glassblowing pipe", "ids": [1785]}], "on": {"name": "Furnace", "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]]}}
+  # Use Lantern Lense on Bullseye Lantern
+  "51eec2d0f2": {"highlight": [{"name": "Lantern lens", "ids": [4542]}, {"name": "Bullseye lantern (unf)", "ids": [4544]}]}
+  # Use Lamp on Herblore (If not 30, clean herbs in the bank. If you weren’t doing farm runs you’ve gargled)
+  "9cc328e867": {"highlight": [{"name": "Antique lamp (easy diary)", "ids": [13145]}]}
+  # Crush the Unicorn Horn & use Weeds on Pot
+  "4cde9fab46": {"highlight": [{"name": "Pestle and mortar", "ids": [233]}, {"name": "Unicorn horn", "ids": [237]}, {"name": "Weeds", "ids": [6055]}, {"name": "Pot", "ids": [1931]}]}
+  # Talk to Historian in Museum to obtain 2x 1,000XP Lamps. Use both on Herblore. Clean herbs in bank for 25.
+  "31b65edb5d": {"highlight": [{"name": "Antique lamp (Varrock Museum)", "ids": [11185, 11186, 11187, 11188, 11189]}]}
+  # Fill a bowl on the pump
+  "2df942727f": {"highlight": [{"name": "Bowl", "ids": [1923]}], "on": {"name": "Waterpump", "kind": "object", "ids": [24004], "points": [[2947, 3382, 0]]}}
+  # Use Sunbeam Ale to use the agility shortcut towards Blue Dragons
+  "79ad236ad2": {"highlight": [{"name": "Sunbeam ale", "ids": [29409]}]}
+  # Equip bronze arrows you receive and use Ogre Bow to shoot the target 10x for Archery ticket [Mournings End Pt 2]
+  "168d59ec77": {"highlight": [{"name": "Bronze arrow", "ids": [882]}, {"name": "Ogre bow", "ids": [2883, 4827]}], "on": {"name": "Target", "kind": "object", "ids": [11663], "points": [[2680, 3426, 0]]}}
+  # Fill 3 Toads up [Recipe for Disaster]
+  "a6989f85c6": {"highlight": [{"name": "Ogre bellows", "ids": [2871, 2872, 2873, 2874]}]}
+  # Search the landling lights and cut the gems. If you crush you can rebuy. If you crush too many times yer in the bin lad (Shilo Village gem rocks back 
+  "724ff44c2d": {"highlight": [{"name": "Chisel", "ids": [1755]}, {"name": "Uncut sapphire", "ids": [1623]}, {"name": "Uncut opal", "ids": [1625]}, {"name": "Uncut jade", "ids": [1627]}, {"name": "Uncut red topaz", "ids": [1629]}, {"name": "Cut gem to put back", "ids": [1607, 1609, 1611, 1613]}], "on": {"name": "Landing light", "kind": "object", "ids": [5820, 5821, 5822, 5823], "points": [[2554, 2974, 0], [2551, 2974, 0], [2548, 2974, 0], [2545, 2974, 0], [2554, 2969, 0], [2551, 2969, 0], [2548, 2969, 0], [2545, 2969, 0]]}}
+  # Place the toads down (Kill a chompy when it appears but you can do the next steps while waiting)
+  "ced7255b0d": {"highlight": [{"name": "Bloated toad", "ids": [2875]}]}
+  # Use Iron Spit on Raw Chompy
+  "2b31e505a9": {"highlight": [{"name": "Iron spit", "ids": [7225]}, {"name": "Raw chompy", "ids": [2876]}]}
+  # Make a Steak Sandwich
+  "bf25b2e80b": {"highlight": [{"name": "Bread", "ids": [2309]}, {"name": "Cooked meat", "ids": [2142]}, {"name": "Knife", "ids": [946]}]}
+  # Make 2 Agility Potions (3). Decant into (4) (Vial of water > Toadflax > Toad's Legs) (18 Inventory Spots)
+  "fffa2253cb": {"highlight": [{"name": "Vial of water", "ids": [227]}, {"name": "Toadflax", "ids": [2998]}, {"name": "Toadflax potion (unf)", "ids": [3002]}, {"name": "Swamp toad", "ids": [2150]}, {"name": "Toad's legs", "ids": [2152]}, {"name": "Agility potion(3)", "ids": [3034]}]}
+  # Eat the fish pie & catch a Karambwan [Karamja Medium Diary]
+  "2ed96347f7": {"highlight": [{"name": "Fish pie", "ids": [7188, 7190]}, {"name": "Karambwan vessel", "ids": [3157, 3159]}, {"name": "Raw karambwanji", "ids": [3150]}]}
+  # Wield games necklace, Ardy Cloak + Climbing Boots
+  "4b021d0198": {"highlight": [{"name": "Games necklace", "ids": [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}, {"name": "Ardougne cloak", "ids": [13121, 13122, 13123, 13124]}, {"name": "Climbing boots", "ids": [3105]}]}
+  # USE the pineapple chunks on the vodka and use the vodka pineapple chunks on the Aviary Hatch to get a Drunk parrot
+  "20760950d4": {"highlight": [{"name": "Pineapple chunks", "ids": [2116]}, {"name": "Vodka", "ids": [2015]}, {"name": "Alco-chunks", "ids": [3270]}], "on": {"name": "Aviary hatch", "kind": "object", "ids": [4043], "points": [[2611, 3287, 0]]}}
+  # Use ultracompost instead of supercompost if you don't have any
+  "6e3ff09ead": {"highlight": [{"name": "Ultracompost", "ids": [21483]}]}
+  # Make Harralander Potion (unf)
+  "08764e1b98": {"highlight": [{"name": "Harralander", "ids": [255]}, {"name": "Vial of water", "ids": [227]}]}
+  # Crush Horn
+  "476fc2af63": {"highlight": [{"name": "Pestle and mortar", "ids": [233]}, {"name": "Desert goat horn", "ids": [9735]}]}
+  # Fill 8 Sacks with Sand
+  "4412c0e575": {"highlight": [{"name": "Empty sack", "ids": [5418]}]}
+  # Wield Desert Robes
+  "7edd882634": {"highlight": [{"name": "Desert shirt", "ids": [1833]}, {"name": "Desert robe", "ids": [1835]}, {"name": "Desert boots", "ids": [1837]}]}
+  # Make a Scarecrow Spear > Hay Sack > Watermelon
+  "ea7db1c6f3": {"highlight": [{"name": "Bronze spear", "ids": [1237]}, {"name": "Hay sack", "ids": [6057, 6058]}, {"name": "Watermelon", "ids": [5982]}]}
+  # Use Scarecrow on Flower patch [Morytania Easy Diary]
+  "149644e68e": {"highlight": [{"name": "Scarecrow", "ids": [6059]}]}
+  # At Awowogei stand East of the Elder Guard and plant Mithril Seeds to skip a step
+  "e9f678d578": {"highlight": [{"name": "Mithril seeds", "ids": [299]}]}
+  # Use Experience on Strength & Stamina
+  "3059a391b6": {"on": {"name": "Daero", "kind": "npc", "ids": [1444, 1445], "points": [[2482, 3486, 1]]}}
+  # Make 2 Golden Bowls & have them blessed (bring a prayer potion)
+  "d12b49dc7e": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Hammer", "ids": [2347, 25644]}, {"name": "Gold bowl", "ids": [721]}]}
+  # Use Redberries on bottled water, then use whiteberries to get pink dye
+  "197e305c9f": {"highlight": [{"name": "Redberries", "ids": [1951]}, {"name": "Bottled water", "ids": [6953]}, {"name": "Redberry juice", "ids": [6954]}, {"name": "White berries", "ids": [239]}]}
+  # Stand in the doorway and use the lens on the counter
+  "ff785e243e": {"highlight": [{"name": "Rose-tinted lens", "ids": [6956]}], "on": {"name": "Counter", "kind": "object", "ids": [10812], "points": [[3013, 3258, 0]]}}
+  # Use Scroll to learn Watchtower Teleport
+  "d1a93d69ae": {"highlight": [{"name": "Spell scroll", "ids": [2396]}]}
+  # Plant a Palm Sapling here at earliest convenience for Diary step (Plant one at Tree Gnome Village too)
+  "c49c476ff8": {"highlight": [{"name": "Palm sapling", "ids": [5502]}, {"name": "Spade", "ids": [952]}], "on": {"name": "Fruit tree patch", "kind": "object", "ids": [26579], "points": [[2347, 3162, 0]]}}
+  # Make Necklace of Passage > Silver bar on furnace > Enchant with emerald spell
+  "19c3f018cc": {"highlight": [{"name": "Silver bar", "ids": [2355]}, {"name": "Jade", "ids": [1611]}, {"name": "Necklace mould", "ids": [1597]}, {"name": "Jade necklace", "ids": [21093]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2976, 3369, 0]]}}
+  # Wield: Plague Outfit pieces & deposit relevant combat items
+  "ed56799a81": {"highlight": [{"name": "Gas mask", "ids": [1506]}, {"name": "Mourner gloves", "ids": [6068]}, {"name": "Mourner boots", "ids": [6069]}, {"name": "Mourner cloak", "ids": [6070]}, {"name": "Mourner trousers", "ids": [6067]}]}
+  # Drop the Soap & Wear the Mourner top
+  "c270eeac27": {"highlight": [{"name": "Tegid's soap", "ids": [6072]}, {"name": "Mourner top", "ids": [6065]}]}
+  # Make some Prayer Potions (you should have these from contracts and surplus ranarr seed farm runs else you've gargled)
+  "769d38cbe3": {"highlight": [{"name": "Vial of water", "ids": [227]}, {"name": "Ranarr weed", "ids": [257]}, {"name": "Ranarr potion (unf)", "ids": [99]}, {"name": "Snape grass", "ids": [231]}]}
+  # Wear: Monk Robes, Holy Symbol, Damaged Book, for prayer bonus. Camp prayer Melee entire quest. Take 4x Karambwans & 6x Prayer Potions
+  "a9ba8c57e2": {"highlight": [{"name": "Monk's robe top", "ids": [544]}, {"name": "Monk's robe", "ids": [542]}, {"name": "Holy symbol", "ids": [1718]}, {"name": "Damaged book", "ids": [3839, 3841, 3843, 12607, 12609, 12611]}]}
+  # Make Hangover Cure
+  "b52a76260d": {"highlight": [{"name": "Chocolate dust", "ids": [1975]}, {"name": "Bucket of milk", "ids": [1927]}, {"name": "Chocolatey milk", "ids": [1977]}, {"name": "Snape grass", "ids": [231]}]}
+  # Use Sapphire on Bullseye Lantern
+  "121a3650bf": {"highlight": [{"name": "Sapphire", "ids": [1607]}, {"name": "Bullseye lantern", "ids": [4546, 4548, 4550]}]}
+  # Crush the garlic with pestle and mortar > Use spice and garlic on blessed silver pot containing blood
+  "2ba4b976a5": {"highlight": [{"name": "Pestle and mortar", "ids": [233]}, {"name": "Garlic", "ids": [1550]}, {"name": "Garlic powder", "ids": [4668]}, {"name": "Spice", "ids": [2007]}, {"name": "Blessed pot", "ids": [4661, 4663, 4667]}]}
+  # To begin the fight use blessed pot mixture on the grave
+  "ffa47c6f52": {"highlight": [{"name": "Blessed pot", "ids": [4665]}], "on": {"name": "Vampyre tomb", "kind": "object", "ids": [6437], "points": [[3570, 3402, 0]]}}
+  # Make 6x Restore Potions & decant them
+  "15741e2ec4": {"highlight": [{"name": "Vial of water", "ids": [227]}, {"name": "Harralander", "ids": [255]}, {"name": "Harralander potion (unf)", "ids": [97]}, {"name": "Red spiders' eggs", "ids": [223]}, {"name": "Restore potion(3)", "ids": [127]}]}
+  # Talk to Cook (3)
+  "a32ad4015d": {"on": {"name": "Cook", "kind": "npc", "ids": [4626], "points": [[3209, 3214, 0]]}}
+  # Use the Sweetcorn at the Windmill to make Cornflour [Recipe for Disaster]
+  "abc4b64d21": {"highlight": [{"name": "Sweetcorn", "ids": [5986]}, {"name": "Pot", "ids": [1931]}], "on": {"name": "Hopper", "kind": "object", "ids": [24960, 24961, 24962, 24963], "points": [[2405, 4457, 0]]}}
+  # Use the Raw Chicken on the Shrine North-East [Recipe for Disaster]
+  "97701afb03": {"highlight": [{"name": "Raw chicken", "ids": [2138]}], "on": {"name": "Chicken Shrine", "kind": "object", "ids": [12093], "points": [[2453, 4477, 0]]}}
+  # Use Ibans to kill Glod
+  "8d8e5153b1": {"highlight": [{"name": "Iban's staff", "ids": [1409, 12658]}]}
+  # Use Spicy Stews to boost for climbing the crumbling wall & cutting the beanstalk[Log out after 10 seconds after you get the boost]
+  "771db458d0": {"highlight": [{"name": "Spicy stew", "ids": [7479]}]}
+  # Use Strong Tea on Mage of Zamorak (1)
+  "f689d02257": {"highlight": [{"name": "Strong cup of tea", "ids": [26904]}]}
+  # Use Eye Amulet on Dark Mage
+  "31090fd61a": {"highlight": [{"name": "Eye amulet", "ids": [26903]}]}
+  # Use Earth Runes on Fire Altar [Lumbridge Medium Diary]
+  "4759f6fded": {"highlight": [{"name": "Earth rune", "ids": [557]}]}
+  # Make some Super Attack, Super Strength & Prayer Potions
+  "658f96b3a2": {"highlight": [{"name": "Irit potion (unf)", "ids": [101]}, {"name": "Eye of newt", "ids": [221]}, {"name": "Kwuarm potion (unf)", "ids": [105]}, {"name": "Limpwurt root", "ids": [225]}, {"name": "Ranarr potion (unf)", "ids": [99]}, {"name": "Snape grass", "ids": [231]}, {"name": "Clean herb", "ids": [259, 263, 257]}, {"name": "Vial of water", "ids": [227]}]}
+  # Boost with a Red Evil Dave stew to 83 Magic to make a Barrows Portal
+  "ec2f66cc3b": {"highlight": [{"name": "Spicy stew", "ids": [7479]}]}
+  # Make Super Strengths & equal amount of Super Attack
+  "9ac8d58053": {"highlight": [{"name": "Kwuarm potion (unf)", "ids": [105]}, {"name": "Limpwurt root", "ids": [225]}, {"name": "Irit potion (unf)", "ids": [101]}, {"name": "Eye of newt", "ids": [221]}, {"name": "Clean herb", "ids": [263, 259]}, {"name": "Vial of water", "ids": [227]}]}
+  # Use Harralanders, Avantoe & Irits in Mastering Mixology (Don't grind them all incase the ratios aren't correct. 10k+ is good then top up)
+  "7fcd78f834": {"highlight": [{"name": "Harralander", "ids": [255]}, {"name": "Avantoe", "ids": [261]}, {"name": "Irit leaf", "ids": [259]}], "on": {"name": "Refiner", "kind": "object", "ids": [54904], "points": [[1399, 9312, 0]]}}
+  # Complete the Grapple Diary steps and use all lamps on Herblore
+  "90d262eea4": {"highlight": [{"name": "Antique lamp (diary)", "ids": [13145, 13146, 13147, 13148]}]}
+  # Make 10+ Phoenix Necklaces
+  "d43afddefd": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Diamond", "ids": [1601]}, {"name": "Necklace mould", "ids": [1597]}, {"name": "Diamond necklace", "ids": [1662]}]}
+  # Zombie Axe Blue Moon on Crush (Use the Boppers if you get them, step under every hit)
+  "c24c4fa19d": {"highlight": [{"name": "Zombie axe", "ids": [28810]}]}
+  # Zombie Axe Blood Moon on Slash (Use DDS specials for this one. Steps under only when you see the blood leave your character)
+  "53beca4128": {"highlight": [{"name": "Zombie axe", "ids": [28810]}, {"name": "Dragon dagger", "ids": [1215, 1231, 5680, 5698]}]}
+  # Water orbs: Make Battlestaffs & alch (You can alch the staffs while doing the next hunter staff and repeat the process)
+  "9c98a43fed": {"highlight": [{"name": "Water orb", "ids": [571]}, {"name": "Battlestaff", "ids": [1391]}, {"name": "Water battlestaff", "ids": [1395]}]}
+  # Talk to Pellem and make Mixed Hide Top, Bottom & Boots
+  "551e628138": {"highlight": [{"name": "Sunlight antelope fur", "ids": [29177]}, {"name": "Fox fur", "ids": [29163]}]}
+  # Use Dashing Kebbit meat on Moonlight Moths to double the restore to 44 per inventory slot (You can optional hunt more if you want)
+  "87161b05fb": {"highlight": [{"name": "Raw dashing kebbit", "ids": [29107]}, {"name": "Moonlight moth", "ids": [28893]}, {"name": "Pestle and mortar", "ids": [233]}]}
+  # Use all 3 Perilous Moons Sets
+  "527fe81afe": {"highlight": [{"name": "Blood moon set", "ids": [29028, 29047, 29022, 29043, 29025, 29045, 28997]}, {"name": "Blue moon set", "ids": [29019, 29041, 29013, 29037, 29016, 29039, 28988]}, {"name": "Eclipse moon set", "ids": [29010, 29035, 29004, 29031, 29007, 29033, 29000]}]}
+  # Cut these Underwater while farming Seaweed Spores & Seaweed from the patches
+  "5d95924398": {"highlight": [{"name": "Chisel", "ids": [1755]}, {"name": "Uncut gem", "ids": [1623, 1621, 1619, 1617]}]}
+  # Fletch Arrowshafts from Maple Logs 45-52 Fletching in similar style
+  "7ecfaf67b3": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Maple logs", "ids": [1517]}]}
+  # Depending on Coal/Iron in the bank, buy 300 coal+Iron & make 300 Steel Bars at the Blast Furnace
+  "14f8e91d6a": {"highlight": [{"name": "Coal", "ids": [453]}, {"name": "Iron ore", "ids": [440]}], "on": {"name": "Conveyor belt", "kind": "object", "ids": [9100, 9101], "points": [[1943, 4967, 0], [1943, 4966, 0], [1943, 4965, 0]]}}
+  # Make 3x Duelling Rings (8), 3x games necklace (8)
+  "b04d8a76bf": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Emerald", "ids": [1605]}, {"name": "Ring mould", "ids": [1592]}, {"name": "Emerald ring", "ids": [1639]}, {"name": "Sapphire", "ids": [1607]}, {"name": "Necklace mould", "ids": [1597]}, {"name": "Sapphire necklace", "ids": [1656]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2976, 3369, 0]]}}
+  # Wield Seal of Passage
+  "981e453f7b": {"highlight": [{"name": "Seal of passage", "ids": [9083]}]}
+  # Use all Sceptre Charges so it is empty
+  "70e438a33a": {"highlight": [{"name": "Pharaoh's sceptre", "ids": [26948, 26950]}]}
+  # Catch Rats and use Orange Spice to Boost Construction
+  "46560eee86": {"highlight": [{"name": "Orange spice", "ids": [7484, 7485, 7486, 7487]}, {"name": "Stew", "ids": [2003]}, {"name": "Wily cat", "ids": [6555, 6556, 6557, 6558, 6559, 6560]}]}
+  # Use Harralanders, Avantoe(some Kwuarm) & Irits in Mastering Mixology (Don't grind them all incase the ratios aren't correct. 10k+ is good then top up)
+  "b4f57b89b3": {"highlight": [{"name": "Harralander", "ids": [255]}, {"name": "Avantoe", "ids": [261]}, {"name": "Irit leaf", "ids": [259]}, {"name": "Kwuarm", "ids": [263]}], "on": {"name": "Refiner", "kind": "object", "ids": [54904], "points": [[1399, 9312, 0]]}}
+  # Boost if needed and make 10 Stamina Potions (4), 10 Super Restores (4), 10 Prayer Potions (4)
+  "70c7dd131d": {"highlight": [{"name": "Super energy", "ids": [3016, 3018, 3020, 3022]}, {"name": "Amylase crystal", "ids": [12640]}, {"name": "Snapdragon potion (unf)", "ids": [3004]}, {"name": "Red spiders' eggs", "ids": [223]}, {"name": "Ranarr potion (unf)", "ids": [99]}, {"name": "Snape grass", "ids": [231]}]}
+  # Put the Humidify Runes in the Rune Pouch
+  "7e0a7f8016": {"highlight": [{"name": "Rune pouch", "ids": [12791, 24416, 27281, 27509]}, {"name": "Astral rune", "ids": [9075]}, {"name": "Fire rune", "ids": [554]}, {"name": "Water rune", "ids": [555]}]}
+  # Mine Sandstone and put in the grinder until you have enough for 80 or 85 respectively (your choice; i’d recommend 85 to get it out of the way)
+  "f3bc8fb683": {"highlight": [{"name": "Sandstone", "ids": [6971, 6973, 6975, 6977]}], "on": {"name": "Grinder", "kind": "object", "ids": [26199], "points": [[3151, 2909, 0]]}}
+  # Make the Dragonstone Amulet, string it and enchant it
+  "cb72c6b4b9": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Dragonstone", "ids": [1615]}, {"name": "Amulet mould", "ids": [1595]}, {"name": "Dragonstone amulet (u)", "ids": [1683]}, {"name": "Ball of wool", "ids": [1759]}, {"name": "Dragonstone amulet", "ids": [1702]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2976, 3369, 0]]}}
+  # Charge the Glory Amulet in the fountain
+  "fab4fe4c13": {"highlight": [{"name": "Amulet of glory", "ids": [1704]}]}
+  # Use your freshly charged Glory to teleport to Edgeville
+  "714e6c5725": {"highlight": [{"name": "Amulet of glory", "ids": [1712, 1710, 1708, 1706, 11978, 11976]}]}
+  # String the Amulet & enchant it for Amulet of Fury
+  "677143e8d0": {"highlight": [{"name": "Onyx amulet (u)", "ids": [6579]}, {"name": "Ball of wool", "ids": [1759]}, {"name": "Onyx amulet", "ids": [6581]}]}
+  # Use Lamp on Herblore
+  "91ef22fe78": {"highlight": [{"name": "Antique lamp (Karamja hard diary)", "ids": [11141]}]}
+  # Wield the Karamja Gloves & teleport to Gem Mine
+  "8d9804ee5a": {"highlight": [{"name": "Karamja gloves 3", "ids": [11140]}]}
+  # Teleport to Falador and make all Opals into Expeditious Bracelets, Jades into Amulets of Chemistry, Topaz into Slaughter Bracelets
+  "07674530f6": {"highlight": [{"name": "Silver bar", "ids": [2355]}, {"name": "Chisel", "ids": [1755]}, {"name": "Uncut gem", "ids": [1625, 1627, 1629]}, {"name": "Opal", "ids": [1609]}, {"name": "Jade", "ids": [1611]}, {"name": "Red topaz", "ids": [1613]}, {"name": "Bracelet mould", "ids": [11065]}, {"name": "Amulet mould", "ids": [1595]}, {"name": "Opal bracelet", "ids": [21117]}, {"name": "Topaz bracelet", "ids": [21123]}, {"name": "Jade amulet (u)", "ids": [21102]}, {"name": "Ball of wool", "ids": [1759]}, {"name": "Jade amulet", "ids": [21111]}]}
+  # Use the Amulets of Chemistry on your Alchemist’s Amulet
+  "0ca44db793": {"highlight": [{"name": "Amulet of chemistry", "ids": [21163]}, {"name": "Alchemist's amulet", "ids": [29988, 29990]}]}
+  # Make some Divine Super Strength Potions & Divine Magic Potions (if under 94 magic)
+  "b822b605f6": {"highlight": [{"name": "Crystal dust", "ids": [23964]}, {"name": "Super strength", "ids": [2440, 157, 159, 161]}, {"name": "Magic potion", "ids": [3040, 3042, 3044, 3046]}]}
+  # Teleport to POH and make house tabs with all the soft clay from Perilous Moons. Talk to Demon Butler when there are 3 clay left in your inventory for 
+  "4ac3723d6f": {"highlight": [{"name": "Soft clay", "ids": [1761]}]}
+  # Crush the Silver Bar
+  "774c7db7cb": {"highlight": [{"name": "Silver bar", "ids": [2355]}], "on": {"name": "Loader", "kind": "object", "ids": [16654], "points": [[3660, 3525, 1]]}}
+  # Use the Garlic on the Restore Potion, then the crushed Silver to make a Guthix Balanace [Morytania Medium Diary]
+  "0dc49c38ce": {"highlight": [{"name": "Garlic", "ids": [1550]}, {"name": "Restore potion", "ids": [2430, 127, 129, 131]}, {"name": "Guthix balance (unf)", "ids": [7652, 7654, 7656, 7658]}, {"name": "Silver dust", "ids": [7650]}]}
+  # Use Rope to Enter and peak at the end for a free world
+  "aa4389533a": {"highlight": [{"name": "Rope", "ids": [954]}], "on": {"name": "Tunnel entrance", "kind": "object", "ids": [3827, 19052, 19053, 23609], "points": [[3227, 3108, 0], [3509, 9497, 2]]}}
+  # Head North and kill a Lizardmen until you get a Xerics Talisman Drop. Take all Fangs. Wear the Crystal
+  "871cc229d7": {"highlight": [{"name": "Crystal helm", "ids": [23971]}, {"name": "Crystal body", "ids": [23975]}, {"name": "Crystal legs", "ids": [23979]}]}
+  # As mentioned earlier, you can blow this glass at Auburn & complete 2 totems nearby for passive fletching experience while bank standing & also unlocki
+  "db1006c4ae": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}]}

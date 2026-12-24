@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 
 from pipeline.audit import every_instruction
-from pipeline.merge_curated import choose_sides
+from pipeline.merge_curated import choose_sides, attach_diary_dialogue
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -56,10 +56,14 @@ def inventory(guide, annotated, reference):
     choose_sides({'sections': [{'steps': [{'merged': s} for s in steps]}],
                   'questHelpers': expected_helpers})
 
+    # The same for diary dialogue: added from its own table, and only that.
+    expected_tasks = {'diaryTasks': copy.deepcopy(reference['tasks'])}
+    attach_diary_dialogue(expected_tasks, ROOT / 'curated')
+
     def runtime_fields(value):
         if isinstance(value, dict):
             return {k: runtime_fields(v) for k, v in value.items()
-                    if k not in ('itemAlternatives', 'inventoryHighlightIds')}
+                    if k not in ('itemAlternatives', 'inventoryHighlightIds', 'inventoryLabels')}
         if isinstance(value, list):
             return [runtime_fields(v) for v in value]
         return value
@@ -68,7 +72,7 @@ def inventory(guide, annotated, reference):
         if runtime_fields(helper) != runtime_fields(expected_helpers.get(key)):
             issues.append(f"extracted helper changed or lost fields during merge/emit: {key}")
     for key, task in guide.get('diaryTasks', {}).items():
-        if runtime_fields(task) != runtime_fields(reference['tasks'].get(key)):
+        if runtime_fields(task) != runtime_fields(expected_tasks['diaryTasks'].get(key)):
             issues.append(f"extracted diary instruction changed during merge/emit: {key}")
 
     for owner, value, node in nodes:

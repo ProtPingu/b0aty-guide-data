@@ -1,0 +1,2923 @@
+# What each trip to the bank takes out and puts away, read off the guide text and
+# checked a second time. Ids are plain items; several ids are alternatives.
+#
+# take:     to withdraw. `count` only where the guide gives a number, `all` for
+#           "all" or "the rest", `noted`, `optional`
+# open:     what the text leaves to the player ("Food", "Combat gear"). While there
+#           is any, nothing is called unneeded and the bank is not narrowed
+# loadout:  the list is the whole inventory, so the rest can be deposited
+# deposit:  all, except (keep `items`) or items (only `items`)
+#
+# choices says how the game itself tells such an item: runes (also tablets, rune
+# pouches and staves), food (can be eaten, or wine), potions (can be drunk), gear
+# (can be worn). An open entry not listed there cannot be told apart at all.
+choices:
+  "Air runes or air staff": [runes]
+  "Air spell or Crumble Undead runes": [runes]
+  "Armour": [gear]
+  "Best air spell runes": [runes]
+  "Best axe": [gear]
+  "Best earth spell runes": [runes]
+  "Blast spell runes": [runes]
+  "Bone crossbow gear": [gear, runes, food, potions]
+  "Combat gear": [gear, runes, food, potions]
+  "Combat gear (Blood Moon + Dual macuahuitl best)": [gear, runes, food, potions]
+  "Combat gear for Kalphite Queen": [gear, runes, food, potions]
+  "Combat potions": [potions]
+  "Combat runes": [runes]
+  "Food": [food]
+  "Food (3 lots of 7 cooked food)": [food]
+  "Food (5)": [food]
+  "Magic gear": [gear, runes, food, potions]
+  "Melee gear": [gear, runes, food, potions]
+  "Noted food": [food]
+  "Potions": [potions]
+  "Range combat gear": [gear, runes, food, potions]
+  "Range gear": [gear, runes, food, potions]
+  "Staff": [runes, gear]
+  "Steel knives": [gear]
+  "Teleport runes": [runes]
+  "Thralls setup": [gear, runes, food, potions]
+  "Weapon": [gear]
+# depositing once does not finish these
+moreToDo:
+  "fe9564cd05": "five loads of planks"
+  "8075839d2e": "thieving to a level"
+  "c2da6f1ad1": "cast many times over"
+  "3cfe17d57b": "7 of the bars too"
+plans:
+  # Bank at Lumbridge castle top floor and deposit all
+  "0cced66418":
+    deposit: all
+  # Withdraw: Coins, Air Runes, Mind Runes, Bread, Spade, Tinderbox, Air Talisman, Treasure Scroll (8 Inventory sl
+  "3ec402ff88":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Air talisman", ids: [1438]}
+      - {name: "Treasure scroll", ids: [23067, 23068, 23070]}
+  # Bank at Draynor and Deposit all
+  "b180def9e4":
+    deposit: all
+  # Withdraw: Coins, Spade, Feather & Mysterious Orb (4 Inventory Slots)
+  "2c911ab617":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Feather", ids: [314]}
+      - {name: "Mysterious orb", ids: [23069]}
+  # Bank at Draynor and deposit the Garlic & Cheese
+  "9db23d849e":
+    deposit: items
+    items:
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Cheese", ids: [1985]}
+  # Bank at Varrock West Bank and deposit all
+  "acc9a2e67f":
+    deposit: all
+  # Withdraw: Coins, Bones, Beer (3 Inventory Spaces)
+  "8428f25589":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Bones", ids: [526]}
+      - {name: "Beer", ids: [1917]}
+  # Bank at Varrock East bank and Deposit all
+  "539a109a39":
+    deposit: all
+  # Withdraw: Coins, Saw, Hammer, Knife, Bronze Axe, Research Package, Tinderbox (7 Inventory Slots)
+  "2947c7d807":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Bronze axe", ids: [1351]}
+      - {name: "Research package", ids: [290]}
+      - {name: "Tinderbox", ids: [590]}
+  # Bank the ashes
+  "758b5743b7":
+    deposit: items
+    items:
+      - {name: "Ashes", ids: [592]}
+  # Deposit All, then Withdraw and equip: Leather Gloves (to pick nettles)
+  "0c1aee560a":
+    loadout: true
+    deposit: all
+    take:
+      - {name: "Leather gloves", ids: [1059]}
+  # Deposit all in the bank chest
+  "f664c6d0ab":
+    deposit: all
+  # Deposit all.
+  "76fb593638":
+    deposit: all
+  # Withdraw: Coins.
+  "52f8badf9f":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Bank South and Deposit all
+  "e22b15d474":
+    deposit: all
+  # Withdraw: 28x Red Eclipse
+  "ee21da1ca7":
+    loadout: true
+    take:
+      - {name: "Eclipse red", ids: [29415], count: 28}
+  # Head South to Mistrock & deposit all there
+  "f8567f1dfa":
+    deposit: all
+  # Bank at Mistrock and deposit all.
+  "4cc38e4ead":
+    deposit: all
+  # Withdraw: Coins, Research Notes (2 inventory Slots) / Bronze pickaxe not needed
+  "133f34c1ac":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Research notes", ids: [291]}
+  # Head North to Draynor and Deposit all
+  "3619528dc8":
+    deposit: all
+  # Withdraw: Coins, Mind Runes, Small Fishing Net, Onion, Pickaxe, 454 Arrowshafts, 2x Wines (8 Inventory Slots)
+  "ea21cab0dc":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Onion", ids: [1957]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Arrow shaft", ids: [52], count: 454}
+      - {name: "Jug of wine", ids: [1993], count: 2}
+  # Use the Deposit box by Entrana and deposit everything except: Mind Runes, Coins, 1x Raw Beef, Karamja Rum, Oni
+  "9db1ac16c3":
+    deposit: except
+    items:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Raw beef", ids: [2132]}
+      - {name: "Karamjan rum", ids: [431]}
+      - {name: "Onion", ids: [1957]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Jug of wine", ids: [1993]}
+  # Bank at Falador West Bank and deposit all
+  "8d7ce7cbb8":
+    deposit: all
+  # Withdraw: Coins, Mind Runes, Raw Rat/Chicken/Beef, 10x Wines, Empty Bucket, Chest Key, Cheese (18 Inventory Sl
+  "2d0a43e7c7":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Raw rat meat", ids: [2134]}
+      - {name: "Raw chicken", ids: [2138]}
+      - {name: "Raw beef", ids: [2132]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Bucket", ids: [1925]}
+      - {name: "Chest key", ids: [432]}
+      - {name: "Cheese", ids: [1985]}
+  # Withdraw: Mind Runes, Coins, Raw Sardine, Doogle Leaves, Bucket of Milk, Snape Grass, Rope (7 Inventory Slots)
+  "56a0b75271":
+    loadout: true
+    take:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Raw sardine", ids: [327]}
+      - {name: "Doogle leaves", ids: [1573]}
+      - {name: "Bucket of milk", ids: [1927]}
+      - {name: "Snape grass", ids: [231]}
+      - {name: "Rope", ids: [954]}
+  # Withdraw: Coins, Pie Dish, Pickaxe, 2x Iron Bars, 5x House Teleport Tablet, 1x Falador Teleport Tablet, 15 Win
+  "2103964e56":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pie dish", ids: [2313]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Iron bar", ids: [2351], count: 2}
+      - {name: "Teleport to house", ids: [8013], count: 5}
+      - {name: "Falador teleport", ids: [8009], count: 1}
+      - {name: "Jug of wine", ids: [1993], count: 15}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Plague sample", ids: [418]}
+      - {name: "Liquid honey", ids: [416]}
+      - {name: "Ethenea", ids: [415]}
+      - {name: "Sulphuric broline", ids: [417]}
+  # Deposit all
+  "f2c761badf":
+    deposit: all
+  # Withdraw: Coins, Mind Runes, 50 Feathers, Hammer, Knife (5 Inventory Slots)
+  "1ef860752d":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Feather", ids: [314], count: 50}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Knife", ids: [946]}
+  # Bank 7 Bronze Bars [keep 3 for Tourist Trap] & 10 Ropes
+  "3cfe17d57b":
+    deposit: items
+    items:
+      - {name: "Rope", ids: [954]}
+  # Buy 3x Buckets of Water & deposit
+  "1704ae28d6":
+    deposit: items
+    items:
+      - {name: "Bucket of water", ids: [1929]}
+  # Withdraw 12 Wines
+  "df2328332f":
+    take:
+      - {name: "Jug of wine", ids: [1993], count: 12}
+  # Bank at Shantay pass and deposit all
+  "e667e011e9":
+    deposit: all
+  # Withdraw: Coins
+  "8aeb425177":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Bank at Yanille and Deposit all
+  "0392ed3642":
+    deposit: all
+  # Withdraw: Coins, Pickaxe (2 Inventory Spots)
+  "402a54946f":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+  # Deposit all at Bank Chest
+  "4466f81dc0":
+    deposit: all
+  # Withdraw: Coins (1 Inventory Spot)
+  "9316f7a11a":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Deposit Inventory
+  "e948386515":
+    deposit: all
+  # Withdraw: Mind Runes, Coins, 1x Logs, Jug of Water, 5x Wines, (9 Inventory spots)
+  "95af4c9b87":
+    loadout: true
+    take:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Logs", ids: [1511], count: 1}
+      - {name: "Jug of water", ids: [1937]}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Bank at Ardougne North bank. Deposit all.
+  "abc6277e02":
+    deposit: all
+  # Withdraw: 4x Wines, Poisoned Sheep feed (5 Inventory Slots)
+  "69256e95b0":
+    loadout: true
+    take:
+      - {name: "Jug of wine", ids: [1993], count: 4}
+      - {name: "Poisoned sheep feed", ids: [279]}
+  # Deposit all
+  "7673ce2d62":
+    deposit: all
+  # Loot & Bank 139 Planks (1x 27 Inventory & 4x 28)
+  "fe9564cd05":
+    deposit: items
+    items:
+      - {name: "Plank", ids: [960]}
+  # Withdraw: Mind Runes, Air Staff, Leather Gloves+Boots, Coins, 6x Logs, Rope, Barcrawl Card, 10x Wines (20 Inve
+  "1fd71f849d":
+    loadout: true
+    take:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Leather boots", ids: [1061]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Logs", ids: [1511], count: 6}
+      - {name: "Rope", ids: [954]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+  # Withdraw: Barcrawl Card, Coins, Knife (3 Inventory Spots)
+  "efb6f63a5a":
+    loadout: true
+    take:
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Knife", ids: [946]}
+  # Bank west and deposit all
+  "3a05ee84c0":
+    deposit: all
+  # Withdraw: House Teleport, Coins, Mind Runes, Rope, Bark sample, Barcrawl Card, Translation book, 10 Wine (17 I
+  "35c2a4bbe1":
+    loadout: true
+    take:
+      - {name: "Teleport to house", ids: [8013]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Bark sample", ids: [783]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Translation book", ids: [784]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+  # Withdraw: Coins, Silk
+  "064b6ce749":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Silk", ids: [950]}
+  # Bank all Bread at South Bank
+  "0fe2cca54c":
+    deposit: items
+    items:
+      - {name: "Bread", ids: [2309]}
+  # Withdraw: 13x Soda Ash & 13x Bucket of sand
+  "68f9d20211":
+    loadout: true
+    take:
+      - {name: "Soda ash", ids: [1781], count: 13}
+      - {name: "Bucket of sand", ids: [1783], count: 13}
+  # Bank at Ardougne North Bank. Deposit everything
+  "203fbc05be":
+    deposit: all
+  # Withdraw: 10x Wines, Air Staff, Mind/6xAir/6xEarth/All Water Runes, Glarials Pebble, Rope (17 Inventory Slots)
+  "d7670bdda2":
+    loadout: true
+    take:
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Air rune", ids: [556], count: 6}
+      - {name: "Earth rune", ids: [557], count: 6}
+      - {name: "Water rune", ids: [555], all: true}
+      - {name: "Glarial's pebble", ids: [294]}
+      - {name: "Rope", ids: [954]}
+  # Withdraw: Coins, Mind Runes, Air Staff, Water Runes, Ghostspeak Amulet, Chronicle, Leather Gloves+Boots, Wizar
+  "bb79307bc6":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Leather boots", ids: [1061]}
+      - {name: "Wizard hat", ids: [1017]}
+      - {name: "Pink skirt", ids: [1013]}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Return to Ardougne & deposit the Pineapples & bones in the South Bank
+  "f09af68477":
+    deposit: items
+    items:
+      - {name: "Pineapple", ids: [2114]}
+      - {name: "Bones", ids: [526]}
+  # Bank and deposit inventory
+  "3371040a18":
+    deposit: all
+  # Withdraw: 20x Ball of Wool, Mind Runes, Ghosts Skull, 4x Wine (26 Inventory Slots with an Air Staff; 27 with s
+  "124a004fbd":
+    loadout: true
+    open: ["Magic gear", "Staff"]
+    take:
+      - {name: "Ball of wool", ids: [1759], count: 20}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Ghost's skull", ids: [553]}
+      - {name: "Jug of wine", ids: [1993], count: 4}
+      - {name: "Air rune", ids: [556], optional: true}
+  # Withdraw: 3x balls of wool, 1 bronze bar, Ashes, Coins, Clay, Pot of Flour, 2x Bucket of Water, 4x Onions, 6x 
+  "a98eb356c7":
+    loadout: true
+    take:
+      - {name: "Ball of wool", ids: [1759], count: 3}
+      - {name: "Bronze bar", ids: [2349], count: 1}
+      - {name: "Ashes", ids: [592]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Clay", ids: [434]}
+      - {name: "Pot of flour", ids: [1933]}
+      - {name: "Bucket of water", ids: [1929], count: 2}
+      - {name: "Onion", ids: [1957], count: 4}
+      - {name: "Woad leaf", ids: [1793], count: 6}
+      - {name: "Redberries", ids: [1951], count: 1}
+  # Deposit All
+  "4ce70b4860":
+    deposit: all
+  # Withdraw: barcrawl Card, Coins, Enchanted Scroll, Enchanted Quill (4 Inventory Slots)
+  "698d39e9f9":
+    loadout: true
+    take:
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Enchanted scroll", ids: [21259]}
+      - {name: "Enchanted quill", ids: [21260]}
+  # Bank the fish
+  "7ab1b91c9b":
+    deposit: items
+    items:
+      - {name: "Raw bass", ids: [363]}
+      - {name: "Swordfish", ids: [371, 373]}
+      - {name: "Raw cod", ids: [341]}
+      - {name: "Raw sardine", ids: [327]}
+  # Buy an inventory of Balls of Wool & bank them West
+  "82bbd39f9b":
+    deposit: items
+    items:
+      - {name: "Ball of wool", ids: [1759]}
+  # Bank West side of the Square and deposit everything
+  "5b9c678cda":
+    deposit: all
+  # Head East & thieve from the Hosidius fruit stall until 34512 Thieving Experience. Bank 5x Redberries, all Golo
+  "8075839d2e":
+    deposit: items
+    items:
+      - {name: "Redberries", ids: [1951]}
+      - {name: "Golovanova fruit top", ids: [19653]}
+      - {name: "Strange fruit", ids: [464]}
+      - {name: "Jangerberries", ids: [247]}
+  # Withdraw: Coins, Enchanted Quill, Enchanted Scroll, Stew, Pickaxe, Chronicle, Axe, Tinderbox (8 Inventory Slot
+  "90656ec19d":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Enchanted quill", ids: [21260]}
+      - {name: "Enchanted scroll", ids: [21259]}
+      - {name: "Stew", ids: [2003]}
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Axe", ids: [23673, 28220, 20011, 28226, 25110, 25066, 13241, 25371, 13242, 25378, 6739, 28217, 1359, 28214, 23279, 1357, 28211, 1355, 28208, 1361, 28205, 1353, 28202, 1349, 28199, 1351, 28196]}
+      - {name: "Tinderbox", ids: [590]}
+  # Bank these at Piscarllius
+  "88465cf48f":
+    deposit: items
+    items:
+      - {name: "Raw sardine", ids: [327]}
+  # Bank all but axe and coins.
+  "766ff15c39":
+    deposit: except
+    items:
+      - {name: "Axe", ids: [23673, 28220, 20011, 28226, 25110, 25066, 13241, 25371, 13242, 25378, 6739, 28217, 1359, 28214, 23279, 1357, 28211, 1355, 28208, 1361, 28205, 1353, 28202, 1349, 28199, 1351, 28196]}
+      - {name: "Coins", ids: [995]}
+  # Buy an Inventory of Silk from the market & bank it
+  "bfc5265345":
+    deposit: items
+    items:
+      - {name: "Silk", ids: [950]}
+  # Bank and deposit all
+  "756bf79c93":
+    deposit: all
+  # Withdraw: Coins, Chronicle, Barcrawl Card, all Wines
+  "3044bb563b":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Jug of wine", ids: [1993], all: true}
+  # Bank all At Catherby bank
+  "d8c985cf41":
+    deposit: all
+  # Withdraw: Mind Runes, Coins, 15 Pineapples, 60 Noted Empty Buckets, 5x Food (if you're low on wines you can bu
+  "24ed4140f5":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Pineapple", ids: [2114], count: 15}
+      - {name: "Bucket", ids: [1925], count: 60, noted: true}
+  # Bank at Camelot Bank. Deposit All
+  "c92d767f9f":
+    deposit: all
+  # Withdraw: Food, 4 Flax
+  "0b27c0293d":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Flax", ids: [1779], count: 4}
+  # Withdraw: Coins, Air Staff, Mind Runes, Barcrawl Card, Empty Pot, Empty Sack, Bronze Bar, Clay, Bucket of Wate
+  "916e7308b4":
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Mind rune", ids: [558]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Empty sack", ids: [5418]}
+      - {name: "Bronze bar", ids: [2349]}
+      - {name: "Clay", ids: [434]}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Key print", ids: [2423]}
+  # Withdraw 15 Pineapples and refill compost bin
+  "860bcca547":
+    take:
+      - {name: "Pineapple", ids: [2114], count: 15}
+  # Withdraw: Coins, Desert Robes/boots (buy new ones from Shantay Pass), Chronicle
+  "a3fe20d925":
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Desert shirt", ids: [1833]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Desert boots", ids: [1837]}
+      - {name: "Chronicle", ids: [13660]}
+  # Withdraw a knife and cut a cactus one trip banking at Nardah [Desert Easy Diary]
+  "2f695f8dd9":
+    take:
+      - {name: "Knife", ids: [946]}
+  # Withdraw: Coins, Chaos Runes, Air Staff, Leather Gloves, 10x Empty Bucket, Barcrawl, Unstamped Letter (16 Inve
+  "766bab6c6a":
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Bucket", ids: [1925], count: 10}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Unstamped letter", ids: [682]}
+  # Withdraw: Coins, Pestle & Mortar, Vial of water, Tinderbox, Cup of Tea, 2x Ropes, Sealed Letter, Box of Bees (
+  "08a885c57c":
+    open: ["Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Vial of water", ids: [227]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Cup of tea", ids: [1978]}
+      - {name: "Rope", ids: [954], count: 2}
+      - {name: "Sealed letter", ids: [683]}
+      - {name: "Bee box", ids: [34775]}
+  # Bank at Emir's Arena before heading to the Mage Training Arena. Withdraw Air staff, Fire staff, Nature runes, 
+  "539ae6225b":
+    take:
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Staff of fire", ids: [1387, 1393, 1401]}
+      - {name: "Nature rune", ids: [561]}
+      - {name: "Cosmic rune", ids: [564]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Earth rune", ids: [557]}
+  # Withdraw: Coins, Willow Blackjack, 2 Law, 2 Water, 23x Wines
+  "85d2f03916":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Willow blackjack", ids: [4600]}
+      - {name: "Law rune", ids: [563], count: 2}
+      - {name: "Water rune", ids: [555], count: 2}
+      - {name: "Jug of wine", ids: [1993], count: 23}
+  # Bank the above
+  "a8ef2f4afa":
+    deposit: items
+    items:
+      - {name: "Silver bar", ids: [2355]}
+      - {name: "Silver ore", ids: [442]}
+      - {name: "Unstrung symbol", ids: [1714]}
+      - {name: "Spice", ids: [2007]}
+  # Withdraw: Law Runes, Water Runes, Death Runes, Air Staff, Coins, 6x Wine, 3x Bones, Small Fishing Net (15 Inve
+  "f2389b1933":
+    loadout: true
+    take:
+      - {name: "Law rune", ids: [563]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Staff of air", ids: [1381, 1397, 1405]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Jug of wine", ids: [1993], count: 6}
+      - {name: "Bones", ids: [526], count: 3}
+      - {name: "Small fishing net", ids: [303]}
+  # Withdraw: Coins
+  "260c5499f1":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Teleport Runes, Coins, Barcrawl Card, Bread, Bat Bones, Lit Black Candle, Steel Pickaxe, Silver Ore,
+  "cdef765864":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Bat bones", ids: [530]}
+      - {name: "Lit black candle", ids: [32]}
+      - {name: "Steel pickaxe", ids: [1269]}
+      - {name: "Silver ore", ids: [442]}
+      - {name: "Sickle mould", ids: [2976]}
+      - {name: "Ship ticket", ids: [621]}
+      - {name: "Blunt axe", ids: [4415]}
+  # Withdraw: Teleport Runes, Coins, Molten Glass, Bronze Bar, 3 Planks (11 Inventory Slots)
+  "56e9cfb3c7":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Molten glass", ids: [1775]}
+      - {name: "Bronze bar", ids: [2349]}
+      - {name: "Plank", ids: [960], count: 3}
+  # Withdraw: Nothing
+  "402481fe77":
+    loadout: true
+  # Withdraw: Steel Pickaxe
+  "32a209b070":
+    loadout: true
+    take:
+      - {name: "Steel pickaxe", ids: [1269]}
+  # Withdraw: Varrock Teleport Runes, Barcrawl Card, Coins, Adamant Scimitar, Bucket, Pickaxe (8 Inventory Slots) 
+  "153c7a5dc0":
+    take:
+      - {name: "Law rune", ids: [563]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Barcrawl card", ids: [455]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Bucket", ids: [1925]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+  # Withdraw: Coins, Adamant Scimitar, Ghost Speak Amulet, Air Staff, Death Runes, 2x Cowhide, Wolfbane, All pies,
+  "77823a68d0":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Air staff", ids: [1381, 1397, 1405]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Cowhide", ids: [1739], count: 2}
+      - {name: "Wolfbane", ids: [2952]}
+      - {name: "Meat pie", ids: [2327], all: true}
+      - {name: "Apple pie", ids: [2323], all: true}
+      - {name: "Silver sickle", ids: [2961]}
+      - {name: "Chisel", ids: [1755]}
+  # Withdraw: Adamant Scimitar, Egg, 2x Flour, Milk, Bucket of Water, Rotten Tomato, Greenmans Ale, Ashes, Fruit B
+  "dee56e1558":
+    loadout: true
+    take:
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Egg", ids: [1944]}
+      - {name: "Pot of flour", ids: [1933], count: 2}
+      - {name: "Bucket of milk", ids: [1927]}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Rotten tomato", ids: [2518]}
+      - {name: "Greenman's ale", ids: [1909]}
+      - {name: "Ashes", ids: [592]}
+      - {name: "Fruit blast", ids: [2084]}
+      - {name: "Eye of newt", ids: [221]}
+  # Withdraw: Steel Axe, Guam, 15 Swamp Tar, Pestle & Mortar, Tinderbox, (5 Inventory Slots)
+  "6b8a3c6e61":
+    loadout: true
+    take:
+      - {name: "Steel axe", ids: [1353]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Tinderbox", ids: [590]}
+  # Withdraw: Coins, Teleport Runes, Death Runes, Chaos Runes, Knife, 3x Beers, Rope, Pink Skirt, Wig, Paste, Stee
+  "41ceb8c2a5":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Beer", ids: [1917], count: 3}
+      - {name: "Rope", ids: [954]}
+      - {name: "Pink skirt", ids: [1013]}
+      - {name: "Wig", ids: [2419, 2421]}
+      - {name: "Paste", ids: [2424]}
+      - {name: "Steel axe", ids: [1353]}
+  # Bank the seeds and steel axe at the Draynor Bank
+  "f829b4a59d":
+    deposit: items
+    items:
+      - {name: "Seeds", ids: [5096, 5097, 5098, 5099, 5100, 5101, 5102, 5103, 5104, 5105, 5106, 5280, 5281, 5282, 5291, 5292, 5293, 5294, 5295, 5296, 5297, 5298, 5299, 5300, 5301, 5302, 5303, 5304, 5305, 5306, 5307, 5308, 5309, 5310, 5311, 5318, 5319, 5320, 5321, 5322, 5323, 5324, 22879, 22873]}
+      - {name: "Steel axe", ids: [1353]}
+  # Withdraw: Teleport Runes, Coins, 15 Pineapples (21 Inventory Slots)
+  "fa5e6c6208":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pineapple", ids: [2114], count: 15}
+  # Withdraw at Varrock east bank: Plague Sample, Touch Paper. Bank the bows
+  "9722f4dc74":
+    deposit: items
+    items:
+      - {name: "Oak longbow", ids: [845]}
+      - {name: "Willow longbow", ids: [847]}
+    take:
+      - {name: "Plague sample", ids: [418]}
+      - {name: "Touch paper", ids: [419]}
+  # Withdraw: 10x Wine
+  "91cd8d3f4d":
+    loadout: true
+    take:
+      - {name: "Jug of wine", ids: [1993], count: 10}
+  # Withdraw: Dramen Staff, Teleport Runes, Coins, Ghostspeak Amulet, Seceteaurs, 10 Wines, Adamant Scimitar, Garl
+  "961e9ff889":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Secateurs", ids: [5329]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Stake", ids: [1549]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Lit candle", ids: [33]}
+  # Withdraw: Adamant Scimitar, Coins, Dramen Staff, Rope, 10x Wines, Combat Runes, Axe
+  "e9b3a9799e":
+    loadout: true
+    open: ["Combat runes"]
+    take:
+      - {name: "Adamant scimitar", ids: [1331]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Jug of wine", ids: [1993], count: 10}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
+  # Bank at Zanaris, Deposit all
+  "b11622c2c6":
+    deposit: all
+  # Withdraw: 3x Law Runes, 2x Water Runes, 3 Air Runes, 1 Earth Rune, 2x Empty Sack (8 Inventory Slots)
+  "69392fa2d1":
+    loadout: true
+    take:
+      - {name: "Law rune", ids: [563], count: 3}
+      - {name: "Water rune", ids: [555], count: 2}
+      - {name: "Air rune", ids: [556], count: 3}
+      - {name: "Earth rune", ids: [557], count: 1}
+      - {name: "Empty sack", ids: [5418], count: 2}
+  # Withdraw: Pickaxe, Guam, 15 Swamp Tar, Pestle & Mortar, Small Fishing Net, Swamp Paste
+  "70b5f57a9d":
+    loadout: true
+    take:
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Swamp paste", ids: [1941]}
+  # Withdraw: Best usable Axe (Rune at 41+ Woodcutting, otherwise Adamant), Guam, 15 Tar, Pestle & Mortar (4 Inven
+  "bf7a3208b4":
+    loadout: true
+    take:
+      - {name: "Rune or adamant axe", ids: [1359, 1357]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+  # Withdraw: 12x Coal, Knife, Steel Pickaxe, Needle (NOT COSTUME NEEDLE), 1x Thread, Hammer, Iron Bar, Adamant Sc
+  "ea460825e1":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Coal", ids: [453], count: 12}
+      - {name: "Knife", ids: [946]}
+      - {name: "Steel pickaxe", ids: [1269]}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Thread", ids: [1734], count: 1}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Adamant scimitar", ids: [1331]}
+  # Withdraw: Coins, Teleport Runes, Rusty Sword, Chroncle, Pickaxe (9 Inventory Slots)
+  "ba3e33ddf1":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Rusty sword", ids: [686]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+  # Buy 15 Pineapples & deposit
+  "afa3c4c833":
+    deposit: items
+    items:
+      - {name: "Pineapple", ids: [2114]}
+  # Withdraw: Teleport Runes, Purple Dye, Orange Slices, Fishing Bait, Gnome Spice, Bucket, Bread, Guam, 15x Swamp
+  "b05e8ac816":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Purple dye", ids: [1773]}
+      - {name: "Orange slices", ids: [2112]}
+      - {name: "Fishing bait", ids: [313]}
+      - {name: "Gnome spice", ids: [2169]}
+      - {name: "Bucket", ids: [1925]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Antique lamp", ids: [13145]}
+  # Withdraw: Teleport Runes, Orange Dye, Blue Dye, Spicy Maggots, Charcoal, Dyed Orange, Soggy Bread, 2 Iron Ore,
+  "3831cf19d6":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Orange dye", ids: [1769]}
+      - {name: "Blue dye", ids: [1767]}
+      - {name: "Spicy maggots", ids: [7513]}
+      - {name: "Charcoal", ids: [973]}
+      - {name: "Dyed orange", ids: [7514]}
+      - {name: "Soggy bread", ids: [7512]}
+      - {name: "Iron ore", ids: [440], count: 2}
+      - {name: "Blurite ore", ids: [668]}
+      - {name: "Copper ore", ids: [436], count: 4}
+      - {name: "Clay", ids: [434], count: 6}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Antique lamp", ids: [13145]}
+  # Withdraw: Coins, Teleport Runes, Sawmill Proposal, Dramen Staff, Antipoison, Spade, 6x Wines, Antique Lamp (16
+  "29d7202d9a":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Sawmill proposal", ids: [21528]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Jug of wine", ids: [1993], count: 6}
+      - {name: "Antique lamp", ids: [13145]}
+  # Bank anywhere and deposit all.
+  "f10e1e4e78":
+    deposit: all
+  # Withdraw: Coins, Hammer, Saw, Nails, 2x Steel Bar, Teleport Runes, Invent of Planks (28 Inventory Slots)
+  "ddcd93c208":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Nails", ids: [4819, 4820, 1539, 4821, 4822, 4823, 4824]}
+      - {name: "Steel bar", ids: [2353], count: 2}
+      - {name: "Plank", ids: [960]}
+  # Withdraw: Coins, Teleport Runes, Hammer, Saw, 4x Oak Plank, Molten Glass, 5x Steel Bars
+  "1373922dc6":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Oak plank", ids: [8778], count: 4}
+      - {name: "Molten glass", ids: [1775]}
+      - {name: "Steel bar", ids: [2353], count: 5}
+  # Withdraw: Teleport Runes, Coins, 2x Vodka, Marrentil, Vial of Water, 4x regular Logs, 2x Oak Plank, Iron Bar, 
+  "f5f7a27d5b":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Vodka", ids: [2015], count: 2}
+      - {name: "Marrentill", ids: [251]}
+      - {name: "Vial of water", ids: [227]}
+      - {name: "Logs", ids: [1511], count: 4}
+      - {name: "Oak plank", ids: [8778], count: 2}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Steel nails", ids: [1539], count: 5}
+      - {name: "Clockwork", ids: [8792], count: 4}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Barley seed", ids: [5305], count: 40}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Sawmill agreement", ids: [21529]}
+  # Withdraw: Ardougne Cloak, Dramen Staff, Coins
+  "5f76937ba4":
+    loadout: true
+    take:
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+  # Withdraw: 3 Oak Logs, Wool, 10 nails, Hammer, Chisel, Bucket of Water
+  "23936ff03d":
+    loadout: true
+    take:
+      - {name: "Oak logs", ids: [1521], count: 3}
+      - {name: "Wool", ids: [1737]}
+      - {name: "Nails", ids: [4819, 4820, 1539, 4821, 4822, 4823, 4824], count: 10}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Bucket of water", ids: [1929]}
+  # Withdraw: Teleport Runes, Rune Sword, Ardy Cloak, 2x Elemental Bars, Hammer, Battered Key or Knife, 5x Wine (1
+  "35729867ce":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Elemental metal", ids: [2893], count: 2}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Battered key or knife", ids: [2887, 946]}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Withdraw: Coins
+  "5514ead530":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Ardougne Cloak 1, Dramen Staff
+  "1e5fa1d633":
+    loadout: true
+    take:
+      - {name: "Ardougne cloak 1", ids: [13121]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: 2x Law Runes, 2x Water Runes, Coins
+  "b07a5faaa3":
+    loadout: true
+    take:
+      - {name: "Law rune", ids: [563], count: 2}
+      - {name: "Water rune", ids: [555], count: 2}
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Guam, Pestle & Mortar, 15 Swamp Tar, Feathers, Fly Fishing Rod (5 Inventory slots)
+  "14b6b4929e":
+    loadout: true
+    take:
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+      - {name: "Feather", ids: [314]}
+      - {name: "Fly fishing rod", ids: [309]}
+  # Bank all the fish
+  "91d1d5bca2":
+    deposit: items
+    items:
+      - {name: "Trout and salmon", ids: [335, 331, 333, 329]}
+  # Withdraw: games necklace, Ardy Cloak 1, Dramen Staff, Small Fishing Net, 60 Marks of Grace (5 Inventory Slots)
+  "df4ce263fb":
+    loadout: true
+    take:
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Ardougne cloak 1", ids: [13121]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Mark of grace", ids: [11849], count: 60}
+  # Withdraw: Law Rune, 5 Air Runes, Graceful Legs, Knife, Dramen Staff, Ardy Cloak, Coins, 10 Watering Cans, Spad
+  "b1e9c4b754":
+    loadout: true
+    take:
+      - {name: "Law rune", ids: [563]}
+      - {name: "Air rune", ids: [556], count: 5}
+      - {name: "Graceful legs", ids: [11856, 11857]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Watering can", ids: [5331, 5333, 5334, 5335, 5336, 5337, 5338, 5339, 5340], count: 10}
+      - {name: "Spade", ids: [952]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Digsite pendant", ids: [11190, 11191, 11192, 11193, 11194]}
+      - {name: "Candle", ids: [36, 33]}
+  # Withdraw: Teleport Runes, Chefs Hat, Coins, 2x Bowl, 2x Nettles
+  "6671407754":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Chef's hat", ids: [1949]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Bowl", ids: [1923], count: 2}
+      - {name: "Nettles", ids: [4241], count: 2}
+  # Withdraw: Rogue Outfit, Few food, Seedbox, Garden Pie
+  "7edec1b4b3":
+    open: ["Food"]
+    take:
+      - {name: "Rogue mask", ids: [5554]}
+      - {name: "Rogue top", ids: [5553]}
+      - {name: "Rogue trousers", ids: [5555]}
+      - {name: "Rogue gloves", ids: [5556]}
+      - {name: "Rogue boots", ids: [5557]}
+      - {name: "Seed box", ids: [13639, 24482]}
+      - {name: "Garden pie", ids: [7178, 7180]}
+  # Withdraw: Soft Clay, Bear Fur, Coins, Teleport Runes, Empty Sack, Death Runes, 5x Wines (14 Inventory Slots)
+  "d7a55ca4e1":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Soft clay", ids: [1761]}
+      - {name: "Bear fur", ids: [948]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Empty sack", ids: [5418]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Withdraw: Coins, Spade, Teleport Runes, Pickaxe, Rune Sword, Antipoison, Excalibur, 3x Jute Seeds,5x Wines (16
+  "0d1ca1afa9":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Excalibur", ids: [35]}
+      - {name: "Jute seed", ids: [5306], count: 3}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Withdraw: Teleport Runes, Fishing Rod, Red Vine Worm, Garlic, Coins, Fishing Pass (10 Inventory Slots)
+  "85fe2a8905":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Fishing rod", ids: [307]}
+      - {name: "Red vine worm", ids: [25]}
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Fishing pass", ids: [27]}
+  # Withdraw: Teleport Runes, Coins, Adamant Pickaxe, Message, Hammer, 4x Steel Bars, Fly Fishing Rod, Feathers, 2
+  "08b0685649":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Juliet's message", ids: [755]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Steel bar", ids: [2353], count: 4}
+      - {name: "Fly fishing rod", ids: [309]}
+      - {name: "Feather", ids: [314]}
+      - {name: "Clay", ids: [434], count: 2}
+      - {name: "Bucket", ids: [1925], count: 4}
+  # Deposit Bullseye Lantern
+  "227100ff02":
+    deposit: items
+    items:
+      - {name: "Bullseye lantern", ids: [4548, 4550, 4546, 4544]}
+  # Withdraw: Coins, Teleport Runes, Duelling Ring, Digsite Pendant, Papyrus, Vial, Pestle & Mortar, Bird Snare, P
+  "d272ffe2e1":
+    open: ["Teleport runes", "Best axe"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Digsite pendant", ids: [11190, 11191, 11192, 11193, 11194]}
+      - {name: "Papyrus", ids: [970]}
+      - {name: "Vial", ids: [229]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Bird snare", ids: [10006]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Soft clay", ids: [1761], count: 4}
+      - {name: "Jug of wine", ids: [1993], count: 5}
+  # Withdraw: Rune Axe, Guam, Pestle & Mortar, 15 Swamp Tar
+  "c1cb78be05":
+    loadout: true
+    take:
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Swamp tar", ids: [1939], count: 15}
+  # Withdraw: Teleport Runes, Coins, Chronicle, Bronze Med Helm, Iron Chainbody, Cabbage, Spade, Wizard mind Bomb,
+  "22c7bd39d8":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Bronze med helm", ids: [1139]}
+      - {name: "Iron chainbody", ids: [1101]}
+      - {name: "Cabbage", ids: [1965]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Wizard's mind bomb", ids: [1907]}
+      - {name: "Lobster pot", ids: [301]}
+      - {name: "Silk", ids: [950]}
+      - {name: "Unfired bowl", ids: [1791]}
+  # Bank Everything at East Bank
+  "72b06edf64":
+    deposit: all
+  # Withdraw: Death Runes, Water Runes, Antifire Shield, Law Runes, Ardy Cloak 1, Karambwanji, 4x Wines, Sunbeam A
+  "ed3e89ab75":
+    open: ["Air runes or air staff"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Anti-dragon shield", ids: [1540]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Ardougne cloak 1", ids: [13121]}
+      - {name: "Karambwanji", ids: [3150, 21394]}
+      - {name: "Jug of wine", ids: [1993], count: 4}
+      - {name: "Sunbeam ale", ids: [29409], optional: true}
+  # Withdraw: Coins, Law, Death Runes, Air Staff, Ardougne Cloak, Dramen Staff, Raw Shark, Knife, Bucket, Axe, Tin
+  "a404db93aa":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Air staff", ids: [1381, 1397, 1405]}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Raw shark", ids: [383]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Bucket", ids: [1925]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Headless arrow", ids: [53], count: 2100}
+  # When Spinnning the Wool and buying Alcofree beer Withdraw: Rings of Recoil, Dramen Branch, Knife & lots of foo
+  "d22d0a2c31":
+    open: ["Food"]
+    take:
+      - {name: "Ring of recoil", ids: [2550]}
+      - {name: "Dramen branch", ids: [771]}
+      - {name: "Knife", ids: [946]}
+  # Bank all at Jatiso
+  "dec70016c3":
+    deposit: all
+  # Withdraw: Coins
+  "6427007334":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Scorpion Cage, Coins, Ardy Cloak, Dramen Staff, Pickaxe, games necklace, Nulodion Notes, Ammo Mould 
+  "42498d5c26":
+    loadout: true
+    take:
+      - {name: "Scorpion cage", ids: [456, 457, 458, 459, 460, 461, 462, 463]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124, 20760]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Nulodion's notes", ids: [3]}
+      - {name: "Ammo mould", ids: [4]}
+  # Withdraw: Dramen Staff, Coins, 25 Bones, Ardougne Cloak, Scrying Orb, Ring of Duelling
+  "738008df4e":
+    loadout: true
+    take:
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Bones", ids: [526], count: 25}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Scrying orb", ids: [5519, 5518]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+  # Bank all
+  "1e5c2233b1":
+    deposit: all
+  # Withdraw: 3x Silverlight keys, Teleport Runes
+  "f50fc97667":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Silverlight key 1", ids: [2399]}
+      - {name: "Silverlight key 2", ids: [2400]}
+      - {name: "Silverlight key 3", ids: [2401]}
+  # Withdraw: Coins, Blast Spells, Pestle & Mortar, Desert Robes, Black Wizard Hat, Ring of Duelling, ring of reco
+  "7f89daaf1c":
+    loadout: true
+    open: ["Blast spell runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Desert shirt", ids: [1833]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Black wizard hat", ids: [1017]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Ring of recoil", ids: [2550]}
+      - {name: "Silverlight", ids: [2402, 6745]}
+      - {name: "Vial", ids: [229]}
+      - {name: "Silver bar", ids: [2355]}
+  # Withdraw: Teleport Runes, Bowl of Water, Coins, Pickaxe, Lit Candle, Axe, Tinderbox (13 Inventory Slots)
+  "479f734d33":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Bowl of water", ids: [1921]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+      - {name: "Lit candle", ids: [33]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
+      - {name: "Tinderbox", ids: [590]}
+  # Withdraw: Coins, 1 Law Rune, 5 Air Runes,
+  "a7352ee5a8":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Law rune", ids: [563], count: 1}
+      - {name: "Air rune", ids: [556], count: 5}
+  # Withdraw: 1 Law Rune, 5 Air Runes, Studded Body & Chaps & Coif, Graceful Legs, Boots of Lightness, 2x ring of 
+  "4767abc393":
+    open: ["Steel knives"]
+    take:
+      - {name: "Law rune", ids: [563], count: 1}
+      - {name: "Air rune", ids: [556], count: 5}
+      - {name: "Studded body", ids: [1133]}
+      - {name: "Studded chaps", ids: [1097]}
+      - {name: "Coif", ids: [1169]}
+      - {name: "Graceful legs", ids: [11856, 11857]}
+      - {name: "Boots of lightness", ids: [88, 89]}
+      - {name: "Ring of recoil", ids: [2550], count: 2}
+      - {name: "Pendant of Lucien", ids: [86]}
+      - {name: "Cooked karambwan", ids: [3144], count: 23}
+  # Withdraw: 1 Law, 3 Air, 1 Fire Rune, Karambawns, 20 Limpwurt Roots, (I hope you were farming them lad)
+  "abd2d106d7":
+    take:
+      - {name: "Law rune", ids: [563], count: 1}
+      - {name: "Air rune", ids: [556], count: 3}
+      - {name: "Fire rune", ids: [554], count: 1}
+      - {name: "Cooked karambwan", ids: [3144]}
+      - {name: "Limpwurt root", ids: [225], count: 20}
+  # Withdraw: Hammer, 6x Bronze Bars, Knife, 2x Empty Bucket
+  "2b0b260b08":
+    take:
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Bronze bar", ids: [2349], count: 6}
+      - {name: "Knife", ids: [946]}
+      - {name: "Bucket", ids: [1925], count: 2}
+  # Withdraw: Teleport Runes, Death Runes, Coins, Ardy Cloak, Dramen Staff, Knife, Feathers, Chisel, Hammer, Axe, 
+  "ed189ee523":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Feather", ids: [314]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
+      - {name: "Cooked karambwan", ids: [3144], count: 5}
+  # Withdraw: Bone Crossbow + Bolts, Studded Body+ Chaps, Coins, Teleport Runes, Enchanted Gem, Dwarven Cake, Pick
+  "549decdf7d":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Dorgeshuun crossbow", ids: [8880]}
+      - {name: "Bone bolts", ids: [8882]}
+      - {name: "Studded body", ids: [1133]}
+      - {name: "Studded chaps", ids: [1097]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Enchanted gem", ids: [4155]}
+      - {name: "Dwarven rock cake", ids: [7509, 7510]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23276, 23680, 23682, 25112]}
+  # Withdraw: Dramen Staff, Ardy Cloak, Ghostspeak Amulet, Chronicle, 9x Buckets of Slime, 9x Empty Pots & 9x Drag
+  "27f4e8bd7b":
+    loadout: true
+    take:
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Chronicle", ids: [13660]}
+      - {name: "Bucket of slime", ids: [4286], count: 9}
+      - {name: "Pot", ids: [1931], count: 9}
+      - {name: "Dragon bones", ids: [536], count: 9}
+  # Bank at Port Phasmatys and deposit all
+  "715847aad4":
+    deposit: all
+  # Withdraw: Range Gear + 2x Red/Yellow/Blue Dyes, Coins, Silk, Needle, 6x Thread, 41 ectotokens, Nettle Tea, Mil
+  "310e518db0":
+    loadout: true
+    open: ["Range gear"]
+    take:
+      - {name: "Red dye", ids: [1763], count: 2}
+      - {name: "Yellow dye", ids: [1765], count: 2}
+      - {name: "Blue dye", ids: [1767], count: 2}
+      - {name: "Coins", ids: [995]}
+      - {name: "Silk", ids: [950]}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Thread", ids: [1734], count: 6}
+      - {name: "Ecto-token", ids: [4278], count: 41}
+      - {name: "Nettle tea", ids: [4239]}
+      - {name: "Bucket of milk", ids: [1927]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Thin snail", ids: [3363]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
+      - {name: "Dragon bones", ids: [536], count: 4}
+      - {name: "Pot", ids: [1931], count: 4}
+  # Bank at Port Phasmatys and deposit all
+  "ce5f98f9e4":
+    deposit: all
+  # Withdraw: Oak Longbow, All Ectotokens, Sapphire Amulet, Treasure Map, Spade, Coins, Ghostspeak Amulet, Bucket 
+  "e820b6b857":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Oak longbow", ids: [845]}
+      - {name: "Ecto-token", ids: [4278], all: true}
+      - {name: "Sapphire amulet", ids: [1694]}
+      - {name: "Treasure map", ids: [4277]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+      - {name: "Bucket of slime", ids: [4286]}
+      - {name: "Decapitated head", ids: [4197, 4198]}
+      - {name: "Pickled brain", ids: [4199]}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Thread", ids: [1734], count: 5}
+      - {name: "Bronze wire", ids: [1794], count: 3}
+      - {name: "Steel bar", ids: [2353]}
+      - {name: "Ammo mould", ids: [4]}
+      - {name: "Star amulet", ids: [4183]}
+  # Withdraw: Coins, Remaining Dragon Bones, Pots, Ectophial, Ghostspeak Amulet
+  "bbb6983c02":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Dragon bones", ids: [536], all: true}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250]}
+  # Withdraw: Teleport Runes, Ectophial, Silver Bar, Coins, Hammer, Conductor Mould, 2 Undead Chickens, 5 Iron Bar
+  "8ac428ba23":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Silver bar", ids: [2355]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Conductor mould", ids: [4200]}
+      - {name: "Undead chicken", ids: [10487], count: 2}
+      - {name: "Iron bar", ids: [2351], count: 5}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Mithril axe", ids: [1355]}
+      - {name: "Polished buttons", ids: [10496]}
+      - {name: "Hard leather", ids: [1743]}
+      - {name: "Unblessed symbol", ids: [1716], count: 2}
+      - {name: "Scorpion cage", ids: [456, 457, 458, 459, 460, 461, 462, 463]}
+  # Withdraw: Shortbow, Small Fishing net, Teleport Runes, Rune Spear, Needle, Coins, Grimy Herb, 2x Thread, Lit C
+  "0f12b47402":
+    loadout: true
+    open: ["Teleport runes", "Any grimy herb"]
+    take:
+      - {name: "Shortbow", ids: [841]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Rune spear", ids: [1247]}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Thread", ids: [1734], count: 2}
+      - {name: "Lit candle", ids: [33]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Rope", ids: [954], count: 3}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Bronze arrow", ids: [882]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Ice cooler", ids: [6696], count: 1}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Potato cactus", ids: [3138]}
+      - {name: "Cooked karambwan", ids: [3144], count: 6}
+  # Withdraw: Teleport Runes, Cat, 2x Waterskin (4), Tinderbox
+  "34d0e98d73":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Waterskin(4)", ids: [1823], count: 2}
+      - {name: "Tinderbox", ids: [590]}
+  # Withdraw: 10 coins, Ardy Cloak, Dramen Staff, Steel warhammer, Steel Longsword, 2x Steel Swords, Steel Mace, S
+  "06acfcffe8":
+    loadout: true
+    open: ["Food", "Teleport out"]
+    take:
+      - {name: "Coins", ids: [995], count: 10}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Steel warhammer", ids: [1339]}
+      - {name: "Steel longsword", ids: [1295]}
+      - {name: "Steel sword", ids: [1281], count: 2}
+      - {name: "Steel mace", ids: [1424]}
+      - {name: "Steel dagger", ids: [1207]}
+      - {name: "Plank", ids: [960], count: 6}
+      - {name: "Silver sickle (b)", ids: [2963]}
+      - {name: "Druid pouch", ids: [2957, 2958]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Mushroom spore", ids: [5282]}
+      - {name: "Rake", ids: [5341]}
+  # Withdraw: Best Air Spell, Spade, Ardy Cloak, Dramen Staff, Recoil Rings, Full Inventory of best food
+  "7c9afd286a":
+    loadout: true
+    open: ["Best air spell runes", "Food"]
+    take:
+      - {name: "Spade", ids: [952]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ring of recoil", ids: [2550]}
+  # Withdraw: Coins, Teleport Runes, Dramen Staff, Ardougne Cloak, Combat Runes, Coins, Kitten or Cat, Tinderbox, 
+  "9dd8a7a0ad":
+    loadout: true
+    open: ["Teleport runes", "Combat runes", "Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Willow logs", ids: [1519]}
+      - {name: "Bag of salt", ids: [4161]}
+      - {name: "Bucket of sap", ids: [4687]}
+      - {name: "Tarromin potion (unf)", ids: [95], count: 2}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Hammer", ids: [2347]}
+  # Withdraw: Teleport Runes, Coins, Death Runes, Hammer, 3 Planks, 90 Steel Nails, Maze Key, Ring of Charos, Rune
+  "c6219517b4":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Plank", ids: [960], count: 3}
+      - {name: "Steel nails", ids: [1539], count: 90}
+      - {name: "Maze key", ids: [1542]}
+      - {name: "Ring of charos", ids: [4202, 6465]}
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Compost", ids: [6032], count: 2}
+  # Bank at West bank and withdraw Food for Melzar's Maze
+  "60ac74fa59":
+    open: ["Food"]
+  # Withdraw the first map piece and combine the three map pieces [Dragon Slayer]
+  "fddf27bc2c":
+    take:
+      - {name: "Map part (Thalzar)", ids: [1537]}
+  # Withdraw: Teleport Runes, Antidragon Shield, Coins, ring of recoil, Ring of Charos, rune sword, Marigold Seed,
+  "79c480f8e6":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Anti-dragon shield", ids: [1540]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of recoil", ids: [2550]}
+      - {name: "Ring of charos", ids: [4202, 6465]}
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Marigold seed", ids: [5096]}
+  # Withdraw: Teleport Runes, Coins, Elvargs Head, Fishing Rod, Ectophial, Ring of Charos, 6x onion Seeds, 6x Cabb
+  "8cf5332adf":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Elvarg's head", ids: [11279]}
+      - {name: "Fishing rod", ids: [307]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Ring of charos", ids: [4202, 6465]}
+      - {name: "Onion seed", ids: [5319], count: 6}
+      - {name: "Cabbage seed", ids: [5324], count: 6}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Big Fishing Net, Coins, 5x Raw Tuna, Glassblowing Pipe, 2x Molten Glass, Seaweed (10 Inventory Slots
+  "f5a25a7c3b":
+    loadout: true
+    take:
+      - {name: "Big fishing net", ids: [305]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Raw tuna", ids: [359], count: 5}
+      - {name: "Glassblowing pipe", ids: [1785]}
+      - {name: "Molten glass", ids: [1775], count: 2}
+      - {name: "Seaweed", ids: [401]}
+  # Withdraw: Pickaxe, Coins, Teleport Runes, Ring of Duelling, Shrimps, Swordfish, Tuna, Salmon, Bass, Magic Seca
+  "bd222f08a5":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Shrimps", ids: [315]}
+      - {name: "Swordfish", ids: [373]}
+      - {name: "Tuna", ids: [361]}
+      - {name: "Salmon", ids: [329]}
+      - {name: "Bass", ids: [365]}
+      - {name: "Magic secateurs", ids: [7409]}
+      - {name: "Filled plant pot", ids: [5354]}
+      - {name: "Watering can", ids: [5340, 5339, 5338, 5337, 5336, 5335, 5334, 5333, 5331]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Gardening trowel", ids: [5325]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Red rose seed", ids: [6454], count: 4}
+      - {name: "Pink rose seed", ids: [6455], count: 4}
+      - {name: "White rose seed", ids: [6453], count: 4}
+  # Withdraw: Teleport Runes, Coins, Ring of Charos, Duelling Ring, games necklace, 2x Plant Cure, Pure Essence, H
+  "0457e0184a":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of charos", ids: [4202, 6465]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Plant cure", ids: [6036], count: 2}
+      - {name: "Pure essence", ids: [7936]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Trolley", ids: [6478]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Ruby", ids: [1603], count: 2}
+      - {name: "Necklace mould", ids: [1597]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Ring mould", ids: [1592]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Initiate sallet", ids: [5574]}
+      - {name: "Initiate hauberk", ids: [5575]}
+      - {name: "Initiate cuisse", ids: [5576]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+      - {name: "Death rune", ids: [560], count: 5}
+  # Withdraw: Teleport Runes, Coins, Death Runes, Antipoison, Super Antipoison, Scrying Orb If 56/57/58 Magic; Wiz
+  "75d2c371cf":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179]}
+      - {name: "Superantipoison", ids: [2448, 181, 183, 185]}
+      - {name: "Scrying orb", ids: [5518, 5519]}
+      - {name: "Wizard's mind bomb", ids: [1907], optional: true}
+  # Withdraw: Coins, Teleport Runes, Ardy Cloak, Dramen Staff, Spade, Pickaxe, Cannonball Mould, Scrying Orb, Gold
+  "a70fe40932":
+    loadout: true
+    open: ["Teleport runes", "Scroll"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Cannonball mould", ids: [4]}
+      - {name: "Scrying orb", ids: [5518, 5519]}
+      - {name: "Gold bar", ids: [2357]}
+      - {name: "Yellow dye", ids: [1765]}
+      - {name: "Swamp tar", ids: [1939]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Butterfly net", ids: [10010]}
+      - {name: "Bird snare", ids: [10006]}
+      - {name: "Crest part (Avan)", ids: [779]}
+      - {name: "Crest part (Caleb)", ids: [780]}
+      - {name: "Crest part (Johnathon)", ids: [781]}
+      - {name: "Teasing stick", ids: [10029]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Knife", ids: [946]}
+  # Withdraw: Teleport Runes, Coins, Dwarven Lore, Schematic, Ring of Charos, Dramen Staff, Ardougne Cloak, 3x Gol
+  "0ad5b25547":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Dwarven lore", ids: [4568]}
+      - {name: "Schematic (Dondakan)", ids: [4575]}
+      - {name: "Ring of charos", ids: [4202, 6465]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Gold bar", ids: [2357], count: 3}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Trolley", ids: [6478]}
+      - {name: "Enchanted gem", ids: [4155]}
+      - {name: "Molten glass", ids: [1775]}
+  # Withdraw: Teleport Runes, Earth Talisman, Pure Essence, Rope, Combat gear, Food, Bronze Knives, Cat/Kitten
+  "07c56965e9":
+    loadout: true
+    open: ["Teleport runes", "Combat gear", "Food"]
+    take:
+      - {name: "Earth talisman", ids: [1440]}
+      - {name: "Pure essence", ids: [7936]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Bronze knife", ids: [864]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+  # Withdraw: Coins, Dueling Ring, a knife, log or axe, ardy cloak, dramen staff.
+  "ed83e08038":
+    loadout: true
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Log or axe", ids: [1511, 1521, 1519, 1517, 1515, 1513, 6333, 6332, 1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Rope, 3x Bucket, Harpoon or barb-tailed harpoon if you grabbed one in previous step, Hammer
+  "e04fee62bd":
+    take:
+      - {name: "Rope", ids: [954]}
+      - {name: "Bucket", ids: [1925], count: 3}
+      - {name: "Harpoon", ids: [311, 10129]}
+      - {name: "Hammer", ids: [2347]}
+  # Withdraw: Desert Robes, Tick Manipulation, Adamant Pickaxe, Coins, Shantay Pass, 6x Waterskin (4) & 1500 Empty
+  "33cce7804a":
+    loadout: true
+    open: ["Tick manipulation items"]
+    take:
+      - {name: "Desert shirt", ids: [1833]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Shantay pass", ids: [1854]}
+      - {name: "Waterskin(4)", ids: [1823], count: 6}
+      - {name: "Bucket", ids: [1925], count: 1500, noted: true}
+  # Withdraw: Teleport Runes, Coins, Death Runes, Ardy Cloak, Dramen Staff, games necklace, Pickaxe, Vial of Water
+  "a3c4c6c508":
+    loadout: true
+    open: ["Teleport runes", "Range combat gear"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Vial of water", ids: [227]}
+      - {name: "Tarromin", ids: [253]}
+      - {name: "Limpwurt root", ids: [225]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Facemask", ids: [4164]}
+      - {name: "Kharedst's memoirs", ids: [21760]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Plank", ids: [960], count: 3}
+      - {name: "Nails", ids: [4819, 4820, 1539, 4821, 4822, 4823, 4824], count: 10}
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Fly fishing rod", ids: [309]}
+      - {name: "Feather", ids: [314]}
+      - {name: "Spade", ids: [952]}
+  # Withdraw: Teleport Runes, Tick Manipulation, Box Traps, Rada's Blessing 1, Rat Poison, 4x Cheese, 1x Bucket of
+  "66763aabff":
+    loadout: true
+    open: ["Teleport runes", "Tick manipulation items"]
+    take:
+      - {name: "Box trap", ids: [10008]}
+      - {name: "Rada's blessing", ids: [22941, 22943, 22945, 22947]}
+      - {name: "Rat poison", ids: [24]}
+      - {name: "Cheese", ids: [1985], count: 4}
+      - {name: "Bucket of milk", ids: [1927], count: 1}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+      - {name: "Raw karambwanji", ids: [3150], count: 10}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Marrentill", ids: [251]}
+      - {name: "Unicorn horn", ids: [237]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Weeds", ids: [6055]}
+      - {name: "Tinderbox", ids: [590]}
+  # Withdraw: games necklace, Teleport Runes, Steel Gauntlets
+  "ee2d298303":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Steel gauntlets", ids: [778]}
+  # Withdraw: Teleport Runes, Death Runes, Fishing Rod, 5x Fishing Bait, Harralander Potion (unf), Scorpion cage, 
+  "6546fd2a97":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Fishing rod", ids: [307]}
+      - {name: "Fishing bait", ids: [313], count: 5}
+      - {name: "Harralander potion (unf)", ids: [97]}
+      - {name: "Scorpion cage", ids: [456, 457, 458, 459, 460, 461, 462, 463]}
+      - {name: "Anti-dragon shield", ids: [1540]}
+      - {name: "Superantipoison", ids: [2448, 181, 183, 185]}
+      - {name: "Sunbeam ale", ids: [29409]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Harralander", ids: [255], count: 1}
+      - {name: "Guam leaf", ids: [249], count: 2}
+      - {name: "Marrentill", ids: [251]}
+      - {name: "Cup of tea", ids: [1978], optional: true}
+      - {name: "Bowl", ids: [1923]}
+      - {name: "Commorb", ids: [6635]}
+      - {name: "Damaged soul bearer", ids: [19636]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+  # Withdraw: Teleport Runes, Death Runes, Dueling Ring, Pickaxe, 3x Papyrus, Ball of Wool, Sack of Potatoes, Unli
+  "156f9c6d50":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Papyrus", ids: [970], count: 3}
+      - {name: "Ball of wool", ids: [1759]}
+      - {name: "Potatoes(10)", ids: [5438]}
+      - {name: "Candle", ids: [36]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Guthix rest", ids: [4417, 4419, 4421, 4423]}
+      - {name: "Raw karambwanji", ids: [3150], count: 20}
+  # Deposit all at Entrana except Ice Gloves, Teleport Runes, 3x Papyrus, Ball of Wool, Sack of Potatoes, Unlit Ca
+  "419b926410":
+    deposit: except
+    open: ["Teleport runes"]
+    items:
+      - {name: "Ice gloves", ids: [1580]}
+      - {name: "Papyrus", ids: [970]}
+      - {name: "Ball of wool", ids: [1759]}
+      - {name: "Potatoes(10)", ids: [5438]}
+      - {name: "Candle", ids: [36]}
+      - {name: "Raw karambwanji", ids: [3150]}
+  # Withdraw: games necklace, Masterthief Armband, Fire Feather, Lava Eel, Iron Bar, 10 Cooked Trout, 10 Bread, Co
+  "23ac890c5a":
+    loadout: true
+    take:
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Thieves' armband", ids: [1579]}
+      - {name: "Fire feather", ids: [1583]}
+      - {name: "Lava eel", ids: [2149]}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Trout", ids: [333], count: 10}
+      - {name: "Bread", ids: [2309], count: 10}
+      - {name: "Combination", ids: [3102]}
+  # Withdraw: Teleport Runes, Death Runes/Combat Runes, Coins, Food, Iron Bar, games necklace, Cat, Amulet of cats
+  "7a2252e522":
+    loadout: true
+    open: ["Teleport runes", "Combat runes", "Food"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+      - {name: "Chocolate cake", ids: [1897]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Potato seed", ids: [5318], count: 4}
+      - {name: "Bucket of milk", ids: [1927]}
+      - {name: "Logs", ids: [1511]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Shears", ids: [1735]}
+  # Withdraw: Oak longbow, Iron Bar, Ardy Cloak, Dramen Staff, Coins, Logs, Any ring (Keep 1 gold ring), Rake, Run
+  "18beeff068":
+    loadout: true
+    take:
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Logs", ids: [1511]}
+      - {name: "Oak longbow", ids: [845]}
+      - {name: "Any ring", ids: [1635, 1637, 1639, 1641, 1643]}
+      - {name: "Rake", ids: [5341]}
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Rune pickaxe", ids: [1275]}
+  # Withdraw: Range Gear to kill Sea Snake, 5 Coal, Food, Super antipoison
+  "42682aa399":
+    open: ["Range gear", "Food"]
+    take:
+      - {name: "Coal", ids: [453], count: 5}
+      - {name: "Superantipoison", ids: [2448, 181, 183, 185]}
+  # Withdraw: Teleport Runes, Lockpick, Coins, Chisel, Ardy Cloak, Dramen Staff, Ogre Bow, Ogre Arrows, Ogre Bello
+  "25ae5da9d1":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Lockpick", ids: [1523]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ogre bow", ids: [2883]}
+      - {name: "Ogre arrow", ids: [2866]}
+      - {name: "Ogre bellows", ids: [2871, 2872, 2873, 2874]}
+      - {name: "Iron spit", ids: [7225]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+  # Withdraw: Teleport Runes, Fishbowl, Graceful Legs, Boots of Lightness, 3x Bronze Wire, Needle, Dorg Bow, Iron 
+  "b623572857":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Empty fishbowl", ids: [6667]}
+      - {name: "Graceful legs", ids: [11856, 11857]}
+      - {name: "Boots of lightness", ids: [88, 89]}
+      - {name: "Bronze wire", ids: [1794], count: 3}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Dorgeshuun crossbow", ids: [8880]}
+      - {name: "Iron oxide", ids: [4427]}
+  # Withdraw: Teleport Runes, Coins, Rune Pickaxe, Combat gear for Slagilith, Bronze/Iron/Steel Bar, Hammer, Anima
+  "34ce1f637d":
+    loadout: true
+    open: ["Teleport runes", "Combat gear"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Rune pickaxe", ids: [1275]}
+      - {name: "Bronze bar", ids: [2349]}
+      - {name: "Iron bar", ids: [2351]}
+      - {name: "Steel bar", ids: [2353]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Animate rock scroll", ids: [4428]}
+  # Withdraw: Teleport Runes, Coins, Red Spider Eggs, Limpwurt Root, Cadavaberry, 5 Pigeon Cages, Pot Lid, Empty P
+  "4311e122b6":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Red spiders' eggs", ids: [223]}
+      - {name: "Limpwurt root", ids: [225]}
+      - {name: "Cadava berries", ids: [753]}
+      - {name: "Pigeon cage", ids: [424, 425], count: 5}
+      - {name: "Pot lid", ids: [4440]}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Needle", ids: [1733]}
+      - {name: "Thread", ids: [1734]}
+      - {name: "Leather", ids: [1741]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Herbal tincture", ids: [4416]}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Eye amulet", ids: [26903]}
+      - {name: "Cooked meat", ids: [2142]}
+      - {name: "Milk sample", ids: [33128, 33130]}
+  # Bank and Deposit steel and black platebody and grab a fly fishing rod + feathers
+  "1626004298":
+    deposit: items
+    items:
+      - {name: "Steel platebody", ids: [1119]}
+      - {name: "Black platebody", ids: [1125]}
+    take:
+      - {name: "Fly fishing rod", ids: [309]}
+      - {name: "Feather", ids: [314]}
+  # Withdraw: Pickaxe, Guam, Swamp Tar, Pestle & Mortar, Chisel (5 Inventory Slots)
+  "a93d585baf":
+    loadout: true
+    take:
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Swamp tar", ids: [1939]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Chisel", ids: [1755]}
+  # Withdraw: Karamja Rum, Knife, Mithril Spear, All Karambwanji, Pestle & Mortar, 4x Logs, Skewered Chompy, Tinde
+  "e7aae9b9ef":
+    take:
+      - {name: "Karamjan rum", ids: [431, 3164]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Mithril spear", ids: [1243]}
+      - {name: "Raw karambwanji", ids: [3150], all: true}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Logs", ids: [1511], count: 4}
+      - {name: "Skewered chompy", ids: [7230]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Toadflax", ids: [2998], count: 2}
+      - {name: "Swamp toad", ids: [2150], count: 2}
+      - {name: "Dorgeshuun (bone) crossbow", ids: [8880]}
+      - {name: "Bone bolts", ids: [8882]}
+      - {name: "Jogre bones", ids: [3125]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ring of dueling", ids: [2566, 2564, 2562, 2560, 2558, 2556, 2554, 2552]}
+      - {name: "Teasing stick", ids: [10029]}
+      - {name: "Karambwan vessel", ids: [3157, 3159], count: 2}
+  # Withdraw: Coins, Axe, weapon to bop random stuff
+  "69460331dd":
+    open: ["Weapon"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+  # Withdraw: Teleport Runes, Fish Pie, Karambwan Vessel, Karambwanji, Ardy Cloak, Dramen Staff (10 Inventory Slot
+  "ab4b164144":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Fish pie", ids: [7188]}
+      - {name: "Karambwan vessel", ids: [3157, 3159]}
+      - {name: "Raw karambwanji", ids: [3150]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Teleport Runes, Ardy Cloak, games necklace, Vodka, Pineapple, Knife, Climbing Boots, Ranarr Potion (
+  "1f52402c50":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Vodka", ids: [2015]}
+      - {name: "Pineapple", ids: [2114]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Climbing boots", ids: [3105]}
+      - {name: "Ranarr potion (unf)", ids: [99]}
+      - {name: "Logs", ids: [1511], count: 2}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+  # Withdraw: Rune Axe,Dramen Staff+Ardy CLoak + tick manipulation, Tinderbox
+  "d4733fa655":
+    loadout: true
+    open: ["Tick manipulation items"]
+    take:
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Tinderbox", ids: [590]}
+  # Withdraw: Teleport Runes, Climbing Boots, games necklace, 3x Ugthanki Dung, 7x Supercompost, Axe, Spade, Coins
+  "b8bf891f7d":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Climbing boots", ids: [3105]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Ugthanki dung", ids: [4601], count: 3}
+      - {name: "Supercompost", ids: [6034], count: 7}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Best Earth Spell, Antifire Shield, Few Food, Magic Gear
+  "3a406530a6":
+    open: ["Best earth spell runes", "Food", "Magic gear"]
+    take:
+      - {name: "Anti-dragon shield", ids: [1540]}
+  # Teleport anywhere & bank all
+  "1309ec1108":
+    deposit: all
+  # Withdraw: Hardy Gout Tubers, Coins, Duelling Ring, Climbing Boots, ring of recoil, Combat runes + Magic gear t
+  "5053666a1d":
+    open: ["Combat runes", "Magic gear", "Food", "Herb seed (optional)"]
+    take:
+      - {name: "Hardy gout tubers", ids: [9902]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Climbing boots", ids: [3105]}
+      - {name: "Ring of recoil", ids: [2550]}
+  # Withdraw: Teleport Runes, Chaos Runes, Coins, Chisel, Bread, Tinderbox, Lit Candle, Logs, Oak Logs, Willow Log
+  "05334f2200":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Lit candle", ids: [33]}
+      - {name: "Logs", ids: [1511]}
+      - {name: "Oak logs", ids: [1521]}
+      - {name: "Willow logs", ids: [1519]}
+      - {name: "Maple logs", ids: [1517]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Soft clay", ids: [1761]}
+      - {name: "Coal", ids: [453]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Waterskin(4)", ids: [1823], count: 2}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Small fishing net", ids: [303]}
+      - {name: "Harralander", ids: [255]}
+      - {name: "Desert goat horn", ids: [9735]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Snake charm", ids: [4605]}
+  # Bank Pestle & Mortar
+  "4d04e34894":
+    deposit: items
+    items:
+      - {name: "Pestle and mortar", ids: [233]}
+  # Bank Small Fishing Net
+  "6577842477":
+    deposit: items
+    items:
+      - {name: "Small fishing net", ids: [303]}
+  # Withdraw: Ardy Cloak, Dramen Staff, Chisel, Coins, Ball of Wool, Lots of Food and Air spells/Crumble undead ru
+  "e84654c57a":
+    loadout: true
+    open: ["Food", "Air spell or Crumble Undead runes"]
+    take:
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ball of wool", ids: [1759]}
+  # Withdraw: Tinderbox, 10x Silk, 8 Empty Sacks, Red Dye, Yellow Dye, Empty Bowl, Rada's Blessing 1 (22 Inventory
+  "b618ece5e8":
+    loadout: true
+    take:
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Silk", ids: [950], count: 10}
+      - {name: "Empty sack", ids: [5418], count: 8}
+      - {name: "Red dye", ids: [1763]}
+      - {name: "Yellow dye", ids: [1765]}
+      - {name: "Bowl", ids: [1923]}
+      - {name: "Rada's blessing", ids: [22941, 22943, 22945, 22947]}
+  # Withdraw: Law/Earth/Air Runes, 12 Willow Branches, Tinderbox, 11 Logs, Coins (28 Inventory Slots)
+  "f37eb54eab":
+    loadout: true
+    take:
+      - {name: "Law rune", ids: [563]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Willow branch", ids: [5933], count: 12}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Logs", ids: [1511], count: 11}
+      - {name: "Coins", ids: [995]}
+  # Cut 11 logs near Land End if you're low at this point. Bank the axe after
+  "f11b884075":
+    deposit: items
+    items:
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+  # Withdraw: Teleport Runes, Coins, Tinderbox, 11 Willow Logs and 1 Regular Log (can cut at Draynor if low), Cat,
+  "7814294796":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Willow logs", ids: [1519], count: 11}
+      - {name: "Logs", ids: [1511], count: 1}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+  # Withdraw: 20 Mahogany Logs, Cadava Potion, Varrock Teleport Runes, Coins, (24 Inventory Slots)
+  "61a126c879":
+    take:
+      - {name: "Mahogany logs", ids: [6332], count: 20}
+      - {name: "Cadava potion", ids: [756]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Coins", ids: [995]}
+  # Bank the Mahogany Planks
+  "9bd7002f45":
+    deposit: items
+    items:
+      - {name: "Mahogany plank", ids: [8782]}
+  # Withdraw: Desert Robes, games necklace, Vial of Water, Cat, Cat Speak Amulet, Nurse/Doctor Hat
+  "dcf4f66539":
+    take:
+      - {name: "Desert shirt", ids: [1833]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Vial of water", ids: [227]}
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
+      - {name: "Catspeak amulet", ids: [4677, 6544]}
+      - {name: "Doctor's or nurse hat", ids: [6547, 6548]}
+  # Withdraw: Ardougne Cloak, Dramen Staff, Combat Gear, Axe, Tinderbox, Pickaxe, Gold Helmet, Schematics, Coins, 
+  "dab02e239f":
+    loadout: true
+    open: ["Combat gear"]
+    take:
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Gold helmet", ids: [4567]}
+      - {name: "Schematic (Dondakan)", ids: [4575, 4578]}
+      - {name: "Schematics (Engineer)", ids: [4576, 4578]}
+      - {name: "Schematics (Khorvak)", ids: [4577, 4578]}
+      - {name: "Base schematics", ids: [4574, 4578]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Cooked karambwan", ids: [3144]}
+  # Bank all
+  "6d21b2fa12":
+    deposit: all
+  # Withdraw: Coins, Teleport Runes, games necklace, Death Runes, Adamant Sword, Bronze Arrow, Molten Glass, Tinde
+  "00dccd648f":
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Adamant sword", ids: [1287]}
+      - {name: "Bronze arrow", ids: [882]}
+      - {name: "Molten glass", ids: [1775]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Steel nails", ids: [1539], count: 60}
+      - {name: "Plank", ids: [960], count: 2}
+      - {name: "Swamp tar", ids: [1939]}
+  # Withdraw: Teleport Runes, Coins, Pickaxe, Tiara Mould, 5x Rune Thrownaxe, Ardy Cloak + Dramen Staff (11 Invent
+  "28af661640":
+    loadout: true
+    open: ["Teleport runes", "Food", "Armour"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Tiara mould", ids: [5523]}
+      - {name: "Rune thrownaxe", ids: [805], count: 5}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Coins, Teleport Runes, Watermelon, Hay Sack, Ectophial, Steak Sandwich, 2x Jangerberry, Pure Essenec
+  "69f656d199":
+    open: ["Teleport runes", "Combat gear"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Watermelon", ids: [5982]}
+      - {name: "Hay sack", ids: [6057, 6058]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Steak sandwich", ids: [25631]}
+      - {name: "Jangerberries", ids: [247], count: 2}
+      - {name: "Pure essence", ids: [7936]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Earmuffs", ids: [4166]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Silver tiara", ids: [5525]}
+      - {name: "Hammer", ids: [2347]}
+  # Withdraw: Coins, Shortbow, Bronze Arrows, Food, Spade
+  "720089d780":
+    open: ["Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Shortbow", ids: [841]}
+      - {name: "Bronze arrow", ids: [882]}
+      - {name: "Spade", ids: [952]}
+  # Withdraw: Teleport Runes, Antipoisons, Monk Robes, Holy Symbol, Prayer Potion (2), Damaged Book, Ball of Wool,
+  "3bc369f03f":
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Antipoison", ids: [2446, 175, 177, 179]}
+      - {name: "Monk's robe top", ids: [544]}
+      - {name: "Monk's robe", ids: [542]}
+      - {name: "Holy symbol", ids: [1718]}
+      - {name: "Prayer potion", ids: [141, 139, 143, 2434]}
+      - {name: "Damaged book", ids: [3839, 3841, 3843, 12607, 12609, 12611]}
+      - {name: "Ball of wool", ids: [1759]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Mithril seeds", ids: [299]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Big fishing net", ids: [305]}
+      - {name: "Gold bar", ids: [2357]}
+      - {name: "Strange fruit", ids: [464], optional: true}
+  # Withdraw: Teleport Runes, Coins, Pickaxe, Brown Apron
+  "747ba4d6f7":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Brown apron", ids: [1757]}
+  # Withdraw: Ardy Cloak, Rune Sword, Teleport Runes, Dramen Staff, Maple Log, Bucket of Sap, Mud Runes, Oak Logs,
+  "48dd5d3236":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Rune sword", ids: [1289]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Maple logs", ids: [1517]}
+      - {name: "Bucket of sap", ids: [4687]}
+      - {name: "Mud rune", ids: [4698]}
+      - {name: "Oak logs", ids: [1521]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Bowstring", ids: [1777]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 13241, 13242, 23673, 23675, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217]}
+      - {name: "Knife", ids: [946]}
+  # Withdraw: Teleport Runes, Coins, Vial, Knife, Rope, Dragon Bones (10 Inventory Slots) + Combat gear
+  "aa0ccc5bbd":
+    open: ["Teleport runes", "Combat gear"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Vial", ids: [229]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Dragon bones", ids: [536]}
+  # Withdraw: Teleport Runes, Bert's Rota, Coins, Duelling Ring, Rope, Tobans stolen Gold, Relic Part 3, Tooth, 2 
+  "0f8b853f7a":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Bert's rota", ids: [6947]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Toban's gold", ids: [2393]}
+      - {name: "Relic part 3", ids: [2375]}
+      - {name: "Ogre tooth", ids: [2377]}
+      - {name: "Vial", ids: [229], count: 2}
+      - {name: "Lantern lens", ids: [4542]}
+      - {name: "White berries", ids: [239]}
+  # Withdraw: Teleport Runes, Coins, Ogre Relic, Gold Bar, Pestle & Mortar, Vial, Death Rune, Lit Candle, Bucket o
+  "d6fc6850a6":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Ogre relic", ids: [2372]}
+      - {name: "Gold bar", ids: [2357]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Vial", ids: [229]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Lit candle", ids: [33]}
+      - {name: "Bucket of sand", ids: [1783]}
+      - {name: "Jangerberries", ids: [247]}
+      - {name: "Guam potion (unf)", ids: [91]}
+      - {name: "Bat bones", ids: [530]}
+      - {name: "Anti-dragon shield", ids: [1540]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 11920, 12797, 13243, 23680, 23682]}
+      - {name: "Magical orb", ids: [6950, 6951]}
+      - {name: "Yellow crystal", ids: [2380]}
+      - {name: "Rada's blessing", ids: [22941, 22943, 22945, 22947]}
+  # Withdraw: Hammer, Saw, Beer, Teleport Runes, Duelling Ring, Ardy Cloak, Dramen Staff, Raw Chicken, Raw Swordfi
+  "8671913001":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Beer", ids: [1917]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Raw chicken", ids: [2138]}
+      - {name: "Raw swordfish", ids: [371]}
+      - {name: "Chaos rune", ids: [562]}
+  # Withdraw: Shortbow, Teleport Runes, Death Runes, Coins, Bronze Arrows, Spade, Pestle & Mortar, Rope, Antipoiso
+  "3057aaae48":
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Shortbow", ids: [841]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Bronze arrow", ids: [882]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Leather gloves", ids: [1059]}
+  # Withdraw 6 Willow Branches & 4 Balls of Wool
+  "4104c2c65c":
+    take:
+      - {name: "Willow branch", ids: [5933], count: 6}
+      - {name: "Ball of wool", ids: [1759], count: 4}
+  # Withdraw: Bone Crossbow Gear, Teleport Runes
+  "5995ee801a":
+    open: ["Bone crossbow gear", "Teleport runes"]
+    take:
+      - {name: "Bone crossbow", ids: [8880]}
+  # Withdraw: ring of recoil, Coins, Teleport Runes, Spade, Glarials Pebble, Rope, Antipoison, duel ring, games ne
+  "5df87665bd":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Ring of recoil", ids: [2550]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Glarial's pebble", ids: [294]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+  # Withdraw: Teleport Runes, Coins, Bear Fur, 2x Silk, Bucket of Water, Teleport Crystal, Feather, t'd Crunchies,
+  "fe3b17c5de":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Bear fur", ids: [948]}
+      - {name: "Silk", ids: [950], count: 2}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Teleport crystal", ids: [6099, 6100, 6101, 6102, 13102]}
+      - {name: "Feather", ids: [314]}
+      - {name: "Premade t'd crunch / Toad crunchies", ids: [2243, 2217]}
+      - {name: "Magic logs", ids: [1513]}
+      - {name: "Leather", ids: [1741]}
+      - {name: "Ogre bellows", ids: [2871, 2872, 2873, 2874]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Silver bar", ids: [2355]}
+      - {name: "Jade", ids: [1611]}
+      - {name: "Cosmic rune", ids: [564]}
+      - {name: "Necklace mould", ids: [1597]}
+      - {name: "Bone crossbow", ids: [8880]}
+      - {name: "Bone bolts", ids: [8882]}
+  # Bank: Necklace Mould, Necklace of Passage, Bone Crossbow & Bolts
+  "d81008bfcd":
+    deposit: items
+    items:
+      - {name: "Necklace mould", ids: [1597]}
+      - {name: "Necklace of passage", ids: [21146, 21149, 21151, 21153, 21155]}
+      - {name: "Bone crossbow", ids: [8880]}
+      - {name: "Bone bolts", ids: [8882]}
+  # Withdraw: Ogre Bow, Ball of Wool, Ogre Arrows, Pickaxe, Dramen Staff, Ardy Cloak, Red/Blue/Green/Yellow Dye
+  "30bc86bb0b":
+    take:
+      - {name: "Ogre bow", ids: [2883]}
+      - {name: "Ball of wool", ids: [1759]}
+      - {name: "Ogre arrow", ids: [2866]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Red dye", ids: [1763]}
+      - {name: "Blue dye", ids: [1767]}
+      - {name: "Green dye", ids: [1771]}
+      - {name: "Yellow dye", ids: [1765]}
+  # Withdraw: Barrel of Naptha, Rotten Apple
+  "f0945664a1":
+    take:
+      - {name: "Barrel of naphtha", ids: [3221]}
+      - {name: "Rotten apple", ids: [1984]}
+  # Bank at Lletya. Withdraw coins and recharge teleport seed
+  "17bef69c44":
+    open: ["Crystal teleport seed"]
+    take:
+      - {name: "Coins", ids: [995]}
+  # Withdraw: Rune Axe, Tick Manipulation, Curse Runes if 2 tick
+  "a1a932bc7e":
+    open: ["Tick manipulation items"]
+    take:
+      - {name: "Rune axe", ids: [1359]}
+      - {name: "Water rune", ids: [555], optional: true}
+      - {name: "Earth rune", ids: [557], optional: true}
+      - {name: "Body rune", ids: [559], optional: true}
+  # Withdraw: Teleport Runes, Coins, Hammer, Saw, 4x Oak Planks, Pet Rock, Bullseye Lantern, Swamp Tar, Tinderbox,
+  "51df726214":
+    loadout: true
+    open: ["Teleport runes", "Range gear"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Saw", ids: [8794]}
+      - {name: "Oak plank", ids: [8778], count: 4}
+      - {name: "Pet rock", ids: [3695]}
+      - {name: "Bullseye lantern", ids: [4546, 4548, 4550]}
+      - {name: "Swamp tar", ids: [1939]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Nettle tea", ids: [4239]}
+      - {name: "Fishing explosive", ids: [6664]}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Bucket of milk", ids: [1927]}
+      - {name: "Snape grass", ids: [231]}
+      - {name: "Chocolate dust", ids: [1975]}
+      - {name: "Sapphire", ids: [1607]}
+  # Withdraw: Teleport Runes, Sapphire Lantern (Sapphire Lense), Chisel, Pickaxe (8 Inventory Slots)
+  "08954f294f":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Sapphire lantern", ids: [4700, 4701, 4702]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+  # Withdraw: Coins, Teleport Runes, Nature Runes, Death Runes, Facemask, Tinderbox, 1 Blood Rune, NOTED: Ashes, 1
+  "b70b4c349a":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Nature rune", ids: [561]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Facemask", ids: [4164]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Blood rune", ids: [565], count: 1}
+      - {name: "Ashes", ids: [592], noted: true}
+      - {name: "Magic logs", ids: [1513], count: 12, noted: true}
+      - {name: "Molten glass", ids: [1775], count: 6, noted: true}
+      - {name: "Steel bar", ids: [2353], count: 6, noted: true}
+      - {name: "Charcoal", ids: [973], noted: true}
+      - {name: "Bones", ids: [526], noted: true}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Strange fruit", ids: [464], count: 5}
+      - {name: "Cooked karambwan", ids: [3144], count: 5}
+  # Withdraw: 11 Yew Logs, Logs, Tinderbox, Teleport Runes, Spade, Silver Bar, Enchanted Key, Scroll, Necklace of 
+  "45f39660f7":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Yew logs", ids: [1515], count: 11}
+      - {name: "Logs", ids: [1511]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Silver bar", ids: [2355]}
+      - {name: "Enchanted key", ids: [6754]}
+      - {name: "Scroll (Making History)", ids: [6758]}
+      - {name: "Necklace of passage", ids: [21146, 21149, 21151, 21153, 21155]}
+      - {name: "Cooked jubbly", ids: [7568]}
+  # Withdraw: Coins, Teleport Runes, Death Runes, 3 Planks, 225 Steel Nails, Hammer, Spice, Garlic, Pestle & Morta
+  "5b0d294285":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Plank", ids: [960], count: 3}
+      - {name: "Steel nails", ids: [1539], count: 225}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Spice", ids: [2007]}
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Blessed pot", ids: [4659, 4661, 4663, 4665, 4667]}
+      - {name: "Steel sword", ids: [1281], count: 2}
+      - {name: "Steel longsword", ids: [1295]}
+      - {name: "Steel dagger", ids: [1207]}
+      - {name: "Steel mace", ids: [1424]}
+      - {name: "Steel warhammer", ids: [1339]}
+      - {name: "Rope", ids: [954]}
+      - {name: "Small fishing net", ids: [303]}
+  # Withdraw: Antipoison, Teleport Runes, 14x Lockpick, 36x Noted Lockpick, Coins, Camulet, 5 Food (13 Inventory S
+  "e642b19d8a":
+    loadout: true
+    open: ["Teleport runes", "Food (5)"]
+    take:
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Lockpick", ids: [1523], count: 14}
+      - {name: "Lockpick (noted)", ids: [1523], count: 36, noted: true}
+      - {name: "Coins", ids: [995]}
+      - {name: "Camulet", ids: [6707]}
+  # Withdraw: Gilded Cross, Teleport Runes, Death Runes, 3x Strange Fruit, Curse Runes (11 Inventory Slots) + Food
+  "02e5ae8e84":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Gilded cross", ids: [4674]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Strange fruit", ids: [464], count: 3}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Body rune", ids: [559]}
+  # Withdraw: Teleport Runes, Chaos Runes(may need to buy more), ring of recoil, 4x Restores Potions, 2x Prayer Po
+  "1477aeecfb":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Ring of recoil", ids: [2550]}
+      - {name: "Restore potion", ids: [2430, 127, 129, 131], count: 4}
+      - {name: "Prayer potion", ids: [2434, 139, 141, 143], count: 2}
+      - {name: "Climbing boots", ids: [3105]}
+      - {name: "Spiked boots", ids: [3107]}
+      - {name: "Cake", ids: [1891]}
+      - {name: "Cooked karambwan", ids: [3144], count: 11}
+  # Withdraw: 4x Diamonds, Coins, Teleport Runes, Camulet, Antipoison, 3x Prayer Potion, Monk Robes, Holy Symbol, 
+  "ee84b7967c":
+    loadout: true
+    open: ["Teleport runes", "Food"]
+    take:
+      - {name: "Blood diamond", ids: [4670]}
+      - {name: "Ice diamond", ids: [4671]}
+      - {name: "Smoke diamond", ids: [4672]}
+      - {name: "Shadow diamond", ids: [4673]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Prayer potion", ids: [2434, 139, 141, 143], count: 3}
+      - {name: "Monk's robe top", ids: [544]}
+      - {name: "Monk's robe", ids: [542]}
+      - {name: "Holy symbol", ids: [1718]}
+      - {name: "Damaged book", ids: [3839, 3841, 3843, 12607, 12609, 12611]}
+      - {name: "Strange fruit", ids: [464]}
+  # Withdraw: Cat, 15 Stews
+  "d29ecee347":
+    loadout: true
+    take:
+      - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 6549, 6550, 6551, 6552, 6553, 6554, 7584, 6555, 6556, 6557, 6558, 6559, 6560, 7585, 1555, 1556, 1557, 1558, 1559, 1560, 7583]}
+      - {name: "Stew", ids: [2003], count: 15}
+  # Withdraw: Coins, Camulet, Teleport Runes, Spicy Stew, Crab Meat, Kelp, Raw Cod, Bread, Knife, Pestle and morta
+  "ce8b031b96":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Spicy stew", ids: [7479]}
+      - {name: "Crab meat", ids: [7518]}
+      - {name: "Kelp", ids: [7516]}
+      - {name: "Raw cod", ids: [341]}
+      - {name: "Bread", ids: [2309]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Pestle and mortar", ids: [233]}
+  # Withdraw: Range Gear, Antifire Shield, Coins, Teleport Runes, Dramen Staff, Raw Chicken, Sweetcorn, Dramen Bra
+  "7c818455c8":
+    open: ["Range gear", "Teleport runes"]
+    take:
+      - {name: "Anti-dragon shield", ids: [1540, 11283, 11284]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Raw chicken", ids: [2138]}
+      - {name: "Sweetcorn", ids: [5986]}
+      - {name: "Dramen branch", ids: [771]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Vanilla pod", ids: [7465]}
+      - {name: "Ice gloves", ids: [1580]}
+  # Withdraw: Dramen Staff & Insect Net
+  "9cb4c6cee8":
+    take:
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Butterfly net", ids: [10010, 11259]}
+  # Withdraw: 2x Tarromin Potion (unf), Seed Dibber, Watering Can, Leather Gloves, Griffin feather
+  "29a67e81a2":
+    take:
+      - {name: "Tarromin potion (unf)", ids: [95], count: 2}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Watering can", ids: [5340, 5339, 5338, 5337, 5336, 5335, 5334, 5333, 5331]}
+      - {name: "Leather gloves", ids: [1059]}
+      - {name: "Griffin feather", ids: [11196]}
+  # Withdraw: Teleport Runes, Axe, Kourend Blessing 1, 50+ Earth Runes, Earth Talisman, 10+ Pure Essence, Bucket o
+  "c2a2cd452d":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
+      - {name: "Rada's blessing 1", ids: [22941]}
+      - {name: "Earth rune", ids: [557], count: 50}
+      - {name: "Earth talisman", ids: [1440]}
+      - {name: "Pure essence", ids: [7936], count: 10}
+      - {name: "Bucket of water", ids: [1929]}
+      - {name: "Eye amulet", ids: [26903]}
+      - {name: "Darklight", ids: [6746]}
+  # Withdraw: Teleport Runes, Coins, Melee & Range Combat Gear, Sven's Last Map, Spade, some food
+  "5974b4ee69":
+    open: ["Teleport runes", "Melee gear", "Range gear", "Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Sven's last map", ids: [11034]}
+      - {name: "Spade", ids: [952]}
+  # Withdraw: Teleport Runes, Death Rune, Axe, Defence Potion (3)/(4), Volcanic Sulphur, Molten Glass, Dark Essenc
+  "aa9f5a3794":
+    loadout: true
+    open: ["Teleport runes", "Combat gear", "Food"]
+    take:
+      - {name: "Death rune", ids: [560]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
+      - {name: "Defence potion (3)/(4)", ids: [2432, 133]}
+      - {name: "Volcanic sulphur", ids: [13571]}
+      - {name: "Molten glass", ids: [1775]}
+      - {name: "Dark essence block", ids: [13446]}
+      - {name: "Kharedst's memoirs", ids: [21760]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+  # Withdraw: Teleport Crystal, Ardy Cloak, Dramen Staff, Pickaxe, Coins, Axe, Knife, Teasing Stick, 3 Fox fur, Ti
+  "a83f4081a5":
+    loadout: true
+    open: ["Tick manipulation items"]
+    take:
+      - {name: "Teleport crystal", ids: [6099, 6100, 6101, 6102, 13102, 23946]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Teasing stick", ids: [10029]}
+      - {name: "Fox fur", ids: [29163], count: 3}
+      - {name: "Box trap", ids: [10008], count: 5}
+  # Withdraw: Coins, Insect net/Magic Net
+  "ea173ac709":
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Butterfly net / Magic butterfly net", ids: [10010, 11259]}
+  # Withdraw a Chisel & Uncut gems from Gauntlet.
+  "00cf3c36c0":
+    open: ["Uncut gems from Gauntlet"]
+    take:
+      - {name: "Chisel", ids: [1755]}
+  # Withdraw: Ardougne Cloak, Dramen Staff, Coins
+  "a825744257":
+    loadout: true
+    take:
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+  # Head North and bank, withdrawing 27 Teak Logs
+  "8dcc808fdf":
+    take:
+      - {name: "Teak logs", ids: [6333], count: 27}
+  # Withdraw: Coins, Teleport Runes to House, Falador, Varrock, Ardougne, Nature Runes, Noted Rune from Corrupted 
+  "d80f84dd3b":
+    open: ["Noted rune items from Corrupted Gauntlet", "Rest of inventory: teak planks"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Nature rune", ids: [561]}
+      - {name: "Steel bar", ids: [2353], count: 4}
+      - {name: "Plank sack", ids: [24882]}
+      - {name: "Teak plank", ids: [8780]}
+  # Withdraw: Coins, Teleport Runes, Camulet, Ardougne Cloak, Dramen Staff,
+  "4c889520ad":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Ardougne cloak", ids: [13121, 13122, 13123, 13124]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Bow of Faerdhinen & Crystal Armour, Teleport Runes, Tinderbox, Coins, Guam Leaf, Marrentil, Pestle &
+  "33e364fc1a":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Crystal helm", ids: [23971, 23973, 27705, 27707, 27717, 27719, 27729, 27731, 27741, 27743, 27753, 27755, 27765, 27767, 27777, 27779]}
+      - {name: "Crystal body", ids: [23975, 23977, 27697, 27699, 27709, 27711, 27721, 27723, 27733, 27735, 27745, 27747, 27757, 27759, 27769, 27771]}
+      - {name: "Crystal legs", ids: [23979, 23981, 27701, 27703, 27713, 27715, 27725, 27727, 27737, 27739, 27749, 27751, 27761, 27763, 27773, 27775]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Guam leaf", ids: [249]}
+      - {name: "Marrentill", ids: [251]}
+      - {name: "Pestle and mortar", ids: [233]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Costume needle", ids: [29920]}
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Sapphire lantern", ids: [4700, 4701, 4702]}
+  # Withdraw: Bow of Faerdhinen & Crystal Armour, Seal of Passage, 3 lots of 7 random cooked food
+  "a85137e551":
+    open: ["Food (3 lots of 7 cooked food)"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Crystal helm", ids: [23971, 23973, 27705, 27707, 27717, 27719, 27729, 27731, 27741, 27743, 27753, 27755, 27765, 27767, 27777, 27779]}
+      - {name: "Crystal body", ids: [23975, 23977, 27697, 27699, 27709, 27711, 27721, 27723, 27733, 27735, 27745, 27747, 27757, 27759, 27769, 27771]}
+      - {name: "Crystal legs", ids: [23979, 23981, 27701, 27703, 27713, 27715, 27725, 27727, 27737, 27739, 27749, 27751, 27761, 27763, 27773, 27775]}
+      - {name: "Seal of passage", ids: [9083]}
+  # Withdraw: Bow of Fardhinen & Crystal Armour, TINDERBOX, Sapphire Lantern, Food & Potions, Duelling Ring, Astra
+  "dfc9844651":
+    open: ["Food", "Potions"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Crystal helm", ids: [23971, 23973, 27705, 27707, 27717, 27719, 27729, 27731, 27741, 27743, 27753, 27755, 27765, 27767, 27777, 27779]}
+      - {name: "Crystal body", ids: [23975, 23977, 27697, 27699, 27709, 27711, 27721, 27723, 27733, 27735, 27745, 27747, 27757, 27759, 27769, 27771]}
+      - {name: "Crystal legs", ids: [23979, 23981, 27701, 27703, 27713, 27715, 27725, 27727, 27737, 27739, 27749, 27751, 27761, 27763, 27773, 27775]}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Sapphire lantern", ids: [4700, 4701, 4702]}
+      - {name: "Ring of dueling", ids: [2552, 2554, 2556, 2558, 2560, 2562, 2564, 2566]}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Waterskin", ids: [1823, 1825, 1827, 1829, 1831]}
+  # Withdraw: 5x Mithril Bars, Tinderbox & 1x Yew Log
+  "dac79f0931":
+    take:
+      - {name: "Mithril bar", ids: [2359], count: 5}
+      - {name: "Tinderbox", ids: [590]}
+      - {name: "Yew logs", ids: [1515], count: 1}
+  # Withdraw: Blackjack, Noted Food, Coins, Rogues Outfit
+  "b4a4b9f10b":
+    loadout: true
+    open: ["Noted food"]
+    take:
+      - {name: "Blackjack", ids: [4599, 6408, 6410, 4600, 6412, 6414, 6416, 6418, 6420]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Rogue mask", ids: [5554]}
+      - {name: "Rogue top", ids: [5553]}
+      - {name: "Rogue trousers", ids: [5555]}
+      - {name: "Rogue gloves", ids: [5556]}
+      - {name: "Rogue boots", ids: [5557]}
+  # Withdraw: Food, Lockpick, Cure Me Spells
+  "2405c8dba3":
+    loadout: true
+    open: ["Food"]
+    take:
+      - {name: "Lockpick", ids: [1523]}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Cosmic rune", ids: [564]}
+      - {name: "Law rune", ids: [563]}
+  # Withdraw: Coins, Teleport Runes, Hammer, Crystal Saw, 2x Mahogany planks, 3x Gold Leaf, 8x Marble Block, Bolt 
+  "a299688a48":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Crystal saw", ids: [9625]}
+      - {name: "Mahogany plank", ids: [8782], count: 2}
+      - {name: "Gold leaf", ids: [8784], count: 3}
+      - {name: "Marble block", ids: [8786], count: 8}
+      - {name: "Bolt of cloth", ids: [8790]}
+      - {name: "Steel bar", ids: [2353]}
+      - {name: "Ring of dueling (8)", ids: [2552], count: 3}
+      - {name: "Games necklace (8)", ids: [3853], count: 3}
+  # Bank at Castle Wars via your Jewellery box and withdraw: 10x Limestone Bricks, Magic Stone, 5000 Blood & Soul 
+  "866237080a":
+    take:
+      - {name: "Limestone brick", ids: [3420], count: 10}
+      - {name: "Magic stone", ids: [8788]}
+      - {name: "Blood rune", ids: [565], count: 5000}
+      - {name: "Soul rune", ids: [566], count: 5000}
+      - {name: "Arceuus signet", ids: [20615]}
+  # Withdraw: Wily Cat, Stews, Pharaoh’s Sceptre, Ancient Signet, Lunar Signet, 10000 Astral Runes, Hammer, Crysta
+  "a7d72c520d":
+    take:
+      - {name: "Wily cat", ids: [6555, 6556, 6557, 6558, 6559, 6560, 7585]}
+      - {name: "Stew", ids: [2003]}
+      - {name: "Pharaoh's sceptre", ids: [26945, 9044, 9046, 9048, 9050, 13074, 13075, 13076, 13077, 13078, 26948, 26950]}
+      - {name: "Ancient signet", ids: [20611]}
+      - {name: "Lunar signet", ids: [20613]}
+      - {name: "Astral rune", ids: [9075], count: 10000}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Crystal saw", ids: [9625]}
+  # Withdraw: Dramen Staff, Teleport Runes
+  "bdf01f5f04":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Dramen Staff, Teleport Runes, Coins, Brimhaven Vouchers
+  "53c409a5f8":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Brimhaven voucher", ids: [29482]}
+  # Bank all
+  "ee568f2ae7":
+    deposit: all
+  # Withdraw: Teleport Runes, Hammer, Crystal Saw, 5 Limestone Bricks, 5 Buckets of Water, 1,000 Soul Runes, 1,000
+  "44d65c51d9":
+    loadout: true
+    open: ["Teleport runes"]
+    take:
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Crystal saw", ids: [9625]}
+      - {name: "Limestone brick", ids: [3420], count: 5}
+      - {name: "Bucket of water", ids: [1929], count: 5}
+      - {name: "Soul rune", ids: [566], count: 1000}
+      - {name: "Body rune", ids: [559], count: 1000}
+      - {name: "Stamina potion(4)", ids: [12625], count: 10}
+  # Withdraw: 10x Prayer Potions (4), 10x Super Restores (4) & 2x Marble Blocks
+  "a05d05ba3c":
+    take:
+      - {name: "Prayer potion(4)", ids: [2434], count: 10}
+      - {name: "Super restore(4)", ids: [3024], count: 10}
+      - {name: "Marble block", ids: [8786], count: 2}
+  # Bank All
+  "d6c545b72b":
+    deposit: all
+  # Withdraw: Pickaxe, Varrock Armour 2, Desert Robe Bottom & Boots, Camulet, Knife, Teak Log, Astral, Fire, Water
+  "26ff2b1388":
+    take:
+      - {name: "Pickaxe", ids: [25063, 25112, 23680, 23682, 20014, 13243, 25376, 12797, 23677, 11920, 1275, 23276, 1271, 1273, 12297, 1269, 1267, 1265]}
+      - {name: "Varrock armour 2", ids: [13105]}
+      - {name: "Desert robe", ids: [1835]}
+      - {name: "Desert boots", ids: [1837]}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Teak logs", ids: [6333]}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Rune pouch", ids: [12791, 24416, 27281, 27509]}
+      - {name: "Waterskin", ids: [1823, 1825, 1827, 1829, 1831], count: 3}
+  # Withdraw: 3x Giant Seaweed & 18 Sand with Superglass make runes in the Rune Pouch
+  "ababd73fb3":
+    take:
+      - {name: "Giant seaweed", ids: [21504], count: 3}
+      - {name: "Bucket of sand", ids: [1783], count: 18}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Fire rune", ids: [554]}
+      - {name: "Air rune", ids: [556]}
+      - {name: "Rune pouch", ids: [12791, 24416, 27281, 27509]}
+  # Use Superglass Make on Lunar spellbook and bank the molten glass. (It is not worth picking surplus glass off t
+  "c2da6f1ad1":
+    deposit: items
+    items:
+      - {name: "Molten glass", ids: [1775]}
+  # Withdraw: Teleport Runes, Cosmic Runes, games necklace, Cut Dragonstone, Gold Bar, Amulet Mould, Ball of Wool.
+  "293e465523":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Cosmic rune", ids: [564]}
+      - {name: "Games necklace", ids: [3853, 3855, 3857, 3859, 3861, 3863, 3865, 3867]}
+      - {name: "Dragonstone", ids: [1615]}
+      - {name: "Gold bar", ids: [2357]}
+      - {name: "Amulet mould", ids: [1595]}
+      - {name: "Ball of wool", ids: [1759]}
+      - {name: "Karamja gloves", ids: [11136, 11138, 11140, 13103], optional: true}
+      - {name: "Dramen staff", ids: [772], optional: true}
+      - {name: "Chisel", ids: [1755], optional: true}
+      - {name: "Ball of wool (second)", ids: [1759], optional: true}
+      - {name: "Wily cat", ids: [6555, 6556, 6557, 6558, 6559, 6560, 7585], optional: true}
+      - {name: "Stew", ids: [2003], optional: true}
+      - {name: "Chaos rune", ids: [562], count: 29000, optional: true}
+  # Withdraw: Teak Logs, Knife, Adamant Pickaxe, Chisel, Karamja Gloves 3, amulet of glory
+  "6a008fe071":
+    take:
+      - {name: "Teak logs", ids: [6333]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Karamja gloves 3", ids: [11140]}
+      - {name: "Amulet of glory (charged)", ids: [1706, 1708, 1710, 1712, 11976, 11978, 10360, 10358, 10356, 10354, 11966, 11964]}
+  # Withdraw: Air Staff, Law Runes, Earth Runes, Coins, Noted Soft Clay
+  "fb862fe1f9":
+    loadout: true
+    take:
+      - {name: "Air staff", ids: [1381, 1397, 1405, 11998, 12000, 20736, 20739, 20730, 20733]}
+      - {name: "Law rune", ids: [563]}
+      - {name: "Earth rune", ids: [557]}
+      - {name: "Coins", ids: [995]}
+      - {name: "Soft clay", ids: [1761], noted: true}
+  # Withdraw: Bow of Faerdhinen, Crystal Armour & combat gear.
+  "79ded042c3":
+    open: ["Combat gear"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Crystal helm", ids: [23971, 23973, 27705, 27707, 27717, 27719, 27729, 27731, 27741, 27743, 27753, 27755, 27765, 27767, 27777, 27779]}
+      - {name: "Crystal body", ids: [23975, 23977, 27697, 27699, 27709, 27711, 27721, 27723, 27733, 27735, 27745, 27747, 27757, 27759, 27769, 27771]}
+      - {name: "Crystal legs", ids: [23979, 23981, 27701, 27703, 27713, 27715, 27725, 27727, 27737, 27739, 27749, 27751, 27761, 27763, 27773, 27775]}
+  # Withdraw: Combat Gear (Bow of Faerdhinen), Pickaxe, Dramen Staff, Teleport Runes, Slayer Helmet, Spade, Ectoph
+  "c1ac0f4891":
+    open: ["Combat gear", "Teleport runes"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Slayer helmet", ids: [11864, 11865]}
+      - {name: "Spade", ids: [952]}
+      - {name: "Ectophial", ids: [4251, 4252]}
+      - {name: "Silver bar", ids: [2355]}
+      - {name: "Pot", ids: [1931]}
+      - {name: "Restore potion(3)", ids: [127]}
+      - {name: "Garlic", ids: [1550]}
+      - {name: "Teleport crystal", ids: [6099, 6100, 6101, 6102, 13102, 23946]}
+  # Withdraw: Combat Gear to kill Kalphite Queen, 2x Ropes, Antipoison, Thralls, etc
+  "407efe38fb":
+    open: ["Combat gear for Kalphite Queen", "Thralls setup", "Other supplies"]
+    take:
+      - {name: "Rope", ids: [954], count: 2}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+  # Withdraw: Combat Gear, Coins, Teleport Runes, 1 Astral Rune, 1 Mind Rune, 1 Cosmic Rune, Sapphire Lantern, Dra
+  "c2994f919d":
+    loadout: true
+    open: ["Combat gear", "Teleport runes"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Astral rune", ids: [9075], count: 1}
+      - {name: "Mind rune", ids: [558], count: 1}
+      - {name: "Cosmic rune", ids: [564], count: 1}
+      - {name: "Sapphire lantern", ids: [4700, 4701, 4702]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Adamantite ore", ids: [449]}
+      - {name: "Coal", ids: [453], count: 6}
+      - {name: "Book of the dead", ids: [25818]}
+      - {name: "Pickaxe", ids: [1265, 1267, 1269, 12297, 1273, 1271, 1275, 23276, 11920, 12797, 23677, 25376, 13243, 25063, 20014, 23680, 23682, 25112]}
+      - {name: "Seed dibber", ids: [5343]}
+      - {name: "Lockpick", ids: [1523]}
+      - {name: "Rada's blessing 2", ids: [22943]}
+      - {name: "Teleport to house (tab)", ids: [8013]}
+  # Withdraw: Bow of Fardhinen, Full Crystal, Shayzien Armour 5 (all pieces), Teleport Runes, Antipoison, few food
+  "e0c12bf358":
+    open: ["Teleport runes", "Food", "Potions"]
+    take:
+      - {name: "Bow of Faerdhinen", ids: [25865, 25862, 25867, 25884, 25886, 25888, 25890, 25892, 25894, 25896]}
+      - {name: "Crystal helm", ids: [23971, 23973, 27705, 27707, 27717, 27719, 27729, 27731, 27741, 27743, 27753, 27755, 27765, 27767, 27777, 27779]}
+      - {name: "Crystal body", ids: [23975, 23977, 27697, 27699, 27709, 27711, 27721, 27723, 27733, 27735, 27745, 27747, 27757, 27759, 27769, 27771]}
+      - {name: "Crystal legs", ids: [23979, 23981, 27701, 27703, 27713, 27715, 27725, 27727, 27737, 27739, 27749, 27751, 27761, 27763, 27773, 27775]}
+      - {name: "Shayzien helm (5)", ids: [13379]}
+      - {name: "Shayzien body (5)", ids: [13381]}
+      - {name: "Shayzien greaves (5)", ids: [13380]}
+      - {name: "Shayzien gloves (5)", ids: [13377]}
+      - {name: "Shayzien boots (5)", ids: [13378]}
+      - {name: "Antipoison", ids: [2446, 175, 177, 179, 2448, 181, 183, 185, 5943, 5945, 5947, 5949, 5952, 5954, 5956, 5958]}
+      - {name: "Dramen staff", ids: [772]}
+  # Withdraw: Combat Gear (Blood Moon with Dual Macahuitl’s are best), Coins, Teleport Runes, Dramen Staff, Costum
+  "feaf268f30":
+    open: ["Combat gear (Blood Moon + Dual macuahuitl best)", "Teleport runes", "Potions", "Food"]
+    take:
+      - {name: "Coins", ids: [995]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Costume needle", ids: [29920]}
+      - {name: "Hammer", ids: [2347]}
+      - {name: "Box trap", ids: [10008], count: 2}
+  # Bank all
+  "3ae40eb2c5":
+    deposit: all
+  # Withdraw: Blood Moon & Dual Macahuitl’s, combat potions & food
+  "af4c0b7924":
+    open: ["Combat potions", "Food"]
+    take:
+      - {name: "Blood moon helm", ids: [29028, 29047]}
+      - {name: "Blood moon chestplate", ids: [29022, 29043]}
+      - {name: "Blood moon tassets", ids: [29025, 29045]}
+      - {name: "Dual macuahuitl", ids: [28997]}
+  # Withdraw: Combat Gear, Food & Potions
+  "aaa658b9b9":
+    open: ["Combat gear", "Food", "Potions"]
+  # Withdraw: Combat Gear, Antifire Shield, Dramen Staff, Saw, 2x plank, Food & Potions
+  "353840a2bf":
+    open: ["Combat gear", "Food", "Potions"]
+    take:
+      - {name: "Anti-dragon shield", ids: [1540, 11283, 11284]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Saw", ids: [8794, 9625]}
+      - {name: "Plank", ids: [960], count: 2}
+  # Withdraw: Combat Gear, Axe, Knife, 4x Willow Longbow, 5x Maple Logs, 4x Maple Longbow (u), Fishing Rod, Hammer
+  "870c65ce70":
+    open: ["Combat gear"]
+    take:
+      - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Willow longbow", ids: [847], count: 4}
+      - {name: "Maple logs", ids: [1517], count: 5}
+      - {name: "Maple longbow (u)", ids: [62], count: 4}
+      - {name: "Fishing rod", ids: [307]}
+      - {name: "Hammer", ids: [2347]}
+  # Withdraw: Combat Gear (Melee & Range), Food & Potions, Teleport Runes
+  "583f74666e":
+    open: ["Melee gear", "Range gear", "Food", "Potions", "Teleport runes"]
+  # Withdraw: Adamant Pickaxe, Knife, Teak Log, 1Mil Coins, Camulet, 3x waterskin, Humidify Runes
+  "08787d6a5f":
+    take:
+      - {name: "Adamant pickaxe", ids: [1271]}
+      - {name: "Knife", ids: [946]}
+      - {name: "Teak logs", ids: [6333]}
+      - {name: "Coins", ids: [995], count: 1000000}
+      - {name: "Camulet", ids: [6707]}
+      - {name: "Waterskin", ids: [1823, 1825, 1827, 1829, 1831], count: 3}
+      - {name: "Astral rune", ids: [9075]}
+      - {name: "Water rune", ids: [555]}
+      - {name: "Fire rune", ids: [554]}
+  # Withdraw: Zenyte Shards, Chaos/Death Runes (29,000/14,500 per Onyx) [You may need to buy more], Karamja Gloves
+  "d13fc48c5e":
+    open: ["Teleport runes"]
+    take:
+      - {name: "Zenyte shard", ids: [19529]}
+      - {name: "Chaos rune", ids: [562]}
+      - {name: "Death rune", ids: [560]}
+      - {name: "Karamja gloves", ids: [11136, 11138, 11140, 13103]}
+      - {name: "Dramen staff", ids: [772]}
+      - {name: "Teleport to house (tab)", ids: [8013]}
+      - {name: "Banana", ids: [1963]}
+      - {name: "Zombie monkey greegree", ids: [4029, 4030]}
+      - {name: "Chisel", ids: [1755]}
+      - {name: "Wily cat", ids: [6555, 6556, 6557, 6558, 6559, 6560, 7585]}

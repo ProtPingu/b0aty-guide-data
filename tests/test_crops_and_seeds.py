@@ -54,7 +54,8 @@ def test_buying_onions_is_the_vegetable_too():
 def test_planting_wants_the_seed_not_the_crop():
     assert ids_named("bc3613b036", "Onion seed") == [ONION_SEED]
     assert ids_named("1a2cbae29f", "Cabbage seed") == [CABBAGE_SEED]
-    assert ids_named("59653a0852", "Strawberry seed") == [STRAWBERRY_SEED]
+    # This one is aimed at the patch, with the seed marked in the inventory.
+    assert step("59653a0852")["inventoryAction"]["highlightIds"] == [STRAWBERRY_SEED]
 
 
 def test_no_step_asks_the_player_to_carry_a_farming_sack():
