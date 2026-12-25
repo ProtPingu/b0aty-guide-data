@@ -1753,6 +1753,26 @@ def attach_by_step(doc: dict, curated: Path, filename: str, root: str, field: st
     return len(rows)
 
 
+def attach_courses(doc: dict, curated: Path) -> int:
+    """Agility courses, as the same branch-by-zone instructions the quests use."""
+    source = load_yaml(curated / "courses.yaml")
+    count = attach_by_step(doc, curated, "courses.yaml", "steps", "course")
+    doc["courses"] = {}
+    for name in sorted(set(source["steps"].values())):
+        course = source["courses"][name]
+        first = {"kind": "object", "ids": course["ids"], "point": course["point"], "text": course["text"]}
+        branches = [{"kind": "object", "ids": part["ids"], "point": part["point"], "text": part["text"],
+                     "when": {"zone": [part["zone"]]}} for part in course.get("then", [])]
+        for box in course.get("levels", []):
+            x, y, _ = course["point"]
+            if not (box[0] <= x <= box[3] and box[1] <= y <= box[4]):
+                x, y = (box[0] + box[3]) // 2, (box[1] + box[4]) // 2
+            first["spread"] = True
+            branches.append({**first, "point": [x, y, box[2]], "when": {"zone": [box]}})
+        doc["courses"][name] = {**first, "whenIn": branches}
+    return count
+
+
 def attach_item_use(doc: dict, curated: Path) -> int:
     """Every item a step has you click, and what to use them on.
 
@@ -2826,6 +2846,9 @@ def main() -> int:
     print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
     print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
           "  (arrived, talked, killed, made)")
+    print(f"tips                 {attach_by_step(doc, args.curated, 'tips.yaml', 'tips', 'tip'):5}"
+          "  (nothing to do, so they tick themselves)")
+    print(f"agility courses      {attach_courses(doc, args.curated):5}  (the next obstacle to click)")
     print(f"quest parts to run   {attach_by_step(doc, args.curated, 'quest_run.yaml', 'steps', 'questRun'):5}"
           "  (which of quest helper's quests a step belongs to)")
     # A verified override can attach a helper that prose resolution missed.

@@ -933,6 +933,8 @@ steps:
   'c5c5f87741':
     drops: [{name: "Poisoned Sheep feed", ids: [279]}, {name: "Plague jacket", ids: [284]}, {name: "Plague trousers", ids: [285]}, {name: "Cattleprod", ids: [278]}]
   'a1d7a37d6f':
+    # [qh] MERLIN_BEEHIVE
+    target: {name: "Beehive", names: ["Beehive"], kind: object, ids: [68], points: [[2762, 3443, 0]], confidence: manual, scattered: false}
     drops: [{name: "Insect Repellent", ids: [28]}]
   '145d921e52':
     drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}]
@@ -1364,7 +1366,9 @@ steps:
     target: {name: "Empty Jug", names: ["Empty Jug"], kind: item, ids: [1935], points: [[3211, 3212, 0], [3208, 3214, 0], [3205, 3212, 0]], confidence: manual, scattered: false}
   # Go up the stairs and collect 4x Garlic from the cupboard -- Quest Helper, Vampyre Slayer
   "1d0e75f508":
-    target: {name: "Staircase", names: ["Staircase"], kind: object, ids: [15645], points: [[3100, 3267, 0]], confidence: manual, scattered: false}
+    # [qh] GARLICCUPBOARDSHUT, GARLICCUPBOARDOPEN, up STAIRS. Naming the stairs left the cupboard unmarked.
+    target: {name: "Cupboard", names: ["Cupboard"], kind: object, ids: [2612, 2613], points: [[3096, 3270, 1]], confidence: manual, scattered: false}
+    approach: {ids: [15645], point: [3100, 3267, 0], constant: STAIRS, source: quest-helper/vampyreslayer}
   # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron fr -- wiki
   "2d2e048246":
     target: {name: "Gerrant", names: ["Gerrant"], kind: npc, ids: [2891], points: [[3013, 3226, 0]], confidence: manual, scattered: false}
@@ -1383,3 +1387,27 @@ steps:
   # Bank at East Bank -- as other steps at this bank
   "d3faaaf8ce":
     target: {name: "Varrock East", names: ["Varrock East"], kind: place, ids: [], points: [[3254, 3420, 0]], confidence: manual, scattered: false}
+  # ------------------------------------------------------------------
+  # Things to search or use that nothing pointed at.
+  # [qh] The Ides of Milk: Search the shelves in Seth's farmhouse
+  "438bce61ea":
+    target: {name: "Shelves", names: ["Shelves"], kind: object, ids: [60785], points: [[3227, 3287, 0]], confidence: manual, scattered: false}
+  # [qh] Fremennik Easy Diary: RELLEKKA_WELL
+  "25410eb45a":
+    target: {name: "Well", names: ["Well"], kind: object, ids: [8927], points: [[2669, 3661, 0]], confidence: manual, scattered: false}
+  # [qh] Kandarin Medium Diary: PICKCHEST3
+  "25910e3b3e":
+    target: {name: "Chest", names: ["Chest"], kind: object, ids: [11742], points: [[2639, 3424, 0]], confidence: manual, scattered: false}
+  # [qh] Morytania Hard Diary: MORYTANIA_RAILING_SC_FENCE_1, done from the top down
+  "535c33024a":
+    target: {name: "Ornate railing", names: ["Ornate railing"], kind: object, ids: [16552], points: [[3424, 3476, 0]], confidence: manual, scattered: false}
+  # HUNDRED_GOODCHEST, in the Lumbridge Castle basement
+  "0247d2a03b":
+    target: {name: "Culinaromancer's Chest", names: ["Chest", "Culinaromancer's Chest"], kind: object, ids: [12308, 12309], points: [[3219, 9623, 0]], confidence: manual, scattered: false}
+    approach: {ids: [14880], point: [3209, 3216, 0], constant: QIP_COOK_TRAPDOOR_OPEN, source: quest-helper/lumbridgeanddraynor}
+  "cf60535a6f":
+    target: {name: "Culinaromancer's Chest", names: ["Chest", "Culinaromancer's Chest"], kind: object, ids: [12308, 12309], points: [[3219, 9623, 0]], confidence: manual, scattered: false}
+    approach: {ids: [14880], point: [3209, 3216, 0], constant: QIP_COOK_TRAPDOOR_OPEN, source: quest-helper/lumbridgeanddraynor}
+  # Where done_when.yaml already has this bank
+  "47f7d9f802":
+    target: {name: "Bank chest", names: ["Bank chest"], kind: object, ids: [], points: [[1485, 3646, 0]], confidence: manual, scattered: false}

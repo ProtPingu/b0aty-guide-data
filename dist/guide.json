@@ -481,7 +481,8 @@
      "ordinal": 0,
      "depth": 1,
      "kind": "step",
-     "text": "Starting Out"
+     "text": "Starting Out",
+     "tip": "hidden"
     },
     {
      "id": "174485548c",
@@ -1106,7 +1107,8 @@
        "via": "alias"
       }
      ],
-     "questHelper": "familycrest"
+     "questHelper": "familycrest",
+     "tip": "above"
     },
     {
      "id": "a90bd856f8",
@@ -2380,23 +2382,36 @@
      "acquires": true,
      "collects": true,
      "target": {
-      "name": "Staircase",
+      "name": "Cupboard",
       "names": [
-       "Staircase"
+       "Cupboard"
       ],
       "kind": "object",
       "ids": [
-       15645
+       2612,
+       2613
       ],
       "points": [
        [
-        3100,
-        3267,
-        0
+        3096,
+        3270,
+        1
        ]
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       15645
+      ],
+      "point": [
+       3100,
+       3267,
+       0
+      ],
+      "constant": "STAIRS",
+      "source": "quest-helper/vampyreslayer"
      }
     },
     {
@@ -2414,7 +2429,8 @@
       }
      ],
      "advice": true,
-     "questHelper": "fishingcontest"
+     "questHelper": "fishingcontest",
+     "tip": "hidden"
     },
     {
      "id": "0f6d8ccd8b",
@@ -2436,7 +2452,8 @@
        "tag": "Lumbridge Easy Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "draynor"
     },
     {
      "id": "9db23d849e",
@@ -11345,7 +11362,8 @@
        "via": "alias"
       }
      ],
-     "questHelper": "mourningsendpartii"
+     "questHelper": "mourningsendpartii",
+     "tip": "above"
     },
     {
      "id": "dedaf854b4",
@@ -11933,7 +11951,8 @@
      "depth": 1,
      "kind": "step",
      "text": "Here I would recommend Private off and hop to avoid being bagged up.",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "8ea1e4a8c7",
@@ -12116,7 +12135,8 @@
        "diary": true,
        "asWritten": "Western Province Easy Diary"
       }
-     ]
+     ],
+     "course": "gnome"
     },
     {
      "id": "6a6c86ab84",
@@ -14480,7 +14500,8 @@
       "pointSource": "quest-helper",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "e1ac8b1be7",
@@ -16130,14 +16151,16 @@
      "ordinal": 3,
      "depth": 1,
      "kind": "step",
-     "text": "Safe spot everything over the closest Corpse."
+     "text": "Safe spot everything over the closest Corpse.",
+     "tip": "above"
     },
     {
      "id": "ac118f7d3b",
      "ordinal": 4,
      "depth": 1,
      "kind": "step",
-     "text": "Quick escape on the door when fighting General Khazard"
+     "text": "Quick escape on the door when fighting General Khazard",
+     "tip": "above"
     },
     {
      "id": "da01282539",
@@ -19380,7 +19403,8 @@
      "depth": 1,
      "kind": "step",
      "text": "(WARNING: RIGHT CLICK INVESTIGATE STAIRS AFTER OPENING DOOR WITH CODE KURT)",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "0fe2cca54c",
@@ -19455,7 +19479,8 @@
        "via": "alias"
       }
      ],
-     "questHelper": "familycrest"
+     "questHelper": "familycrest",
+     "tip": "above"
     },
     {
      "id": "1fb97fe8d2",
@@ -20284,7 +20309,8 @@
      "ordinal": 4,
      "depth": 1,
      "kind": "step",
-     "text": "Somebody will get Rune Scimitar on this kill. I hope that's you."
+     "text": "Somebody will get Rune Scimitar on this kill. I hope that's you.",
+     "tip": "above"
     },
     {
      "id": "da447016b0",
@@ -26019,7 +26045,8 @@
      "depth": 2,
      "kind": "step",
      "text": "You can't die in the fights!",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "b0da483769",
@@ -26642,7 +26669,8 @@
      "ordinal": 7,
      "depth": 1,
      "kind": "step",
-     "text": "Jump over the Floor Spikes indefinitely. Tag close by Pillars that are within three obstacles (level 1 and 20 obstacles only)"
+     "text": "Jump over the Floor Spikes indefinitely. Tag close by Pillars that are within three obstacles (level 1 and 20 obstacles only)",
+     "course": "brimhaven_spikes"
     },
     {
      "id": "cdd4b43f9c",
@@ -26650,7 +26678,8 @@
      "depth": 1,
      "kind": "step",
      "text": "NOTE: If no arrow is showing up hop worlds.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "76eef5a684",
@@ -26715,7 +26744,8 @@
      "ordinal": 1,
      "depth": 1,
      "kind": "step",
-     "text": "At level 55 you can just chase tickets rather than spike jump"
+     "text": "At level 55 you can just chase tickets rather than spike jump",
+     "tip": "above"
     },
     {
      "id": "a2f8207fb1",
@@ -26752,7 +26782,8 @@
        "skill": "AGILITY",
        "amount": 273742
       }
-     }
+     },
+     "course": "brimhaven_spikes"
     },
     {
      "id": "49bac6f4e9",
@@ -27891,17 +27922,22 @@
      "kind": "step",
      "text": "Collect a Bucket of Wax at the Bees [Merlin's Crystal] (Drop Insect Repellant)",
      "target": {
-      "name": "Bucket of Wax",
+      "name": "Beehive",
       "names": [
-       "Bucket of Wax"
+       "Beehive"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       30
+       68
       ],
-      "points": [],
-      "wikiPage": "Bucket of wax",
-      "confidence": "wiki-exact",
+      "points": [
+       [
+        2762,
+        3443,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "items": [
@@ -28579,7 +28615,8 @@
        "skill": "AGILITY",
        "amount": 449428
       }
-     }
+     },
+     "course": "seers"
     },
     {
      "id": "48f4750367",
@@ -28649,7 +28686,8 @@
      "ordinal": 5,
      "depth": 1,
      "kind": "step",
-     "text": "Stay until 60 Marks of Grace for Graceful Legs if you want them"
+     "text": "Stay until 60 Marks of Grace for Graceful Legs if you want them",
+     "course": "seers"
     },
     {
      "id": "f72a450845",
@@ -29258,7 +29296,8 @@
        "tag": "Lumbridge Medium Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "al_kharid"
     },
     {
      "id": "6fa726792b",
@@ -30235,7 +30274,8 @@
        "skill": "AGILITY",
        "amount": 627000
       }
-     }
+     },
+     "course": "pyramid"
     },
     {
      "id": "cf4465213c",
@@ -30269,7 +30309,8 @@
      "ordinal": 7,
      "depth": 1,
      "kind": "step",
-     "text": "This should net you over 1,000,000GP which we are now going to use to fly through the rest of the guide. The final Agility levels are obtained passively through quests later."
+     "text": "This should net you over 1,000,000GP which we are now going to use to fly through the rest of the guide. The final Agility levels are obtained passively through quests later.",
+     "tip": "above"
     },
     {
      "id": "2f695f8dd9",
@@ -32438,7 +32479,8 @@
       "pointSource": "wiki",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "3ee93ec9af",
@@ -33928,7 +33970,8 @@
      "ordinal": 13,
      "depth": 1,
      "kind": "step",
-     "text": "Be a bit careful with low defence & fairly low HP here. Boss can be safe spotted."
+     "text": "Be a bit careful with low defence & fairly low HP here. Boss can be safe spotted.",
+     "tip": "above"
     },
     {
      "id": "905375fbf3",
@@ -36625,7 +36668,26 @@
        "tag": "Morytania Hard Diary",
        "diary": true
       }
-     ]
+     ],
+     "target": {
+      "name": "Ornate railing",
+      "names": [
+       "Ornate railing"
+      ],
+      "kind": "object",
+      "ids": [
+       16552
+      ],
+      "points": [
+       [
+        3424,
+        3476,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     }
     },
     {
      "id": "96078ff9d1",
@@ -36687,7 +36749,8 @@
        "tag": "Morytania Medium Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "canifis"
     },
     {
      "id": "be3dca368c",
@@ -37909,7 +37972,8 @@
       "confidence": "inferred",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "82d8a63cd8",
@@ -38789,7 +38853,8 @@
        "ids": []
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "8509fa1310",
@@ -41018,7 +41083,8 @@
        "tag": "35% fire weakness - bring fire runes"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "f7b4786921",
@@ -41442,17 +41508,22 @@
      "kind": "step",
      "text": "Search the shelves in Seth's farmhouse for The groats principles book",
      "target": {
-      "name": "The groats principles",
+      "name": "Shelves",
       "names": [
-       "The groats principles"
+       "Shelves"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       33126
+       60785
       ],
-      "points": [],
-      "wikiPage": "The groats principles",
-      "confidence": "linked",
+      "points": [
+       [
+        3227,
+        3287,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      }
     },
@@ -42076,7 +42147,8 @@
       "scattered": true
      },
      "advice": true,
-     "questHelper": "pandemonium"
+     "questHelper": "pandemonium",
+     "tip": "above"
     },
     {
      "id": "2f23be073d",
@@ -42433,7 +42505,8 @@
      "depth": 1,
      "kind": "step",
      "text": "^ These are for Birdhouses later. Once they deplete just top up whenever",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -43528,7 +43601,8 @@
      "ordinal": 12,
      "depth": 1,
      "kind": "step",
-     "text": "Keep the lamp in inventory"
+     "text": "Keep the lamp in inventory",
+     "tip": "above"
     },
     {
      "id": "4f815e118d",
@@ -43793,7 +43867,8 @@
      "depth": 1,
      "kind": "step",
      "text": "It is recommended to have the Dramen Staff & Ardougne Cloak easily accessible in your bank. Wear the Ardy cloak at all times. This guide will assume you are in possession of a Dramen Staff, but will try to remind you often",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     }
    ]
   },
@@ -45432,7 +45507,8 @@
      "depth": 1,
      "kind": "step",
      "text": "(if you are 26 construction from passive MH contracts, skip this step else do it)",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     }
    ]
   },
@@ -45993,7 +46069,8 @@
        "tag": "Varrock Medium Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "varrock"
     },
     {
      "id": "bbc7d51ea6",
@@ -46373,7 +46450,8 @@
      "kind": "step",
      "text": "NOTE: To quickly get back to the Digsite barge: Tele to Lumbridge, Run East to Al Kharid gnome glider, travel to \"Lemanto Andra\"",
      "advice": true,
-     "questHelper": "thedigsite"
+     "questHelper": "thedigsite",
+     "tip": "below"
     },
     {
      "id": "632142c9dd",
@@ -46938,7 +47016,8 @@
        "via": "exact"
       }
      ],
-     "questHelper": "myarmsbigadventure"
+     "questHelper": "myarmsbigadventure",
+     "tip": "above"
     },
     {
      "id": "ab30bd2684",
@@ -48203,7 +48282,8 @@
      "ordinal": 4,
      "depth": 1,
      "kind": "step",
-     "text": "Easy Giants Foundry plugin is helpful here."
+     "text": "Easy Giants Foundry plugin is helpful here.",
+     "tip": "above"
     }
    ]
   },
@@ -48978,7 +49058,8 @@
      "depth": 1,
      "kind": "step",
      "text": "(Feel free to make a bank tab that is build for farm runs; Logs, Hammer, Chisel, Potato Seeds, Hop Seeds, Digsite Pendants, Seaweed Spores, 1x Spare clockwork)",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     }
    ]
   },
@@ -50618,7 +50699,8 @@
      "depth": 1,
      "kind": "step",
      "text": "NOTE: Grab a bunch of seeds in case you mess up. Should take 8-10x batches of 100 for 34-51 then you can pie boost to 54 from level 51 to finish off level 62. Then another 9-10x batches of 100 so expect about 70-80 laps of 25x4. ONLY Turn in when you have 100 fruit",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "6a4f35847d",
@@ -50748,7 +50830,8 @@
      "depth": 1,
      "kind": "step",
      "text": "THIS IS WHERE YOU HIT 750 TOTAL FOR LMS (OPTIONAL)",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -51195,7 +51278,8 @@
      "depth": 1,
      "kind": "step",
      "text": "If you accidentally drink or burn one run to edgeville, grab gloves spawn and pick nettles next to yew tree.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "5ece3c1e89",
@@ -52048,7 +52132,8 @@
      "kind": "step",
      "text": "During the quest, safespot the Headless Beast",
      "questContext": "gettingahead",
-     "questSideTaskOf": "87af6eecb9"
+     "questSideTaskOf": "87af6eecb9",
+     "tip": "above"
     },
     {
      "id": "7d3f8b5fac",
@@ -52251,7 +52336,8 @@
      "kind": "step",
      "text": "AT THIS POINT YOU SHOULD PRIORITISE MEDIUM CONTRACTS, BIRDHOUSE RUNS, & HERB RUNS (seaweed optional after 1k giant seaweed) DO THEM WHENEVER POSSIBLE WHEN WITHDRAWING GEAR FOR A NEXT STEP. Herb runs are mandatory as there is a good chance you will finish this guide without 70 herblore to start Song of the Elves",
      "advice": true,
-     "questHelper": "songoftheelves"
+     "questHelper": "songoftheelves",
+     "tip": "above"
     },
     {
      "id": "a374588707",
@@ -56340,7 +56426,8 @@
      "depth": 3,
      "kind": "step",
      "text": "The bull's special attacks can hit 19 and cannot be prayed against. Keep HP above 19. On a snort move two tiles sideways or one back; on a growl move two tiles sideways.",
-     "questContext": "theidesofmilk"
+     "questContext": "theidesofmilk",
+     "tip": "above"
     },
     {
      "id": "1a2979bcf3",
@@ -57477,7 +57564,8 @@
      "ordinal": 5,
      "depth": 2,
      "kind": "step",
-     "text": "Use water blast"
+     "text": "Use water blast",
+     "tip": "above"
     },
     {
      "id": "fa458611ca",
@@ -58105,7 +58193,26 @@
        "tag": "Fremennik Easy Diary",
        "diary": true
       }
-     ]
+     ],
+     "target": {
+      "name": "Well",
+      "names": [
+       "Well"
+      ],
+      "kind": "object",
+      "ids": [
+       8927
+      ],
+      "points": [
+       [
+        2669,
+        3661,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     }
     },
     {
      "id": "e1f18c76aa",
@@ -58285,7 +58392,8 @@
        ]
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "c16f9ce4f3",
@@ -59102,7 +59210,8 @@
        "tag": "Kandarin Medium Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "barbarian"
     },
     {
      "id": "a0e635cd40",
@@ -59740,7 +59849,8 @@
      "ordinal": 16,
      "depth": 1,
      "kind": "step",
-     "text": "Easy Giants Foundry plugin is helpful here."
+     "text": "Easy Giants Foundry plugin is helpful here.",
+     "tip": "below"
     },
     {
      "id": "90ced4b5c5",
@@ -59882,7 +59992,8 @@
      "depth": 1,
      "kind": "step",
      "text": "IF YOU ARE PLANNING TO USE MISCELLNIA FOR HERBS/TEAKS YOU WILL RUN OUT OF MONEY SO YOU WILL NEED TO USE A METHOD AT THE TOP OF THE GUIDE TO MAKE MORE TO MAINTAIN",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -60822,7 +60933,8 @@
      "depth": 1,
      "kind": "step",
      "text": "The boss fight is fairly challenging. If not flinching, a recoil is excellent. Use Blast Spells (25% water weakness)",
-     "questContext": "shadowofthestorm"
+     "questContext": "shadowofthestorm",
+     "tip": "both"
     },
     {
      "id": "b3bfa2ede4",
@@ -62155,7 +62267,8 @@
      "depth": 1,
      "kind": "step",
      "text": "NOTE: Quest helper may be bugged here, so follow these steps:",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "44f8e3912a",
@@ -62200,7 +62313,8 @@
      "depth": 1,
      "kind": "step",
      "text": "WARNING (HCIM): Be careful crossing the bridge, if you weight more than 0kg, you will fall and take 20 hp damage",
-     "advice": true
+     "advice": true,
+     "tip": "both"
     },
     {
      "id": "575a74153e",
@@ -62436,7 +62550,8 @@
      "depth": 1,
      "kind": "step",
      "text": "Max hit 8 (Retake Knives while eating)",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "4b7c08d7b0",
@@ -67436,7 +67551,8 @@
      "depth": 1,
      "kind": "step",
      "text": "60 Range is a hard requirement for MEP1 which is a SOTE requirement. This should be about 160,000 Range Experience. 40 Slayer is for Royal Trouble & Tarns Lair",
-     "questHelper": "royaltrouble"
+     "questHelper": "royaltrouble",
+     "tip": "above"
     },
     {
      "id": "8d24cff641",
@@ -69737,7 +69853,8 @@
      "depth": 2,
      "kind": "step",
      "text": "You will complete this quest later in bank 166. Do not worry about repairing the bridge right now, however you still need to bring the steel weapons etc in order to progress this stage of the quest.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "797f521fce",
@@ -69939,7 +70056,8 @@
      "depth": 1,
      "kind": "step",
      "text": "NOTE: THIS IS HOW U RETURN TO BARROWS TOO",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "8b09a0d179",
@@ -70026,14 +70144,16 @@
      "depth": 1,
      "kind": "step",
      "text": "Feel free to spend as long as you need on this, even if you need to bank after every kill. Completing His Faithful Servants will get you 43 Prayer and game mode becomes EZ until Late Game.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "ace58ae696",
      "ordinal": 7,
      "depth": 1,
      "kind": "step",
-     "text": "Barrows are weak to Wind Spells so use Wind Blast"
+     "text": "Barrows are weak to Wind Spells so use Wind Blast",
+     "tip": "below"
     },
     {
      "id": "9916d94278",
@@ -70041,7 +70161,8 @@
      "depth": 1,
      "kind": "step",
      "text": "MAX HITS: Ahrim 20, Dharok 29 (57 on 1 hp), Guthan 24, Karil 20, Torag 23, Verac 23",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "65f8876d1d",
@@ -70057,7 +70178,8 @@
       "confidence": "inferred",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "a46263693e",
@@ -70065,7 +70187,8 @@
      "depth": 1,
      "kind": "step",
      "text": "You want to trade 1:1 with Karil. He maxes 20 so heal everytime you are 20 or over Hitpoints from your maximum. This may use most or all of your food so teleport out when needed.",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "0f5b549d5e",
@@ -70155,7 +70278,8 @@
      "ordinal": 16,
      "depth": 1,
      "kind": "step",
-     "text": "IF Karil tunnel, you want to head all the way to the chest and trade 1:1 respectively using the lamps as obstacles"
+     "text": "IF Karil tunnel, you want to head all the way to the chest and trade 1:1 respectively using the lamps as obstacles",
+     "tip": "both"
     },
     {
      "id": "bbb6ce95ee",
@@ -70170,7 +70294,8 @@
       }
      ],
      "advice": true,
-     "collects": true
+     "collects": true,
+     "tip": "both"
     },
     {
      "id": "1f5c564cbe",
@@ -71728,7 +71853,8 @@
      "ordinal": 1,
      "depth": 1,
      "kind": "step",
-     "text": "Keep Ring of Charos wielded until you fight Elvarg"
+     "text": "Keep Ring of Charos wielded until you fight Elvarg",
+     "tip": "below"
     },
     {
      "id": "b3792ea157",
@@ -72109,7 +72235,8 @@
       "confidence": "inferred",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "a6a48aaae7",
@@ -76525,7 +76652,8 @@
      "kind": "step",
      "text": "YOU NEED 56 MAGIC FOR THE NEXT PART. CAN SKIP FAMILY CREST STEPS IF NOT",
      "advice": true,
-     "questHelper": "familycrest"
+     "questHelper": "familycrest",
+     "tip": "below"
     }
    ]
   },
@@ -80340,7 +80468,8 @@
        "tag": "You may not have got an Earth Talisman earlier if unlucky RNG so you can skip this for now"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "fe2c3c25d6",
@@ -81369,7 +81498,8 @@
       }
      ],
      "advice": true,
-     "collects": true
+     "collects": true,
+     "tip": "above"
     },
     {
      "id": "f67abf0e63",
@@ -82167,7 +82297,8 @@
      "ordinal": 14,
      "depth": 1,
      "kind": "step",
-     "text": "Keep 10+ Buckets of Sand"
+     "text": "Keep 10+ Buckets of Sand",
+     "tip": "above"
     },
     {
      "id": "b267951469",
@@ -82183,7 +82314,8 @@
        "via": "exact"
       }
      ],
-     "questHelper": "legendsquest"
+     "questHelper": "legendsquest",
+     "tip": "above"
     },
     {
      "id": "2c92ad76b0",
@@ -82203,7 +82335,8 @@
        "diary": true
       }
      ],
-     "questHelper": "thehandinthesand"
+     "questHelper": "thehandinthesand",
+     "tip": "above"
     },
     {
      "id": "51eec2d0f2",
@@ -85295,7 +85428,8 @@
        "tag": "Kourend Easy Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "shayzien"
     },
     {
      "id": "fe6a3c9c2d",
@@ -85744,7 +85878,8 @@
      "depth": 2,
      "kind": "step",
      "text": "You can do all these if you'd like for medium CA's later but you only need 4 points here for now.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "641bdf1360",
@@ -86833,7 +86968,8 @@
      "depth": 1,
      "kind": "step",
      "text": "IF NOT 25 HERBLORE:",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "92f28d4b81",
@@ -90189,7 +90325,8 @@
        "tag": "You can plant extra Willow Trees if you have extra willow seeds from Birdhouses & contracts"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "5f492c909b",
@@ -90350,7 +90487,8 @@
      "depth": 1,
      "kind": "step",
      "text": "NOTE: If the quest helper is bugged, grab the cooked Lava eel from your bank",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "e45094457c",
@@ -92082,7 +92220,8 @@
      "ordinal": 3,
      "depth": 1,
      "kind": "step",
-     "text": "Depending on cash stack you will need to maintain this occasionally using money makers mentioned before."
+     "text": "Depending on cash stack you will need to maintain this occasionally using money makers mentioned before.",
+     "tip": "above"
     },
     {
      "id": "b54196ee86",
@@ -92108,7 +92247,8 @@
      "depth": 1,
      "kind": "step",
      "text": "You will need GP to upkeep Miscellania. An Alternative is to not use this post quest and cut your own teak trees for construction & bank them. Best place is Fossil Island with but you won't have 70 agility yet for the shortcut. The herbs from Miscellania aren't that good either.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -92737,68 +92877,23 @@
      "kind": "step",
      "text": "Picklock the chest in Hemenster (in the building between the houses with the range and anvil icons, west of the Ranging Guild) [Kandarin Medium Diary]",
      "target": {
-      "name": "Hemenster",
+      "name": "Chest",
       "names": [
-       "Hemenster"
+       "Chest"
       ],
-      "kind": "place",
-      "ids": [],
+      "kind": "object",
+      "ids": [
+       11742
+      ],
       "points": [
        [
-        2605,
-        3395,
-        0
-       ],
-       [
-        2670,
-        3437,
-        0
-       ],
-       [
-        2678,
-        3426,
-        0
-       ],
-       [
-        2672,
-        3433,
-        0
-       ],
-       [
-        2679,
-        3425,
-        0
-       ],
-       [
-        2605,
-        3396,
-        0
-       ],
-       [
-        2608,
-        3397,
-        0
-       ],
-       [
-        2678,
-        3427,
-        0
-       ],
-       [
-        2681,
-        3426,
-        0
-       ],
-       [
-        2656,
+        2639,
         3424,
         0
        ]
       ],
-      "wikiPage": "Hemenster",
-      "confidence": "linked",
-      "pointSource": "wiki",
-      "scattered": true
+      "confidence": "manual",
+      "scattered": false
      },
      "completion": {
       "varplayer": 1178,
@@ -97953,7 +98048,8 @@
       "confidence": "wiki-redirect",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "07eb4e47a8",
@@ -100341,7 +100437,8 @@
        "ids": []
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "6e3ff09ead",
@@ -100435,7 +100532,8 @@
      "depth": 1,
      "kind": "step",
      "text": "If you didn't get your spade out of the Tool Leprechaun before killing the Giant Roc, simply go down the ladder to the south and back up. He will then be there to grab your spade",
-     "advice": true
+     "advice": true,
+     "tip": "both"
     },
     {
      "id": "f1ee89b001",
@@ -101989,7 +102087,8 @@
      "depth": 1,
      "kind": "step",
      "text": "YOU WILL GET STALLED AND THE TERRORDOGS WILL hit a couple times so have Pray Melee on. (Safespot the terrordogs, the rest doesn't hit much)",
-     "advice": true
+     "advice": true,
+     "tip": "both"
     },
     {
      "id": "8e3e7412f7",
@@ -102846,7 +102945,8 @@
      "depth": 1,
      "kind": "step",
      "text": "Optional you can try to get the other CA's here if you'd like. (10 KC, don't get hit, 2 second kill)",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "bb7fda0a69",
@@ -103546,7 +103646,8 @@
        "tag": "If you don't have the logs, they should be from Miscellania"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "7edd882634",
@@ -105444,7 +105545,8 @@
      "ordinal": 1,
      "depth": 1,
      "kind": "step",
-     "text": "Initiate armour works well here to tank range/melee hits when in double rooms"
+     "text": "Initiate armour works well here to tank range/melee hits when in double rooms",
+     "tip": "below"
     },
     {
      "id": "0f5b4f7182",
@@ -106125,7 +106227,8 @@
      "depth": 1,
      "kind": "step",
      "text": "You can take significant damage here so keep the correct prayers on and heal accordingly and you won't have a problem. Probably want about 10 Karambwans. Quest helper for the diary will tell you what to pray in advance.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "0d4c9bd8ee",
@@ -107058,7 +107161,8 @@
        "tag": "Pick the Scarecrow back up & use on Falador Flower Patch whenever doing a farm run. NOT NOW"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "2139ca465d",
@@ -109442,7 +109546,8 @@
       "pointSource": "quest-helper",
       "scattered": true
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "24e7d19e2c",
@@ -109803,7 +109908,8 @@
      "depth": 1,
      "kind": "step",
      "text": "TOWARDS THE END OF THE QUEST WHEN YOU ARE GROWING THE YOMMI TREE",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "1be825b26a",
@@ -109845,7 +109951,8 @@
      "depth": 1,
      "kind": "step",
      "text": "This is much faster than Nature Implings",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "d99bfa433e",
@@ -114746,7 +114853,8 @@
        "tag": "If you need Coal buy it at Blast Furnace with Minigame teleport"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "49fd7d410a",
@@ -115886,7 +115994,8 @@
      "ordinal": 4,
      "depth": 1,
      "kind": "step",
-     "text": "Recoil is great for Moss Giant"
+     "text": "Recoil is great for Moss Giant",
+     "tip": "below"
     },
     {
      "id": "29dc8eb17c",
@@ -117853,7 +117962,8 @@
      "depth": 1,
      "kind": "step",
      "text": "All 50 items are collected throughout the guide and should be in your bank(You may need to crush the unicorn horn)",
-     "questContext": "mourningsendpartii"
+     "questContext": "mourningsendpartii",
+     "tip": "below"
     },
     {
      "id": "43782abef9",
@@ -117861,7 +117971,8 @@
      "depth": 1,
      "kind": "step",
      "text": "You can 2 trip the items if you withdraw in Ardy South Bank (Keep Item list & new key for first trip. Destroy Item list once you've removed all items from bank. Also withdraw Crystal Teleport Seed",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "4c20600333",
@@ -118923,7 +119034,8 @@
      "depth": 1,
      "kind": "step",
      "text": "Weekly Tears of Guthix will give you passive sailing xp.",
-     "questHelper": "tearsofguthix"
+     "questHelper": "tearsofguthix",
+     "tip": "above"
     }
    ]
   },
@@ -119228,14 +119340,16 @@
        "tag": "Use Water Blast & Snares for  ; Smoke Diamond"
       }
      ],
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "830cd73b35",
      "ordinal": 2,
      "depth": 1,
      "kind": "step",
-     "text": "Save the strange fruits for lighting the torches"
+     "text": "Save the strange fruits for lighting the torches",
+     "tip": "below"
     },
     {
      "id": "40cb6d0246",
@@ -119325,7 +119439,8 @@
      "depth": 1,
      "kind": "step",
      "text": "AT THIS POINT, DO NOT GO AFK WITHOUT LOGGING OUT AS A MYSTERIOUS STRANGER MAY BAG YOU UP RANDOMLY",
-     "advice": true
+     "advice": true,
+     "tip": "both"
     },
     {
      "id": "74190dff59",
@@ -123373,14 +123488,39 @@
      "kind": "step",
      "text": "Bank at RFD Chest",
      "target": {
-      "name": "RFD Chest",
+      "name": "Culinaromancer's Chest",
+      "names": [
+       "Chest",
+       "Culinaromancer's Chest"
+      ],
       "kind": "object",
-      "ids": [],
-      "points": [],
-      "confidence": "inferred",
+      "ids": [
+       12308,
+       12309
+      ],
+      "points": [
+       [
+        3219,
+        9623,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "banking": true,
+     "approach": {
+      "ids": [
+       14880
+      ],
+      "point": [
+       3209,
+       3216,
+       0
+      ],
+      "constant": "QIP_COOK_TRAPDOOR_OPEN",
+      "source": "quest-helper/lumbridgeanddraynor"
+     },
      "doneWhen": {
       "at": [
        [
@@ -124273,14 +124413,39 @@
      "kind": "step",
      "text": "Bank at RFD Chest",
      "target": {
-      "name": "RFD Chest",
+      "name": "Culinaromancer's Chest",
+      "names": [
+       "Chest",
+       "Culinaromancer's Chest"
+      ],
       "kind": "object",
-      "ids": [],
-      "points": [],
-      "confidence": "inferred",
+      "ids": [
+       12308,
+       12309
+      ],
+      "points": [
+       [
+        3219,
+        9623,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "banking": true,
+     "approach": {
+      "ids": [
+       14880
+      ],
+      "point": [
+       3209,
+       3216,
+       0
+      ],
+      "constant": "QIP_COOK_TRAPDOOR_OPEN",
+      "source": "quest-helper/lumbridgeanddraynor"
+     },
      "doneWhen": {
       "at": [
        [
@@ -124341,7 +124506,8 @@
       {
        "tag": "66 Cooking should be banked in raw food. (If it's not banked, a good way to finish it is buying grapes from the RFD chest and making wine) Feel free to get this whenever for Awowogei. You can burn the snake so get atleast 3x materials"
       }
-     ]
+     ],
+     "tip": "above"
     }
    ]
   },
@@ -124664,7 +124830,8 @@
        "diary": true,
        "asWritten": "Western Province Hard Diary"
       }
-     ]
+     ],
+     "course": "ape_atoll"
     }
    ]
   },
@@ -124778,7 +124945,8 @@
      "depth": 1,
      "kind": "step",
      "text": "If you are under 58 Thieving the requirement is very early in the quest so take Evil Dave Stews to boost",
-     "advice": true
+     "advice": true,
+     "tip": "below"
     },
     {
      "id": "a37f0b9516",
@@ -124793,7 +124961,8 @@
      "ordinal": 3,
      "depth": 1,
      "kind": "step",
-     "text": "The Woodcutting requirement is at the very end of the quest"
+     "text": "The Woodcutting requirement is at the very end of the quest",
+     "tip": "below"
     },
     {
      "id": "10300d31b3",
@@ -124882,7 +125051,8 @@
      "ordinal": 7,
      "depth": 1,
      "kind": "step",
-     "text": "This quest will get you 70 Woodcutting and Agility"
+     "text": "This quest will get you 70 Woodcutting and Agility",
+     "tip": "above"
     }
    ]
   },
@@ -127515,7 +127685,8 @@
      "depth": 1,
      "kind": "step",
      "text": "ANOTHER WARNING: DO NOT LOOK OVER THE LEDGES OR THE INSTANCE IS OVER AND YOU CAN GET BAGGED UP BY PKERS",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "2df0141f1e",
@@ -127523,14 +127694,16 @@
      "depth": 1,
      "kind": "step",
      "text": "IT IS HIGHLY RECOMMENDED TO SCOUT THE LADDER WITH AN ALT TO MAKE SURE YOU DON'T GET BAGGED UP IF DOING PVP WORLD METHOD.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "f38b2b06a1",
      "ordinal": 4,
      "depth": 1,
      "kind": "step",
-     "text": "Also remember to change off PvP world if you bank but you can stay on 1 trip for 1,000+ KC (over drop rate)"
+     "text": "Also remember to change off PvP world if you bank but you can stay on 1 trip for 1,000+ KC (over drop rate)",
+     "tip": "above"
     },
     {
      "id": "3e98de1f7a",
@@ -127546,14 +127719,16 @@
       "confidence": "inferred",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "30ee5e345e",
      "ordinal": 6,
      "depth": 1,
      "kind": "step",
-     "text": "Another option is to complete Barrows before this and use the Runes from Barrows to burst the axe, but you may not have a barrows portal for Barrows which is slightly inefficient. The portal is not mandatory if you are not close. We only do a small bit of barrows."
+     "text": "Another option is to complete Barrows before this and use the Runes from Barrows to burst the axe, but you may not have a barrows portal for Barrows which is slightly inefficient. The portal is not mandatory if you are not close. We only do a small bit of barrows.",
+     "tip": "above"
     },
     {
      "id": "d7d1864d1e",
@@ -128066,7 +128241,8 @@
      "depth": 1,
      "kind": "step",
      "text": "(Step unders are very recommended until they start hitting 16s)",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "d054590fc1",
@@ -129593,7 +129769,8 @@
      "ordinal": 5,
      "depth": 1,
      "kind": "step",
-     "text": "Moonlight Moths restore 22 prayer per inventory slot and you can catch over 400/hour so these are excellent prayer"
+     "text": "Moonlight Moths restore 22 prayer per inventory slot and you can catch over 400/hour so these are excellent prayer",
+     "tip": "above"
     },
     {
      "id": "87161b05fb",
@@ -129724,7 +129901,8 @@
      "depth": 1,
      "kind": "step",
      "text": "These are 0 damage if you use Water/Fire Wave on the Elementals and kill both giants roughly at the same time so very safe on HCIM",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "ea36d08d97",
@@ -132451,7 +132629,8 @@
        "tag": "Desert Hard Diary",
        "diary": true
       }
-     ]
+     ],
+     "course": "pollnivneach"
     },
     {
      "id": "3669fcbf27",
@@ -137932,7 +138111,8 @@
      "depth": 2,
      "kind": "step",
      "text": "Note: You can reroll the mackerel/snail meat requirement by exiting Aurel's dialogue when he tells you what he needs, but before he hands you the crate. 10 raw mackerel can be bought from Frankie's Fishing Emporium in Port Piscarilius",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "de295e9660",
@@ -139323,7 +139503,8 @@
      "depth": 1,
      "kind": "step",
      "text": "You can now turn all herbs into unfinished potions which is always worth the cost.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -140840,11 +141021,20 @@
      "kind": "step",
      "text": "Bank at Shayzien Chest",
      "target": {
-      "name": "Shayzien Chest",
+      "name": "Bank chest",
+      "names": [
+       "Bank chest"
+      ],
       "kind": "object",
       "ids": [],
-      "points": [],
-      "confidence": "inferred",
+      "points": [
+       [
+        1485,
+        3646,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "banking": true,
@@ -141620,7 +141810,8 @@
       "confidence": "wiki-exact",
       "scattered": false
      },
-     "advice": true
+     "advice": true,
+     "tip": "above"
     },
     {
      "id": "7995606faf",
@@ -141628,7 +141819,8 @@
      "depth": 1,
      "kind": "step",
      "text": "If you skipped Blade of Saeldor you can get Kraken Whip which is decent before Nox Hally.",
-     "advice": true
+     "advice": true,
+     "tip": "above"
     }
    ]
   },
@@ -771935,6 +772127,1724 @@
    }
   }
  },
+ "courses": {
+  "al_kharid": {
+   "kind": "object",
+   "ids": [
+    11633
+   ],
+   "point": [
+    3273,
+    3195,
+    0
+   ],
+   "text": "Climb the rough wall just southeast of the Gnome Glider in Al Kharid.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      14398
+     ],
+     "point": [
+      3272,
+      3181,
+      3
+     ],
+     "text": "Cross the tightrope.",
+     "when": {
+      "zone": [
+       [
+        3272,
+        3174,
+        3,
+        3278,
+        3192,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14402
+     ],
+     "point": [
+      3269,
+      3166,
+      3
+     ],
+     "text": "Swing across the cable.",
+     "when": {
+      "zone": [
+       [
+        3265,
+        3161,
+        3,
+        3272,
+        3173,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14403
+     ],
+     "point": [
+      3303,
+      3163,
+      3
+     ],
+     "text": "Teeth-grip the zip line.",
+     "when": {
+      "zone": [
+       [
+        3283,
+        3160,
+        1,
+        3312,
+        3176,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14404
+     ],
+     "point": [
+      3318,
+      3166,
+      1
+     ],
+     "text": "Swing across the tropical tree.",
+     "when": {
+      "zone": [
+       [
+        3313,
+        3160,
+        1,
+        3318,
+        3172,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11634
+     ],
+     "point": [
+      3316,
+      3179,
+      2
+     ],
+     "text": "Climb the roof top beams.",
+     "when": {
+      "zone": [
+       [
+        3312,
+        3173,
+        2,
+        3318,
+        3179,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14409
+     ],
+     "point": [
+      3313,
+      3186,
+      3
+     ],
+     "text": "Cross the tightrope.",
+     "when": {
+      "zone": [
+       [
+        3307,
+        3180,
+        3,
+        3318,
+        3186,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14399
+     ],
+     "point": [
+      3300,
+      3193,
+      3
+     ],
+     "text": "Jump down the gap.",
+     "when": {
+      "zone": [
+       [
+        3297,
+        3185,
+        3,
+        3306,
+        3194,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "ape_atoll": {
+   "kind": "object",
+   "ids": [
+    15412,
+    15414,
+    15417,
+    1747,
+    15487,
+    16062
+   ],
+   "point": [
+    2752,
+    2742,
+    0
+   ],
+   "text": "Run a lap: every obstacle of the course is marked.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      15412,
+      15414,
+      15417,
+      1747,
+      15487,
+      16062
+     ],
+     "point": [
+      2752,
+      2742,
+      1
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2688,
+        2688,
+        1,
+        2815,
+        2751,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      15412,
+      15414,
+      15417,
+      1747,
+      15487,
+      16062
+     ],
+     "point": [
+      2752,
+      2742,
+      2
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2688,
+        2688,
+        2,
+        2815,
+        2751,
+        2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "barbarian": {
+   "kind": "object",
+   "ids": [
+    23131,
+    23144,
+    20211,
+    23547,
+    42487,
+    1948
+   ],
+   "point": [
+    2544,
+    3569,
+    0
+   ],
+   "text": "Run a lap: every obstacle of the course is marked.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      23131,
+      23144,
+      20211,
+      23547,
+      42487,
+      1948
+     ],
+     "point": [
+      2544,
+      3569,
+      1
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2496,
+        3520,
+        1,
+        2559,
+        3583,
+        1
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "brimhaven_spikes": {
+   "kind": "object",
+   "ids": [
+    3582
+   ],
+   "point": [
+    2809,
+    3194,
+    0
+   ],
+   "text": "Jump back and forth over the floor spikes. They are marked inside the arena.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      3582
+     ],
+     "point": [
+      2783,
+      9567,
+      3
+     ],
+     "text": "Jump back and forth over the floor spikes. They are marked inside the arena.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2752,
+        9536,
+        3,
+        2815,
+        9599,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "canifis": {
+   "kind": "object",
+   "ids": [
+    14843
+   ],
+   "point": [
+    3507,
+    3489,
+    0
+   ],
+   "text": "Climb the tall tree just north of the bank in Canifis.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      14844
+     ],
+     "point": [
+      3506,
+      3498,
+      2
+     ],
+     "text": "Jump across the first gap.",
+     "when": {
+      "zone": [
+       [
+        3504,
+        3490,
+        2,
+        3512,
+        3501,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14845
+     ],
+     "point": [
+      3497,
+      3504,
+      2
+     ],
+     "text": "Jump across the second gap.",
+     "when": {
+      "zone": [
+       [
+        3495,
+        3502,
+        2,
+        3505,
+        3508,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14848
+     ],
+     "point": [
+      3486,
+      3499,
+      2
+     ],
+     "text": "Jump across the third gap.",
+     "when": {
+      "zone": [
+       [
+        3482,
+        3497,
+        2,
+        3494,
+        3506,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14846
+     ],
+     "point": [
+      3478,
+      3492,
+      3
+     ],
+     "text": "Jump across the fourth gap.",
+     "when": {
+      "zone": [
+       [
+        3474,
+        3489,
+        2,
+        3480,
+        3500,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14894
+     ],
+     "point": [
+      3480,
+      3483,
+      2
+     ],
+     "text": "Vault across the roofs.",
+     "when": {
+      "zone": [
+       [
+        3476,
+        3478,
+        2,
+        3487,
+        3488,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14847
+     ],
+     "point": [
+      3503,
+      3476,
+      3
+     ],
+     "text": "Jump across the fifth gap.",
+     "when": {
+      "zone": [
+       [
+        3486,
+        3468,
+        2,
+        3506,
+        3479,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14897
+     ],
+     "point": [
+      3510,
+      3483,
+      2
+     ],
+     "text": "Jump across the sixth gap.",
+     "when": {
+      "zone": [
+       [
+        3507,
+        3473,
+        2,
+        3517,
+        3484,
+        2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "draynor": {
+   "kind": "object",
+   "ids": [
+    11404
+   ],
+   "point": [
+    3103,
+    3279,
+    0
+   ],
+   "text": "Climb the rough wall just north-west of the gate of the big wheat-field in Draynor Village.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      11405
+     ],
+     "point": [
+      3098,
+      3277,
+      3
+     ],
+     "text": "Cross the tightrope.",
+     "when": {
+      "zone": [
+       [
+        3094,
+        3277,
+        3,
+        3102,
+        3281,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11406
+     ],
+     "point": [
+      3092,
+      3276,
+      3
+     ],
+     "text": "Cross the next tightrope.",
+     "when": {
+      "zone": [
+       [
+        3087,
+        3272,
+        2,
+        3093,
+        3278,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11430
+     ],
+     "point": [
+      3089,
+      3264,
+      3
+     ],
+     "text": "Balance across the narrow wall.",
+     "when": {
+      "zone": [
+       [
+        3089,
+        3262,
+        3,
+        3094,
+        3271,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11630
+     ],
+     "point": [
+      3088,
+      3256,
+      3
+     ],
+     "text": "Jump up the wall.",
+     "when": {
+      "zone": [
+       [
+        3087,
+        3256,
+        3,
+        3088,
+        3262,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11631
+     ],
+     "point": [
+      3095,
+      3255,
+      3
+     ],
+     "text": "Climb over the gap.",
+     "when": {
+      "zone": [
+       [
+        3087,
+        3252,
+        3,
+        3095,
+        3255,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      11632
+     ],
+     "point": [
+      3102,
+      3261,
+      3
+     ],
+     "text": "Climb down onto the crate.",
+     "when": {
+      "zone": [
+       [
+        3095,
+        3256,
+        3,
+        3101,
+        3261,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "gnome": {
+   "kind": "object",
+   "ids": [
+    23145,
+    23134,
+    23559,
+    23557,
+    23560,
+    23135,
+    23138,
+    23139
+   ],
+   "point": [
+    2474,
+    3436,
+    0
+   ],
+   "text": "Run a lap: every obstacle of the course is marked.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      23145,
+      23134,
+      23559,
+      23557,
+      23560,
+      23135,
+      23138,
+      23139
+     ],
+     "point": [
+      2474,
+      3436,
+      1
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2432,
+        3392,
+        1,
+        2495,
+        3455,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      23145,
+      23134,
+      23559,
+      23557,
+      23560,
+      23135,
+      23138,
+      23139
+     ],
+     "point": [
+      2474,
+      3436,
+      2
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        2432,
+        3392,
+        2,
+        2495,
+        3455,
+        2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "pollnivneach": {
+   "kind": "object",
+   "ids": [
+    14935
+   ],
+   "point": [
+    3351,
+    2962,
+    0
+   ],
+   "text": "Climb onto the basket south of the Camel Store in Pollnivneach.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      14936
+     ],
+     "point": [
+      3350,
+      2971,
+      1
+     ],
+     "text": "Jump over the market stall.",
+     "when": {
+      "zone": [
+       [
+        3346,
+        2963,
+        1,
+        3351,
+        2973,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14937
+     ],
+     "point": [
+      3357,
+      2979,
+      1
+     ],
+     "text": "Swing over the banner.",
+     "when": {
+      "zone": [
+       [
+        3352,
+        2973,
+        1,
+        3359,
+        2979,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14938
+     ],
+     "point": [
+      3364,
+      2977,
+      1
+     ],
+     "text": "Leap across the gap.",
+     "when": {
+      "zone": [
+       [
+        3360,
+        2977,
+        1,
+        3365,
+        2979,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14939
+     ],
+     "point": [
+      3368,
+      2978,
+      1
+     ],
+     "text": "Jump over the tree.",
+     "when": {
+      "zone": [
+       [
+        3366,
+        2974,
+        1,
+        3370,
+        2981,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14940
+     ],
+     "point": [
+      3365,
+      2982,
+      1
+     ],
+     "text": "Climb up the rough wall.",
+     "when": {
+      "zone": [
+       [
+        3365,
+        2982,
+        1,
+        3369,
+        2986,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14941
+     ],
+     "point": [
+      3358,
+      2985,
+      2
+     ],
+     "text": "Cross the monkey bars.",
+     "when": {
+      "zone": [
+       [
+        3355,
+        2980,
+        2,
+        3365,
+        2989,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14944
+     ],
+     "point": [
+      3360,
+      2997,
+      2
+     ],
+     "text": "Jump over the tree.",
+     "when": {
+      "zone": [
+       [
+        3357,
+        2990,
+        2,
+        3370,
+        2999,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14945
+     ],
+     "point": [
+      3363,
+      3000,
+      2
+     ],
+     "text": "Climb down using the drying line.",
+     "when": {
+      "zone": [
+       [
+        3356,
+        2999,
+        1,
+        3365,
+        3004,
+        2
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "pyramid": {
+   "kind": "object",
+   "ids": [
+    10857,
+    10865,
+    10860,
+    10868,
+    10882,
+    10886,
+    10884,
+    10859,
+    10861,
+    10888,
+    10851,
+    10855
+   ],
+   "point": [
+    3347,
+    2827,
+    0
+   ],
+   "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3347,
+      2827,
+      1
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3328,
+        2816,
+        1,
+        3391,
+        2879,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3347,
+      2827,
+      2
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3328,
+        2816,
+        2,
+        3391,
+        2879,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3347,
+      2827,
+      3
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3328,
+        2816,
+        3,
+        3391,
+        2879,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3039,
+      4703,
+      0
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3008,
+        4672,
+        0,
+        3071,
+        4735,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3039,
+      4703,
+      1
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3008,
+        4672,
+        1,
+        3071,
+        4735,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3039,
+      4703,
+      2
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3008,
+        4672,
+        2,
+        3071,
+        4735,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      10857,
+      10865,
+      10860,
+      10868,
+      10882,
+      10886,
+      10884,
+      10859,
+      10861,
+      10888,
+      10851,
+      10855
+     ],
+     "point": [
+      3039,
+      4703,
+      3
+     ],
+     "text": "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        3008,
+        4672,
+        3,
+        3071,
+        4735,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "seers": {
+   "kind": "object",
+   "ids": [
+    14927
+   ],
+   "point": [
+    2729,
+    3489,
+    0
+   ],
+   "text": "Climb up the wall outside the Seers' Bank.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      14928
+     ],
+     "point": [
+      2720,
+      3494,
+      3
+     ],
+     "text": "Jump across first gap.",
+     "when": {
+      "zone": [
+       [
+        2715,
+        3490,
+        2,
+        2730,
+        3495,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14932
+     ],
+     "point": [
+      2710,
+      3489,
+      2
+     ],
+     "text": "Cross the tightrope.",
+     "when": {
+      "zone": [
+       [
+        2704,
+        3483,
+        2,
+        2714,
+        3498,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14929
+     ],
+     "point": [
+      2712,
+      3476,
+      2
+     ],
+     "text": "Jump across second gap.",
+     "when": {
+      "zone": [
+       [
+        2709,
+        3476,
+        2,
+        2716,
+        3482,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14930
+     ],
+     "point": [
+      2702,
+      3469,
+      3
+     ],
+     "text": "Jump across third gap.",
+     "when": {
+      "zone": [
+       [
+        2699,
+        3468,
+        3,
+        2716,
+        3475,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14931
+     ],
+     "point": [
+      2703,
+      3463,
+      2
+     ],
+     "text": "Jump off the edge.",
+     "when": {
+      "zone": [
+       [
+        2690,
+        3459,
+        2,
+        2703,
+        3467,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "shayzien": {
+   "kind": "object",
+   "ids": [
+    42209,
+    42211,
+    42212,
+    42213,
+    42214,
+    42215,
+    42216
+   ],
+   "point": [
+    1551,
+    3632,
+    0
+   ],
+   "text": "Run a lap: every obstacle of the course is marked.",
+   "spread": true,
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      42209,
+      42211,
+      42212,
+      42213,
+      42214,
+      42215,
+      42216
+     ],
+     "point": [
+      1551,
+      3632,
+      1
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        1472,
+        3584,
+        1,
+        1599,
+        3647,
+        1
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      42209,
+      42211,
+      42212,
+      42213,
+      42214,
+      42215,
+      42216
+     ],
+     "point": [
+      1551,
+      3632,
+      2
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        1472,
+        3584,
+        2,
+        1599,
+        3647,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      42209,
+      42211,
+      42212,
+      42213,
+      42214,
+      42215,
+      42216
+     ],
+     "point": [
+      1551,
+      3632,
+      3
+     ],
+     "text": "Run a lap: every obstacle of the course is marked.",
+     "spread": true,
+     "when": {
+      "zone": [
+       [
+        1472,
+        3584,
+        3,
+        1599,
+        3647,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "varrock": {
+   "kind": "object",
+   "ids": [
+    14412
+   ],
+   "point": [
+    3221,
+    3414,
+    0
+   ],
+   "text": "Climb the rough wall on the east side of the General Store.",
+   "whenIn": [
+    {
+     "kind": "object",
+     "ids": [
+      14413
+     ],
+     "point": [
+      3213,
+      3414,
+      3
+     ],
+     "text": "Cross the clothes line.",
+     "when": {
+      "zone": [
+       [
+        3210,
+        3410,
+        3,
+        3219,
+        3419,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14414
+     ],
+     "point": [
+      3200,
+      3416,
+      3
+     ],
+     "text": "Leap off the first gap.",
+     "when": {
+      "zone": [
+       [
+        3201,
+        3413,
+        1,
+        3209,
+        3419,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14832
+     ],
+     "point": [
+      3192,
+      3416,
+      1
+     ],
+     "text": "Balance across the wall.",
+     "when": {
+      "zone": [
+       [
+        3190,
+        3407,
+        1,
+        3197,
+        3416,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14833
+     ],
+     "point": [
+      3195,
+      3401,
+      3
+     ],
+     "text": "Leap across second gap.",
+     "when": {
+      "zone": [
+       [
+        3191,
+        3399,
+        3,
+        3198,
+        3406,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14834
+     ],
+     "point": [
+      3209,
+      3399,
+      3
+     ],
+     "text": "Leap across third gap.",
+     "when": {
+      "zone": [
+       [
+        3183,
+        3383,
+        3,
+        3217,
+        3403,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14835
+     ],
+     "point": [
+      3233,
+      3402,
+      3
+     ],
+     "text": "Leap across fourth gap.",
+     "when": {
+      "zone": [
+       [
+        3218,
+        3393,
+        3,
+        3234,
+        3403,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14836
+     ],
+     "point": [
+      3238,
+      3409,
+      3
+     ],
+     "text": "Hurdle across the ledge.",
+     "when": {
+      "zone": [
+       [
+        3235,
+        3403,
+        3,
+        3240,
+        3409,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "kind": "object",
+     "ids": [
+      14841
+     ],
+     "point": [
+      3238,
+      3416,
+      3
+     ],
+     "text": "Jump off the edge.",
+     "when": {
+      "zone": [
+       [
+        3236,
+        3410,
+        3,
+        3240,
+        3416,
+        3
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ },
  "diaryTasks": {
   "1176:1": {
    "kind": "npc",
@@ -782929,6 +784839,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "664a66ad5b2d7d7d",
- "generatedAt": "2026-12-24T23:28:40+00:00"
+ "contentHash": "7488052be385378f",
+ "generatedAt": "2026-12-25T00:12:19+00:00"
 }

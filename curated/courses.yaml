@@ -1,0 +1,280 @@
+# The agility courses the guide trains on or asks a lap of: which obstacle is next.
+#
+# "then" is Quest Helper's own course, obstacle by obstacle: the zone the player stands in,
+# and what to click there. The first entry is where a lap starts, and where a fall ends.
+# Read from its agility helpers (BSD-2, see NOTICE.md); two typos are corrected.
+#
+# Courses it does not cover have "levels" instead: every obstacle is marked, on each floor the
+# course uses. Their ids are the ones RuneLite's own Agility plugin marks, starts are its world
+# map's, and levels are the map regions it counts laps in.
+courses:
+  draynor:
+    ids: [11404]
+    point: [3103, 3279, 0]
+    text: "Climb the rough wall just north-west of the gate of the big wheat-field in Draynor Village."
+    then:
+      - zone: [3094, 3277, 3, 3102, 3281, 3]
+        ids: [11405]
+        point: [3098, 3277, 3]
+        text: "Cross the tightrope."
+      - zone: [3087, 3272, 2, 3093, 3278, 3]
+        ids: [11406]
+        point: [3092, 3276, 3]
+        text: "Cross the next tightrope."
+      - zone: [3089, 3262, 3, 3094, 3271, 3]
+        ids: [11430]
+        point: [3089, 3264, 3]
+        text: "Balance across the narrow wall."
+      - zone: [3087, 3256, 3, 3088, 3262, 3]
+        ids: [11630]
+        point: [3088, 3256, 3]
+        text: "Jump up the wall."
+      - zone: [3087, 3252, 3, 3095, 3255, 3]
+        ids: [11631]
+        point: [3095, 3255, 3]
+        text: "Climb over the gap."
+      - zone: [3095, 3256, 3, 3101, 3261, 3]
+        ids: [11632]
+        point: [3102, 3261, 3]
+        text: "Climb down onto the crate."
+  al_kharid:
+    ids: [11633]
+    point: [3273, 3195, 0]
+    text: "Climb the rough wall just southeast of the Gnome Glider in Al Kharid."
+    then:
+      - zone: [3272, 3174, 3, 3278, 3192, 3]
+        ids: [14398]
+        point: [3272, 3181, 3]
+        text: "Cross the tightrope."
+      - zone: [3265, 3161, 3, 3272, 3173, 3]
+        ids: [14402]
+        point: [3269, 3166, 3]
+        text: "Swing across the cable."
+      - zone: [3283, 3160, 1, 3312, 3176, 3]
+        ids: [14403]
+        point: [3303, 3163, 3]
+        text: "Teeth-grip the zip line."
+      - zone: [3313, 3160, 1, 3318, 3172, 2]
+        ids: [14404]
+        point: [3318, 3166, 1]
+        text: "Swing across the tropical tree."
+      - zone: [3312, 3173, 2, 3318, 3179, 3]
+        ids: [11634]
+        point: [3316, 3179, 2]
+        text: "Climb the roof top beams."
+      - zone: [3307, 3180, 3, 3318, 3186, 3]
+        ids: [14409]
+        point: [3313, 3186, 3]
+        text: "Cross the tightrope."
+      - zone: [3297, 3185, 3, 3306, 3194, 3]
+        ids: [14399]
+        point: [3300, 3193, 3]
+        text: "Jump down the gap."
+  varrock:
+    ids: [14412]
+    point: [3221, 3414, 0]
+    text: "Climb the rough wall on the east side of the General Store."
+    then:
+      - zone: [3210, 3410, 3, 3219, 3419, 3]
+        ids: [14413]
+        point: [3213, 3414, 3]
+        text: "Cross the clothes line."
+      - zone: [3201, 3413, 1, 3209, 3419, 3]
+        ids: [14414]
+        point: [3200, 3416, 3]
+        text: "Leap off the first gap."
+      - zone: [3190, 3407, 1, 3197, 3416, 3]
+        ids: [14832]
+        point: [3192, 3416, 1]
+        text: "Balance across the wall."
+      - zone: [3191, 3399, 3, 3198, 3406, 3]
+        ids: [14833]
+        point: [3195, 3401, 3]
+        text: "Leap across second gap."
+      - zone: [3183, 3383, 3, 3217, 3403, 3]
+        ids: [14834]
+        point: [3209, 3399, 3]
+        text: "Leap across third gap."
+      - zone: [3218, 3393, 3, 3234, 3403, 3]
+        ids: [14835]
+        point: [3233, 3402, 3]
+        text: "Leap across fourth gap."
+      - zone: [3235, 3403, 3, 3240, 3409, 3]
+        ids: [14836]
+        point: [3238, 3409, 3]
+        text: "Hurdle across the ledge."
+      - zone: [3236, 3410, 3, 3240, 3416, 3]
+        ids: [14841]
+        point: [3238, 3416, 3]
+        text: "Jump off the edge."
+  canifis:
+    ids: [14843]
+    point: [3507, 3489, 0]
+    text: "Climb the tall tree just north of the bank in Canifis."
+    then:
+      - zone: [3504, 3490, 2, 3512, 3501, 2]
+        ids: [14844]
+        point: [3506, 3498, 2]
+        text: "Jump across the first gap."
+      - zone: [3495, 3502, 2, 3505, 3508, 2]
+        ids: [14845]
+        point: [3497, 3504, 2]
+        text: "Jump across the second gap."
+      - zone: [3482, 3497, 2, 3494, 3506, 3]
+        ids: [14848]
+        point: [3486, 3499, 2]
+        text: "Jump across the third gap."
+      - zone: [3474, 3489, 2, 3480, 3500, 3]
+        ids: [14846]
+        point: [3478, 3492, 3]
+        text: "Jump across the fourth gap."
+      - zone: [3476, 3478, 2, 3487, 3488, 3]
+        ids: [14894]
+        point: [3480, 3483, 2]
+        text: "Vault across the roofs."
+      - zone: [3486, 3468, 2, 3506, 3479, 3]
+        ids: [14847]
+        point: [3503, 3476, 3]
+        text: "Jump across the fifth gap."
+      - zone: [3507, 3473, 2, 3517, 3484, 2]
+        ids: [14897]
+        point: [3510, 3483, 2]
+        text: "Jump across the sixth gap."
+  seers:
+    ids: [14927]
+    point: [2729, 3489, 0]
+    text: "Climb up the wall outside the Seers' Bank."
+    then:
+      - zone: [2715, 3490, 2, 2730, 3495, 3]
+        ids: [14928]
+        point: [2720, 3494, 3]
+        text: "Jump across first gap."
+      - zone: [2704, 3483, 2, 2714, 3498, 2]
+        ids: [14932]
+        point: [2710, 3489, 2]
+        text: "Cross the tightrope."
+      - zone: [2709, 3476, 2, 2716, 3482, 2]
+        ids: [14929]
+        point: [2712, 3476, 2]
+        text: "Jump across second gap."
+      - zone: [2699, 3468, 3, 2716, 3475, 3]
+        ids: [14930]
+        point: [2702, 3469, 3]
+        text: "Jump across third gap."
+      - zone: [2690, 3459, 2, 2703, 3467, 3]
+        ids: [14931]
+        point: [2703, 3463, 2]
+        text: "Jump off the edge."
+  pollnivneach:
+    ids: [14935]
+    point: [3351, 2962, 0]
+    text: "Climb onto the basket south of the Camel Store in Pollnivneach."
+    then:
+      - zone: [3346, 2963, 1, 3351, 2973, 2]
+        ids: [14936]
+        point: [3350, 2971, 1]
+        text: "Jump over the market stall."
+      - zone: [3352, 2973, 1, 3359, 2979, 2]
+        ids: [14937]
+        point: [3357, 2979, 1]
+        text: "Swing over the banner."
+      - zone: [3360, 2977, 1, 3365, 2979, 2]
+        ids: [14938]
+        point: [3364, 2977, 1]
+        text: "Leap across the gap."
+      - zone: [3366, 2974, 1, 3370, 2981, 2]
+        ids: [14939]
+        point: [3368, 2978, 1]
+        text: "Jump over the tree."
+      - zone: [3365, 2982, 1, 3369, 2986, 1]
+        ids: [14940]
+        point: [3365, 2982, 1]
+        text: "Climb up the rough wall."
+      - zone: [3355, 2980, 2, 3365, 2989, 3]
+        ids: [14941]
+        point: [3358, 2985, 2]
+        text: "Cross the monkey bars."
+      - zone: [3357, 2990, 2, 3370, 2999, 3]
+        ids: [14944]
+        point: [3360, 2997, 2]
+        text: "Jump over the tree."
+      - zone: [3356, 2999, 1, 3365, 3004, 2]
+        ids: [14945]
+        point: [3363, 3000, 2]
+        text: "Climb down using the drying line."
+  gnome:
+    ids: [23145, 23134, 23559, 23557, 23560, 23135, 23138, 23139]
+    point: [2474, 3436, 0]
+    text: "Run a lap: every obstacle of the course is marked."
+    levels:
+      - [2432, 3392, 1, 2495, 3455, 1]
+      - [2432, 3392, 2, 2495, 3455, 2]
+  barbarian:
+    ids: [23131, 23144, 20211, 23547, 42487, 1948]
+    point: [2544, 3569, 0]
+    text: "Run a lap: every obstacle of the course is marked."
+    levels:
+      - [2496, 3520, 1, 2559, 3583, 1]
+  shayzien:
+    ids: [42209, 42211, 42212, 42213, 42214, 42215, 42216]
+    point: [1551, 3632, 0]
+    text: "Run a lap: every obstacle of the course is marked."
+    levels:
+      - [1472, 3584, 1, 1599, 3647, 1]
+      - [1472, 3584, 2, 1599, 3647, 2]
+      - [1472, 3584, 3, 1599, 3647, 3]
+  ape_atoll:
+    ids: [15412, 15414, 15417, 1747, 15487, 16062]
+    point: [2752, 2742, 0]
+    text: "Run a lap: every obstacle of the course is marked."
+    levels:
+      - [2688, 2688, 1, 2815, 2751, 1]
+      - [2688, 2688, 2, 2815, 2751, 2]
+  pyramid:
+    ids: [10857, 10865, 10860, 10868, 10882, 10886, 10884, 10859, 10861, 10888, 10851, 10855]
+    point: [3347, 2827, 0]
+    text: "Climb the pyramid: every obstacle is marked. Wait for the moving blocks to pass."
+    levels:
+      - [3328, 2816, 1, 3391, 2879, 1]
+      - [3328, 2816, 2, 3391, 2879, 2]
+      - [3328, 2816, 3, 3391, 2879, 3]
+      - [3008, 4672, 0, 3071, 4735, 0]
+      - [3008, 4672, 1, 3071, 4735, 1]
+      - [3008, 4672, 2, 3071, 4735, 2]
+      - [3008, 4672, 3, 3071, 4735, 3]
+  brimhaven_spikes:
+    ids: [3582]
+    point: [2809, 3194, 0]
+    text: "Jump back and forth over the floor spikes. They are marked inside the arena."
+    levels:
+      - [2752, 9536, 3, 2815, 9599, 3]
+
+steps:
+  # Train Draynor Agility to 5 Agility [Lumbridge Easy Diary]
+  "0f6d8ccd8b": draynor
+  # Complete Gnome Agility Course [Western Province Easy Diary]
+  "f0e1191175": gnome
+  # Jump over the Floor Spikes indefinitely. Tag close by Pillars that are within three obstacles (level 1 and 20 obstacles 
+  "958ac65b61": brimhaven_spikes
+  # Stay until level 60 (If you want a break you can go to the Colossal Wyrm Agility Course at 50 but it is slower)
+  "a2f8207fb1": brimhaven_spikes
+  # Train Agility to 65 at Seers Course
+  "bdafa95c32": seers
+  # Stay until 60 Marks of Grace for Graceful Legs if you want them
+  "0336a9cb2c": seers
+  # Complete 1x Lap of Al Kharid Agility Course [Lumbridge Medium Diary]
+  "d162025d82": al_kharid
+  # Complete the Agility Pyramid until 627,000 Agility Experience
+  "35dc9b6f5a": pyramid
+  # Complete a lap of Canifis Agility Course [Morytania Medium Diary]
+  "2a040358e1": canifis
+  # Complete Varrock Agility Course [Varrock Medium Diary]
+  "8bd544a8f6": varrock
+  # Do 1 lap of Barbarian Agility [Kandarin Medium Diary]
+  "c7530d2ea2": barbarian
+  # Do a lap of the Shayzien Agility Course [Kourend Easy Diary]
+  "bdf5929a72": shayzien
+  # Complete Ape Atoll Agility Lap [Western Province Hard Diary]
+  "b1e0ac8ded": ape_atoll
+  # Complete a lap of Pollnivneach Agility Course [Desert Hard Diary]
+  "d857b0dc8c": pollnivneach

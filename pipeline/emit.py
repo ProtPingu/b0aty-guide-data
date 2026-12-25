@@ -218,6 +218,7 @@ def project(doc: dict) -> dict:
         # Quest Helper's step list for the quests some step references, stored
         # once here and referenced by key from the steps themselves.
         "questHelpers": doc.get("questHelpers", {}),
+        "courses": doc.get("courses", {}),
         "diaryTasks": doc.get("diaryTasks", {}),
         # sha256 per screenshot, so the plugin can refuse bytes that do not
         # match what was hashed at build time. The host allowlist stops a link

@@ -193,6 +193,10 @@ SCHEMA = {
                                 "bankPlan": BANK_PLAN,
                                 "setup": SETUP,
                                 "doneWhen": DONE_WHEN,
+                                # Key into the guide's agility courses.
+                                "course": {"type": "string", "minLength": 1},
+                                # The step it is about, for the box; it ticks itself.
+                                "tip": {"enum": ["above", "below", "both", "hidden"]},
                                 "questRun": {"type": "string", "pattern": "^[a-z0-9]+$"},
                                 "completionManual": {"type": "boolean"},
                                 "completion": {

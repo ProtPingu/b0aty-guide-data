@@ -1,0 +1,211 @@
+# Lines that tell the player something and ask for nothing, so there is nothing to wait for.
+# They tick themselves, and the step box shows them with the step they are about:
+# above, below, both, or hidden where it goes without saying. Read by hand. Anything
+# optional, or that asks for a purchase, a trip or a decision, is left for the player to tick.
+tips:
+  # Starting Out
+  "332728ed58": hidden
+  # Keep the Shrimps in your bank for later [Family Crest Quest]
+  "caa42731e5": above
+  # You can get multiple Garlic by spamclicking the cupboard [Fishing Contest]
+  "1d41a5add4": hidden
+  # Keep the Door Key [Mournings End Pt 2]
+  "d68c81ca90": above
+  # Here I would recommend Private off and hop to avoid being bagged up.
+  "0c1b056848": below
+  # You need to safespot the Mercenary Captain on his soldiers. Talk to the soldier to hold him in place after you body block him. Max hit is 5.
+  "27f443e14a": above
+  # Safe spot everything over the closest Corpse.
+  "4817f73fa7": above
+  # Quick escape on the door when fighting General Khazard
+  "ac118f7d3b": above
+  # (WARNING: RIGHT CLICK INVESTIGATE STAIRS AFTER OPENING DOOR WITH CODE KURT)
+  "3595f1f32c": above
+  # Keep 1 Swordfish [Family Crest Quest]
+  "9b849c2f13": above
+  # Somebody will get Rune Scimitar on this kill. I hope that's you.
+  "76d68c37d4": above
+  # You can't die in the fights!
+  "468a1d89de": above
+  # NOTE: If no arrow is showing up hop worlds.
+  "cdd4b43f9c": above
+  # At level 55 you can just chase tickets rather than spike jump
+  "b1d09665da": above
+  # This should net you over 1,000,000GP which we are now going to use to fly through the rest of the guide. The final Agility levels are obtained passive
+  "20b12dcf1b": above
+  # NOTE: After talking to the Entrance Guardian, you can use the Mage Training Arena minigame teleport
+  "37a2137a4f": below
+  # Be a bit careful with low defence & fairly low HP here. Boss can be safe spotted.
+  "5d9272ae88": above
+  # TRAIN ON ATTACK TO AVOID HIGHER COMBAT
+  "47e7b99f5a": above
+  # NOTE: You can stop by Port Sarim rune shop Betty's Magic Emporium to buy some runes to cast crumble undead if you're low on runes
+  "d5ae6267da": below
+  # If you're low on mind runes you can buy some more from Betty's Magic Emporium (Needed for killing Tree spirits later) [35% fire weakness - bring fire 
+  "57ae512da1": below
+  # If you already have access to Pandemonium Cave and 25 Mining, lead ore there can be an alternative for XP (via POH and Port Sarim). Bring food and bew
+  "a9d3c5612e": above
+  # ^ These are for Birdhouses later. Once they deplete just top up whenever
+  "fa536fbd27": above
+  # Keep the lamp in inventory
+  "f7c6ba292f": above
+  # It is recommended to have the Dramen Staff & Ardougne Cloak easily accessible in your bank. Wear the Ardy cloak at all times. This guide will assume y
+  "fea0273252": below
+  # (if you are 26 construction from passive MH contracts, skip this step else do it)
+  "3bc77fc18f": below
+  # NOTE: To quickly get back to the Digsite barge: Tele to Lumbridge, Run East to Al Kharid gnome glider, travel to "Lemanto Andra"
+  "59af362fd8": below
+  # Keep 7 Supercompost [My Arm's Big Adventure]
+  "af1d2d632e": above
+  # Easy Giants Foundry plugin is helpful here.
+  "b42b420b07": above
+  # (Feel free to make a bank tab that is build for farm runs; Logs, Hammer, Chisel, Potato Seeds, Hop Seeds, Digsite Pendants, Seaweed Spores, 1x Spare c
+  "e1245220e7": below
+  # NOTE: Grab a bunch of seeds in case you mess up. Should take 8-10x batches of 100 for 34-51 then you can pie boost to 54 from level 51 to finish off l
+  "c89e1ab4c9": above
+  # THIS IS WHERE YOU HIT 750 TOTAL FOR LMS (OPTIONAL)
+  "565c28acfd": above
+  # If you accidentally drink or burn one run to edgeville, grab gloves spawn and pick nettles next to yew tree.
+  "3afe59d731": above
+  # During the quest, safespot the Headless Beast
+  "1cae455bb6": above
+  # AT THIS POINT YOU SHOULD PRIORITISE MEDIUM CONTRACTS, BIRDHOUSE RUNS, & HERB RUNS (seaweed optional after 1k giant seaweed) DO THEM WHENEVER POSSIBLE 
+  "5524a3dc7a": above
+  # The bull's special attacks can hit 19 and cannot be prayed against. Keep HP above 19. On a snort move two tiles sideways or one back; on a growl move 
+  "128a285b97": above
+  # Use water blast
+  "0434fa276e": above
+  # NOTE: This fight can become dangerous quickly, so it's highly recommended to bring karambwans as hard healing food. You can buy karambwans from Alfons
+  "4ae8bd7223": above
+  # Easy Giants Foundry plugin is helpful here.
+  "d2df966c1f": below
+  # IF YOU ARE PLANNING TO USE MISCELLNIA FOR HERBS/TEAKS YOU WILL RUN OUT OF MONEY SO YOU WILL NEED TO USE A METHOD AT THE TOP OF THE GUIDE TO MAKE MORE 
+  "024309c196": above
+  # The boss fight is fairly challenging. If not flinching, a recoil is excellent. Use Blast Spells (25% water weakness)
+  "553324bec5": both
+  # NOTE: Quest helper may be bugged here, so follow these steps:
+  "ccba086323": below
+  # WARNING (HCIM): Be careful crossing the bridge, if you weight more than 0kg, you will fall and take 20 hp damage
+  "9d65d98489": both
+  # Max hit 8 (Retake Knives while eating)
+  "4b7bf78602": above
+  # 60 Range is a hard requirement for MEP1 which is a SOTE requirement. This should be about 160,000 Range Experience. 40 Slayer is for Royal Trouble & T
+  "197bfd9004": above
+  # You will complete this quest later in bank 166. Do not worry about repairing the bridge right now, however you still need to bring the steel weapons e
+  "1995838fa8": above
+  # NOTE: THIS IS HOW U RETURN TO BARROWS TOO
+  "abb4d5f9bb": above
+  # Feel free to spend as long as you need on this, even if you need to bank after every kill. Completing His Faithful Servants will get you 43 Prayer and
+  "13029ec363": above
+  # Barrows are weak to Wind Spells so use Wind Blast
+  "ace58ae696": below
+  # MAX HITS: Ahrim 20, Dharok 29 (57 on 1 hp), Guthan 24, Karil 20, Torag 23, Verac 23
+  "9916d94278": below
+  # STRATEGY: Kill Karil First (If Karil is tunnel mentioned later)
+  "65f8876d1d": below
+  # You want to trade 1:1 with Karil. He maxes 20 so heal everytime you are 20 or over Hitpoints from your maximum. This may use most or all of your food 
+  "a46263693e": below
+  # IF Karil tunnel, you want to head all the way to the chest and trade 1:1 respectively using the lamps as obstacles
+  "20ae575f0a": both
+  # NOTE: MAKE SURE YOU HAVE SPACE BEFORE YOU LOOT THE CHEST
+  "bbb6ce95ee": both
+  # Keep Ring of Charos wielded until you fight Elvarg
+  "737379d504": below
+  # Note: You should be able to facetank Elvarg with the food you bring, but you can choose to flinch if you prefer. There are guides for that on YouTube
+  "1905ce64d6": above
+  # YOU NEED 56 MAGIC FOR THE NEXT PART. CAN SKIP FAMILY CREST STEPS IF NOT
+  "00f73d8267": below
+  # [You may not have got an Earth Talisman earlier if unlucky RNG so you can skip this for now]
+  "826e68fd4a": above
+  # MANDATORY: Only loot points after 65 Fishing. This will ensure you get the best fish to train cooking later.
+  "4a51b1de29": above
+  # Keep 10+ Buckets of Sand
+  "9872f9b3f2": above
+  # Keep 1 Unpowered Orb [Legend's Quest]
+  "b267951469": above
+  # Keep 2 Lantern Lense [Hand in the Sand][Falador Medium Diary]
+  "2c92ad76b0": above
+  # You can do all these if you'd like for medium CA's later but you only need 4 points here for now.
+  "a5709f77a9": above
+  # IF NOT 25 HERBLORE:
+  "6c5957f058": below
+  # [You can plant extra Willow Trees if you have extra willow seeds from Birdhouses & contracts]
+  "51c0da53bb": above
+  # NOTE: If the quest helper is bugged, grab the cooked Lava eel from your bank
+  "37804a0a1a": above
+  # Depending on cash stack you will need to maintain this occasionally using money makers mentioned before.
+  "dbe753eff4": above
+  # You will need GP to upkeep Miscellania. An Alternative is to not use this post quest and cut your own teak trees for construction & bank them. Best pl
+  "0c84dda456": above
+  # If you get Gout Tuber before 100% Favour, you can kill Jungle Spiders for 100% Favour
+  "92f27598b6": above
+  # You can buy all the tools+cure from the Tool Leprechaun during the quest
+  "6ee9ae578d": below
+  # If you didn't get your spade out of the Tool Leprechaun before killing the Giant Roc, simply go down the ladder to the south and back up. He will then
+  "bebbe7d2c9": both
+  # YOU WILL GET STALLED AND THE TERRORDOGS WILL hit a couple times so have Pray Melee on. (Safespot the terrordogs, the rest doesn't hit much)
+  "8441fde840": both
+  # Optional you can try to get the other CA's here if you'd like. (10 KC, don't get hit, 2 second kill)
+  "8cdaf7ecad": above
+  # [If you don't have the logs, they should be from Miscellania]
+  "9978b90130": above
+  # Initiate armour works well here to tank range/melee hits when in double rooms
+  "879e42bbb9": below
+  # You can take significant damage here so keep the correct prayers on and heal accordingly and you won't have a problem. Probably want about 10 Karambwa
+  "5ca9c641f9": above
+  # [Pick the Scarecrow back up & use on Falador Flower Patch whenever doing a farm run. NOT NOW]
+  "da5714c960": above
+  # IMPORTANT WARNING: Before Nezikchened spawns use Pray Melee. Keep pray melee on during the last fight with him!!! (Use Ibans to kill)
+  "db566bc58e": above
+  # TOWARDS THE END OF THE QUEST WHEN YOU ARE GROWING THE YOMMI TREE
+  "1143a06f11": below
+  # This is much faster than Nature Implings
+  "7dbd6ab1a2": above
+  # [If you need Coal buy it at Blast Furnace with Minigame teleport]
+  "5834521dcf": below
+  # Recoil is great for Moss Giant
+  "60c96e8873": below
+  # All 50 items are collected throughout the guide and should be in your bank(You may need to crush the unicorn horn)
+  "5627c750eb": below
+  # You can 2 trip the items if you withdraw in Ardy South Bank (Keep Item list & new key for first trip. Destroy Item list once you've removed all items 
+  "43782abef9": below
+  # Weekly Tears of Guthix will give you passive sailing xp.
+  "6485ccf750": above
+  # [Use Water Blast & Snares for Fareed; Smoke Diamond]
+  "a30321a15e": below
+  # Save the strange fruits for lighting the torches
+  "830cd73b35": below
+  # AT THIS POINT, DO NOT GO AFK WITHOUT LOGGING OUT AS A MYSTERIOUS STRANGER MAY BAG YOU UP RANDOMLY
+  "a187d9a5f4": both
+  # [66 Cooking should be banked in raw food. (If it's not banked, a good way to finish it is buying grapes from the RFD chest and making wine) Feel free 
+  "effe88ae09": above
+  # If you are under 58 Thieving the requirement is very early in the quest so take Evil Dave Stews to boost
+  "f83e1c01ee": below
+  # The Woodcutting requirement is at the very end of the quest
+  "9891daa258": below
+  # This quest will get you 70 Woodcutting and Agility
+  "c2e41814b9": above
+  # ANOTHER WARNING: DO NOT LOOK OVER THE LEDGES OR THE INSTANCE IS OVER AND YOU CAN GET BAGGED UP BY PKERS
+  "5c961f1e54": above
+  # IT IS HIGHLY RECOMMENDED TO SCOUT THE LADDER WITH AN ALT TO MAKE SURE YOU DON'T GET BAGGED UP IF DOING PVP WORLD METHOD.
+  "2df0141f1e": above
+  # Also remember to change off PvP world if you bank but you can stay on 1 trip for 1,000+ KC (over drop rate)
+  "f38b2b06a1": above
+  # Don't cast on Defensive. If you can get 78 Magic before Barrows you can build a Barrows Portal with a +5 red stew boost.
+  "3e98de1f7a": above
+  # Another option is to complete Barrows before this and use the Runes from Barrows to burst the axe, but you may not have a barrows portal for Barrows w
+  "30ee5e345e": above
+  # (Step unders are very recommended until they start hitting 16s)
+  "006f270d7f": above
+  # Moonlight Moths restore 22 prayer per inventory slot and you can catch over 400/hour so these are excellent prayer
+  "9546ef1adf": above
+  # These are 0 damage if you use Water/Fire Wave on the Elementals and kill both giants roughly at the same time so very safe on HCIM
+  "682a68e338": above
+  # Note: You can reroll the mackerel/snail meat requirement by exiting Aurel's dialogue when he tells you what he needs, but before he hands you the crat
+  "91f6a9a511": above
+  # You can now turn all herbs into unfinished potions which is always worth the cost.
+  "372fc1d18d": above
+  # If you obtain 87 Slayer, the trident is optional depending if you plan to kill Doom of Mokhaiotl for Eye of Ayak (very dangerous for HCIM for accessab
+  "1d234f5684": above
+  # If you skipped Blade of Saeldor you can get Kraken Whip which is decent before Nox Hally.
+  "7995606faf": above
