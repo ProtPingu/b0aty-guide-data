@@ -1411,3 +1411,91 @@ steps:
   # Where done_when.yaml already has this bank
   "47f7d9f802":
     target: {name: "Bank chest", names: ["Bank chest"], kind: object, ids: [], points: [[1485, 3646, 0]], confidence: manual, scattered: false}
+  # Lines that only start a quest, or do one part of it, waited for the stage the
+  # guide's NEXT visit begins at, often the quest's last. Each is over at the value
+  # its own part ends on, read off that quest's stages in Quest Helper.
+  # Check the Notice board next to Fortunato to Start A Porcine of Interest -- the notice board starts it; Sarah is next
+  "6c98804f8c": {questStopValue: 5}
+  # Start Tourist Trap -- Irena has been spoken to
+  "daaa65e50c": {questStopValue: 1}
+  # Start Hazeel Cult [Side with Hazeel] -- Ceril has been spoken to
+  "dfd198a833": {questStopValue: 2}
+  # Start Dragon Slayer (2,1) [Varock Medium Diary] -- the Guildmaster has been spoken to
+  "b6d765534d": {questStopValue: 1}
+  # Start Holy Grail quest -- King Arthur has been spoken to; Merlin is next
+  "1a2e75fb03": {questStopValue: 2}
+  # Start Lost City Quest -- the Warrior has been spoken to
+  "2fc2b83e65": {questStopValue: 1}
+  # Start Fairy Tale Part 2 -- Martin has been spoken to; now it waits
+  "ea60dc7570": {questStopValue: 5}
+  # Start Garden of Death -> Fairy Ring DJR to Boaty -- the tent has been searched
+  "5d6efe1b32": {questStopValue: 2}
+  # Start Getting Ahead (You collect most of the items in the area) -- Gordon has been spoken to
+  "87af6eecb9": {questStopValue: 2}
+  # Start Fishing Contest -- Vestri has handed over the pass
+  "0307324196": {questStopValue: 1}
+  # Start Fremennik Trials Quest -- Brundt has been spoken to
+  "e1f18c76aa": {questStopValue: 1}
+  # Start Shadow of the Storm -- Father Reen has been spoken to
+  "a228b3bf51": {questStopValue: 10}
+  # Chronicle teleport and run to Draynor Manor to Start Animal Magnetism -- Ava has been spoken to
+  "fdbb03ee87": {questStopValue: 10}
+  # Start Spirits of the Elid -- Awusah has been spoken to
+  "aad78aa76a": {questStopValue: 10}
+  # Start Icthlarins Little Helper -- the Wanderer has what they asked for
+  "7799a27072": {questStopValue: 2}
+  # Start Troll Stronghold -- Denulth has been spoken to
+  "9b9c73094c": {questStopValue: 10}
+  # Start My Arms Big Adventure -- the tubers are in hand; the roof is next
+  "d07bf63376": {questStopValue: 220}
+  # Head North & start Enakrah's Lament -- Lazim has been spoken to
+  "c797ac34a7": {questStopValue: 10}
+  # Start Monkey Madness -- King Narnode has been spoken to
+  "c3f1a6df2f": {questStopValue: 1}
+  # Start Eyes of Glouphrie -- Brimstail is done; Hazelmere is next
+  "4fdcc36c78": {questStopValue: 5}
+  # Start Mournings End Pt 2 -- Arianwyn has been spoken to
+  "b111588dd3": {questStopValue: 5}
+  # Talk to Shilop to continue Gertrudes Cat (2,2) -- Shilop has talked; the cat is next
+  "f374255214": {questStopValue: 2}
+  # Talk to Noah (1,3) [Children of the Sun] -- the first conversation is over
+  "190b4126c8": {questStopValue: 2}
+  # Talk to Old Man Yarlo to continue Daddy's Home (2) -- the house is cleared; rebuilding is next
+  "8023aa5c89": {questStopValue: 5}
+  # Return to Old Man Yarlo & continue Daddy's Home -- the house is done; Marlo is next
+  "20b58298e1": {questStopValue: 10}
+  # WALK South to Thurgo and continue Knights Sword (2,1)  (you want run energy for next step) -- Thurgo has asked for a picture; the Squire is next
+  "f7c99c56f7": {questStopValue: 4}
+  # Talk to Hazelmere to continue Grand Tree -- Hazelmere is done; King Narnode is next
+  "038cd4c986": {questStopValue: 20}
+  # Continue Grand Tree -- the shipyard is done; Charlie is next
+  "7f0ea48b57": {questStopValue: 90}
+  # Head back to Veos [Client of Kourend] -- Veos has handed over the orb
+  "5d21512874": {questStopValue: 4}
+  # Continue Priest in Peril -- the temple door has been answered; the guardian is next
+  "6a3b21d61d": {questStopValue: 2}
+  # Return to Martin the Master Gardener & Continue Fairy Tale Part I (2) -- Martin is done; Zanaris is next
+  "6af1134e70": {questStopValue: 20}
+  # Try to enter Woodcutting Guild South-West (4) [Bone Voyage] -- the guild has been tried; the Sawmill operator is next
+  "4b553d5eed": {questStopValue: 15}
+  # Exit the rat pits & talk to The Face [Ratcatchers] -- The Face is done; the Snake Charmer is next
+  "85cf7147fa": {questStopValue: 115}
+  # Talk to Zavistic Rarve [Hand in the Sand] -- he has asked for runes and sand
+  "18e6be7737": {questStopValue: 130}
+  # Talk to Atza [At First Light] -- Atza is done; the fur is next
+  "4ccc5df734": {questStopValue: 9}
+  # Head North & talk to Alan (1,1) [Scrambled!] -- Alan has been spoken to; the egg is next
+  "644d26b721": {questStopValue: 6}
+  # Talk to Ranulph [Vale Totems] -- Ranulph has been spoken to
+  "034ea9bba7": {questStopValue: 10}
+  # Not the quest itself: a purchase, a level, a heading or a sign on the way to one.
+  # Continue Temple of Ikov Quest
+  "809be07ddd": {questStep: false}
+  # If it's woefully bad, only get 18 Slayer [Animal Magnetism]
+  "a326915c8a": {questStep: false}
+  # Thieve atleast 6 Limpwurt seeds & Plant them [Temple of Ikov]
+  "30db8fa13a": {questStep: false}
+  # Start Creature of Fenkenstrain quest by reading the sign post in the middle of Canifis
+  "96078ff9d1": {questStep: false}
+  # Dig for 1x Red Vine Worms [Fishing Contest]
+  "678d5303d9": {questStep: false}

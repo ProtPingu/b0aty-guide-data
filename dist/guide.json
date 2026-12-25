@@ -2572,7 +2572,7 @@
      "text": "Check the Notice board next to Fortunato to Start A Porcine of Interest",
      "questHelper": "aporcineofinterest",
      "questStep": true,
-     "questDoneAt": 35,
+     "questStopValue": 5,
      "questPart": "A_PORCINE_OF_INTEREST"
     },
     {
@@ -4506,7 +4506,7 @@
        2
       ]
      ],
-     "questDoneAt": 5,
+     "questStopValue": 2,
      "questPart": "GERTRUDES_CAT"
     },
     {
@@ -4553,7 +4553,7 @@
        3
       ]
      ],
-     "questDoneAt": 22,
+     "questStopValue": 2,
      "questPart": "CHILDREN_OF_THE_SUN"
     },
     {
@@ -4682,7 +4682,17 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "DEMON_SLAYER"
+     "questPart": "DEMON_SLAYER",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Silverlight key",
+        "ids": [
+         2400
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "b30d500820",
@@ -5445,7 +5455,7 @@
        2
       ]
      ],
-     "questDoneAt": 1,
+     "questStopValue": 5,
      "questPart": "DADDYS_HOME"
     },
     {
@@ -5979,7 +5989,7 @@
      },
      "questHelper": "daddyshome",
      "questStep": true,
-     "questDoneAt": 12,
+     "questStopValue": 10,
      "questPart": "DADDYS_HOME"
     },
     {
@@ -9199,7 +9209,17 @@
      "collects": true,
      "questDoneAt": 3,
      "questFollow": true,
-     "questPart": "PIRATES_TREASURE"
+     "questPart": "PIRATES_TREASURE",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Karamjan rum",
+        "ids": [
+         431
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "63890494fb",
@@ -12198,7 +12218,31 @@
      "questHelper": "plaguecity",
      "questStep": true,
      "questDoneAt": 28,
-     "questPart": "PLAGUE_CITY"
+     "questPart": "PLAGUE_CITY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Dwellberries",
+        "ids": [
+         2126
+        ]
+       },
+       {
+        "name": "Bucket of milk",
+        "ids": [
+         1927
+        ],
+        "count": 2
+       },
+       {
+        "name": "Chocolate dust",
+        "ids": [
+         1975
+        ],
+        "count": 2
+       }
+      ]
+     }
     },
     {
      "id": "a328ae261a",
@@ -13173,7 +13217,7 @@
        1
       ]
      ],
-     "questDoneAt": 6,
+     "questStopValue": 4,
      "questPart": "THE_KNIGHTS_SWORD"
     },
     {
@@ -14470,7 +14514,7 @@
      "text": "Start Tourist Trap",
      "questHelper": "thetouristtrap",
      "questStep": true,
-     "questDoneAt": 29,
+     "questStopValue": 1,
      "questPart": "THE_TOURIST_TRAP"
     },
     {
@@ -17344,7 +17388,7 @@
      ],
      "questHelper": "hazeelcult",
      "questStep": true,
-     "questDoneAt": 7,
+     "questStopValue": 2,
      "questPart": "HAZEEL_CULT"
     },
     {
@@ -18868,7 +18912,7 @@
       "constant": "LADDER",
       "source": "quest-helper/thegrandtree"
      },
-     "questDoneAt": 150,
+     "questStopValue": 20,
      "questPart": "THE_GRAND_TREE"
     },
     {
@@ -19925,7 +19969,18 @@
      "questHelper": "observatoryquest",
      "questStep": true,
      "questDoneAt": 6,
-     "questPart": "OBSERVATORY_QUEST"
+     "questPart": "OBSERVATORY_QUEST",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Molten glass",
+        "ids": [
+         1775
+        ],
+        "count": 13
+       }
+      ]
+     }
     },
     {
      "id": "203fbc05be",
@@ -20840,8 +20895,8 @@
       "constant": "LADDER",
       "source": "quest-helper/thegrandtree"
      },
-     "questDoneAt": 150,
      "questFollow": true,
+     "questStopValue": 90,
      "questPart": "THE_GRAND_TREE"
     },
     {
@@ -24534,7 +24589,7 @@
      ],
      "questHelper": "clientofkourend",
      "questStep": true,
-     "questDoneAt": 6,
+     "questStopValue": 4,
      "questPart": "CLIENT_OF_KOUREND"
     },
     {
@@ -25161,7 +25216,7 @@
        1
       ]
      ],
-     "questDoneAt": 1,
+     "questStopValue": 1,
      "questPart": "DRAGON_SLAYER_I"
     },
     {
@@ -28477,7 +28532,18 @@
      "questHelper": "merlinscrystal",
      "questStep": true,
      "questDoneAt": 6,
-     "questPart": "MERLINS_CRYSTAL"
+     "questPart": "MERLINS_CRYSTAL",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Black candle",
+        "ids": [
+         38,
+         32
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "c92d767f9f",
@@ -33721,7 +33787,17 @@
       }
      ],
      "questDoneAt": 14,
-     "questPart": "SHILO_VILLAGE"
+     "questPart": "SHILO_VILLAGE",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Bronze wire",
+        "ids": [
+         1794
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "92c55abf1f",
@@ -34919,7 +34995,17 @@
      "questHelper": "merlinscrystal",
      "questStep": true,
      "questDoneAt": 6,
-     "questPart": "MERLINS_CRYSTAL"
+     "questPart": "MERLINS_CRYSTAL",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Excalibur",
+        "ids": [
+         35
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "934369459a",
@@ -35217,7 +35303,7 @@
      "text": "Start Holy Grail quest",
      "questHelper": "holygrail",
      "questStep": true,
-     "questDoneAt": 3,
+     "questStopValue": 2,
      "questPart": "HOLY_GRAIL"
     },
     {
@@ -35256,9 +35342,11 @@
       ]
      ],
      "doneWhen": {
-      "talk": [
-       "King Arthur"
-      ]
+      "var": {
+       "kind": "varplayer",
+       "id": 5,
+       "value": 2
+      }
      }
     },
     {
@@ -35295,9 +35383,11 @@
       ]
      ],
      "doneWhen": {
-      "talk": [
-       "Merlin"
-      ]
+      "var": {
+       "kind": "varplayer",
+       "id": 5,
+       "value": 3
+      }
      }
     },
     {
@@ -36446,8 +36536,8 @@
      "text": "Continue Priest in Peril",
      "questHelper": "priestinperil",
      "questStep": true,
-     "questDoneAt": 59,
      "questFollow": true,
+     "questStopValue": 2,
      "questPart": "PRIEST_IN_PERIL"
     },
     {
@@ -36696,9 +36786,7 @@
      "kind": "step",
      "text": "Start Creature of Fenkenstrain quest by reading the sign post in the middle of Canifis",
      "questHelper": "creatureoffenkenstrain",
-     "questStep": true,
-     "questDoneAt": 3,
-     "questPart": "CREATURE_OF_FENKENSTRAIN"
+     "questStep": false
     },
     {
      "id": "6e23d9e741",
@@ -38226,7 +38314,7 @@
      "text": "Start Lost City Quest",
      "questHelper": "lostcity",
      "questStep": true,
-     "questDoneAt": 5,
+     "questStopValue": 1,
      "questPart": "LOST_CITY"
     },
     {
@@ -40445,7 +40533,7 @@
        2
       ]
      ],
-     "questDoneAt": 80,
+     "questStopValue": 20,
      "questPart": "FAIRYTALE_I__GROWING_PAINS"
     }
    ]
@@ -41045,7 +41133,7 @@
      "text": "Start Fairy Tale Part 2",
      "questHelper": "fairytaleiicureaqueen",
      "questStep": true,
-     "questDoneAt": 80
+     "questStopValue": 5
     },
     {
      "id": "57ae512da1",
@@ -41648,7 +41736,12 @@
      "questHelper": "theidesofmilk",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "THE_IDES_OF_MILK"
+     "questPart": "THE_IDES_OF_MILK",
+     "doneWhen": {
+      "talk": [
+       "Cassius"
+      ]
+     }
     },
     {
      "id": "b1151b7e41",
@@ -42727,7 +42820,18 @@
      "questHelper": "elementalworkshopii",
      "questStep": true,
      "questDoneAt": 10,
-     "questPart": "ELEMENTAL_WORKSHOP_II"
+     "questPart": "ELEMENTAL_WORKSHOP_II",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Elemental metal",
+        "ids": [
+         2893
+        ],
+        "count": 3
+       }
+      ]
+     }
     },
     {
      "id": "3789b90752",
@@ -45108,7 +45212,7 @@
      "text": "Start Garden of Death -> Fairy Ring DJR to Boaty",
      "questHelper": "thegardenofdeath",
      "questStep": true,
-     "questDoneAt": 54,
+     "questStopValue": 2,
      "questPart": "THE_GARDEN_OF_DEATH"
     },
     {
@@ -45469,7 +45573,7 @@
        4
       ]
      ],
-     "questDoneAt": 35,
+     "questStopValue": 15,
      "questPart": "BONE_VOYAGE"
     },
     {
@@ -48860,7 +48964,18 @@
      "questHelper": "makinghistory",
      "questStep": true,
      "questDoneAt": 1,
-     "questPart": "MAKING_HISTORY"
+     "questPart": "MAKING_HISTORY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Sapphire amulet",
+        "ids": [
+         1694
+        ],
+        "count": 2
+       }
+      ]
+     }
     },
     {
      "id": "53448c6751",
@@ -51774,9 +51889,7 @@
       }
      ],
      "questHelper": "templeofikov",
-     "questStep": true,
-     "questDoneAt": 70,
-     "questPart": "TEMPLE_OF_IKOV"
+     "questStep": false
     },
     {
      "id": "060c574610",
@@ -52122,7 +52235,7 @@
      "questHelper": "gettingahead",
      "questStep": true,
      "collects": true,
-     "questDoneAt": 32,
+     "questStopValue": 2,
      "questPart": "GETTING_AHEAD"
     },
     {
@@ -52701,9 +52814,17 @@
       }
      ],
      "questHelper": "fishingcontest",
-     "questStep": true,
-     "questDoneAt": 4,
-     "questPart": "FISHING_CONTEST"
+     "questStep": false,
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Red vine worm",
+        "ids": [
+         25
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "3a4be77e12",
@@ -53613,7 +53734,7 @@
      "text": "Start Fishing Contest",
      "questHelper": "fishingcontest",
      "questStep": true,
-     "questDoneAt": 4,
+     "questStopValue": 1,
      "questPart": "FISHING_CONTEST"
     },
     {
@@ -55360,7 +55481,17 @@
      "questHelper": "thegolem",
      "questStep": true,
      "questDoneAt": 7,
-     "questPart": "THE_GOLEM"
+     "questPart": "THE_GOLEM",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Varmen's notes",
+        "ids": [
+         4616
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "571db58695",
@@ -56190,7 +56321,12 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "talk": [
+       "Guildmaster"
+      ]
+     }
     },
     {
      "id": "f511359989",
@@ -56355,7 +56491,17 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Anti-dragon shield",
+        "ids": [
+         1540
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "60c96c85c3",
@@ -56727,7 +56873,12 @@
      "questHelper": "dragonslayeri",
      "questStep": true,
      "questDoneAt": 2,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "talk": [
+       "Oracle"
+      ]
+     }
     },
     {
      "id": "21bc27ca58",
@@ -58222,7 +58373,7 @@
      "text": "Start Fremennik Trials Quest",
      "questHelper": "thefremenniktrials",
      "questStep": true,
-     "questDoneAt": 8,
+     "questStopValue": 1,
      "questPart": "THE_FREMENNIK_TRIALS"
     },
     {
@@ -60350,7 +60501,17 @@
       "source": "quest-helper/demonslayer"
      },
      "questDoneAt": 2,
-     "questPart": "DEMON_SLAYER"
+     "questPart": "DEMON_SLAYER",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Silverlight key",
+        "ids": [
+         2399
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "2bbb8fc8c1",
@@ -60764,7 +60925,7 @@
      "text": "Start Shadow of the Storm",
      "questHelper": "shadowofthestorm",
      "questStep": true,
-     "questDoneAt": 124,
+     "questStopValue": 10,
      "questPart": "SHADOW_OF_THE_STORM"
     },
     {
@@ -62256,10 +62417,8 @@
      "kind": "step",
      "text": "Continue Temple of Ikov Quest",
      "questHelper": "templeofikov",
-     "questStep": true,
-     "questDoneAt": 70,
-     "questFollow": true,
-     "questPart": "TEMPLE_OF_IKOV"
+     "questStep": false,
+     "tip": "below"
     },
     {
      "id": "ccba086323",
@@ -62742,7 +62901,17 @@
      "questStep": true,
      "questDoneAt": 70,
      "questFollow": true,
-     "questPart": "TEMPLE_OF_IKOV"
+     "questPart": "TEMPLE_OF_IKOV",
+     "doneWhen": {
+      "at": [
+       [
+        2642,
+        9904,
+        0,
+        10
+       ]
+      ]
+     }
     },
     {
      "id": "568e82aefa",
@@ -62934,8 +63103,18 @@
      "questHelper": "creatureoffenkenstrain",
      "questStep": true,
      "questDoneAt": 3,
-     "questDoneAtPanel": 1,
-     "questPart": "CREATURE_OF_FENKENSTRAIN"
+     "questPart": "CREATURE_OF_FENKENSTRAIN",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Bronze wire",
+        "ids": [
+         1794
+        ],
+        "count": 6
+       }
+      ]
+     }
     },
     {
      "id": "1b4e264147",
@@ -62997,7 +63176,18 @@
       ]
      },
      "questDoneAt": 50,
-     "questPart": "THE_EYES_OF_GLOUPHRIE"
+     "questPart": "THE_EYES_OF_GLOUPHRIE",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Bucket of sap",
+        "ids": [
+         4687
+        ],
+        "count": 2
+       }
+      ]
+     }
     },
     {
      "id": "d90ba496cd",
@@ -63965,9 +64155,7 @@
       }
      ],
      "questHelper": "animalmagnetism",
-     "questStep": true,
-     "questDoneAt": 230,
-     "questPart": "ANIMAL_MAGNETISM"
+     "questStep": false
     },
     {
      "id": "d9aef3b0b6",
@@ -64162,7 +64350,7 @@
      },
      "questHelper": "animalmagnetism",
      "questStep": true,
-     "questDoneAt": 230,
+     "questStopValue": 10,
      "questPart": "ANIMAL_MAGNETISM"
     },
     {
@@ -65214,7 +65402,20 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Map scrap",
+        "ids": [
+         4274,
+         4275,
+         4276
+        ],
+        "count": 2
+       }
+      ]
+     }
     },
     {
      "id": "b060901fca",
@@ -65247,7 +65448,20 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Map scrap",
+        "ids": [
+         4274,
+         4275,
+         4276
+        ],
+        "count": 3
+       }
+      ]
+     }
     },
     {
      "id": "d73a790e9a",
@@ -65765,7 +65979,17 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Book of haricanto",
+        "ids": [
+         4248
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "3108159234",
@@ -65856,7 +66080,12 @@
       ]
      ],
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "talk": [
+       "Ak-Haranu"
+      ]
+     }
     },
     {
      "id": "2704720ecb",
@@ -65896,7 +66125,17 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Signed oak bow",
+        "ids": [
+         4236
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "94c52bd067",
@@ -65936,7 +66175,17 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Translation manual",
+        "ids": [
+         4249
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "25d3272726",
@@ -65982,7 +66231,12 @@
       ]
      ],
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "doneWhen": {
+      "talk": [
+       "Ghost innkeeper"
+      ]
+     }
     },
     {
      "id": "07c9b6868c",
@@ -66850,7 +67104,17 @@
       "source": "quest-helper/creatureoffenkenstrain"
      },
      "questDoneAt": 6,
-     "questPart": "CREATURE_OF_FENKENSTRAIN"
+     "questPart": "CREATURE_OF_FENKENSTRAIN",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Lightning rod",
+        "ids": [
+         4201
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "9800496f4f",
@@ -68383,7 +68647,7 @@
      "text": "Start Spirits of the Elid",
      "questHelper": "spiritsoftheelid",
      "questStep": true,
-     "questDoneAt": 55,
+     "questStopValue": 10,
      "questPart": "SPIRITS_OF_THE_ELID"
     },
     {
@@ -68928,7 +69192,7 @@
      "text": "Start Icthlarins Little Helper",
      "questHelper": "icthlarinslittlehelper",
      "questStep": true,
-     "questDoneAt": 25,
+     "questStopValue": 2,
      "questPart": "ICTHLARINS_LITTLE_HELPER"
     },
     {
@@ -71354,7 +71618,17 @@
      "questStep": true,
      "questDoneAt": 2,
      "questFollow": true,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Map part",
+        "ids": [
+         1535
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "0cc4014650",
@@ -71394,7 +71668,17 @@
      "questHelper": "dragonslayeri",
      "questStep": true,
      "questDoneAt": 2,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Map part",
+        "ids": [
+         1536
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "5a531ffc59",
@@ -71481,7 +71765,12 @@
      "questHelper": "dragonslayeri",
      "questStep": true,
      "questDoneAt": 2,
-     "questPart": "DRAGON_SLAYER_I"
+     "questPart": "DRAGON_SLAYER_I",
+     "doneWhen": {
+      "talk": [
+       "Klarense"
+      ]
+     }
     },
     {
      "id": "f86a40f86a",
@@ -72731,7 +73020,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Brother Althric"
+      ]
+     }
     },
     {
      "id": "6837d13f7c",
@@ -72786,7 +73080,17 @@
       ]
      },
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "gone": [
+       {
+        "name": "Ring of charos",
+        "ids": [
+         4202
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "209b866870",
@@ -72805,7 +73109,32 @@
      "questHelper": "gardenoftranquillity",
      "questStep": true,
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Red rose seed",
+        "ids": [
+         6454
+        ],
+        "count": 4
+       },
+       {
+        "name": "Pink rose seed",
+        "ids": [
+         6455
+        ],
+        "count": 4
+       },
+       {
+        "name": "White rose seed",
+        "ids": [
+         6453
+        ],
+        "count": 4
+       }
+      ]
+     }
     },
     {
      "id": "4ad5a7d5ca",
@@ -72824,7 +73153,17 @@
      "questHelper": "gardenoftranquillity",
      "questStep": true,
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Ring of charos(a)",
+        "ids": [
+         6465
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "e7b81553af",
@@ -72937,7 +73276,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Lyra"
+      ]
+     }
     },
     {
      "id": "bc3613b036",
@@ -74661,7 +75005,12 @@
      "questHelper": "gardenoftranquillity",
      "questStep": true,
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Queen Ellamaria"
+      ]
+     }
     },
     {
      "id": "751cb51ac7",
@@ -75337,7 +75686,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Bernald"
+      ]
+     }
     },
     {
      "id": "ec3510625c",
@@ -75429,7 +75783,12 @@
      "questHelper": "gardenoftranquillity",
      "questStep": true,
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Bernald"
+      ]
+     }
     },
     {
      "id": "e86a9f5feb",
@@ -75515,7 +75874,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Alain"
+      ]
+     }
     },
     {
      "id": "a439c6525b",
@@ -75554,7 +75918,17 @@
      "questHelper": "gardenoftranquillity",
      "questStep": true,
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Plant cure",
+        "ids": [
+         6468
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "50e975b93d",
@@ -75885,7 +76259,17 @@
       ]
      },
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Vine seed",
+        "ids": [
+         6456
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "fbcba43014",
@@ -76031,7 +76415,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Elstan"
+      ]
+     }
     },
     {
      "id": "b060e2bfba",
@@ -76100,7 +76489,12 @@
       ]
      ],
      "questDoneAt": 40,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Lyra"
+      ]
+     }
     },
     {
      "id": "a21540d450",
@@ -76195,7 +76589,12 @@
       ]
      ],
      "questDoneAt": 50,
-     "questPart": "GARDEN_OF_TRANQUILLITY"
+     "questPart": "GARDEN_OF_TRANQUILLITY",
+     "doneWhen": {
+      "talk": [
+       "Kragen"
+      ]
+     }
     },
     {
      "id": "31dfb7b5bb",
@@ -77216,7 +77615,12 @@
       ]
      ],
      "questDoneAt": 1,
-     "questPart": "MAKING_HISTORY"
+     "questPart": "MAKING_HISTORY",
+     "doneWhen": {
+      "talk": [
+       "Silver Merchant"
+      ]
+     }
     },
     {
      "id": "35390ba725",
@@ -78122,7 +78526,23 @@
       ]
      ],
      "questDoneAt": 35,
-     "questPart": "EAGLES_PEAK"
+     "questPart": "EAGLES_PEAK",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Fake beak",
+        "ids": [
+         10172
+        ]
+       },
+       {
+        "name": "Eagle cape",
+        "ids": [
+         10171
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "7f9a8fdd3c",
@@ -78714,7 +79134,12 @@
      "questHelper": "betweenarock",
      "questStep": true,
      "questDoneAt": 50,
-     "questPart": "BETWEEN_A_ROCK"
+     "questPart": "BETWEEN_A_ROCK",
+     "doneWhen": {
+      "talk": [
+       "Dondakan"
+      ]
+     }
     },
     {
      "id": "f35dc16881",
@@ -79994,7 +80419,12 @@
      "questHelper": "betweenarock",
      "questStep": true,
      "questDoneAt": 100,
-     "questPart": "BETWEEN_A_ROCK"
+     "questPart": "BETWEEN_A_ROCK",
+     "doneWhen": {
+      "talk": [
+       "Khorvak"
+      ]
+     }
     },
     {
      "id": "16b4f4f3a3",
@@ -83103,7 +83533,17 @@
      "questHelper": "thedepthsofdespair",
      "questStep": true,
      "questDoneAt": 10,
-     "questPart": "THE_DEPTHS_OF_DESPAIR"
+     "questPart": "THE_DEPTHS_OF_DESPAIR",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Varlamore envoy",
+        "ids": [
+         21756
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "956fb789f6",
@@ -83984,7 +84424,12 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "THE_FORSAKEN_TOWER"
+     "questPart": "THE_FORSAKEN_TOWER",
+     "doneWhen": {
+      "talk": [
+       "Undor"
+      ]
+     }
     },
     {
      "id": "f5156bebda",
@@ -88002,7 +88447,12 @@
       ]
      ],
      "questDoneAt": 1,
-     "questPart": "HEROES_QUEST"
+     "questPart": "HEROES_QUEST",
+     "doneWhen": {
+      "talk": [
+       "Gerrant"
+      ]
+     }
     },
     {
      "id": "2c08bd661a",
@@ -88113,7 +88563,7 @@
      ],
      "questHelper": "ratcatchers",
      "questStep": true,
-     "questDoneAt": 125,
+     "questStopValue": 115,
      "questPart": "RATCATCHERS"
     },
     {
@@ -88912,7 +89362,18 @@
      "questHelper": "heroesquest",
      "questStep": true,
      "questDoneAt": 1,
-     "questPart": "HEROES_QUEST"
+     "questPart": "HEROES_QUEST",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Raw lava eel",
+        "ids": [
+         2148,
+         2149
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "f733d0b0b0",
@@ -89129,7 +89590,17 @@
      "questHelper": "heroesquest",
      "questStep": true,
      "questDoneAt": 1,
-     "questPart": "HEROES_QUEST"
+     "questPart": "HEROES_QUEST",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Lava eel",
+        "ids": [
+         2149
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "74721b4da2",
@@ -90479,7 +90950,18 @@
      "questHelper": "heroesquest",
      "questStep": true,
      "questDoneAt": 1,
-     "questPart": "HEROES_QUEST"
+     "questPart": "HEROES_QUEST",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Pete's candlestick",
+        "ids": [
+         1577,
+         1579
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "37804a0a1a",
@@ -90767,7 +91249,17 @@
      "questHelper": "heroesquest",
      "questStep": true,
      "questDoneAt": 13,
-     "questPart": "HEROES_QUEST"
+     "questPart": "HEROES_QUEST",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Thieves' armband",
+        "ids": [
+         1579
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "58dcc005d2",
@@ -91017,7 +91509,7 @@
      "text": "Start Troll Stronghold",
      "questHelper": "trollstronghold",
      "questStep": true,
-     "questDoneAt": 40,
+     "questStopValue": 10,
      "questPart": "TROLL_STRONGHOLD"
     },
     {
@@ -99858,7 +100350,7 @@
      "text": "Start My Arms Big Adventure",
      "questHelper": "myarmsbigadventure",
      "questStep": true,
-     "questDoneAt": 310,
+     "questStopValue": 220,
      "questPart": "MY_ARMS_BIG_ADVENTURE"
     },
     {
@@ -101262,7 +101754,7 @@
      "text": "Head North & start Enakrah's Lament",
      "questHelper": "enakhraslament",
      "questStep": true,
-     "questDoneAt": 60,
+     "questStopValue": 10,
      "questPart": "ENAKHRAS_LAMENT"
     },
     {
@@ -101704,7 +102196,12 @@
      "questHelper": "ratcatchers",
      "questStep": true,
      "questDoneAt": 125,
-     "questPart": "RATCATCHERS"
+     "questPart": "RATCATCHERS",
+     "doneWhen": {
+      "talk": [
+       "Snake Charmer"
+      ]
+     }
     },
     {
      "id": "94fdb7f956",
@@ -105734,7 +106231,14 @@
      "questHelper": "makinghistory",
      "questStep": true,
      "questDoneAt": 3,
-     "questPart": "MAKING_HISTORY"
+     "questPart": "MAKING_HISTORY",
+     "doneWhen": {
+      "var": {
+       "kind": "varbit",
+       "id": 1385,
+       "value": 3
+      }
+     }
     },
     {
      "id": "ac689ffdce",
@@ -107335,7 +107839,12 @@
      "questHelper": "belowicemountain",
      "questStep": true,
      "questDoneAt": 15,
-     "questPart": "BELOW_ICE_MOUNTAIN"
+     "questPart": "BELOW_ICE_MOUNTAIN",
+     "doneWhen": {
+      "talk": [
+       "Burntof"
+      ]
+     }
     },
     {
      "id": "1b27ff830a",
@@ -108665,7 +109174,7 @@
      "text": "Start Monkey Madness",
      "questHelper": "monkeymadnessi",
      "questStep": true,
-     "questDoneAt": 7,
+     "questStopValue": 1,
      "questPart": "MONKEY_MADNESS_I"
     },
     {
@@ -110397,8 +110906,7 @@
      "text": "Start Eyes of Glouphrie",
      "questHelper": "theeyesofglouphrie",
      "questStep": true,
-     "questDoneAt": 50,
-     "questDoneAtPanel": 19,
+     "questStopValue": 5,
      "questPart": "THE_EYES_OF_GLOUPHRIE"
     },
     {
@@ -111615,7 +112123,12 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "WATCHTOWER"
+     "questPart": "WATCHTOWER",
+     "doneWhen": {
+      "talk": [
+       "Toban"
+      ]
+     }
     },
     {
      "id": "0843a8978f",
@@ -112676,7 +113189,12 @@
       ]
      ],
      "questDoneAt": 70,
-     "questPart": "THE_HAND_IN_THE_SAND"
+     "questPart": "THE_HAND_IN_THE_SAND",
+     "doneWhen": {
+      "talk": [
+       "Betty"
+      ]
+     }
     },
     {
      "id": "ff785e243e",
@@ -113045,7 +113563,12 @@
       ]
      ],
      "questDoneAt": 80,
-     "questPart": "THE_HAND_IN_THE_SAND"
+     "questPart": "THE_HAND_IN_THE_SAND",
+     "doneWhen": {
+      "talk": [
+       "Sandy"
+      ]
+     }
     },
     {
      "id": "22816fd9dc",
@@ -113650,7 +114173,7 @@
      ],
      "questHelper": "thehandinthesand",
      "questStep": true,
-     "questDoneAt": 150,
+     "questStopValue": 130,
      "questPart": "THE_HAND_IN_THE_SAND"
     },
     {
@@ -116698,7 +117221,49 @@
      "questHelper": "mourningsendparti",
      "questStep": true,
      "questDoneAt": 8,
-     "questPart": "MOURNINGS_END_PART_I"
+     "questPart": "MOURNINGS_END_PART_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Bloody mourner top",
+        "ids": [
+         6064,
+         6065
+        ]
+       },
+       {
+        "name": "Ripped mourner trousers",
+        "ids": [
+         6066,
+         6067
+        ]
+       },
+       {
+        "name": "Mourner gloves",
+        "ids": [
+         6068
+        ]
+       },
+       {
+        "name": "Mourner boots",
+        "ids": [
+         6069
+        ]
+       },
+       {
+        "name": "Mourner cloak",
+        "ids": [
+         6070
+        ]
+       },
+       {
+        "name": "Mourner letter",
+        "ids": [
+         6071
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "0f11b8af70",
@@ -117155,7 +117720,17 @@
      "questHelper": "mourningsendparti",
      "questStep": true,
      "questDoneAt": 8,
-     "questPart": "MOURNINGS_END_PART_I"
+     "questPart": "MOURNINGS_END_PART_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Mourner top",
+        "ids": [
+         6065
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "c270eeac27",
@@ -117952,8 +118527,7 @@
      "text": "Start Mournings End Pt 2",
      "questHelper": "mourningsendpartii",
      "questStep": true,
-     "questDoneAt": 50,
-     "questDoneAtPanel": 108,
+     "questStopValue": 5,
      "questPart": "MOURNINGS_END_PART_II"
     },
     {
@@ -119610,7 +120184,12 @@
       ]
      ],
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "talk": [
+       "Malak"
+      ]
+     }
     },
     {
      "id": "2c0c6dfb6a",
@@ -120168,7 +120747,17 @@
      "questHelper": "deserttreasure",
      "questStep": true,
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Silver pot",
+        "ids": [
+         4658
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "fe418809fb",
@@ -120272,7 +120861,12 @@
      "questHelper": "deserttreasure",
      "questStep": true,
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "talk": [
+       "High Priest"
+      ]
+     }
     },
     {
      "id": "a1773903ce",
@@ -120498,7 +121092,12 @@
       ]
      ],
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "talk": [
+       "Rasolo"
+      ]
+     }
     },
     {
      "id": "cefd68d441",
@@ -120859,7 +121458,12 @@
      "questHelper": "deserttreasure",
      "questStep": true,
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "talk": [
+       "Malak"
+      ]
+     }
     },
     {
      "id": "48df2a313f",
@@ -121139,7 +121743,14 @@
      "questHelper": "deserttreasure",
      "questStep": true,
      "questDoneAt": 11,
-     "questPart": "DESERT_TREASURE_I"
+     "questPart": "DESERT_TREASURE_I",
+     "doneWhen": {
+      "kill": {
+       "names": [
+        "Dessous"
+       ]
+      }
+     }
     },
     {
      "id": "ffa47c6f52",
@@ -142910,7 +143521,7 @@
      ],
      "questHelper": "atfirstlight",
      "questStep": true,
-     "questDoneAt": 11,
+     "questStopValue": 9,
      "questPart": "AT_FIRST_LIGHT"
     },
     {
@@ -143642,7 +144253,12 @@
      "questHelper": "thefinaldawn",
      "questStep": true,
      "questDoneAt": 45,
-     "questPart": "THE_FINAL_DAWN"
+     "questPart": "THE_FINAL_DAWN",
+     "doneWhen": {
+      "talk": [
+       "Servius"
+      ]
+     }
     },
     {
      "id": "c99b2bc33a",
@@ -143994,7 +144610,7 @@
        1
       ]
      ],
-     "questDoneAt": 28,
+     "questStopValue": 6,
      "questPart": "SCRAMBLED"
     },
     {
@@ -144330,7 +144946,12 @@
      "questHelper": "shadowsofcustodia",
      "questStep": true,
      "questDoneAt": 2,
-     "questPart": "SHADOWS_OF_CUSTODIA"
+     "questPart": "SHADOWS_OF_CUSTODIA",
+     "doneWhen": {
+      "talk": [
+       "Marcus"
+      ]
+     }
     },
     {
      "id": "3304d4dd33",
@@ -144440,7 +145061,7 @@
      ],
      "questHelper": "valetotems",
      "questStep": true,
-     "questDoneAt": 60,
+     "questStopValue": 10,
      "questPart": "VALE_TOTEMS"
     },
     {
@@ -784839,6 +785460,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "7488052be385378f",
- "generatedAt": "2026-12-25T00:12:19+00:00"
+ "contentHash": "00be19627cda858e",
+ "generatedAt": "2026-12-25T00:22:31+00:00"
 }

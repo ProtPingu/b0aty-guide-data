@@ -298,9 +298,9 @@ steps:
   # Talk to Zamorak Mage for Scrying Orb (1,2,1,1) [Enter the Abyss]
   "cb27f46d88": {"var": {"kind": "varplayer", "id": 492, "value": 2}}
   # Talk to King Arthur (1)
-  "626618df18": {"talk": ["King Arthur"]}
+  "626618df18": {"var": {"kind": "varplayer", "id": 5, "value": 2}}
   # Talk to Merlin (1)
-  "2896e4d60f": {"talk": ["Merlin"]}
+  "2896e4d60f": {"var": {"kind": "varplayer", "id": 5, "value": 3}}
   # Minigame Teleport to Last Man Standing -> Castle Wars portal
   "1c519868ba": {"at": [[2442, 3093, 0, 12]]}
   # Bank at Varrock East Bank
@@ -1423,3 +1423,146 @@ steps:
   "d79e8df5a4": {"at": [[2437, 5126, 0, 8]]}
   # Teleport to Ape Atoll
   "53867a2d9c": {"at": [[2796, 2791, 0, 10], [2770, 2703, 0, 10]]}
+  # Quest steps whose quest has no stage of its own for them, so its progress could never tick them.
+  # Head North and go up 2x Stairs and talk to Captain Rovin (3,1,2,2,3,1) [Demon Slayer]
+  "087f8c0dc8": {"have": [{"name": "Silverlight key", "ids": [2400]}]}
+  # Get the 3rd Silverlight Key at Wizards Tower by talking to Wizard Traiborn [Demon Slayer]
+  "0ab79a8b64": {"have": [{"name": "Silverlight key", "ids": [2399]}]}
+  # Continue Pirate's Treasure by talking to Wydin to get employed, and collect the rum from the crate.
+  "1f9257ad78": {"have": [{"name": "Karamjan rum", "ids": [431]}]}
+  # Trade Heckel Funch or Hudo and buy Dwellberries, 2x Bucket of Milk, 2x Chocolate Dust [Plague City]
+  "6a6c86ab84": {"have": [{"name": "Dwellberries", "ids": [2126]}, {"name": "Bucket of milk", "ids": [1927], "count": 2}, {"name": "Chocolate dust", "ids": [1975], "count": 2}]}
+  # Make 13 Molten Glass on Furnace West of Chapel [Observatory Quest]
+  "97141e9a21": {"have": [{"name": "Molten glass", "ids": [1775], "count": 13}]}
+  # Talk to Candle maker and obtain a Black Candle [Merlin's Crystal]
+  "b1dc2c073e": {"have": [{"name": "Black candle", "ids": [38, 32]}]}
+  # Enter Jewellery Shop to get Excalibur Grum's Gold Exchange [Merlin's Crystal]
+  "2e5d7f4958": {"have": [{"name": "Excalibur", "ids": [35]}]}
+  # Make Bronze Wire [Shilo Village](An Anvil is South East drop hammer)
+  "ea1e2508e3": {"have": [{"name": "Bronze wire", "ids": [1794]}]}
+  # Make 2 extra Elemental Bars (3 Total) [Elemental Workshop II]
+  "4d73959a9c": {"have": [{"name": "Elemental metal", "ids": [2893], "count": 3}]}
+  # Dig for 1x Red Vine Worms [Fishing Contest]
+  "678d5303d9": {"have": [{"name": "Red vine worm", "ids": [25]}]}
+  # Search the bookcase [The Golem]
+  "75bae37c5d": {"have": [{"name": "Varmen's notes", "ids": [4616]}]}
+  # Use Knife on Tree for 2x Bucket of Sap [Eyes of Glouphrie][Ichthlarin’s Little Helper]
+  "1b4e264147": {"have": [{"name": "Bucket of sap", "ids": [4687], "count": 2}]}
+  # Make Lightning Conductor on the Furnace [Creature of Fenkenstrain]
+  "f777808161": {"have": [{"name": "Lightning rod", "ids": [4201]}]}
+  # Talk to Asyff Twice (2,2,1) [Eagles Peak]
+  "1790cb4cb7": {"have": [{"name": "Fake beak", "ids": [10172]}, {"name": "Eagle cape", "ids": [10171]}]}
+  # Talk to Galana & find the book [Depths of Despair]
+  "9a483c970e": {"have": [{"name": "Varlamore envoy", "ids": [21756]}]}
+  # Talk to Katrina for Masterthief Armband [Heroes' Quest]
+  "409db6f647": {"have": [{"name": "Thieves' armband", "ids": [1579]}]}
+  # Partner up and obtain Masterthief Armband [Heroes' Quest]
+  "324bfc2cfd": {"have": [{"name": "Pete's candlestick", "ids": [1577, 1579]}]}
+  # Fish the Lava Eel [Heroes Quest]
+  "c9610d1508": {"have": [{"name": "Raw lava eel", "ids": [2148, 2149]}]}
+  # Cook Lava eel and bowl on range [Heroes Quest]
+  "deec8a3ae4": {"have": [{"name": "Lava eel", "ids": [2149]}]}
+  # Kill a Mourner for outfit  [Mournings End Pt 1]
+  "ddf416b7ce": {"have": [{"name": "Bloody mourner top", "ids": [6064, 6065]}, {"name": "Ripped mourner trousers", "ids": [6066, 6067]}, {"name": "Mourner gloves", "ids": [6068]}, {"name": "Mourner boots", "ids": [6069]}, {"name": "Mourner cloak", "ids": [6070]}, {"name": "Mourner letter", "ids": [6071]}]}
+  # Steal the soap & clean the Mourner top [Mournings End Pt 1]
+  "96260fc2b4": {"have": [{"name": "Mourner top", "ids": [6065]}]}
+  # Continue Dragon Slayer by doing the Melzar's Maze [Dragon Slayer]
+  "4c0960dbec": {"have": [{"name": "Map part", "ids": [1535]}]}
+  # Head to Port Sarim and kill Wormbrain to get the map part [Dragon Slayer]
+  "0cc4014650": {"have": [{"name": "Map part", "ids": [1536]}]}
+  # Talk to Duke Horacio (1,1,1,2) [Dragon Slayer]
+  "c5651c2d6b": {"have": [{"name": "Anti-dragon shield", "ids": [1540]}]}
+  # Cross the planks north for the 2nd map piece [Ghost's Ahoy]
+  "87d661d692": {"have": [{"name": "Map scrap", "ids": [4274, 4275, 4276], "count": 2}]}
+  # Kill the lobster south for the 3rd map piece [Ghost's Ahoy]
+  "b060901fca": {"have": [{"name": "Map scrap", "ids": [4274, 4275, 4276], "count": 3}]}
+  # Dig for the Book of Haricanto [Ghost's Ahoy]
+  "265b354f76": {"have": [{"name": "Book of haricanto", "ids": [4248]}]}
+  # Talk to Robin Beat him 4 times in Runedraw [Ghost's Ahoy]
+  "2704720ecb": {"have": [{"name": "Signed oak bow", "ids": [4236]}]}
+  # Talk to Ak-Haranu for Translation Manual [Ghost's Ahoy]
+  "94c52bd067": {"have": [{"name": "Translation manual", "ids": [4249]}]}
+  # Return and pick 4x Red/Pink/White Roses [Garden of Tranquility]
+  "209b866870": {"have": [{"name": "Red rose seed", "ids": [6454], "count": 4}, {"name": "Pink rose seed", "ids": [6455], "count": 4}, {"name": "White rose seed", "ids": [6453], "count": 4}]}
+  # Return & fish for Ring of Charos [Garden of Tranquility]
+  "4ad5a7d5ca": {"have": [{"name": "Ring of charos(a)", "ids": [6465]}]}
+  # Use Ring of Chaos on Edgeville Well [Garden of Tranquility]
+  "6837d13f7c": {"gone": [{"name": "Ring of charos", "ids": [4202]}]}
+  # Use Essence on Hammer, Shards with Pestle & Dust with Plant Cure [Garden of Tranquility]
+  "a439c6525b": {"have": [{"name": "Plant cure", "ids": [6468]}]}
+  # Use Plant Cure on Vines to get Vine Seeds [Garden of Tranquility]
+  "4a25bbcd05": {"have": [{"name": "Vine seed", "ids": [6456]}]}
+  # Make 2 Sapphire Amulets [Making History]
+  "5316a55d54": {"have": [{"name": "Sapphire amulet", "ids": [1694], "count": 2}]}
+  # Talk to Ruantun for a Silver Pot [Desert Treasure]
+  "ac33227ba0": {"have": [{"name": "Silver pot", "ids": [4658]}]}
+  # Kill Dessous (Alternate between Pray Melee & Range and you take 0 damage) [Desert Treasure]
+  "371534f6a0": {"kill": {"names": ["Dessous"]}}
+  # Talk to Blanin and then Dron (3,2 2,1 2,1 2,2 1,3 3,1 1,1) [Making History]
+  "46a711b511": {"var": {"kind": "varbit", "id": 1385, "value": 3}}
+  # Continue Temple of Ikov Quest
+  "62f3f1a1e6": {"at": [[2642, 9904, 0, 10]]}
+  # Talk to Brother Althric (2) [Garden of Tranquility]
+  "b1bfd87a74": {"talk": ["Brother Althric"]}
+  # Talk to Lyra (1,2,2,2,2,2,2,2,1) [Garden of Tranquility]
+  "f8e567ba2d": {"talk": ["Lyra"]}
+  # Talk to Queen Ellamaria for the Trolley [Garden of Tranquility]
+  "a2382fba94": {"talk": ["Queen Ellamaria"]}
+  # Talk to Bernald (2,1) [Garden of Tranquility]
+  "e68aebf859": {"talk": ["Bernald"]}
+  # Talk to Bernald [Garden of Tranquility]
+  "9703ef6a2e": {"talk": ["Bernald"]}
+  # Head South & talk to Alain at the Taverley Tree Patch (1)[Garden of Tranquility]
+  "06d68aa69e": {"talk": ["Alain"]}
+  # Talk to Elstan (1) [Garden of Tranquility]
+  "9ba33bcc3e": {"talk": ["Elstan"]}
+  # Talk to Lyra (1) [Garden of Tranquility]
+  "91b65dd0b8": {"talk": ["Lyra"]}
+  # Talk to Kragen (1) [Garden of Tranquility]
+  "92a6cb5f1a": {"talk": ["Kragen"]}
+  # Enter the White Wolf Tunnel and talk to Khorvak [Between a Rock]
+  "6e63d7d2bf": {"talk": ["Khorvak"]}
+  # Talk to Dondakan [Between a Rock]
+  "9a740bbd27": {"talk": ["Dondakan"]}
+  # Talk to Undor (4) [Forsaken Tower]
+  "671c4eefd4": {"talk": ["Undor"]}
+  # Talk to Gerrant (3) [Heroes Quest]
+  "59895e0c27": {"talk": ["Gerrant"]}
+  # Talk to The Snake Charmer behind Pollnivneach pub [Ratcatchers]
+  "8f72157114": {"talk": ["Snake Charmer"]}
+  # Talk to Burntof [Below Ice Mountain]
+  "7ece04fa97": {"talk": ["Burntof"]}
+  # Talk to Toban (1,1) [Watchtower Quest]
+  "23e6e424f6": {"talk": ["Toban"]}
+  # Talk to Betty (1) [Hand in the Sand]
+  "6e03e32050": {"talk": ["Betty"]}
+  # Talk to Sandy (1,2,3) [Hand in the Sand]
+  "e8e0b3bf33": {"talk": ["Sandy"]}
+  # Talk to Malak in the Canifis Pub (5,1,3) [Desert Treasure]
+  "2e06ce2eda": {"talk": ["Malak"]}
+  # Talk to High Priest on Entrana [Desert Treasure]
+  "df40428d38": {"talk": ["High Priest"]}
+  # Talk to Rasolo (3) [Desert Treasure]
+  "a562c495a4": {"talk": ["Rasolo"]}
+  # Talk to Malak [Desert Treasure]
+  "a5fcdd042b": {"talk": ["Malak"]}
+  # Talk to Servius [The Final Dawn]
+  "e217d718f7": {"talk": ["Servius"]}
+  # Talk to Marcus [Shadows of Custodia]
+  "7157293a4d": {"talk": ["Marcus"]}
+  # Head west and talk to Cassius to get a milk sample [The Ides of Milk]
+  "a8b49c93a3": {"talk": ["Cassius"]}
+  # Talk to Guildmaster (2,1,1,1,2,3,2,3) [Dragon Slayer]
+  "ae84612846": {"talk": ["Guildmaster"]}
+  # Talk to Oracle [Dragon Slayer]
+  "d3623b9c89": {"talk": ["Oracle"]}
+  # Talk to Klarense and buy Lady Lumbridge from him [Dragon Slayer]
+  "4a8d87675c": {"talk": ["Klarense"]}
+  # Talk to Ak-Haranu (1) [Ghost's Ahoy]
+  "84b88caee0": {"talk": ["Ak-Haranu"]}
+  # Talk to Ghost innkeeper (4,1) [Ghost's Ahoy]
+  "25d3272726": {"talk": ["Ghost innkeeper"]}
+  # Talk to Silver Merchant (2) [Making History]
+  "509219e1c2": {"talk": ["Silver Merchant"]}
+  # Make 6x Bronze Wires [Creature of Fenkenstrain, Pirate RFD]
+  "f8df2cedad": {"have": [{"name": "Bronze wire", "ids": [1794], "count": 6}]}
