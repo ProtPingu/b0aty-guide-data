@@ -1652,7 +1652,7 @@ plans:
       - {name: "Cheese", ids: [1985], count: 4}
       - {name: "Bucket of milk", ids: [1927], count: 1}
       - {name: "Catspeak amulet", ids: [4677, 6544]}
-      - {name: "Raw karambwanji", ids: [3150], count: 10}
+      - {name: "Raw karambwanji", ids: [3150], count: 10, atLeast: true}
       - {name: "Cat", ids: [1561, 1562, 1563, 1564, 1565, 1566, 7582, 1555, 1556, 1557, 1558, 1559, 1560, 7583, 1567, 1568, 1569, 1570, 1571, 1572, 7581, 6549, 6550, 6551, 6552, 6553, 6554, 6555, 6556, 6557, 6558, 6559, 6560, 7584, 7585]}
       - {name: "Marrentill", ids: [251]}
       - {name: "Unicorn horn", ids: [237]}
@@ -2502,9 +2502,9 @@ plans:
     take:
       - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 23279, 6739, 25378, 13241, 13242, 25066, 25371, 20011, 23673, 25110]}
       - {name: "Rada's blessing 1", ids: [22941]}
-      - {name: "Earth rune", ids: [557], count: 50}
+      - {name: "Earth rune", ids: [557], count: 50, atLeast: true}
       - {name: "Earth talisman", ids: [1440]}
-      - {name: "Pure essence", ids: [7936], count: 10}
+      - {name: "Pure essence", ids: [7936], count: 10, atLeast: true}
       - {name: "Bucket of water", ids: [1929]}
       - {name: "Eye amulet", ids: [26903]}
       - {name: "Darklight", ids: [6746]}

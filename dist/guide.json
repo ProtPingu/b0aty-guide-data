@@ -89095,7 +89095,8 @@
         "ids": [
          3150
         ],
-        "count": 10
+        "count": 10,
+        "atLeast": true
        },
        {
         "name": "Cat",
@@ -128543,7 +128544,8 @@
         "ids": [
          557
         ],
-        "count": 50
+        "count": 50,
+        "atLeast": true
        },
        {
         "name": "Earth talisman",
@@ -128556,7 +128558,8 @@
         "ids": [
          7936
         ],
-        "count": 10
+        "count": 10,
+        "atLeast": true
        },
        {
         "name": "Bucket of water",
@@ -788409,6 +788412,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "ec40e2be7147ccf1",
- "generatedAt": "2026-12-25T01:28:18+00:00"
+ "contentHash": "f36eaf03b29e0b13",
+ "generatedAt": "2026-12-25T01:34:55+00:00"
 }

@@ -64,7 +64,7 @@ ITEM_GOAL = {
 COUNTED_ITEM = {
     "type": "object", "required": ["name", "ids"], "additionalProperties": False,
     "properties": {**NAMED_ITEMS["items"]["properties"], "count": {"type": "integer", "minimum": 1},
-                   "all": {"const": True}, "noted": {"const": True}, "optional": {"const": True},
+                   "all": {"const": True}, "noted": {"const": True}, "optional": {"const": True}, "atLeast": {"const": True},
                    "why": {"type": "string", "minLength": 1}},
     "not": {"required": ["count", "all"]},
 }
