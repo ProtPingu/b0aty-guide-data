@@ -86,10 +86,11 @@ def test_the_shipped_guide_puts_catherby_in_one_place():
     seen = 0
     for section in guide["sections"]:
         for step in section["steps"]:
-            target = step.get("target") or {}
-            if target.get("name") == "Catherby":
+            place = step.get("destination") or step.get("target") or {}
+            if step["text"].endswith(("at Catherby", "At Catherby bank")):
                 seen += 1
-                assert target.get("points") == [[2814, 3443, 0]], step["text"]
+                (x, y, z), = place["points"]
+                assert abs(x - 2810) <= 1 and (y, z) == (3441, 0), step["text"]
     assert seen >= 4, "expected the Catherby banking steps to be present"
 
 

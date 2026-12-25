@@ -491,3 +491,16 @@ steps:
   "127d9bd52c": {"highlight": [{"name": "Iron ore", "ids": [440]}, {"name": "Coal", "ids": [453]}]}
   # Superglass make all the Molten Glass with Giant Seaweed
   "d0d7797289": {"highlight": [{"name": "Giant seaweed", "ids": [21504]}, {"name": "Bucket of sand", "ids": [1783]}]}
+  # Right click your house tab and teleport to Outside House
+  "270146b5ba": {"highlight": [{"name": "Teleport to house", "ids": [8013]}], "word": "Outside"}
+  # Dump all your herblore experience. If 70 achieved, skip to completing Song of the Elves then return to this step
+  "9369ad1c2f": {"highlight": [{"name": "Herbs", "ids": [249, 251, 253, 255, 257, 259, 261, 263, 265, 267, 269, 2481, 2998, 3000]}, {"name": "Unfinished potions", "ids": [91, 93, 95, 97, 99, 101, 103, 105, 107, 109, 111]}], "word": "Use"}
+  # Dump all banked prayer experience
+  "edfabdae6c": {"highlight": [{"name": "Bones", "ids": [526, 530, 532, 534, 536, 2859, 4812, 4830, 4832, 4834, 6729, 6812, 22124]}], "word": "Use"}
+  # Continue RFD Sir Amik Varze
+  "992208797d": {"highlight": [{"name": "Vanilla pod", "ids": [7465]}, {"name": "Pot of cornflour", "ids": [7468]}, {"name": "Milky mixture", "ids": [7471]}, {"name": "Cornflour mixture", "ids": [7470]}, {"name": "Brulee", "ids": [7473, 7474, 7475]}], "word": "Use"}
+  # Gear: Ancient Staff, Amulet of Strength, Barrows Gloves, Climbing Boots, Berserker Helmet
+  "8e35d21b6d": {"highlight": [{"name": "Ancient staff", "ids": [4675]}, {"name": "Amulet of strength", "ids": [1725]}, {"name": "Barrows gloves", "ids": [7462]}, {"name": "Climbing boots", "ids": [3105]}, {"name": "Berserker helm", "ids": [3751]}], "word": "Wear"}
+  # Buy Steel Pickaxe, 150 Wines, 20 mindbombs & 20 Stews (They are infinite stock so super fast to collect here)
+  # The one buying step where the coins are marked
+  "480b030dea": {"highlight": [{"name": "Coins", "ids": [995]}], "word": "Pay"}

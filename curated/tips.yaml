@@ -2,6 +2,10 @@
 # They tick themselves, and the step box shows them with the step they are about:
 # above, below, both, or hidden where it goes without saying. Read by hand. Anything
 # optional, or that asks for a purchase, a trip or a decision, is left for the player to tick.
+# optional: worth doing only when it suits, which only the player knows. Not counted, and left for them to tick.
+optional:
+  # Do Mahogany Home contract if Varrock
+  "4783b6daf4": true
 tips:
   # Starting Out
   "332728ed58": hidden
@@ -277,3 +281,121 @@ tips:
   "7a7a1b68b1": "above"
   # When fighting Zulrah, the Green Phase & Red phase are straight forward, but the Tanz phase I would recommending eating whenever you lose health above 
   "5613ac9942": "above"
+  # Raise Kittens as much as you want. They will be worth 200 Death Runes later which is very useful. IF YOU ARE NOT DOING LMS/ SOUL WARS 1+1 OR EARLY REV
+  "0d3b415c00": "above"
+  # Khazard Warlord Safespot: https://www.youtube.com/watch?v=D7wFjCCKRAU
+  "d5bb03646c": "above"
+  # Black Demon Safespot (Use Waterspells): https://youtu.be/D7wFjCCKRAU?si=NiUw7IwqlugmrGlu&t=23
+  "bb7b1f04e3": "above"
+  # Video Guide: https://youtu.be/O6LDG19Gk5M
+  "32faef7ab7": "above"
+  # Safespot: https://imgur.com/jZUFUCR
+  "aaa7b5be4f": "above"
+  # Here's an 11 year old video on me bopping everything https://www.youtube.com/watch?v=PluTNaMatso
+  "527c2898e5": "above"
+  # Seren Video guide - https://www.youtube.com/watch?v=XRZVxU-umX8
+  "b0bae2259a": "above"
+  # Take anything you think is useful (Grimy Herbs)
+  "c4a35a67ea": "above"
+  # Take Earth Talisman if you get it
+  "b254fa6089": "above"
+  # Take as many bones as possible & bury to replace with better items
+  "82d8a63cd8": "above"
+  # ^ Making Agility Potions to jump the wall is optional
+  "8602926fdc": "above"
+  # There are 2 paths you can take beyond Corrupted Gauntlet, and they will both lead to raiding. One of them is the Blade of Saeldar Route & the other No
+  "5e5007f5eb": "above"
+  # Once you have your Bow of Faerdhinen & optional Saeldor
+  "7d595cdaf9": "above"
+  # Inventory: amulet of glory & Sapphire Lantern (Cave Slimes & Cave Bugs), Rope & Digsite Pendants (Skeletons & Bats), Ectophial (Zombies, Cows & Birds)
+  "92e8941349": "above"
+  # Block these tasks asap: Dogs (DLQ), Lizards (CIR), Wolves (Stronghold of Security), Kalphites (Task-Only Kalphite Lair), Banshees (CKS)
+  "329221d01b": "above"
+  # Order of points usage: Bigger & Badder, Blocking Tasks, Slayer Helmet, Ring Bling, Broad Arrows
+  "abc1e190f3": "above"
+  # Now we have the Bone Crusher, Ash Sanctifier & Soul Bearer we can begin the slayer grind towards Raids. This is where we can detour towards the Noxiou
+  "1c67b28957": "above"
+  # Use the occult altar in your POH to easily swap between Lunars, Arceus & Ancient Spellbook
+  "52e94206aa": "above"
+  # Calculate your crafting supplies required via molten glass to obtain 87/90/93 respectively (87 is for Zulrah, 90 Yama, 93 not too important)
+  "34339f3c6a": "above"
+  # Gear: (Make sure Suffering is imbued & recoil effect activated. Replace Inferno with Accumulator if you don’t have (I preferred a bit extra range defe
+  "0d9cbb47dc": "above"
+  # With this set up, Teleports should roughly self sustain. Outside of that, bank with Lunar Spell to Catherby and run from the Charter boat (Agility hig
+  "e2d0a3106d": "above"
+  # To be updated as I haven’t done Doom yet on HCIM. Probably waves 1-7 then claim and repeat. Angler to 121 and flick rapid heal. Possibly very low supp
+  "866c466f9f": "above"
+  # To be updated as I haven’t done Yama yet on HCIM
+  "731cd51bbf": "above"
+  # Scythe -> Oathplate from Yama via While Guthix Sleeps
+  "afb3213508": "above"
+  # Slimy Eel: Sea Slug->Fishing Contest
+  "c018be73f7": "above"
+  # Nature Talisman: South-West of Abyss Leeches in safespot (teleport out if you don't spawn West or South-West)
+  "60afbe8efe": "above"
+  # Herbs: Zahur in Nardah will clean grimy herbs for 200gp each
+  "bc95b398c0": "above"
+  # Birdhouse Run Method: Duelling Ring -> Ferox -> Withdraw Items -> Recharge energy-> Digsite Teleport -> Birdhouse+Seaweed run -> Withdraw items -> Min
+  "afe4f77f8a": "above"
+  # For maintaining Birdhouses, it is probably best to just cut Teak Logs on Locus Oasis (Fairy ring AJP run East) when you run low. Passive 45 woodcuttin
+  "f1501e25d8": "above"
+  # Use 14 Mithril Claws and 7 B-Axes or War Hammers per inv.
+  "582b252eb3": "above"
+  # Buy as many Claws/Warhammers as you can when restocking. Minigame teleport to return is 20 Minute cool down. Incorporate Medium Contracts/Birdhouse &
+  "64b03c25ba": "above"
+  # Don’t be stingy on HP. If you need good food you can buy some from Brimhaven (Ardy cloak->Boat) Trade Alfonse the Waiter
+  "b3bfa2ede4": "above"
+  # Medium Farming Contracts are excellent for Irit seeds. Song of the Elves has a hard requirement of 70 herblore so you will want to complete as many Fa
+  "f2639fdd15": "above"
+  # 10x Teak/Mahogany + 5 Maples for 1 day then 10x Teaks [70 Construction][50 Firemaking] 5x Herb [70 Herblore]
+  "b54196ee86": "above"
+  # Entry TOB has some easy CAs otherwise the above is what I did. Medium before barrows IS NOT MANDATORY BUT IS COZY.
+  "8700d73931": "above"
+  # I recommend killing all 3 until 70 prayer is banked, then you can do 1kc runs if only 1 outstanding set
+  "d054590fc1": "above"
+  # Supercompost: Mine 2:1 Volcanic Ash:Compost and turn them into Ultra Compost
+  "de66cc030d": "above"
+  # Maple & Yew Seeds: FARM BROTHER
+  "c53401d8db": "above"
+  # Use Dashing Kebbit meat on Moonlight Moths to double the restore to 44 per inventory slot (You can optional hunt more if you want)
+  "87161b05fb": "above"
+  # Use all 3 Perilous Moons Sets
+  "527fe81afe": "above"
+  # Ankou (Barrage in Catacombs, no alt needed)
+  "17a5ee0754": "above"
+  # Bloodvelds (Barrage with Alts in Catacombs or Saeldor them. Extend if barraging)
+  "dd44dd1423": "above"
+  # Dagannoth (Barrage with Alts in Catacombats or Saeldor them)
+  "a264717341": "above"
+  # Black Demons (Demonic Gorillas with Saeldor & Bow of Faerdhinen (Arclight/Zombie Axe if no Blade))
+  "5e0ab0c2a4": "above"
+  # Greater Demons (Tormented Demons with Dark Demonbane (Ahrim Staff or Blue Moon staff) and Arclight))
+  "26aeb4b177": "above"
+  # Dust Devils (Ice Barrage in Catacombs. Extend ASAP)
+  "e97371ca9c": "above"
+  # Nechryaeel (Ice Barrage in Catacombs. Extend Asap)
+  "133643f962": "above"
+  # Tormented Synapse Order: Purging Staff -> Scorching Bow -> Emberlight (Revert the Purging Staff to Scorching Bow when your Arclight has 0 charges)
+  "ea69778365": "above"
+  # Once you have a ring of suffering & Necklace of Anguish we can kill Zulrah fairly safely. However the food drops were nerfed so it may be worth grindi
+  "5a7f5db0e7": "above"
+  # As we have no good way to cure venom right now we will use the ‘Cure Me’ Lunar spell. Using this we want to camp only range (which is very effective)
+  "eb8b47969e": "above"
+  # Theatre of Blood
+  "83e2660d2c": "above"
+  # Rapier -> TOA
+  "8e6ba05126": "above"
+  # Sang -> CoX until Prayer Scrolls
+  "aa36d56972": "above"
+  # As mentioned earlier, you can blow this glass at Auburn & complete 2 totems nearby for passive fletching experience while bank standing & also unlocki
+  "db1006c4ae": "above"
+  # It is your choice what teleports to put in this. I personally had Kourend Castle & Lunar Isle as musts, and the rest were the standard spellbook telep
+  "a572c3d9d0": "above"
+  # Drop 3x Inventories of Giant Seaweed. Pick 1 up then left click 'Cook fire' to instantly turn it into 6 Soda Ash. Bank at 24 & repeat
+  "700b7d7e06": "above"
+  # We are now going to do some Barrows. There are many ways to get there so choose which you want or unlock it before starting. We are only after tank ge
+  "6820c4f1a7": "below"
+  # IF 85 Crafting
+  "8559d78a42": "below"
+  # Total 41
+  "987e42eb17": "above"

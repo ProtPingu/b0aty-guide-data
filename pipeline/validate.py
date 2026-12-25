@@ -94,9 +94,21 @@ DONE_VAR = {"type": "object", "required": ["kind", "id"], "additionalProperties"
         "properties": {"kind": {"enum": ["varbit", "varplayer"]},
                        # TROLL_FREED_EADGAR is varbit 0
                        "id": {"type": "integer", "minimum": 0},
-                       "value": {"type": "integer", "minimum": 1},
+                       "value": {"type": "integer", "minimum": 0},
+                       "below": {"type": "integer", "minimum": 1},
                        "bit": {"type": "integer", "minimum": 0, "maximum": 31}},
+        # Reaching nought proves nothing: only what counts down may ask for it.
+        "if": {"properties": {"value": {"const": 0}}, "required": ["value"]}, "then": {"required": ["below"]},
+        "dependentRequired": {"below": ["value"]},
         "oneOf": [{"required": ["value"]}, {"required": ["bit"]}]}
+
+DONE_XP = {"type": "object", "required": ["skill", "amount"], "additionalProperties": False,
+           "properties": {"skill": {"type": "string", "pattern": "^[A-Z]+$"},
+                          "amount": {"type": "integer", "minimum": 1, "maximum": 200000000},
+                          "gained": {"const": True}}}
+PLACES = {"type": "array", "minItems": 1, "items": {
+    "type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "integer", "minimum": 0}}}
+COUNTED = {"type": "array", "minItems": 1, "items": COUNTED_ITEM}
 
 # What the game shows once a step is done; see curated/done_when.yaml.
 DONE_WHEN = {
@@ -110,12 +122,20 @@ DONE_WHEN = {
         "have": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
         "wear": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
         "gone": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
-        "xp": {"type": "object", "required": ["skill", "amount"], "additionalProperties": False,
-               "properties": {"skill": {"type": "string", "pattern": "^[A-Z]+$"},
-                              "amount": {"type": "integer", "minimum": 1, "maximum": 200000000},
-                              "gained": {"const": True}}},
+        "xp": DONE_XP,
+        "xps": {"type": "array", "minItems": 2, "items": DONE_XP},
         "var": DONE_VAR,
         "vars": {"type": "array", "minItems": 2, "items": DONE_VAR},
+        "anyVars": {"type": "array", "minItems": 2, "items": DONE_VAR},
+        "owned": COUNTED, "noneLeft": COUNTED, "only": COUNTED,
+        "left": PLACES, "full": {"const": True}, "shut": {"const": True},
+        "did": {"type": "object", "minProperties": 1, "additionalProperties": False,
+                "properties": {"option": NAMES, "on": NAMES, "count": {"type": "integer", "minimum": 2}}},
+        "room": {"type": "object", "required": ["ids"], "additionalProperties": False, "properties": {
+            "ids": {"type": "array", "minItems": 1, "uniqueItems": True, "items": {"type": "integer", "minimum": 1}},
+            "side": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "integer", "minimum": -3, "maximum": 3}}}},
+        "boost": {"type": "object", "required": ["skill", "by"], "additionalProperties": False, "properties": {
+            "skill": {"type": "string", "pattern": "^[A-Z]+$"}, "by": {"type": "integer", "minimum": 1, "maximum": 20}}},
         "house": {"const": True},
         "orHolding": {"type": "object", "required": ["zone", "have"], "additionalProperties": False,
                       "properties": {"zone": {"type": "array", "minItems": 6, "maxItems": 6,
@@ -142,7 +162,7 @@ def only(name: str, value: dict) -> dict:
 
 
 IN_ZONE = only("zone", {"type": "array", "minItems": 1, "items": ZONE})
-HOLDS = only("item", COUNTED_ITEM)
+HOLDS = only("item", {**COUNTED_ITEM, "properties": {**COUNTED_ITEM["properties"], "bank": {"const": True}}})
 JOURNEY_TEST = {"oneOf": [IN_ZONE, HOLDS, only("not", HOLDS), only("var", {
     "type": "object", "required": ["kind", "id", "value", "op"], "additionalProperties": False,
     "properties": {"kind": {"enum": ["varbit", "varplayer"]}, "op": {"enum": ["==", ">=", "<"]},
@@ -242,6 +262,7 @@ SCHEMA = {
                                 "usesUp": NAMED_ITEMS,
                                 "itemGoal": ITEM_GOAL,
                                 "bankPlan": BANK_PLAN,
+                                "putOn": NAMED_ITEMS,
                                 "bring": {"type": "array", "minItems": 1, "items": {
                                     "type": "object", "required": ["name", "ids"], "additionalProperties": False,
                                     "properties": {**NAMED_ITEMS["items"]["properties"], "wear": {"const": True}}}},

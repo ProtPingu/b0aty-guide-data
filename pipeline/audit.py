@@ -204,7 +204,7 @@ def main() -> int:
             if not mark.get("interface"):
                 found.fail("an interface mark names an interface", f"{tag} {mark}")
             if not set(mark) <= {"interface", "child", "children", "item",
-                                 "model", "says", "named"}:
+                                 "model", "says", "named", "sprite"}:
                 found.fail("an interface mark carries only what the plugin reads",
                            f"{tag} {mark}")
         if when is not None and not condition_ok(when):
@@ -607,6 +607,9 @@ def condition_ok(when: dict) -> bool:
                 and isinstance(found.get("child"), int)
                 and bool(found.get("text"))
                 and all(isinstance(said, str) and said for said in found["text"]))
+    if "strongest" in when:
+        # Which style the player hits hardest with, read off their own levels.
+        return when["strongest"] in ("melee", "ranged", "magic")
     if "here" in when:
         # "Is that thing in the scene" -- answered by the same walk the tracker
         # already does. Ids only: a constant that did not resolve leaves the

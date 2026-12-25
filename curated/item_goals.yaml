@@ -1311,3 +1311,9 @@ goals:
       - {name: "Steel longsword", ids: [1295]}
       - {name: "Black longsword", ids: [1297]}
       - {name: "Mithril longsword", ids: [1299]}
+  # When making the Sigil: Bank vial and pestle and mortar & Withdraw more food for boss fight
+  # the pestle put away; the vial may have become ink by then
+  "19c31e964d":
+    gone:
+      - {name: "Pestle and mortar", ids: [233]}
+    deposit: true

@@ -36,8 +36,13 @@ def test_only_steps_nothing_else_finishes_have_a_rule(steps):
     for step_id in rows("done_when.yaml"):
         step = steps[step_id]
         assert step.get("doneWhen"), step_id
-        for other in ("completion", "itemGoal", "acquires", "setup", "bankPlan", "advice"):
+        for other in ("itemGoal", "setup", "advice"):
             assert not step.get(other), (step_id, other)
+        # Carrying it all is only no proof where it does not fit in one bag.
+        assert not step.get("acquires") or step["doneWhen"].get("owned"), step_id
+        # A diary the player ticks by hand, or a list of what to put away on a trip not begun at a bank.
+        assert not step.get("completion") or step.get("completionManual"), step_id
+        assert not step.get("bankPlan") or not (step.get("banking") or step.get("withdraw")), step_id
         assert (step.get("inventoryAction") or {}).get("kind") != "recipe", step_id
 
 

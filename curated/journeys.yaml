@@ -216,3 +216,42 @@ steps:
     then:
       - {have: [{name: Supercompost, ids: [6034], count: 15}], kind: npc, ids: [0, 12109], point: [2815, 3466, 0], use: {Deposit: [6034]}, text: "Use the supercompost on the Tool Leprechaun."}
       - {var: {id: 1443, value: 15, op: ">="}, lack: [{name: Supercompost, ids: [6034]}], kind: npc, ids: [0, 12109], point: [2815, 3466, 0], text: "Take 2 plant cures out at the Tool Leprechaun."}
+  # Enter Guildmaster Apatura's building and go up both ladders
+  "e03782f0a1":
+    ids: [52614]
+    point: [1552, 3033, 0]
+    text: "Climb the ladder inside the building."
+    then:
+      - {zone: [1545, 3025, 1, 1565, 3045, 1], ids: [52614], point: [1557, 3034, 1], text: "Climb the second ladder, to the roof."}
+  # Buy Steel Pickaxe, 150 Wines, 20 mindbombs & 20 Stews: Necto sells the pickaxe, the Stick Your Ore
+  # Inn's bartender the rest. https://oldschool.runescape.wiki/w/Stick_Your_Ore_Inn lists all three, never out of stock.
+  "480b030dea":
+    text: "Buy a Steel pickaxe from Necto, just east of the bank."
+    kind: npc
+    ids: [13930]
+    point: [1399, 2867, 0]
+    then:
+      - text: "Buy 150 Jugs of wine, 20 Wizard's mind bombs and 20 Stews from the bartender south-east of the bank. Bank them each time your bag is full."
+        kind: npc
+        ids: [13928]
+        point: [1390, 2858, 0]
+        have: [{name: "Steel pickaxe", ids: [1269], bank: true}]
+  # Runite Bar - If crystal key open Crystal Chest in Taverley, or the nest at the top of Aldarin's windmill
+  "e15098bc94":
+    text: "Climb to the top of Aldarin's windmill and use Rune platelegs on the nest for a Runite bar."
+    ids: [55064, 55063]
+    point: [1396, 2892, 3]
+    then:
+      - text: "Use your Crystal key on the crystal chest in Taverley."
+        ids: [172]
+        point: [2914, 3452, 0]
+        have: [{name: "Crystal key", ids: [989]}]
+  # Start Mudfoot's Big Adventure at Captain Harlan: Quest Helper's first three instructions, by its own quest counter
+  "93a11ae887":
+    text: "Speak to Captain Harlan north of Lumbridge Castle."
+    kind: npc
+    ids: [16821]
+    point: [3218, 3238, 0]
+    then:
+      - {var: {id: 16779, value: 8, op: ">="}, kind: npc, ids: [16821], point: [3218, 3238, 0], text: "Speak to Captain Harlan north of Lumbridge Castle about the outlaw."}
+      - {var: {id: 16779, value: 4, op: ">="}, kind: npc, ids: [16829], point: [3247, 3250, 0], text: "Speak to Mudfoot across the river."}

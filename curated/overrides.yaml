@@ -37,6 +37,7 @@ steps:
     questSideTaskFrom: 110
   # RuneLite ItemID.YELLOWDYE / REDDYE; other similarly named dummy IDs are not dyes.
   '8233da328e':
+    target: {"name": "Shelves", "names": ["Shelves"], "kind": "object", "ids": [40362], "points": [[1240, 3688, 0]], "confidence": "manual", "scattered": false}
     items:
       - {name: Yellow dye, count: 2, ids: [1765]}
       - {name: Red Dye, count: 3, ids: [1763]}
@@ -586,10 +587,6 @@ steps:
       - {name: Jug of water, ids: [1937]}
     spawns:
       - {name: Jug of water, ids: [1937], points: [[2568, 3102, 0]], places: ["Yanille - Frenita's Cookery Shop"]}
-  # [wiki] Pelters' Veg Stall: the page maps five; Yanille's is the one this bank is in
-  d53600f7ff:
-    target: {name: "Pelters' Veg Stall", names: ["Pelters' Veg Stall"], kind: place, ids: [], points: [[2606, 3102, 0]], wikiPage: "Pelters' Veg Stall", confidence: manual, scattered: false}
-    destination: {name: "Pelters' Veg Stall", points: [[2606, 3102, 0]], source: manual}
   # [spawn] Port Khazard
   a2388bcb10:
     spawns:
@@ -720,9 +717,6 @@ steps:
   # [qh] AHOY_TOWN_BARRIER
   "bc399a32a1":
     target: {"name": "Energy Barrier", "names": ["Energy Barrier"], "kind": "object", "ids": [16105], "points": [[3660, 3508, 0]], "confidence": "manual", "scattered": false}
-  # [wiki] Trader Stan's Trading Post, Port Phasmatys
-  "93a4eda3bb":
-    destination: {"name": "Port Phasmatys charter ship", "points": [[3701, 3501, 0]], "source": "manual"}
   # [qh] AHOY_ECTOFUNTUS
   "6487442209":
     drops: [{name: "Bucket", ids: [1925]}, {name: "Pot", ids: [1931]}]
@@ -860,7 +854,7 @@ steps:
     target: {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [9036], "points": [[2773, 2698, 0], [2773, 2700, 0], [2776, 2698, 0]], "wikiPage": "Teak tree", "confidence": "manual", "scattered": false}
   # [wiki] Dragon Inn
   "f830715aa3":
-    destination: {"name": "Dragon Inn", "points": [[2553, 3080, 0]], "source": "manual"}
+    target: {"name": "Bartender", "names": ["Bartender"], "kind": "npc", "ids": [1320], "points": [[2555, 3079, 0]], "confidence": "manual", "scattered": false}
   # [wiki] Bell (Wizards' Guild)
   "0b65e6e6ed":
     target: {"name": "Bell", "names": ["Bell"], "kind": "object", "ids": [6847], "points": [[2598, 3085, 0]], "wikiPage": "Bell (Wizards' Guild)", "confidence": "manual", "scattered": false}
@@ -1290,6 +1284,75 @@ steps:
   # Kill a Chicken. Take Everything (Make sure you get a feather, else hop worlds and repeat)[ -- Wizards' Tower
   "0cd68d667b":
     target: {name: "Chicken", names: ["Chicken"], kind: npc, ids: [1173, 1174, 9488, 3661, 3662, 2804, 2805, 2806, 10495, 10496, 10494, 10497], points: [[3109, 9569, 0]], confidence: manual, scattered: false}
+  # Shopping trips that named the shop, or nothing, and so left the shopkeeper unmarked
+  # Trade Warrens General Store [Kourend Easy Diary] -- Shopkeeper
+  "bb8545e789":
+    target: {name: "Shopkeeper", names: ["Shopkeeper"], kind: npc, ids: [7913], points: [[1838, 10149, 0]], confidence: manual, scattered: false}
+  # Take the boat to Brimhaven & head south to Jiminua's Jungle Store -- Jiminua
+  "9cc1d9c7a3":
+    target: {name: "Jiminua", names: ["Jiminua"], kind: npc, ids: [2893], points: [[2767, 3122, 0]], confidence: manual, scattered: false}
+  # Head to Brimhaven & buy an Inventories or 2 of Karambwans for below -- Alfonse the waiter
+  "4e10ac667e":
+    target: {name: "Alfonse the waiter", names: ["Alfonse the waiter"], kind: npc, ids: [4920], points: [[2793, 3188, 0]], confidence: manual, scattered: false}
+  # If the most gargle RNG then buy more lockpicks at Rogues' Den -- Martin Thwait
+  "93a8a928c1":
+    target: {name: "Martin Thwait", names: ["Martin Thwait"], kind: npc, ids: [3193], points: [[3051, 4974, 1]], confidence: manual, scattered: false}
+  # Buy Full Initiate & rebank at West Bank -- Sir Tiffy Cashien
+  "6240769299":
+    target: {name: "Sir Tiffy Cashien", names: ["Sir Tiffy Cashien"], kind: npc, ids: [4687, 8045, 11021, 8157], points: [[2997, 3373, 0]], confidence: manual, scattered: false}
+  # Buy a stew during the quest also from the Bartender [Kandarin Easy Diary] -- Bartender
+  "a105dbea91":
+    target: {name: "Bartender", names: ["Bartender"], kind: npc, ids: [1318], points: [[2692, 3496, 0]], confidence: manual, scattered: false}
+  # Buy an inventory of Garden Pies & 1 Fish Pie from Cooks Guild -- Romily Weaklax
+  "e3bfd4594a":
+    sellers: null
+    target: {name: "Romily Weaklax", names: ["Romily Weaklax"], kind: npc, ids: [6533], points: [[3143, 3449, 0]], confidence: manual, scattered: false}
+  # Buy 2x Rotten Tomato at Pelters' Veg Stall [Recipe for Disaster][Mournings End p -- Crate
+  "d53600f7ff":
+    target: {name: "Crate", names: ["Crate"], kind: object, ids: [20885], points: [[2604, 3100, 0]], confidence: manual, scattered: false}
+  # Buy 4x Buckets of Slime -- the charter boat at Port Phasmatys
+  "93a4eda3bb":
+    target: {"name": "Trader Crewmember", "names": ["Trader Crewmember"], "kind": "npc", "ids": [9318, 9330, 9342, 9354, 9366, 9378], "points": [[3701, 3502, 0], [3701, 3503, 0]], "confidence": "manual", "scattered": false}
+  # Sigli's task first first
+  "4fbf7f7db3": {"target": {"name": "Sigli the Huntsman", "names": ["Sigli the Huntsman"], "kind": "npc", "ids": [3924], "points": [[2660, 3649, 0]], "confidence": "manual", "scattered": false}}
+  # Sigmund's task Second
+  "5a65314ad0": {"target": {"name": "Sigmund The Merchant", "names": ["Sigmund The Merchant"], "kind": "npc", "ids": [3894], "points": [[2639, 3681, 0]], "confidence": "manual", "scattered": false}}
+  # Swenson's task third
+  "2df4a5e5c7": {"target": {"name": "Swensen the Navigator", "names": ["Swensen the Navigator"], "kind": "npc", "ids": [3925], "points": [[2647, 3660, 0]], "confidence": "manual", "scattered": false}}
+  # Do Olaf's and Manni's tasks together but before going back to Camelot to spin the wool for Olaf's task, progress Manni's task until you get the strang
+  "d775fe7a8d": {"target": {"name": "Olaf and Manni", "names": ["Olaf the Bard", "Manni the Reveller"], "kind": "npc", "ids": [802, 3920], "points": [[2673, 3684, 0], [2659, 3674, 0]], "confidence": "manual", "scattered": false}}
+  # Do Thorvald's task fourth
+  "300bf2bc20": {"target": {"name": "Thorvald the Warrior", "names": ["Thorvald the Warrior"], "kind": "npc", "ids": [3896], "points": [[2666, 3693, 0]], "confidence": "manual", "scattered": false}}
+  # Do Peer the Seer's task last.
+  "af2e5953dc": {"target": {"name": "Peer the Seer", "names": ["Peer the Seer"], "kind": "npc", "ids": [3895], "points": [[2634, 3668, 0]], "confidence": "manual", "scattered": false}}
+  # After you make the Greegree at Zooknook
+  "7a9d679e82": {"target": {"name": "Zooknock", "names": ["Zooknock"], "kind": "npc", "ids": [1442], "points": [[2805, 9145, 0]], "confidence": "manual", "scattered": false}}
+  # Complete RFD afterwards
+  "274e2ef5e1": {"target": {"name": "Door", "names": ["Door"], "kind": "object", "ids": [12348], "points": [[3207, 3217, 0]], "confidence": "manual", "scattered": false}}
+  # 70 Construction - Teak Logs from Kingdom. Use Butler in POH for planks. Mahogany homes until 70. 400-600 Oak Planks -> 50, 2,300 Teak Planks 50-70 (Th
+  "65e20475e1": {"target": {"name": "Amy", "names": ["Amy"], "kind": "npc", "ids": [7417], "points": [[2990, 3366, 0]], "confidence": "manual", "scattered": false}}
+  # 70 Herblore - Do as many herbruns/medium farming contracts as possible. Moons will bank quite alot of the XP
+  "f8e79aa0ff": {"target": {"name": "Guildmaster Jane", "names": ["Guildmaster Jane"], "kind": "npc", "ids": [8586, 8587], "points": [[1249, 3727, 0]], "confidence": "manual", "scattered": false}}
+  # 70 Farming - Should be completed passively.
+  "c8788ab8d6": {"target": {"name": "Guildmaster Jane", "names": ["Guildmaster Jane"], "kind": "npc", "ids": [8586, 8587], "points": [[1249, 3727, 0]], "confidence": "manual", "scattered": false}}
+  # 70 Hunter - Should be completed passively with BHRs.
+  "130052f71d": {"target": {"name": "Bird house", "names": ["Bird house"], "kind": "object", "ids": [30565, 30566], "points": [[3677, 3882, 0]], "confidence": "manual", "scattered": false}}
+  # Train Strength to 70 after 680,000 Defence Experience
+  "8b32954618": {"target": {"name": "Cave horror", "names": ["Cave horror"], "kind": "npc", "ids": [1047, 1048, 1049, 1050, 1051], "points": [[3777, 9449, 0]], "confidence": "manual", "scattered": false}}
+  # 78 Magic -> Boost to 83 and make a Barrows portal in POH
+  "0ddcdfedd6": {"target": {"name": "Portal space", "names": ["Portal space"], "kind": "object", "ids": [15406, 15407, 15408], "points": [], "confidence": "manual", "scattered": false}}
+  # While doing Perilous Moons you should hopefully bank and finish off 70 herblore if not already
+  "617d141e3b": {"target": {"name": "Neypotzli entrance", "names": ["Neypotzli entrance"], "kind": "object", "ids": [51375], "points": [[1439, 9600, 1]], "confidence": "manual", "scattered": false}}
+  # Drops wise we are ideally after 4 Zenyte Shards & 3 Tormented Synapses. On drop rate and including all other tasks, we will probably see 87 Slayer at
+  "62c4d70944": {"target": {"name": "Demonic gorilla", "names": ["Demonic gorilla"], "kind": "npc", "ids": [7144, 7145], "points": [[2072, 5651, 0]], "confidence": "manual", "scattered": false}}
+  # Excellent for many PvM encounters and you will use this to grind an Elder Maul over time. I would highly recommend the 2 alt red X method using a Bow
+  "d1f8783fc9": {"target": {"name": "Lizardman shaman", "names": ["Lizardman shaman"], "kind": "npc", "ids": [6766, 6767, 7744, 7745], "points": [[1424, 3700, 0]], "confidence": "manual", "scattered": false}}
+  # Collect 1 Sweetcorn -- the field in Outer Fortis, east of the nettles
+  "1383b1d521":
+    target: {name: "Sweetcorn", names: ["Sweetcorn"], kind: object, ids: [51829, 51830], points: [[1632, 3066, 0], [1632, 3070, 0], [1632, 3072, 0], [1632, 3073, 0], [1633, 3065, 0], [1633, 3067, 0], [1633, 3069, 0], [1633, 3071, 0], [1633, 3072, 0], [1634, 3064, 0], [1634, 3066, 0], [1634, 3067, 0], [1634, 3068, 0], [1634, 3069, 0], [1634, 3070, 0], [1634, 3071, 0], [1634, 3072, 0], [1634, 3073, 0], [1634, 3074, 0], [1635, 3065, 0], [1635, 3066, 0], [1635, 3067, 0], [1635, 3068, 0], [1635, 3069, 0], [1635, 3070, 0], [1635, 3071, 0], [1635, 3072, 0], [1635, 3073, 0], [1636, 3064, 0], [1636, 3065, 0], [1636, 3066, 0], [1636, 3067, 0], [1636, 3068, 0], [1636, 3069, 0], [1636, 3070, 0], [1636, 3071, 0], [1636, 3072, 0], [1636, 3073, 0], [1636, 3074, 0], [1637, 3065, 0], [1637, 3067, 0], [1637, 3068, 0], [1637, 3069, 0], [1637, 3070, 0], [1637, 3071, 0], [1637, 3072, 0], [1637, 3073, 0], [1637, 3074, 0], [1637, 3075, 0], [1638, 3064, 0], [1638, 3066, 0], [1638, 3067, 0], [1638, 3068, 0], [1638, 3069, 0], [1638, 3070, 0], [1638, 3071, 0], [1638, 3072, 0], [1638, 3073, 0], [1638, 3074, 0], [1639, 3065, 0], [1639, 3066, 0], [1639, 3067, 0], [1639, 3068, 0], [1639, 3069, 0], [1639, 3070, 0], [1639, 3071, 0], [1639, 3072, 0], [1639, 3073, 0], [1639, 3074, 0], [1639, 3075, 0], [1640, 3064, 0], [1640, 3066, 0], [1640, 3067, 0], [1640, 3068, 0], [1640, 3070, 0], [1640, 3071, 0], [1640, 3072, 0], [1640, 3073, 0], [1640, 3074, 0], [1641, 3064, 0], [1641, 3065, 0], [1641, 3066, 0], [1641, 3067, 0], [1641, 3068, 0], [1641, 3069, 0], [1641, 3070, 0], [1641, 3071, 0], [1641, 3072, 0], [1641, 3073, 0], [1641, 3075, 0], [1642, 3063, 0], [1642, 3064, 0], [1642, 3065, 0], [1642, 3066, 0], [1642, 3067, 0], [1642, 3068, 0], [1642, 3070, 0], [1642, 3071, 0], [1642, 3072, 0], [1642, 3073, 0], [1642, 3074, 0], [1643, 3064, 0], [1643, 3065, 0], [1643, 3066, 0], [1643, 3067, 0], [1643, 3068, 0], [1643, 3069, 0], [1643, 3070, 0], [1643, 3071, 0], [1643, 3072, 0], [1643, 3073, 0], [1643, 3075, 0], [1644, 3063, 0], [1644, 3065, 0], [1644, 3066, 0], [1644, 3067, 0], [1644, 3068, 0], [1644, 3069, 0], [1644, 3070, 0], [1644, 3071, 0], [1644, 3072, 0], [1644, 3073, 0], [1644, 3074, 0], [1645, 3064, 0], [1645, 3065, 0], [1645, 3066, 0], [1645, 3067, 0], [1645, 3068, 0], [1645, 3069, 0], [1645, 3070, 0], [1645, 3071, 0], [1645, 3072, 0], [1645, 3073, 0], [1645, 3075, 0], [1646, 3063, 0], [1646, 3064, 0], [1646, 3065, 0], [1646, 3066, 0], [1646, 3067, 0], [1646, 3068, 0], [1646, 3069, 0], [1646, 3070, 0], [1646, 3071, 0], [1646, 3072, 0], [1646, 3073, 0], [1646, 3074, 0], [1647, 3064, 0], [1647, 3065, 0], [1647, 3066, 0], [1647, 3067, 0], [1647, 3068, 0], [1647, 3069, 0], [1647, 3070, 0], [1647, 3071, 0], [1647, 3072, 0], [1647, 3073, 0], [1647, 3075, 0], [1648, 3063, 0], [1648, 3065, 0], [1648, 3066, 0], [1648, 3067, 0], [1648, 3068, 0], [1648, 3069, 0], [1648, 3070, 0], [1648, 3071, 0], [1648, 3072, 0], [1648, 3073, 0], [1648, 3074, 0], [1649, 3064, 0], [1649, 3065, 0], [1649, 3066, 0], [1649, 3067, 0], [1649, 3068, 0], [1649, 3069, 0], [1649, 3070, 0], [1649, 3071, 0], [1649, 3072, 0], [1649, 3073, 0], [1649, 3074, 0], [1650, 3063, 0], [1650, 3065, 0], [1650, 3067, 0], [1650, 3069, 0], [1650, 3071, 0], [1650, 3072, 0], [1650, 3073, 0], [1651, 3064, 0], [1651, 3066, 0], [1651, 3068, 0], [1651, 3070, 0]], confidence: manual, scattered: true}
+  # Enter the Guildmaster Apatura's building and go up both ladders -- the ladders, not Apatura
+  "e03782f0a1":
+    target: {name: "Ladder", names: ["Ladder"], kind: object, ids: [52614], points: [[1552, 3033, 0]], confidence: manual, scattered: false}
   # Head West and pick 2 Nettles [Ghost's Ahoy][Skippy & The Mogres] -- Outer Fortis
   "56a948d81c":
     target: {name: "Nettles", names: ["Nettles"], kind: object, ids: [1181, 5253, 5254, 5255, 5256, 5257, 5258], points: [[1618, 3083, 0], [1615, 3082, 0], [1618, 3081, 0], [1615, 3080, 0], [1620, 3079, 0], [1616, 3077, 0], [1624, 3077, 0], [1619, 3076, 0], [1622, 3075, 0], [1619, 3074, 0], [1623, 3074, 0], [1619, 3072, 0], [1621, 3071, 0], [1624, 3071, 0]], confidence: manual, scattered: true}
@@ -1432,7 +1495,7 @@ steps:
     target: {name: "Crumbling wall", names: ["Crumbling wall"], kind: object, ids: [24222], points: [[2936, 3356, 0]], confidence: manual, scattered: false}
   # Head north-east to the Gem Store & buy 9x Uncut Sapphire, 10x Uncut Emerald, and as many U -- Toci's Gem Store
   "381733ed40":
-    target: {name: "Gem Store", names: ["Gem Store"], kind: place, ids: [], points: [[1430, 2975, 0]], confidence: manual, scattered: false}
+    target: {name: "Toci", names: ["Toci"], kind: npc, ids: [13915], points: [[1430, 2975, 0]], confidence: manual, scattered: false}
   # Bank at East Bank -- as other steps at this bank
   "d3faaaf8ce":
     target: {name: "Varrock East", names: ["Varrock East"], kind: place, ids: [], points: [[3254, 3420, 0]], confidence: manual, scattered: false}

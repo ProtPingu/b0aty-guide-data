@@ -1,6 +1,8 @@
 # Buttons of the game's own menus to ring while a step is current, by RuneLite's name for them in
 # InterfaceID. For what a menu makes or builds, see makes.yaml.
 buttons:
+  # Logout or hop worlds to leave the Trawler after finishing the diary step
+  "0e54c238bc": ["Logout.WORLD_SWITCHER", "Logout.LOGOUT_BUTTONS"]
   # Make a Workshop
   "b904cfa14c": ["PohOptions.BUILD_MODE_ON", "PohAddRoom.WORKSHOP"]
   # Use the building mode to move all the rooms away

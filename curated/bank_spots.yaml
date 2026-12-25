@@ -1,0 +1,161 @@
+# Which bank a step means, when the guide says no more than "Bank South and Deposit all".
+#
+# Bank tiles are Shortest Path's bank table (BSD-2, see NOTICE.md): one place to stand per bank.
+# near: the ones any step without a named bank may be sent to; the nearest to the player is picked in
+#   game. Left out: guilds and banks behind a skill or quest of their own that lie next to open ground,
+#   the Wilderness, Ferox Enclave, player-built and instanced ones.
+# only: banks used by name alone, for the steps below.
+# A step that already says where it is done (done_when.yaml, at) is sent to that tile, and one that
+# only names a town to the bank nearest that town, without a row here.
+near:
+  "Al Kharid": [3269, 3167, 0]
+  "Aldarin": [1399, 2928, 0]
+  "Arceuus": [1635, 3741, 0]
+  "Ardougne South": [2655, 3283, 0]
+  "Ardougne North": [2618, 3332, 0]
+  "Auburnvale": [1416, 3356, 0]
+  "Barbarian Outpost": [2536, 3573, 0]
+  "Blast Furnace": [1948, 4957, 0]
+  "Cam Torum": [1454, 9567, 1]
+  "Canifis": [3512, 3481, 0]
+  "Castle Wars": [2443, 3083, 0]
+  "Catherby": [2810, 3441, 0]
+  "Draynor Village": [3092, 3243, 0]
+  "Edgeville": [3096, 3494, 0]
+  "Emir's Arena": [3382, 3269, 0]
+  "Etceteria": [2620, 3895, 0]
+  "Falador East": [3013, 3355, 0]
+  "Falador West": [2947, 3368, 0]
+  "Fortis east bank": [1780, 3094, 0]
+  "Fortis west bank": [1648, 3118, 0]
+  "Fossil Island Museum Camp": [3741, 3805, 0]
+  "Fossil Island Shipwreck": [3768, 3899, 0]
+  "Fossil Island Volcano": [3819, 3809, 0]
+  "Giants' Foundry": [3374, 11493, 0]
+  "Grand Exchange": [3167, 3489, 0]
+  "Hosidius": [1748, 3599, 0]
+  "Hosidius Sand Crabs": [1719, 3465, 0]
+  "Hunter Guild": [1542, 3040, 0]
+  "Jatizso": [2417, 3801, 0]
+  "Keldagrim": [2838, 10207, 0]
+  "Kourend Castle": [1612, 3681, 2]
+  "Land's End": [1512, 3421, 0]
+  "Lletya": [2352, 3162, 0]
+  "Lovakengj": [1526, 3740, 0]
+  "Lovakengj 2": [1436, 3834, 0]
+  "Lumbridge Castle": [3209, 3220, 2]
+  "Lunar Isle": [2098, 3919, 0]
+  "Mistrock": [1382, 2866, 0]
+  "Mor Ul Rek": [2543, 5141, 0]
+  "Mor Ul Rek 2": [2445, 5180, 0]
+  "Mos Le'Harmless": [3680, 2982, 0]
+  "Motherlode Mine": [3760, 5666, 0]
+  "Mount Karuulm": [1324, 3824, 0]
+  "Mount Quidamortem": [1254, 3571, 0]
+  "Nardah": [3427, 2893, 0]
+  "Neitiznot": [2338, 3807, 0]
+  "Port Khazard": [2661, 3162, 0]
+  "Port Phasmatys": [3690, 3466, 0]
+  "Port Piscarilius": [1804, 3790, 0]
+  "Prifddinas": [3295, 6059, 0]
+  "Prifddinas 2": [3256, 6109, 0]
+  "Rogues' Den": [3040, 4969, 1]
+  "Ruins of Unkah": [3156, 2835, 0]
+  "Seers' Village": [2727, 3493, 0]
+  "Shantay Pass": [3308, 3120, 0]
+  "Shayzien": [1487, 3594, 0]
+  "Shayzien Encampment": [1486, 3646, 0]
+  "Shilo Village": [2853, 2954, 0]
+  "Sophanem": [2800, 5169, 0]
+  "Tal Teklan": [1243, 3121, 0]
+  "Temple of the Eye": [3618, 9473, 0]
+  "Tree Gnome Stronghold": [2446, 3424, 1]
+  "Tree Gnome Stronghold 2": [2448, 3482, 1]
+  "Varrock East": [3254, 3420, 0]
+  "Varrock West": [3185, 3440, 0]
+  "Void Knights' Outpost": [2667, 2653, 0]
+  "Wintertodt Camp": [1640, 3944, 0]
+  "Yanille": [2613, 3092, 0]
+  "Zanaris": [2381, 4458, 0]
+only:
+  "Farming Guild": [1253, 3741, 0]
+  "Ferox Enclave": [3130, 3631, 0]
+steps:
+  # Bank South and Deposit all
+  "e22b15d474": "Aldarin"
+  # Withdraw: 28x Red Eclipse
+  "ee21da1ca7": "Aldarin"
+  # Deposit all in the bank chest
+  "f664c6d0ab": "Hunter Guild"
+  # Deposit all.
+  "76fb593638": "Hunter Guild"
+  # Withdraw: Coins.
+  "52f8badf9f": "Hunter Guild"
+  # Deposit all at Bank Chest
+  "4466f81dc0": "Port Khazard"
+  # Withdraw: Coins (1 Inventory Spot)
+  "9316f7a11a": "Port Khazard"
+  # Deposit Inventory
+  "e948386515": "Port Khazard"
+  # Withdraw: Mind Runes, Coins, 1x Logs, Jug of Water, 5x Wines, (9 Inventory spots)
+  "95af4c9b87": "Port Khazard"
+  # Bank at Ardougne North bank. Deposit all.
+  "abc6277e02": "Ardougne North"
+  # Withdraw: 4x Wines, Poisoned Sheep feed (5 Inventory Slots)
+  "69256e95b0": "Ardougne North"
+  # Deposit all
+  "7673ce2d62": "Barbarian Outpost"
+  # Bank west and deposit all
+  "3a05ee84c0": "Tree Gnome Stronghold 2"
+  # Withdraw: House Teleport, Coins, Mind Runes, Rope, Bark sample, Barcrawl Card, Translation
+  "35c2a4bbe1": "Tree Gnome Stronghold 2"
+  # Bank and deposit inventory
+  "3371040a18": "Tree Gnome Stronghold 2"
+  # Withdraw: 20x Ball of Wool, Mind Runes, Ghosts Skull, 4x Wine (26 Inventory Slots with an
+  "124a004fbd": "Tree Gnome Stronghold 2"
+  # Bank all Bread at South Bank
+  "0fe2cca54c": "Ardougne South"
+  # Deposit All
+  "4ce70b4860": "Draynor Village"
+  # Withdraw: barcrawl Card, Coins, Enchanted Scroll, Enchanted Quill (4 Inventory Slots)
+  "698d39e9f9": "Draynor Village"
+  # Bank the seeds and steel axe at the Draynor Bank
+  "f829b4a59d": "Draynor Village"
+  # Bank the fish
+  "7ab1b91c9b": "Lovakengj"
+  # Bank West side of the Square and deposit everything
+  "5b9c678cda": "Hosidius"
+  # Withdraw: Coins, Enchanted Quill, Enchanted Scroll, Stew, Pickaxe, Chronicle, Axe, Tinderb
+  "90656ec19d": "Hosidius"
+  # Bank these at Piscarllius
+  "88465cf48f": "Port Piscarilius"
+  # Bank and deposit all
+  "756bf79c93": "Mor Ul Rek 2"
+  # Withdraw: Coins, Chronicle, Barcrawl Card, all Wines
+  "3044bb563b": "Mor Ul Rek 2"
+  # Bank at Camelot Bank. Deposit All
+  "c92d767f9f": "Seers' Village"
+  # Withdraw: Food, 4 Flax
+  "0b27c0293d": "Seers' Village"
+  # Withdraw at Varrock east bank: Plague Sample, Touch Paper. Bank the bows
+  "9722f4dc74": "Varrock East"
+  # Bank and Deposit steel and black platebody and grab a fly fishing rod + feathers
+  "1626004298": "Varrock East"
+  # Bank Everything at East Bank
+  "72b06edf64": "Falador East"
+  # Withdraw: Rogue Outfit, Few food, Seedbox, Garden Pie
+  "7edec1b4b3": "Farming Guild"
+  # Bank: Necklace Mould, Necklace of Passage, Bone Crossbow & Bolts
+  "d81008bfcd": "Ferox Enclave"
+  # Withdraw: Ogre Bow, Ball of Wool, Ogre Arrows, Pickaxe, Dramen Staff, Ardy Cloak, Red/Blue
+  "30bc86bb0b": "Ferox Enclave"
+  # Bank at West bank and withdraw Food for Melzar's Maze
+  "60ac74fa59": "Varrock West"
+  # Return to Ardougne & deposit the Pineapples & bones in the South Bank
+  "f09af68477": "Ardougne South"
+  # When making the Sigil: Bank vial and pestle and mortar & Withdraw more food for boss fight
+  "19c31e964d": "Nearest"
+  # Once you have Masterthief Armband, Fire Feather & Lava Eel
+  "58dcc005d2": "Varrock West"
+  # Head North and bank, withdrawing 27 Teak Logs
+  "8dcc808fdf": "Auburnvale"

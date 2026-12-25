@@ -39,7 +39,7 @@ def test_every_minigame_is_one_the_menu_has():
 
 def test_no_minigame_teleport_is_missed():
     says = {i for i, s in STEPS.items() if re.search(r"minigames? teleport", s["text"], re.I) and not s.get("tip")}
-    marked = {i for i, s in STEPS.items() if s.get("minigame")}
+    marked = {i for i, s in STEPS.items() if s.get("minigame") and not s.get("tip")}
     # The first only says where the last such teleport set you down.
     assert says - marked == {"3fff52c3f6"}
     assert marked <= says

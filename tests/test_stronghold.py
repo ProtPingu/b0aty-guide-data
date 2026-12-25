@@ -48,6 +48,10 @@ STANDS = {
     40476: [(2205, 2857, 1, 3), (2013, 5929, 1, 3)],
     # Varrock Castle's kitchen. The drain is 2843 on the map, which turns into these two.
     7837: [(2804, 3464, 1, 1)], 26181: [(2817, 3444, 1, 1)],
+    # Apatura's two ladders, one above the other; the crystal chest in Taverley.
+    52614: [(1552, 3033, 1, 1), (1557, 3034, 1, 1)], 172: [(2914, 3452, 1, 1)],
+    # On top of Aldarin's windmill; the wiki's map, since its id changes with what is in it.
+    55063: [(1396, 2892, 1, 1)], 55064: [(1396, 2892, 1, 1)],
     7422: [(3224, 3494, 1, 2)], 11789: [(3218, 3496, 2, 2)], 11793: [(3218, 3496, 2, 2)],
     17423: [(3225, 3496, 1, 1)], 17424: [(3225, 3496, 1, 1)],
     # The levers to the deep Wilderness: Edgeville, the Wilderness end and Ardougne. Its many faces share a tile.

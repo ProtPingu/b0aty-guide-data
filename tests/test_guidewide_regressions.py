@@ -45,7 +45,10 @@ def test_every_shipped_helper_and_diary_branch_survives_merge_and_emit():
     # matched to their folders, and steps declared in a quest's subfolders or
     # reached through a dotted field (Path of Glouphrie) became visible.
     # Revision 15438092 adds Clock Tower, Pandemonium and The Writing's on the Wall.
-    assert result['instructions'] == 15079
+    #
+    # 15079 -> 15373 on 2026-12-26: the puzzles Quest Helper solves on screen, press by press,
+    # and the bits of its instructions that were words alone; quest_marks.yaml, quest_puzzles.py.
+    assert result['instructions'] == 15373
 
 
 def test_inventory_detects_lost_nested_branches_not_just_total_counts():
@@ -94,17 +97,24 @@ def test_inventory_interaction_metadata_survives_stage_join_exactly():
     actions = json.loads((ROOT / 'build/inventory_actions.json').read_text(encoding='utf-8'))
     found = 0
     from pipeline.merge_curated import quest_drops, quest_item_highlights
+    # Rung by hand where the sentence names nothing Quest Helper marks; quest_marks.yaml.
+    by_hand = {tuple(sorted({i for ids in row["ring"].values() for i in ids}))
+               for rows in yaml.safe_load((ROOT / "curated/quest_marks.yaml").read_text(encoding="utf-8"))["marks"].values()
+               for row in rows.values() if row.get("ring")}
+    # The thirteen dolmens of While Guthix Sleeps, brewed one by one and then used together.
+    by_hand.add(tuple(range(29539, 29552)))
     drops = quest_drops(ROOT / 'curated')
     for _, _, node in every_instruction(guide):
         # The stage's table, the step's own items its sentence says to use, what
         # Quest Helper marks highlighted, and what it says to drop.
         expected = quest_item_highlights(node, actions['questActions'], drops)
-        assert node.get('inventoryHighlightIds', []) == (expected or [])
+        found_ids = node.get('inventoryHighlightIds', [])
+        assert found_ids == (expected or []) or not expected and tuple(found_ids) in by_hand, node['text']
         found += bool(expected)
     assert found > 0
     # Steps read by hand replace the build's reading of the sentence.
-    by_hand = yaml.safe_load((ROOT / 'curated/item_use.yaml').read_text(encoding='utf-8'))['steps']
+    used = yaml.safe_load((ROOT / 'curated/item_use.yaml').read_text(encoding='utf-8'))['steps']
     for section in guide['sections']:
         for step in section['steps']:
-            if not (by_hand.get(step['id']) or {}).get('highlight'):
+            if not (used.get(step['id']) or {}).get('highlight'):
                 assert step.get('inventoryAction') == actions['actions'].get(step['id'])

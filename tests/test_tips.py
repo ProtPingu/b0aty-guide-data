@@ -19,7 +19,8 @@ def steps():
 def test_a_tip_is_never_something_the_game_can_check(steps):
     for step in steps:
         if step.get("tip"):
-            assert step["kind"] == "step"
+            # A video, a safespot, or what to take on a trip already under way.
+            assert step["kind"] in ("step", "note", "trailing-note")
             assert not [key for key in WAITS_FOR_THE_PLAYER if step.get(key)], step["text"]
 
 

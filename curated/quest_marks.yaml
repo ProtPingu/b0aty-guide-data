@@ -1,0 +1,161 @@
+# What to mark for the quest instructions Quest Helper gives words but nothing to point at,
+# such as "Solve the dice challenge." Keyed by quest, then by the instruction's exact text.
+#
+# Ids and tiles are from the instructions next to it in the same Quest Helper quest (BSD-2, see
+# NOTICE.md) or RuneLite's id lists, and were checked against the game map.
+#
+# kind: npc or object. ids, point: who or what, and where. all: true marks every match, for a
+#   thing that is one of several. ring: items to ring in the inventory, by the word to put on them.
+# items: things to pick up or have. widgets: buttons, by RuneLite's InterfaceID name.
+# worn: items to take off, marked in the worn equipment.
+# puzzle: one of the solvers in pipeline/quest_puzzles.py, which marks the next thing to click.
+# text: words for an instruction that has none; its key is then "".
+# from: branches. The marks of its own first branch, for a line that is only the words around them.
+# A text ending in * is the beginning of a longer one.
+# waits: nothing to click and nowhere to go. A cutscene, or a clock running.
+waits:
+  akingdomdivided: ["Watch the cutscene.", "Watch cutscene.", "Watch the final cutscene."]
+  fairytaleiicureaqueen: ["Wait 5 minutes."]
+  kingsransom: ["Wait for the jury to reach their verdict."]
+  observatoryquest: ["Watch the cutscene."]
+  pandemonium: ["Watch the salvaging cutscene."]
+  templeoftheeye: ["Experience the vision."]
+  thefinaldawn: ["Watch the cutscene with Ennius."]
+  thepathofglouphrie: ["Watch the cutscene."]
+marks:
+  akingdomdivided:
+    "Solve the wall panel puzzle.": {kind: object, ids: [41822], point: [1672, 3579, 0]}
+    "Solve the statue puzzle.": {kind: object, ids: [41842, 41844, 41846, 41848, 41850], point: [1776, 3682, 0], all: true}
+  atailoftwocats:
+    "You now need to wait 15-35 minutes for the potatoes to grow.": {kind: object, ids: [9399], point: [2919, 3562, 0]}
+  betweenarock:
+    "Talk to the Dwarven Engineer in west Keldagrim.": {kind: npc, ids: [4893], point: [2870, 10199, 0]}
+  cabinfever:
+    "Hop worlds so that the chest resets.": {widgets: [Logout.WORLD_SWITCHER, ToplevelOsrsStretch.STONE10, ToplevelPreEoc.STONE10]}
+  clocktower:
+    "Place the red cog on the peg on the ground floor.": {kind: object, ids: [29], point: [2568, 3243, 0], ring: {Use: [23]}}
+    "Talk to Brother Kojo in the Clock Tower for your reward.": {kind: npc, ids: [3606], point: [2570, 3245, 0]}
+  creatureoffenkenstrain:
+    "Go back to the first floor of the castle and talk to Dr. Fenkenstrain.": {kind: npc, ids: [1269], point: [3551, 3548, 0]}
+  deathontheisle:
+    "": {kind: object, ids: [54715], point: [1477, 2927, 0], text: "Enter the theatre through the backstage entrance."}
+  dreammentor:
+    "Take the marked items out of the bank.": {puzzle: cyrisus, widgets: [DreamArmour.BANK_LAYER]}
+  eadgarsruse:
+    "Get some climbing boots or 12 coins.": {items: [{name: "Climbing boots or 12 coins", ids: [3105, 995]}], kind: npc, ids: [4094], point: [2820, 3555, 0]}
+  enlightenedjourney:
+    "Navigate the balloon.": {puzzle: balloon, widgets: [ZepInterfaceSide.ZEP_BTN_RELAX]}
+  fairytaleiicureaqueen:
+    "Wait for a star flower to appear.": {kind: object, ids: [1857], point: [2070, 4841, 0], all: true}
+  hazeelcult:
+    "Turn the valves near the cave to direct the underground water.": {kind: object, ids: [2844, 2845, 2846, 2847, 2848], point: [2562, 3247, 0], all: true}
+  kingsransom:
+    "Get a lockpick or runes for telegrab. Talking to the knights in the room can give you a lockpick.": {kind: npc, ids: [4350, 4351, 4352, 4341], all: true}
+  legendsquest:
+    "Swing the bullroarer until Gujuo appears.": {ring: {Swing: [716]}}
+    "Swing the Bullroarer until Gujuo appears.": {ring: {Swing: [716]}}
+    "Return to the surface. Teleporting out will evaporate the water but the pool above ground is restored and can be used.": {kind: object, ids: [2903], point: [2773, 9342, 0]}
+  lunardiplomacy:
+    "Complete the numbers challenge.": {puzzle: numbers, kind: npc, ids: [779]}
+    "Complete the mimic challenge.": {puzzle: mimic, kind: npc, ids: [784]}
+    "Solve the dice challenge.": {puzzle: dice, kind: npc, ids: [783], point: [1737, 5068, 2]}
+    "Chop 20 logs and deposit them in the log pile.": {kind: object, ids: [16604, 15585, 15586], point: [1760, 5113, 2], all: true}
+    "Race to the end of the course to win!": {point: [1785, 5109, 2]}
+  merlinscrystal:
+    "Return to Catherby.": {kind: npc, ids: [3199], point: [2797, 3440, 0]}
+  monkeymadnessi:
+    "Teleport out to prepare to make the amulet. You'll want some food, prayer potions, antipoisons, the mould and the enchanted bar.": {widgets: [MagicSpellbook.TELEPORT_HOME_STANDARD]}
+    "Teleport out to prepare for a dangerous portion. You'll want energy/stamina potions, food and prayer potions.": {widgets: [MagicSpellbook.TELEPORT_HOME_STANDARD]}
+    "Kill the Jungle Demon. Use Protect from Magic and keep your distance to kill it safely.": {kind: npc, ids: [1443]}
+    "Prepare to fight the Jungle Demon. Once you're ready, equip the 10th squad sigil.": {ring: {Wear: [4035]}}
+  monkeymadnessii:
+    "Roam around with Nieve killing the gorillas within the Gnome Stronghold. If you lose Nieve, you can get her again from the Grand Tree.": {kind: npc, ids: [7097], all: true}
+  mourningsendpartii:
+    "You need to get a Death Talisman. Buy one, or talk to the dwarf at the Death Altar to help him collect 50 items for one.": {kind: npc, ids: [4010, 6184]}
+    "You haven't placed a blue crystal in the blue room. Place one there to continue.": {kind: object, ids: [9960], point: [1915, 4613, 1], ring: {Use: [6644]}}
+  murdermystery:
+    "Disprove the suspect's alibi by checking the thing they claimed to clean.": {from: branches}
+    "Compare prints with the suspect.": {ring: {Use: [1816, 1817, 1818, 1819, 1820, 1821, 1822]}}
+    "Use flypaper on the suspect's item.": {ring: {Use: [1797, 1799, 1801, 1803, 1805, 1807, 1811]}}
+    "Search the suspect's barrel.": {kind: object, ids: [2656, 2657, 2658, 2659, 2660, 2661], point: [2735, 3579, 0], all: true}
+  onesmallfavour:
+    "Use 2 guams, a marrentill and a harralander on the cup.": {ring: {Use: [249, 251, 255, 4460, 4464, 4466, 4468, 4470, 4472, 4474, 4476, 4478, 4480, 4482]}}
+  pandemonium:
+    "": {kind: object, ids: [59829], text: "Board your vessel."}
+  recipefordisasterlumbridgeguide:
+    "Talk to Traiborn and complete his tests to enchant the ingredients.": {kind: npc, ids: [5081]}
+  recruitmentdrive:
+    "Use a vial of Gypsum on the tin in your inventory.": {ring: {Use: [5579, 5592]}}
+    "Use a vial of liquid on the tin in your inventory.": {ring: {Use: [5582, 5592]}}
+    "Press Continue and do nothing. Sir Tinley will eventually talk to you and let you pass.": {kind: npc, ids: [4683]}
+    "Drop the Chicken on the west side from your equipped items.": {worn: [5609]}
+    "Drop the Chicken on the east side from your equipped items.": {worn: [5609]}
+    "Drop the Fox on the west side from your equipped items.": {worn: [5608]}
+    "Drop the Grain on the west side from your equipped items.": {worn: [5607]}
+    "NONE": {text: "Solve the door combination lock using the hints from Sir Ren Itchood.", widgets: [18677807, 18677808, 18677809, 18677810, 18677811, 18677812, 18677813, 18677814]}
+  regicide:
+    "Navigate the maze, or use the shortcut to the south with 50 Thieving.": &maze {kind: object, ids: [3268], point: [2404, 9620, 0]}
+    "Cross the grid by trial and error. The correct path is the same as it was during Underground Pass.": &grid {kind: object, ids: [3337]}
+    "Use the oily cloth on an arrow.": {ring: {Use: [882, 884, 886, 888, 890, 892, 1485]}}
+  romeojuliet:
+    "": {kind: npc, ids: [5037], point: [3211, 3422, 0], text: "Bring the letter to Romeo in Varrock Square."}
+  rumdeal:
+    "Wait 5 minutes for the blindweed to grow.": {kind: object, ids: [10096], point: [2163, 5070, 0]}
+  scrambled:
+    "Rotate the piece until you're prompted to move it to the correct spot. The square of the egg piece and the square marking the correct spot need to roughly line up.": {widgets: [Jigsaw.PIECES]}
+  shadowofthestorm:
+    "Unequip Darklight to complete the quest!": {worn: [6746]}
+  shadowsofcustodia:
+    "Talk to citizens of Auburnvale about the missing people.": {kind: npc, ids: [14208, 14660, 14212, 14656], point: [1394, 3354, 0], all: true}
+  sheepherder:
+    "Pick up the bones.": {items: [{name: "Sheep bones", ids: [280, 281, 282, 283]}]}
+  shieldofarravphoenixgang:
+    "Trade one of your certificate halves for the other half with another player. If you cannot trade, use the certificate on them to drop it at their feet. They can do the same for you.": {ring: {Use: [11173]}}
+  songoftheelves:
+    "Solve the pillar puzzle.": {tiles: [[2600, 9909, 0], [2600, 9911, 0], [2600, 9913, 0], [2607, 9909, 0], [2607, 9911, 0], [2607, 9913, 0]]}
+  taibwowannaitrio:
+    "Cook the karambwan for a poison karambwan. Note you may fail this and need to try again.": {ring: {Use: [3142]}}
+    "Fish raw Karambwan next to Tiadeche with a loaded vessel or buy them from the GE.": {kind: npc, ids: [4712, 4713], point: [2900, 3118, 0]}
+    "Pick up the vessel you dropped.": {items: [{name: "Karambwan vessel", ids: [3157]}]}
+  templeofikov:
+    "Get the boots of lightness in the north east corner.": {items: [{name: "Boots of lightness", ids: [88]}]}
+  templeoftheeye:
+    "Work out the correct order to activate the runes through trial and error.": {kind: object, ids: [43768, 43769, 43770, 43771, 43772, 43773], point: [3039, 4832, 0], all: true}
+    "Enter the Temple of the Eye.": {kind: object, ids: [43765], point: [3104, 9574, 0]}
+    "Debrief with Wizard Persten and the apprentices.": {kind: npc, ids: [11439], point: [2400, 5667, 0]}
+    "Listen to the Great Guardian.": {kind: npc, ids: [11403]}
+  theeyesofglouphrie:
+    "Insert and swap discs to make the sum indicated on the machine.": {kind: object, ids: [17282, 17283], point: [2390, 9826, 0], all: true}
+  thefeud:
+    "Kill the Menaphite Thug. You can safespot him inside the tent by using a chair, if he's not spawned then talk to the Menaphite Leader again.": {kind: npc, ids: [3551, 3547]}
+    "Kill the Bandit Champion, you can safe spot him with the stool. If he's not spawned then talk to the Bandit Leader again.": {kind: npc, ids: [738, 733]}
+  thefinaldawn:
+    "Look at the pillar in the middle of the room.*": {kind: object, ids: [56679], point: [1330, 9446, 1]}
+  thegreatbrainrobbery:
+    "Return to Harmony": {kind: npc, ids: [550], point: [3681, 2963, 0]}
+    "Talk to Dr. Fenkenstrain in the Harmony Windmill basement.": {kind: npc, ids: [550], point: [3681, 2963, 0]}
+  theheartofdarkness:
+    "Open the chest using the code from the book.": {kind: object, ids: [54376, 54374], point: [1638, 3217, 1], all: true}
+  thepathofglouphrie:
+    "Get to Yewnock's storeroom.": {kind: object, ids: [49620, 49619], point: [2608, 4451, 0]}
+  thetouristtrap:
+    "Mine 15 rocks to be able to leave.": {kind: object, ids: [2704], point: [3284, 9433, 0], all: true}
+  thewritingsonthewall:
+    "": {from: branches}
+    "Close out of the spooky text!": {widgets: [WotwWallHideout.CLOSE]}
+  throneofmiscellania:
+    "Use the blow kiss emote next to Prince Brand": {kind: npc, ids: [3666], point: [2502, 3852, 1], emote: 721}
+    "Use the Clap emote next to Prince Brand": {kind: npc, ids: [3666], point: [2502, 3852, 1], emote: 711}
+    "Blow kiss emote next to Princess Astrid.": {kind: npc, ids: [3667], point: [2502, 3867, 1], emote: 721}
+    "Dance in Princess Astrid's room.": {kind: npc, ids: [3667], point: [2502, 3867, 1], emote: 710}
+    "": {kind: npc, ids: [3936], point: [2629, 3693, 0], text: "Return to Miscellania and get support from the subjects."}
+  trollstronghold:
+    "Get some climbing boots or 12 coins, and prepare for fighting Dad and the Troll General. Both can be safe spotted by ranged/mage.": {items: [{name: "Climbing boots or 12 coins", ids: [3105, 995]}], kind: npc, ids: [4094], point: [2820, 3555, 0]}
+  undergroundpass:
+    "Cross the grid by trial and error. Keep health above 15, and remember the path for Regicide.": *grid
+    "Take the first orb of light.": {kind: object, ids: [37326]}
+    "Navigate the maze, or use the shortcut to the south with 50 Thieving.": *maze
+  whileguthixsleeps:
+    "Equip either a full set of elite black knight or the squall outfit.": {ring: {Wear: [29560, 29562, 29564, 29566, 29568, 29570]}}
+    # Quest Helper's own fallback line, shown because its statue puzzle did not survive the build.
+    "Broken step state.": {puzzle: dolmens, kind: npc, ids: [13575, 13576], ring: {Use: [2958]}, text: "Use the druid pouch on nearby druid spirits for herblore ingredients."}

@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 
 from pipeline.audit import every_instruction
-from pipeline.merge_curated import attach_diary_dialogue, choose_sides, fill_missing_ids
+from pipeline.merge_curated import attach_diary_dialogue, attach_quest_marks, choose_sides, fill_missing_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -55,7 +55,10 @@ def inventory(guide, annotated, reference):
     # Ids the extract could only name are added too, and those exactly.
     expected_helpers = copy.deepcopy(reference['quests'])
     with gzip.open(ROOT / 'pinned/ids.json.gz', 'rt', encoding='utf-8') as stream:
-        fill_missing_ids(expected_helpers, json.load(stream))
+        ids = json.load(stream)
+        fill_missing_ids(expected_helpers, ids)
+    # Marks for what Quest Helper says in words alone: from their own table, and only those.
+    attach_quest_marks({key: expected_helpers[key] for key in guide['questHelpers']}, ROOT / 'curated', ids['interface'])
     choose_sides({'sections': [{'steps': [{'merged': s} for s in steps]}],
                   'questHelpers': expected_helpers})
 

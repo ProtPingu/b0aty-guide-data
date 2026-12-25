@@ -1652,6 +1652,67 @@ def attach_inventory_interactions(value, actions, drops=None):
             attach_inventory_interactions(child, actions, drops)
 
 
+def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
+    """Something to point at for the instructions Quest Helper gives words alone; see quest_marks.yaml.
+
+    Only a record with nothing marked is touched, so Quest Helper's own marks always win and a row
+    whose instruction has since gained some is reported rather than quietly ignored.
+    """
+    from quest_puzzles import SOLVERS, emote
+
+    marks = ("ids", "point", "widgets", "tiles", "inventoryHighlightIds", "inventoryLabels",
+             "widgetPuzzles", "combinationLocks", "dialogue", "items")
+    worn = [i for name, i in interfaces.items() if re.fullmatch(r"Wornitems\.SLOT\d+", name)]
+    count, unused = 0, []
+
+    def widget(name):
+        return {"interface": name if isinstance(name, int) else interfaces[name]}
+
+    def give(record: dict, row: dict) -> None:
+        if row.get("from") == "branches":
+            first = next(b for b in record["whenIn"] if b.get("ids") or b.get("point"))
+            row = {k: first[k] for k in ("kind", "ids", "point", "text") if first.get(k)}
+        for key in ("kind", "ids", "point", "items", "tiles"):
+            if row.get(key):
+                record[key] = row[key]
+        if row.get("text"):
+            record["text"] = row["text"]
+        if row.get("all") and row.get("point"):
+            record["spread"] = True
+        if row.get("ring"):
+            record["inventoryLabels"] = row["ring"]
+            record["inventoryHighlightIds"] = sorted({i for ids in row["ring"].values() for i in ids})
+        found = [widget(name) for name in row.get("widgets") or []]
+        found += [{"interface": slot, "children": True, "item": i} for i in row.get("worn") or [] for slot in worn]
+        if row.get("emote"):
+            found.append(emote(row["emote"]))
+        if found:
+            record["widgets"] = found
+        if row.get("puzzle"):
+            record["whenIn"] = (record.get("whenIn") or []) + SOLVERS[row["puzzle"]]()
+
+    def walk(record: dict, rows: dict, used: set) -> None:
+        nonlocal count
+        for part in record.get("whenIn") or []:
+            walk(part, rows, used)
+        said = record.get("text") or ""
+        said = next((key for key in rows if key.endswith("*") and said.startswith(key[:-1])), said)
+        if said in rows and not any(record.get(m) for m in marks):
+            give(record, rows[said])
+            used.add(said)
+            count += 1
+
+    table = load_yaml(curated / "quest_marks.yaml")
+    for quest, rows in (table.get("marks") or {}).items():
+        used: set = set()
+        for record in helpers[quest]["steps"].values():
+            walk(record, rows, used)
+        unused += [f"{quest}: {said or '(no words)'}" for said in rows if said not in used]
+    if unused:
+        raise SystemExit("quest_marks.yaml rows that match nothing unmarked:\n  " + "\n  ".join(unused))
+    return count
+
+
 def attach_quest_finishes(doc: dict, curated: Path, quests: Path) -> int:
     """`questFinish`: the quests the game must report complete to end a step.
 
@@ -1870,6 +1931,58 @@ def attach_any_bank(doc: dict, curated: Path) -> int:
     return len(rows)
 
 
+def attach_bank_spots(doc: dict, curated: Path) -> tuple[int, int]:
+    """A bank to walk to for every step done at one; see bank_spots.yaml. Returns (one bank, the nearest)."""
+    source = load_yaml(curated / "bank_spots.yaml")
+    near = source["near"]
+    known = {**near, **source["only"]}
+    rows = step_keyed(source.get("steps"))
+    goes = ("sellers", "spawns", "journey", "travel", "teleport", "questStep", "arrivesAt", "minigame", "course",
+            "fairyRing", "spell", "advice", "tip")
+    one = any_near = 0
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            merged = step["merged"]
+            goal = merged.get("itemGoal") or {}
+            at_bank = merged.get("banking") or goal.get("empty") or merged.get("depositsAll")
+            if not (at_bank or merged.get("withdraw") or goal.get("deposit") or step["id"] in rows):
+                continue
+            target = merged.get("target") or {}
+            points = target.get("points") or (merged.get("destination") or {}).get("points") or []
+            # "Bank the Mahogany Planks" names an item, but the bank is where to go.
+            thing = target.get("kind") == "npc" or (target.get("ids") and target.get("points"))
+            done_at = (merged.get("doneWhen") or {}).get("at") or []
+            name = rows.pop(step["id"], None)
+            spot = None
+            if name:
+                spot = None if name == "Nearest" else known[name]
+            elif thing or len(points) > 5:
+                continue
+            elif at_bank and done_at:
+                spot = done_at[0][:3]
+            elif points and at_bank:
+                x, y, _ = points[0]
+                away, spot = min((max(abs(b[0] - x), abs(b[1] - y)), b) for b in known.values())
+                if away > BANK_OF_TOWN:
+                    continue
+            elif points or any(merged.get(field) for field in goes):
+                continue
+            merged.pop("target", None)
+            if spot:
+                merged["destination"] = {"name": "Bank", "points": [spot], "source": "manual"}
+                one += 1
+            else:
+                merged["destination"] = {"name": "Nearest bank", "points": list(near.values()), "source": "manual"}
+                any_near += 1
+    if rows:
+        raise SystemExit(f"bank_spots.yaml names steps the guide does not have, or that are not at a bank: {sorted(rows)}")
+    return one, any_near
+
+
+# How far a town's middle may be from its own bank.
+BANK_OF_TOWN = 60
+
+
 def attach_landings(doc: dict, curated: Path, transports: dict) -> int:
     """Where a journey really sets you down, against the middle of the town.
 
@@ -1961,6 +2074,25 @@ def attach_bank_goals(doc: dict, curated: Path) -> int:
                 merged.pop(other, None)
             added += 1
     return added
+
+
+def attach_wear(doc: dict, curated: Path) -> int:
+    """What to put on out of a withdraw list, by the names the step's own bank plan gives it; see wear.yaml."""
+    rows = step_keyed(load_yaml(curated / "wear.yaml").get("steps"))
+    count = len(rows)
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            names = rows.pop(step["id"], None)
+            if not names:
+                continue
+            take = {item["name"]: item for item in (step["merged"].get("bankPlan") or {}).get("take") or []}
+            missing = [name for name in names if not (take.get(name) or {}).get("ids")]
+            if missing:
+                raise SystemExit(f"wear.yaml {step['id']}: not on the step's list: {missing}")
+            step["merged"]["putOn"] = [{"name": name, "ids": take[name]["ids"]} for name in names]
+    if rows:
+        raise SystemExit(f"wear.yaml: steps that no longer exist: {sorted(rows)}")
+    return count
 
 
 def quest_drops(curated: Path) -> dict[str, list[int]]:
@@ -2991,6 +3123,7 @@ def main() -> int:
     print(f"bank plans           {attach_by_step(doc, args.curated, 'bank_plans.yaml', 'plans', 'bankPlan'):5}"
           "  (what to take out and put away)")
     print(f"  done by depositing {attach_bank_goals(doc, args.curated):5}")
+    print(f"to wear              {attach_wear(doc, args.curated):5}  (off the withdraw list, onto the player)")
     print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
     print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
           "  (arrived, talked, killed, made)")
@@ -3002,12 +3135,15 @@ def main() -> int:
     print("menu buttons, slayer ", *attach_menus(doc, args.curated, json.loads(
         (REPO / "build" / "ids.json").read_text(encoding="utf-8"))["interface"]))
     print(f"any bank will do     {attach_any_bank(doc, args.curated):5}")
+    print("bank to walk to      {:5}  (and the nearest one for {} more)".format(*attach_bank_spots(doc, args.curated)))
     print(f"to have on you       {attach_by_step(doc, args.curated, 'bring.yaml', 'steps', 'bring'):5}"
           "  (banked by the guide and never asked for again)")
     print(f"minigame teleports   {attach_by_step(doc, args.curated, 'minigame_teleports.yaml', 'steps', 'minigame'):5}"
           "  (which one to pick in the menu)")
     print(f"tips                 {attach_by_step(doc, args.curated, 'tips.yaml', 'tips', 'tip'):5}"
           "  (nothing to do, so they tick themselves)")
+    print(f"left to the player   {attach_by_step(doc, args.curated, 'tips.yaml', 'optional', 'advice'):5}"
+          "  (worth doing only when it suits)")
     print(f"agility courses      {attach_courses(doc, args.curated):5}  (the next obstacle to click)")
     print(f"quest parts to run   {attach_by_step(doc, args.curated, 'quest_run.yaml', 'steps', 'questRun'):5}"
           "  (which of quest helper's quests a step belongs to)")
@@ -3026,6 +3162,8 @@ def main() -> int:
     doc["questHelpers"] = {key: {k: v for k, v in helper.items() if k != "itemAlternatives"}
                            for key, helper in doc["questHelpers"].items()}
     drops = quest_drops(args.curated)
+    print(f"quest marks          {attach_quest_marks(doc['questHelpers'], args.curated, json.loads((REPO / 'build' / 'ids.json').read_text(encoding='utf-8'))['interface']):5}"
+          "  (words alone in quest helper, now with something to point at)")
     # Inventory interaction metadata is separate from NPC/object map icons and
     # from carried requirements. Read from the earlier, exact-resolution stage.
     attach_inventory_interactions(doc["questHelpers"], action_doc.get("questActions", {}), drops)

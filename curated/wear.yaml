@@ -1,0 +1,236 @@
+# What to wear out of a withdraw list: named as in that step's bank plan, one thing to a slot.
+#
+# Mostly the guide's own count says so: "Mind Runes, Air Staff, Leather Gloves+Boots ... (20 Inventory Spots)" is
+# 23 things. The rest does nothing in the bag (a staff's runes, an amulet to talk to ghosts or cats, a ring of
+# recoil, a shield against dragonfire, a robe against the heat), or the guide says elsewhere to have it on.
+# With a weapon and a Dramen staff on one list the weapon is named; the staff is asked for at the fairy ring.
+# Teleport jewellery works from the bag and is left out.
+steps:
+  # Deposit All, then Withdraw and equip: Leather Gloves (to pick nettles)
+  "0c1aee560a": ["Leather gloves"]
+  # Withdraw: Mind Runes, Air Staff, Leather Gloves+Boots, Coins, 6x Logs, Rope, Barcrawl Card, 10x Wines (20 Inventory Spots)
+  "1fd71f849d": ["Staff of air", "Leather gloves", "Leather boots"]
+  # Withdraw: 10x Wines, Air Staff, Mind/6xAir/6xEarth/All Water Runes, Glarials Pebble, Rope (17 Inventory Slots)
+  "d7670bdda2": ["Staff of air"]
+  # Withdraw: Coins, Mind Runes, Air Staff, Water Runes, Ghostspeak Amulet, Chronicle, Leather Gloves+Boots, Wizard Hat, Pink Skirt, 5x Wines (1
+  "bb79307bc6": ["Staff of air", "Ghostspeak amulet", "Chronicle", "Leather gloves", "Leather boots"]
+  # Withdraw: Coins, Enchanted Quill, Enchanted Scroll, Stew, Pickaxe, Chronicle, Axe, Tinderbox (8 Inventory Slots)
+  "90656ec19d": ["Chronicle"]
+  # Withdraw: Coins, Chronicle, Barcrawl Card, all Wines
+  "3044bb563b": ["Chronicle"]
+  # Withdraw: Coins, Air Staff, Mind Runes, Barcrawl Card, Empty Pot, Empty Sack, Bronze Bar, Clay, Bucket of Water, Key Print (9 Inventory Slot
+  "916e7308b4": ["Staff of air"]
+  # Withdraw: Coins, Desert Robes/boots (buy new ones from Shantay Pass), Chronicle
+  "a3fe20d925": ["Desert shirt", "Desert robe", "Desert boots", "Chronicle"]
+  # Withdraw: Coins, Chaos Runes, Air Staff, Leather Gloves, 10x Empty Bucket, Barcrawl, Unstamped Letter (16 Inventory Slots)
+  "766bab6c6a": ["Staff of air", "Leather gloves"]
+  # Withdraw: Coins, Willow Blackjack, 2 Law, 2 Water, 23x Wines
+  "85d2f03916": ["Willow blackjack"]
+  # Withdraw: Law Runes, Water Runes, Death Runes, Air Staff, Coins, 6x Wine, 3x Bones, Small Fishing Net (15 Inventory Spaces)
+  "f2389b1933": ["Staff of air"]
+  # Withdraw: Varrock Teleport Runes, Barcrawl Card, Coins, Adamant Scimitar, Bucket, Pickaxe (8 Inventory Slots) + 10x Wines
+  "153c7a5dc0": ["Adamant scimitar"]
+  # Withdraw: Coins, Adamant Scimitar, Ghost Speak Amulet, Air Staff, Death Runes, 2x Cowhide, Wolfbane, All pies, Silver Sickle, Chisel, 8 food
+  "77823a68d0": ["Ghostspeak amulet"]
+  # Withdraw: Adamant Scimitar, Egg, 2x Flour, Milk, Bucket of Water, Rotten Tomato, Greenmans Ale, Ashes, Fruit Blast, Eye of Newt (9 Inventory
+  "dee56e1558": ["Adamant scimitar"]
+  # Withdraw: Dramen Staff, Teleport Runes, Coins, Ghostspeak Amulet, Seceteaurs, 10 Wines, Adamant Scimitar, Garlic, Hammer, Stake, Rope, Lit C
+  "961e9ff889": ["Ghostspeak amulet", "Adamant scimitar"]
+  # Withdraw: Adamant Scimitar, Coins, Dramen Staff, Rope, 10x Wines, Combat Runes, Axe
+  "e9b3a9799e": ["Adamant scimitar"]
+  # Withdraw: 12x Coal, Knife, Steel Pickaxe, Needle (NOT COSTUME NEEDLE), 1x Thread, Hammer, Iron Bar, Adamant Scimitar, 2x Food (20 Inventory
+  "ea460825e1": ["Adamant scimitar"]
+  # Withdraw: Coins, Teleport Runes, Rusty Sword, Chroncle, Pickaxe (9 Inventory Slots)
+  "ba3e33ddf1": ["Chronicle"]
+  # Withdraw: Coins, Teleport Runes, Sawmill Proposal, Dramen Staff, Antipoison, Spade, 6x Wines, Antique Lamp (16 Inventory Slots)
+  "29d7202d9a": ["Dramen staff"]
+  # Withdraw: Ardougne Cloak, Dramen Staff, Coins
+  "5f76937ba4": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Rune Sword, Ardy Cloak, 2x Elemental Bars, Hammer, Battered Key or Knife, 5x Wine (19 Inventory Slots)
+  "35729867ce": ["Rune sword", "Ardougne cloak"]
+  # Withdraw: Ardougne Cloak 1, Dramen Staff
+  "1e5fa1d633": ["Ardougne cloak 1", "Dramen staff"]
+  # Withdraw: games necklace, Ardy Cloak 1, Dramen Staff, Small Fishing Net, 60 Marks of Grace (5 Inventory Slots)
+  "df4ce263fb": ["Ardougne cloak 1", "Dramen staff"]
+  # Withdraw: Law Rune, 5 Air Runes, Graceful Legs, Knife, Dramen Staff, Ardy Cloak, Coins, 10 Watering Cans, Spade, Seed Dibber, Duelling Ring,
+  "b1e9c4b754": ["Graceful legs", "Dramen staff", "Ardougne cloak"]
+  # Withdraw: Teleport Runes, Chefs Hat, Coins, 2x Bowl, 2x Nettles
+  "6671407754": ["Chef's hat"]
+  # Withdraw: Rogue Outfit, Few food, Seedbox, Garden Pie
+  "7edec1b4b3": ["Rogue mask", "Rogue top", "Rogue trousers", "Rogue gloves", "Rogue boots"]
+  # Withdraw: Coins, Spade, Teleport Runes, Pickaxe, Rune Sword, Antipoison, Excalibur, 3x Jute Seeds,5x Wines (16 Inventory Slots)
+  "0d1ca1afa9": ["Rune sword"]
+  # Withdraw: Teleport Runes, Coins, Chronicle, Bronze Med Helm, Iron Chainbody, Cabbage, Spade, Wizard mind Bomb, Lobster Pot, Silk, Unfired Bo
+  "22c7bd39d8": ["Chronicle", "Bronze med helm", "Iron chainbody"]
+  # Withdraw: Death Runes, Water Runes, Antifire Shield, Law Runes, Ardy Cloak 1, Karambwanji, 4x Wines, Sunbeam Ale (13 Inventory Slots)
+  "ed3e89ab75": ["Anti-dragon shield", "Ardougne cloak 1"]
+  # Withdraw: Coins, Law, Death Runes, Air Staff, Ardougne Cloak, Dramen Staff, Raw Shark, Knife, Bucket, Axe, Tinderbox, 8 Food, 2100 Headless
+  "a404db93aa": ["Air staff", "Ardougne cloak"]
+  # When Spinnning the Wool and buying Alcofree beer Withdraw: Rings of Recoil, Dramen Branch, Knife & lots of food for Warrior Challenge.
+  "d22d0a2c31": ["Ring of recoil"]
+  # Withdraw: Scorpion Cage, Coins, Ardy Cloak, Dramen Staff, Pickaxe, games necklace, Nulodion Notes, Ammo Mould (7 Inventory Slots)
+  "42498d5c26": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Dramen Staff, Coins, 25 Bones, Ardougne Cloak, Scrying Orb, Ring of Duelling
+  "738008df4e": ["Dramen staff", "Ardougne cloak"]
+  # Withdraw: Coins, Blast Spells, Pestle & Mortar, Desert Robes, Black Wizard Hat, Ring of Duelling, ring of recoil, Silverlight, Vial, Silver
+  "7f89daaf1c": ["Desert robe"]
+  # Withdraw: 1 Law Rune, 5 Air Runes, Studded Body & Chaps & Coif, Graceful Legs, Boots of Lightness, 2x ring of recoil, Pendant of Lucien, 23
+  "4767abc393": ["Studded body", "Coif", "Graceful legs", "Boots of lightness", "Ring of recoil", "Pendant of Lucien"]
+  # Withdraw: Teleport Runes, Death Runes, Coins, Ardy Cloak, Dramen Staff, Knife, Feathers, Chisel, Hammer, Axe, 5 Karambwans (20 Inventory Slo
+  "ed189ee523": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Bone Crossbow + Bolts, Studded Body+ Chaps, Coins, Teleport Runes, Enchanted Gem, Dwarven Cake, Pickaxe (13 Inventory Slots)
+  "549decdf7d": ["Dorgeshuun crossbow", "Bone bolts", "Studded body", "Studded chaps"]
+  # Withdraw: Dramen Staff, Ardy Cloak, Ghostspeak Amulet, Chronicle, 9x Buckets of Slime, 9x Empty Pots & 9x Dragon Bones (27 Inventory Slots)
+  "27f4e8bd7b": ["Dramen staff", "Ardougne cloak", "Ghostspeak amulet", "Chronicle"]
+  # Withdraw: Range Gear + 2x Red/Yellow/Blue Dyes, Coins, Silk, Needle, 6x Thread, 41 ectotokens, Nettle Tea, Milk, Spade, Knife, Thin Snail, A
+  "310e518db0": ["Ghostspeak amulet"]
+  # Withdraw: Oak Longbow, All Ectotokens, Sapphire Amulet, Treasure Map, Spade, Coins, Ghostspeak Amulet, Bucket of Slime, Decapitated Head, Pi
+  "e820b6b857": ["Ghostspeak amulet"]
+  # Withdraw: Coins, Remaining Dragon Bones, Pots, Ectophial, Ghostspeak Amulet
+  "bbb6983c02": ["Ghostspeak amulet"]
+  # Withdraw: Shortbow, Small Fishing net, Teleport Runes, Rune Spear, Needle, Coins, Grimy Herb, 2x Thread, Lit Candle, Knife, 3x Rope (2x rope
+  "0f12b47402": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: 10 coins, Ardy Cloak, Dramen Staff, Steel warhammer, Steel Longsword, 2x Steel Swords, Steel Mace, Steel Dagger, 6x Planks, Holy S
+  "06acfcffe8": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Best Air Spell, Spade, Ardy Cloak, Dramen Staff, Recoil Rings, Full Inventory of best food
+  "7c9afd286a": ["Ardougne cloak", "Dramen staff", "Ring of recoil"]
+  # Withdraw: Coins, Teleport Runes, Dramen Staff, Ardougne Cloak, Combat Runes, Coins, Kitten or Cat, Tinderbox, Willow Log, Bag of Salt, Bucke
+  "9dd8a7a0ad": ["Dramen staff", "Ardougne cloak"]
+  # Withdraw: Teleport Runes, Coins, Death Runes, Hammer, 3 Planks, 90 Steel Nails, Maze Key, Ring of Charos, Rune Sword, 2x Compost (17 Invento
+  "c6219517b4": ["Ring of charos", "Rune sword"]
+  # Withdraw: Teleport Runes, Antidragon Shield, Coins, ring of recoil, Ring of Charos, rune sword, Marigold Seed, Food for Elvarg (28 Inventory
+  "79c480f8e6": ["Anti-dragon shield", "Ring of recoil", "Rune sword"]
+  # Withdraw: Teleport Runes, Coins, Elvargs Head, Fishing Rod, Ectophial, Ring of Charos, 6x onion Seeds, 6x Cabbage Seeds, Ardy Cloak, Dramen
+  "8cf5332adf": ["Ring of charos", "Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Coins, Ring of Charos, Duelling Ring, games necklace, 2x Plant Cure, Pure Essence, Hammer, Pestle & Mortar, Trolle
+  "0457e0184a": ["Ring of charos", "Catspeak amulet"]
+  # Withdraw: Coins, Teleport Runes, Ardy Cloak, Dramen Staff, Spade, Pickaxe, Cannonball Mould, Scrying Orb, Gold Bar, Scroll, Yellow Dye, Swam
+  "a70fe40932": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Coins, Dwarven Lore, Schematic, Ring of Charos, Dramen Staff, Ardougne Cloak, 3x Gold bar, Hammer, Rake, Seed Dibb
+  "0ad5b25547": ["Ring of charos", "Dramen staff", "Ardougne cloak"]
+  # Withdraw: Coins, Dueling Ring, a knife, log or axe, ardy cloak, dramen staff.
+  "ed83e08038": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Desert Robes, Tick Manipulation, Adamant Pickaxe, Coins, Shantay Pass, 6x Waterskin (4) & 1500 Empty buckets
+  "33cce7804a": ["Desert robe"]
+  # Withdraw: Teleport Runes, Coins, Death Runes, Ardy Cloak, Dramen Staff, games necklace, Pickaxe, Vial of Water, Tarromin, Limpwurt Root, Rop
+  "a3c4c6c508": ["Ardougne cloak", "Rune sword"]
+  # Withdraw: Teleport Runes, Tick Manipulation, Box Traps, Rada's Blessing 1, Rat Poison, 4x Cheese, 1x Bucket of Milk, Amulet of Catspeak, 10+
+  "66763aabff": ["Rada's blessing", "Catspeak amulet"]
+  # Withdraw: Teleport Runes, Death Runes, Fishing Rod, 5x Fishing Bait, Harralander Potion (unf), Scorpion cage, Antidragon fire Shield, Super
+  "6546fd2a97": ["Anti-dragon shield", "Catspeak amulet"]
+  # Withdraw: Teleport Runes, Death Runes/Combat Runes, Coins, Food, Iron Bar, games necklace, Cat, Amulet of catspeak, Chocolate Cake, Seed Dib
+  "7a2252e522": ["Catspeak amulet"]
+  # Withdraw: Oak longbow, Iron Bar, Ardy Cloak, Dramen Staff, Coins, Logs, Any ring (Keep 1 gold ring), Rake, Rune Axe, Rune Pickaxe (7 Invento
+  "18beeff068": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Lockpick, Coins, Chisel, Ardy Cloak, Dramen Staff, Ogre Bow, Ogre Arrows, Ogre Bellows, Iron Spit, Axe, (16 Invent
+  "25ae5da9d1": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Fishbowl, Graceful Legs, Boots of Lightness, 3x Bronze Wire, Needle, Dorg Bow, Iron Oxide (14 Inventory Slots)
+  "b623572857": ["Graceful legs", "Boots of lightness", "Dorgeshuun crossbow"]
+  # Withdraw: Karamja Rum, Knife, Mithril Spear, All Karambwanji, Pestle & Mortar, 4x Logs, Skewered Chompy, Tinderbox, 2x Toadflax, 2x Swamp To
+  "e7aae9b9ef": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Fish Pie, Karambwan Vessel, Karambwanji, Ardy Cloak, Dramen Staff (10 Inventory Slots)
+  "ab4b164144": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Ardy Cloak, games necklace, Vodka, Pineapple, Knife, Climbing Boots, Ranarr Potion (unf), 2x Logs, Tinderbox, Pest
+  "1f52402c50": ["Ardougne cloak", "Games necklace", "Climbing boots"]
+  # Withdraw: Rune Axe,Dramen Staff+Ardy CLoak + tick manipulation, Tinderbox
+  "d4733fa655": ["Dramen staff", "Ardougne cloak"]
+  # Withdraw: Teleport Runes, Climbing Boots, games necklace, 3x Ugthanki Dung, 7x Supercompost, Axe, Spade, Coins (20 Inventory Slots)
+  "b8bf891f7d": ["Climbing boots"]
+  # Withdraw: Best Earth Spell, Antifire Shield, Few Food, Magic Gear
+  "3a406530a6": ["Anti-dragon shield"]
+  # Withdraw: Hardy Gout Tubers, Coins, Duelling Ring, Climbing Boots, ring of recoil, Combat runes + Magic gear to kill Giant Roc. Inventory of
+  "5053666a1d": ["Climbing boots", "Ring of recoil"]
+  # Withdraw: Teleport Runes, Chaos Runes, Coins, Chisel, Bread, Tinderbox, Lit Candle, Logs, Oak Logs, Willow Logs, Maple Logs, Pickaxe, Soft C
+  "05334f2200": ["Ardougne cloak"]
+  # Withdraw: Ardy Cloak, Dramen Staff, Chisel, Coins, Ball of Wool, Lots of Food and Air spells/Crumble undead runes
+  "e84654c57a": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Tinderbox, 10x Silk, 8 Empty Sacks, Red Dye, Yellow Dye, Empty Bowl, Rada's Blessing 1 (22 Inventory Slots)
+  "b618ece5e8": ["Rada's blessing"]
+  # Withdraw: Teleport Runes, Coins, Tinderbox, 11 Willow Logs and 1 Regular Log (can cut at Draynor if low), Cat, Catspeak Amulet
+  "7814294796": ["Catspeak amulet"]
+  # Withdraw: Desert Robes, games necklace, Vial of Water, Cat, Cat Speak Amulet, Nurse/Doctor Hat
+  "dcf4f66539": ["Catspeak amulet"]
+  # Withdraw: Ardougne Cloak, Dramen Staff, Combat Gear, Axe, Tinderbox, Pickaxe, Gold Helmet, Schematics, Coins, Karambwans (Keep 15 Inventory
+  "dab02e239f": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Coins, Teleport Runes, games necklace, Death Runes, Adamant Sword, Bronze Arrow, Molten Glass, Tinderbox, Hammer, 60 Steel Nails,
+  "00dccd648f": ["Adamant sword"]
+  # Withdraw: Teleport Runes, Coins, Pickaxe, Tiara Mould, 5x Rune Thrownaxe, Ardy Cloak + Dramen Staff (11 Inventory Slots) + Food & Armour.
+  "28af661640": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Coins, Teleport Runes, Watermelon, Hay Sack, Ectophial, Steak Sandwich, 2x Jangerberry, Pure Essenece, Pickaxe, Earmuffs, Ardy Clo
+  "69f656d199": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Coins, Shortbow, Bronze Arrows, Food, Spade
+  "720089d780": ["Shortbow", "Bronze arrow"]
+  # Withdraw: Teleport Runes, Antipoisons, Monk Robes, Holy Symbol, Prayer Potion (2), Damaged Book, Ball of Wool, Ardy Cloak 1, Mithril Seeds,
+  "3bc369f03f": ["Monk's robe top", "Monk's robe", "Holy symbol", "Damaged book", "Ardougne cloak"]
+  # Withdraw: Teleport Runes, Coins, Pickaxe, Brown Apron
+  "747ba4d6f7": ["Brown apron"]
+  # Withdraw: Ardy Cloak, Rune Sword, Teleport Runes, Dramen Staff, Maple Log, Bucket of Sap, Mud Runes, Oak Logs, Hammer, Saw, Pestle & Mortar,
+  "48dd5d3236": ["Ardougne cloak", "Rune sword"]
+  # Withdraw: Teleport Runes, Coins, Ogre Relic, Gold Bar, Pestle & Mortar, Vial, Death Rune, Lit Candle, Bucket of Sand, Jangerberries, Guam Po
+  "d6fc6850a6": ["Anti-dragon shield", "Rada's blessing"]
+  # Withdraw: Hammer, Saw, Beer, Teleport Runes, Duelling Ring, Ardy Cloak, Dramen Staff, Raw Chicken, Raw Swordfish, Chaos Runes (14 Inventory
+  "8671913001": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Shortbow, Teleport Runes, Death Runes, Coins, Bronze Arrows, Spade, Pestle & Mortar, Rope, Antipoison, Leather Gloves (11 Inventor
+  "3057aaae48": ["Shortbow", "Bronze arrow", "Leather gloves"]
+  # Withdraw: Bone Crossbow Gear, Teleport Runes
+  "5995ee801a": ["Bone crossbow"]
+  # Withdraw: ring of recoil, Coins, Teleport Runes, Spade, Glarials Pebble, Rope, Antipoison, duel ring, games necklace (10 Inventory Slots) +
+  "5df87665bd": ["Ring of recoil"]
+  # Withdraw: Teleport Runes, Coins, Bear Fur, 2x Silk, Bucket of Water, Teleport Crystal, Feather, t'd Crunchies, Magic Logs, Leather, Ogre Bel
+  "fe3b17c5de": ["Bone crossbow", "Bone bolts"]
+  # Withdraw: Ogre Bow, Ball of Wool, Ogre Arrows, Pickaxe, Dramen Staff, Ardy Cloak, Red/Blue/Green/Yellow Dye
+  "30bc86bb0b": ["Dramen staff", "Ardougne cloak"]
+  # Withdraw: Coins, Teleport Runes, Nature Runes, Death Runes, Facemask, Tinderbox, 1 Blood Rune, NOTED: Ashes, 12 Magic Logs, 6 Molten Glass,
+  "b70b4c349a": ["Facemask", "Ardougne cloak", "Dramen staff"]
+  # Withdraw: Teleport Runes, Chaos Runes(may need to buy more), ring of recoil, 4x Restores Potions, 2x Prayer Potion, Climbing Boots, Spiked B
+  "1477aeecfb": ["Ring of recoil", "Climbing boots"]
+  # Withdraw: 4x Diamonds, Coins, Teleport Runes, Camulet, Antipoison, 3x Prayer Potion, Monk Robes, Holy Symbol, Damaged Book, Strange Fruit &
+  "ee84b7967c": ["Monk's robe top", "Monk's robe", "Holy symbol", "Damaged book"]
+  # Withdraw: Range Gear, Antifire Shield, Coins, Teleport Runes, Dramen Staff, Raw Chicken, Sweetcorn, Dramen Branch, Pestle & Mortar, Vanilla
+  "7c818455c8": ["Anti-dragon shield"]
+  # Withdraw: Dramen Staff & Insect Net
+  "9cb4c6cee8": ["Dramen staff"]
+  # Withdraw: 2x Tarromin Potion (unf), Seed Dibber, Watering Can, Leather Gloves, Griffin feather
+  "29a67e81a2": ["Leather gloves"]
+  # Withdraw: Teleport Runes, Axe, Kourend Blessing 1, 50+ Earth Runes, Earth Talisman, 10+ Pure Essence, Bucket of Water, Eye Amulet, Darklight
+  "c2a2cd452d": ["Rada's blessing 1"]
+  # Withdraw: Teleport Crystal, Ardy Cloak, Dramen Staff, Pickaxe, Coins, Axe, Knife, Teasing Stick, 3 Fox fur, Tick Manipulation & 5 box traps
+  "a83f4081a5": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Ardougne Cloak, Dramen Staff, Coins
+  "a825744257": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Coins, Teleport Runes, Camulet, Ardougne Cloak, Dramen Staff,
+  "4c889520ad": ["Ardougne cloak", "Dramen staff"]
+  # Withdraw: Bow of Faerdhinen & Crystal Armour, Teleport Runes, Tinderbox, Coins, Guam Leaf, Marrentil, Pestle & Mortar, Hammer, Costume Needl
+  "33e364fc1a": ["Bow of Faerdhinen", "Crystal helm", "Crystal body", "Crystal legs"]
+  # Withdraw: Bow of Faerdhinen & Crystal Armour, Seal of Passage, 3 lots of 7 random cooked food
+  "a85137e551": ["Bow of Faerdhinen", "Crystal helm", "Crystal body", "Crystal legs", "Seal of passage"]
+  # Withdraw: Bow of Fardhinen & Crystal Armour, TINDERBOX, Sapphire Lantern, Food & Potions, Duelling Ring, Astral Runes, Water & earth Runes,
+  "dfc9844651": ["Bow of Faerdhinen", "Crystal helm", "Crystal body", "Crystal legs"]
+  # Withdraw: Blackjack, Noted Food, Coins, Rogues Outfit
+  "b4a4b9f10b": ["Blackjack", "Rogue mask", "Rogue top", "Rogue trousers", "Rogue gloves", "Rogue boots"]
+  # Withdraw: Dramen Staff, Teleport Runes
+  "bdf01f5f04": ["Dramen staff"]
+  # Withdraw: Dramen Staff, Teleport Runes, Coins, Brimhaven Vouchers
+  "53c409a5f8": ["Dramen staff"]
+  # Withdraw: Pickaxe, Varrock Armour 2, Desert Robe Bottom & Boots, Camulet, Knife, Teak Log, Astral, Fire, Water Runes, Rune pouch, 3x Watersk
+  "26ff2b1388": ["Varrock armour 2", "Desert robe", "Desert boots"]
+  # Withdraw: Teleport Runes, Cosmic Runes, games necklace, Cut Dragonstone, Gold Bar, Amulet Mould, Ball of Wool. If 85 Crafting also withdraw
+  "293e465523": ["Dramen staff"]
+  # Withdraw: Teak Logs, Knife, Adamant Pickaxe, Chisel, Karamja Gloves 3, amulet of glory
+  "6a008fe071": ["Karamja gloves 3"]
+  # Withdraw: Air Staff, Law Runes, Earth Runes, Coins, Noted Soft Clay
+  "fb862fe1f9": ["Air staff"]
+  # Withdraw: Bow of Faerdhinen, Crystal Armour & combat gear.
+  "79ded042c3": ["Bow of Faerdhinen", "Crystal helm", "Crystal body", "Crystal legs"]
+  # Withdraw: Combat Gear (Bow of Faerdhinen), Pickaxe, Dramen Staff, Teleport Runes, Slayer Helmet, Spade, Ectophial, Silver Bar, Pot, Restore
+  "c1ac0f4891": ["Bow of Faerdhinen", "Slayer helmet"]
+  # Withdraw: Combat Gear, Coins, Teleport Runes, 1 Astral Rune, 1 Mind Rune, 1 Cosmic Rune, Sapphire Lantern, Dramen Staff, Adamantite Ore, 6x
+  "c2994f919d": ["Rada's blessing 2"]
+  # Withdraw: Bow of Fardhinen, Full Crystal, Shayzien Armour 5 (all pieces), Teleport Runes, Antipoison, few food & potions, Dramen Staff
+  "e0c12bf358": ["Bow of Faerdhinen", "Crystal helm", "Crystal body", "Crystal legs"]
+  # Withdraw: Blood Moon & Dual Macahuitl’s, combat potions & food
+  "af4c0b7924": ["Blood moon helm", "Blood moon chestplate", "Blood moon tassets", "Dual macuahuitl"]
+  # Withdraw: Combat Gear, Antifire Shield, Dramen Staff, Saw, 2x plank, Food & Potions
+  "353840a2bf": ["Anti-dragon shield"]
+  # Withdraw: Zenyte Shards, Chaos/Death Runes (29,000/14,500 per Onyx) [You may need to buy more], Karamja Gloves, Teleport Runes, Dramen Staff
+  "d13fc48c5e": ["Karamja gloves", "Dramen staff"]

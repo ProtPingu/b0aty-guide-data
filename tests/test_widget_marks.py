@@ -88,4 +88,4 @@ def test_the_shipped_marks_are_all_usable():
     for mark in marks:
         assert mark.get("interface"), mark
         assert set(mark) <= {"interface", "child", "children", "item", "model",
-                             "says", "named"}, mark
+                             "says", "named", "sprite"}, mark

@@ -74,7 +74,7 @@ def test_murder_mystery_carries_its_whole_investigation():
     assert len(branches) == 9
     said = " ".join(b["text"] for b in branches)
     for clue in ("pungent pot", "criminal's dagger", "Gossip", "Poison Salesman",
-                 "alibi", "guard"):
+                 "fountain", "guard"):
         assert clue in said, clue
 
 

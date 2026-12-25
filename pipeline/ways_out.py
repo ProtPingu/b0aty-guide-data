@@ -24,6 +24,12 @@ WORDS = ("climb", "walk-up", "walk-down", "exit", "leave", "enter", "open", "go-
          "squeeze-through", "bottom-floor")
 
 
+# Not in Shortest Path's table, since each leads back to whoever sent the player in. Aubury stands for all of
+# them: he sends most of the guide's visits. Tiles read from the game's map, object 34825.
+ESSENCE_MINE = [(stand, (3253, 3401, 0), "Use Portal 34825") for stand in
+                ((2886, 4849, 0), (2890, 4812, 0), (2931, 4853, 0), (2932, 4816, 0))]
+
+
 def prifddinas(p):
     return 3136 <= p[0] < 3392 and 5952 <= p[1] < 6208
 
@@ -130,6 +136,7 @@ def build(jar_path):
 
 if __name__ == "__main__":
     kept, _, _ = build(sys.argv[1])
+    kept += ESSENCE_MINE
     with open(sys.argv[2], "w", encoding="utf-8", newline="\n") as out:
         out.write("# Derived from Skretzo/shortest-path transports.tsv and collision-map.zip\n"
                   "# as published on the Plugin Hub in December 2026.\n"
