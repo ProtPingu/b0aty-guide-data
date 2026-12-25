@@ -6,3 +6,14 @@ aliases:
   # The guide explicitly selects (8). Shortest Path minecarts.tsv identifies
   # that network menu entry as "8: Mount Quidamortem" at 1255,3548,0.
   Mount Quidermortum: Mount Quidamortem
+
+# Everyone who runs the same trip as the one id the transport table names. Some have an id for
+# before a quest and one for after it, so the table's was marked for only one of the two. Ids are
+# RuneLite's NpcID, CAPTAIN_TOBIAS to SEAMAN_THRESNOR_2OP, CUSTOMS_OFFICER*, SHIPMONK*, MM_LUMDO*, VEOS*.
+people:
+  14979: [3644, 14978, 3645, 14980, 14981, 3646, 14982, 14983]  # the three in blue at Port Sarim; Pandemonium
+  14985: [3648, 14984]                                          # Musa Point's customs officer; Pandemonium
+  1165: [1166, 1167, 1168, 1169, 1170]                          # the monks who sail to Entrana
+  1454: [1453, 2022]                                            # Lumdo
+  8630: [2147, 8484, 10723, 10724, 10726]                       # Veos
+  10726: [2147, 8484, 8630, 10723, 10724]

@@ -74,6 +74,8 @@ steps:
   "567db2fbe1": {"talk": ["Luthas"]}
   # Fill Crate with bananas and use Karamja rum on the crate
   "cc8071e8c7": {"gone": [{"name": "Banana", "ids": [1963]}, {"name": "Karamjan rum", "ids": [431]}]}
+  # Make sure to speak to Luthas again before heading to the boat
+  "aec9ac1774": {"talk": ["Luthas"]}
   # Take boat back to Port Sarim [Karamja Easy Diary]
   "0550c457c4": {"at": [[3029, 3217, 0, 8]]}
   # Return to Redbeard Frank
@@ -82,8 +84,6 @@ steps:
   "7267a74c3d": {"have": [{"name": "Bucket of milk", "ids": [1927], "count": 3}]}
   # Shear a sheep by the Makeover Mage
   "abb2c289c3": {"have": [{"name": "Wool", "ids": [1737]}]}
-  # Get a Mahogany Home Beginner Contract from Amy (try and do these whenever passing if viable (aka if Hosidius and you're nearby, detour and complete it
-  "208a36b884": {"talk": ["Amy"]}
   # Talk with Sanfew upstairs.
   "9455408cda": {"talk": ["Sanfew"]}
   # Chronicle to Varrock
@@ -2381,3 +2381,21 @@ steps:
   # Buy 10 Buckets of Slime & 15 Pineapples from Charter ship
   # How: more than fits beside what is already carried
   "c8cda31515": {"owned": [{"name": "Bucket of slime", "ids": [4286], "count": 10}, {"name": "Pineapple", "ids": [2114], "count": 15}]}
+  # Make sure you bring the star amulet from the previous bank as well.
+  "48b0975bbd": {"have": [{"name": "Star amulet", "ids": [4183]}]}
+  # If you haven't got a bronze spear, teleport to varrock and head to varlamore and buy a Bronze Spear from Blacksmith
+  "923986a00b": {"owned": [{"name": "Bronze spear", "ids": [1237]}]}
+  # NOTE: If you don't have Ogre Arrows make some now
+  "d3375888c1": {"have": [{"name": "Ogre arrow", "ids": [2866]}]}
+  # NOTE: Chop a Teak and Mahogany log while here for the Karamja Medium Diary to save 100 trading sticks.
+  "3a7d8a2f75": {"have": [{"name": "Teak logs", "ids": [6333]}, {"name": "Mahogany logs", "ids": [6332]}]}
+  # [If you didn't get Yew Logs from Todt, Cut them]
+  "7c069ccaf3": {"owned": [{"name": "Yew logs", "ids": [1515], "count": 11}]}
+  # IF YOU DIDN'T GET YEW LOGS FROM WINTERTODT: Cut 11 Yew Logs west of the Lumbridge castle
+  "84a87776bc": {"owned": [{"name": "Yew logs", "ids": [1515], "count": 11}]}
+  # If you used steel bars during Mahogany homes, Superheat Item until you have 5 Steel bars
+  "8d2bc98870": {"owned": [{"name": "Steel bar", "ids": [2353], "count": 5}]}
+  # If you haven’t got 44 RuneCraft go to Guardians of the Rift and get this level quickly (This level varies on Sulphua Nagua drops)
+  "ecdd5dc1c9": {"xp": {"skill": "RUNECRAFT", "amount": 55649}}
+  # Make sure your amulet of glory has 1 charge minimum
+  "3606465ee4": {"have": [{"name": "Amulet of glory", "ids": [1706, 1708, 1710, 1712, 11976, 11978]}]}

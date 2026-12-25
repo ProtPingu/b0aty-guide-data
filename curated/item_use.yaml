@@ -504,3 +504,11 @@ steps:
   # Buy Steel Pickaxe, 150 Wines, 20 mindbombs & 20 Stews (They are infinite stock so super fast to collect here)
   # The one buying step where the coins are marked
   "480b030dea": {"highlight": [{"name": "Coins", "ids": [995]}], "word": "Pay"}
+  # If you used steel bars during Mahogany homes, Superheat Item until you have 5 Steel bars
+  "8d2bc98870": {"highlight": [{"name": "Iron ore", "ids": [440]}, {"name": "Coal", "ids": [453]}, {"name": "Nature rune", "ids": [561]}], "word": "Superheat"}
+  # Make sure you bring the star amulet from the previous bank as well.
+  "48b0975bbd": {"highlight": [{"name": "Star amulet", "ids": [4183]}], "word": "Bring"}
+  # NOTE: If you don't have Ogre Arrows make some now
+  "d3375888c1": {"highlight": [{"name": "Achey tree logs", "ids": [2862]}, {"name": "Ogre arrow shaft", "ids": [2864]}, {"name": "Flighted ogre arrow", "ids": [2865]}, {"name": "Wolfbone arrowtips", "ids": [2861]}]}
+  # Make sure your amulet of glory has 1 charge minimum
+  "3606465ee4": {"highlight": [{"name": "Amulet of glory", "ids": [1706, 1708, 1710, 1712, 11976, 11978]}], "word": "Bring"}

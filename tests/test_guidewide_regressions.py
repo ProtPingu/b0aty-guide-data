@@ -48,7 +48,9 @@ def test_every_shipped_helper_and_diary_branch_survives_merge_and_emit():
     #
     # 15079 -> 15373 on 2026-12-26: the puzzles Quest Helper solves on screen, press by press,
     # and the bits of its instructions that were words alone; quest_marks.yaml, quest_puzzles.py.
-    assert result['instructions'] == 15373
+    #
+    # 15373 -> 15378: the rum of Pirate's Treasure, which only said to open the journal.
+    assert result['instructions'] == 15378
 
 
 def test_inventory_detects_lost_nested_branches_not_just_total_counts():
@@ -103,6 +105,8 @@ def test_inventory_interaction_metadata_survives_stage_join_exactly():
                for row in rows.values() if row.get("ring")}
     # The thirteen dolmens of While Guthix Sleeps, brewed one by one and then used together.
     by_hand.add(tuple(range(29539, 29552)))
+    # The rum and the bananas for the crate; the apron for Wydin.
+    by_hand |= {(431, 1963), (1005, 7957)}
     drops = quest_drops(ROOT / 'curated')
     for _, _, node in every_instruction(guide):
         # The stage's table, the step's own items its sentence says to use, what

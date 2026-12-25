@@ -10,6 +10,7 @@
 # worn: items to take off, marked in the worn equipment.
 # puzzle: one of the solvers in pipeline/quest_puzzles.py, which marks the next thing to click.
 # text: words for an instruction that has none; its key is then "".
+# replace: true for an instruction whose marks came from another step in the build; they are dropped.
 # from: branches. The marks of its own first branch, for a line that is only the words around them.
 # A text ending in * is the beginning of a longer one.
 # waits: nothing to click and nowhere to go. A cutscene, or a clock running.
@@ -82,6 +83,9 @@ marks:
     "Use 2 guams, a marrentill and a harralander on the cup.": {ring: {Use: [249, 251, 255, 4460, 4464, 4466, 4468, 4470, 4472, 4474, 4476, 4478, 4480, 4482]}}
   pandemonium:
     "": {kind: object, ids: [59829], text: "Board your vessel."}
+  piratestreasure:
+    # Quest Helper works the rum smuggling out from the quest journal; none of its steps survived the build.
+    "Please open Pirate Treasure's Quest Journal to sync the current quest state.": {replace: true, puzzle: rum, kind: walk, point: [3016, 3229, 0], items: [{name: "White apron", count: 1, ids: [7957, 1005]}], text: "Take the white apron from the wall in Gerrant's fishing shop."}
   recipefordisasterlumbridgeguide:
     "Talk to Traiborn and complete his tests to enchant the ingredients.": {kind: npc, ids: [5081]}
   recruitmentdrive:

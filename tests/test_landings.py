@@ -36,8 +36,10 @@ def test_boarding_does_not():
 
 
 def test_the_one_to_travel_with_is_the_one_at_that_dock():
-    assert STEPS["12c39282b4"]["travel"]["departures"] == [
-        {"origin": [3055, 3245, 0], "id": 8630, "action": "Port Piscarilius Veos"}]
+    found = STEPS["12c39282b4"]["travel"]["departures"]
+    assert found[0] == {"origin": [3055, 3245, 0], "id": 8630, "action": "Port Piscarilius Veos"}
+    # Every one after it is Veos again under another id, at the same dock.
+    assert {(tuple(d["origin"]), d["action"]) for d in found} == {((3055, 3245, 0), "Port Piscarilius Veos")}
     # From Shantay Pass; the name alone found the merchants in Nardah and Sophanem.
     assert [d["origin"] for d in STEPS["d3cac1e2cd"]["travel"]["departures"]] == [[3311, 3109, 0]]
 

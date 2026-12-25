@@ -80,3 +80,11 @@ setup:
   # Teleport to POH with the Tablet & change to Regular Spellbook
   "35b7092d8e":
     - {say: "Switch to the regular spellbook", varbit: 4070, varbitName: SPELLBOOK, value: 0}
+  # Get a Mahogany Home Beginner Contract from Amy
+  # https://oldschool.runescape.wiki/w/Transcript:Amy -- she says it with every contract, new or current
+  "208a36b884":
+    - say: "Ask Amy for a beginner contract"
+      npc: {name: "Amy", names: ["Amy"], kind: npc, ids: [6439, 7417],
+            points: [[2988, 3368, 0]], confidence: manual, scattered: false}
+      dialogue: ["I'd like a construction contract.", "What's my current contract?", "Beginner Contract"]
+      said: ["get another job once you have"]

@@ -58,7 +58,8 @@ steps:
   # Take Monk Robes (if inventory is full equip some stuff)
   "8df8cd8325": [{"name": "Monk's robe", "ids": [542]}, {"name": "Monk's robe top", "ids": [544]}]
   # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron from the wall & wear.
-  "2d2e048246": [{"name": "White apron", "ids": [1005]}]
+  # The one on the hook is an item of its own until it is in your hands: Quest Helper, RumSmugglingStep.
+  "2d2e048246": [{"name": "White apron", "ids": [7957, 1005]}]
   # Kill a Jungle Spider and Collect a spider carcass (use machete on thatching spar for skewer) Cook this for Dia
   "846b3c5a4e": [{"name": "Spider carcass", "ids": [6291]}]
   # Dive without Apparatus and collect 2-4 Seaweed Spores while fletching Headless Arrows

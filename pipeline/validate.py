@@ -284,6 +284,10 @@ SCHEMA = {
                                 # Components of the game's menus to ring while they are open.
                                 "buttons": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 65536}},
                                 "slayerTask": {"const": True},
+                                "answers": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+                                "hubPlugin": {"type": "object", "required": ["id", "name"], "additionalProperties": False,
+                                              "properties": {"id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+                                                             "name": {"type": "string", "minLength": 1}}},
                                 "setup": SETUP,
                                 "doneWhen": DONE_WHEN,
                                 # Key into the guide's agility courses.

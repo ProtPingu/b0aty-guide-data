@@ -104,8 +104,9 @@ def atlas_points(atlas: dict, kind: str, ids: list[int]) -> tuple[list, bool]:
 # The step has to BE a purchase. A step that mentions buying something later
 # is not a trip to a shop.
 RE_A_PURCHASE = re.compile(r"^\s*(?:buy|purchase)\b", re.I)
-MAX_SELLERS = 12
-MAX_SELLER_POINTS = 3
+# Room for every shop that stocks a thing: capped at twelve, the one in the room was often left out.
+MAX_SELLERS = 80
+MAX_SELLER_POINTS = 40
 
 
 def load_shop_sellers(path: Path) -> dict:
@@ -1697,6 +1698,11 @@ def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
             walk(part, rows, used)
         said = record.get("text") or ""
         said = next((key for key in rows if key.endswith("*") and said.startswith(key[:-1])), said)
+        if said in rows and rows[said].get("replace"):
+            # Words and marks that were never this instruction's own: start again.
+            for key in (*marks, "constant", "text", "panel"):
+                record.pop(key, None)
+            record["constant"] = None
         if said in rows and not any(record.get(m) for m in marks):
             give(record, rows[said])
             used.add(said)
@@ -1977,6 +1983,21 @@ def attach_bank_spots(doc: dict, curated: Path) -> tuple[int, int]:
     if rows:
         raise SystemExit(f"bank_spots.yaml names steps the guide does not have, or that are not at a bank: {sorted(rows)}")
     return one, any_near
+
+
+def attach_crews(doc: dict, curated: Path) -> int:
+    """Everyone who runs a trip, not only the one id the transport table has for it."""
+    crews = load_yaml(curated / "transport_aliases.yaml").get("people") or {}
+    count = 0
+    for section in doc["sections"]:
+        for step in section["steps"]:
+            going = step["merged"].get("travel") or {}
+            more = [{**d, "id": who} for d in going.get("departures") or [] for who in crews.get(d["id"], ())]
+            more = [d for d in more if d not in going["departures"]] if more else []
+            if more:
+                going["departures"] = going["departures"] + more
+                count += 1
+    return count
 
 
 # How far a town's middle may be from its own bank.
@@ -3017,6 +3038,9 @@ def main() -> int:
                 apply_override(merged, override)
                 stats["override applied"] += 1
 
+            # Named by hand, so whoever else sells it is not offered as well.
+            if ((override or {}).get("target") or {}).get("kind") == "npc":
+                merged.pop("sellers", None)
             if ann.get("buys") and "items" not in (overrides.get(step["id"]) or {}):
                 alternatives = quest_steps.get(merged.get("questHelper"), {}).get("itemAlternatives", {})
                 # A quest accepting a substitute does not mean the route asked
@@ -3054,6 +3078,7 @@ def main() -> int:
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
     print(f"landings             {attach_landings(doc, args.curated, transports):5}  (where the ship or teleport sets you down)")
+    print(f"crews                {attach_crews(doc, args.curated):5}  (every sailor who runs the trip)")
     borrowed = lend_targets_forward(doc)
     if borrowed:
         print(f"borrowed target      {borrowed:5}  (a bare direction, aimed at the next step)")

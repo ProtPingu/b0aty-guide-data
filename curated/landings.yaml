@@ -13,6 +13,16 @@
 #         route, and whoever runs it is ringed.
 #   at:   the landing itself, where nobody has to be clicked in the world.
 steps:
+  # Take Ship to Karamja (Seamen dressed in blue)
+  "75f2484b3d": {ride: {kind: ships, from: [3029, 3217, 0], to: [2956, 3146, 0]}}
+  # Take boat to Keldagrim
+  "14d3c3c5e0": {ride: {kind: boats, from: [2841, 10129, 0], to: [2892, 10225, 0]}}
+  # Take boat to Ruins of Unkah (South of Al Kharid bank)
+  "307f434975": {ride: {kind: boats, from: [3271, 3144, 0], to: [3148, 2843, 0]}}
+  # Take boat to Unkah
+  "32ba081e3a": {ride: {kind: boats, from: [3271, 3144, 0], to: [3148, 2843, 0]}}
+  # Teleport to Ardy->Rimmington Boat
+  "41a54db7cb": {ride: {kind: ships, from: [2683, 3271, 0], to: [2915, 3225, 0]}}
   # Travel to Port Piscarilius via Veos
   "12c39282b4": {ride: {kind: ships, from: [3055, 3245, 0], to: [1824, 3691, 0]}}
   # Return to Ardougne via Captain Barnaby [Karamja Easy Diary]

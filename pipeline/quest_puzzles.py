@@ -151,4 +151,35 @@ def dolmens():
     return rows
 
 
-SOLVERS = {"numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}
+# Pirate's Treasure, RumSmugglingStep: fetching the rum the guide has already sent off to Wydin's shop.
+# Quest Helper asks for the quest journal to be opened first, as no var says how far this is; what is
+# carried and where the player stands say enough. Wydin's words: the wiki's transcript of the quest.
+KARAMJA = {"zone": [[2688, 2879, 0, 2903, 3235, 0], [2903, 2879, 0, 2964, 3187, 0], [2951, 3138, 0, 2964, 3144, 1]]}
+STOCKROOM = {"zone": [[3009, 3203, 0, 3011, 3209, 0]]}
+HIRED = {"once": {"key": "wydinhired", "when": {"dialog": {"text": ["Go through to the back and tidy up for me"],
+                                                         "active": False}}}}
+
+
+def rum():
+    bottle = {"item": {"name": "Karamjan rum", "count": 1, "ids": [431]}}
+    apron = {"item": {"name": "White apron", "count": 1, "ids": [1005, 7957]}}
+    frank = branch("npc", "Bring the Karamjan rum to Redbeard Frank in Port Sarim.", {"all": [bottle, {"not": KARAMJA}]},
+                   [3643], [3053, 3251, 0])
+    hide = branch("object", "Use the Karamjan rum on the crate, fill it with 10 bananas, then talk to Luthas.",
+                  {"all": [bottle, KARAMJA]}, [2072], [2939, 3149, 0])
+    hide["inventoryLabels"], hide["inventoryHighlightIds"] = {"Use": [431, 1963]}, [431, 1963]
+    home = branch("npc", "Once Luthas has paid you for the full crate, pay the Customs officer to sail to Port Sarim.",
+                  KARAMJA, [3648, 14984, 14985], [2955, 3146, 0])
+    home["dialogue"] = ["Can I journey on this ship?", "Search away, I have nothing to hide.",
+                        "Search away. I have nothing to hide.", "Ok.", "Okay."]
+    crate = branch("object", "Search the crate in Wydin's back room for the rum. Keep your white apron on.",
+                   {"all": [apron, {"any": [STOCKROOM, HIRED]}]}, [2071], [3009, 3207, 0])
+    job = branch("npc", "Wear your white apron, then ask Wydin in the food shop for a job.", apron,
+                 [2890], [3014, 3206, 0])
+    job["dialogue"] = ["Can I get a job here?", "Well, can I get a job here?"]
+    for row in (crate, job):
+        row["inventoryLabels"], row["inventoryHighlightIds"] = {"Wear": [1005, 7957]}, [1005, 7957]
+    return [frank, hide, home, crate, job]
+
+
+SOLVERS = {"rum": rum, "numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}

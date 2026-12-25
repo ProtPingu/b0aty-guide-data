@@ -548,7 +548,7 @@ steps:
     target: {name: "Fishing spot", names: ["Fishing spot"], kind: npc, ids: [1514, 1517, 1518, 1521, 1523, 1524, 1525, 1528, 1530, 1544, 3913, 7155, 7459, 7462, 7467, 7469, 7947, 14038, 14040, 14041, 14524, 15066], points: [[2924, 3181, 0], [2926, 3180, 0], [2923, 3179, 0]], wikiPage: "Fishing spot (small net, bait)", confidence: manual, scattered: false}
   # RuneLite ObjectID.BANANACRATE; [qh] tile for "Put the Karamjan rum into the crate"
   cc8071e8c7:
-    target: {name: "Crate", names: ["Crate"], kind: object, ids: [2072], points: [[2943, 3151, 0]], confidence: manual, scattered: false}
+    target: {name: "Crate", names: ["Crate"], kind: object, ids: [2072], points: [[2939, 3149, 0]], confidence: manual, scattered: false}
   # [spawn] Rimmington - Brian's Archery Supplies
   626ff790e1:
     spawns:
@@ -712,7 +712,7 @@ steps:
     destination: {"name": "Black Knights' Fortress", "points": [[3016, 3514, 0]], "source": "manual"}
   # [wiki] Culinaromancer's Chest; [qh] QIP_COOK_TRAPDOOR_OPEN
   "59a218baf5":
-    target: {"name": "Culinaromancer's Chest", "names": ["Chest", "Culinaromancer's Chest"], "kind": "object", "ids": [], "points": [[3219, 9623, 0]], "wikiPage": "Culinaromancer's Chest", "confidence": "manual", "scattered": false}
+    target: {"name": "Culinaromancer's Chest", "names": ["Chest", "Culinaromancer's Chest"], "kind": "object", "ids": [12308, 12309], "points": [[3219, 9623, 0]], "wikiPage": "Culinaromancer's Chest", "confidence": "manual", "scattered": false}
     approach: {"ids": [14880], "point": [3209, 3216, 0], "constant": "QIP_COOK_TRAPDOOR_OPEN", "source": "quest-helper/lumbridgeanddraynor"}
   # [qh] AHOY_TOWN_BARRIER
   "bc399a32a1":
@@ -815,6 +815,7 @@ steps:
     target: {"name": "Wheat", "names": ["Wheat"], "kind": "object", "ids": [], "points": [[2956, 3442, 0], [2956, 3447, 0], [2950, 3442, 0], [2950, 3447, 0]], "wikiPage": "Grain", "confidence": "manual", "scattered": false}
   # [wiki] Tenzing
   "5941751f3d":
+    target: {"name": "Chicken", "names": ["Chicken", "Rooster"], "kind": "npc", "ids": [1175, 2803, 3663], "points": [[2821, 3556, 0]], "confidence": "manual", "scattered": false}
     destination: {"name": "Tenzing's house", "points": [[2821, 3556, 0]], "source": "manual"}
   # [qh] EADGAR_CRATE_GOUTWEED
   "9618390073":
@@ -915,13 +916,14 @@ steps:
     destination: {"name": "Forsaken Tower", "points": [[1382, 3821, 0]], "source": "manual"}
   # [wiki] Combat Ring (Shayzien)
   "acca8df03b":
+    target: {"name": "Soldier", "names": ["Soldier"], "kind": "npc", "ids": [], "points": [[1544, 3624, 0]], "confidence": "manual", "scattered": false}
     destination: {"name": "Shayzien Combat Ring", "points": [[1544, 3624, 0]], "source": "manual"}
   # [qh] the empty display case of the next line
   "3e1c1acb73":
     destination: {"name": "Grand Museum", "points": [[1721, 3165, 0]], "source": "manual"}
   # [qh] "Inspect the empty display case"
   "8dd27b01b7":
-    target: {"name": "Empty display case", "names": ["Empty display case"], "kind": "object", "ids": [], "points": [[1721, 3165, 0]], "confidence": "manual", "scattered": false}
+    target: {"name": "Empty display case", "names": ["Empty display case"], "kind": "object", "ids": [54693], "points": [[1721, 3165, 0]], "confidence": "manual", "scattered": false}
   # [wiki] Notice board (Shadows of Custodia)
   "22ead61bed":
     destination: {"name": "Auburnvale pub", "points": [[1396, 3356, 0]], "source": "manual"}
@@ -933,15 +935,18 @@ steps:
     destination: {"name": "Catacombs of Kourend", "points": [[1639, 3674, 0]], "source": "manual"}
   # [wiki] Lassin, the Wintertodt minecart station
   "6c93c12b8a":
+    target: {name: "Minecart", names: ["Minecart"], kind: object, ids: [28835], points: [[1648, 3930, 0]], confidence: manual, scattered: false}
     destination: {"name": "Northern Tundras minecart", "points": [[1648, 3930, 0]], "source": "manual"}
   # [wiki] Lassin, the Wintertodt minecart station
   "f5156bebda":
+    target: {name: "Minecart", names: ["Minecart"], kind: object, ids: [28835], points: [[1648, 3930, 0]], confidence: manual, scattered: false}
     destination: {"name": "Northern Tundras minecart", "points": [[1648, 3930, 0]], "source": "manual"}
   # [qh] "Talk to the Lumbridge Cook."
   "a32ad4015d":
     destination: {"name": "Lumbridge Castle kitchen", "points": [[3209, 3215, 0]], "source": "manual"}
   # [qh] "Talk to the Lumbridge Cook."
   "7e7a31c1b6":
+    target: {"name": "Cook", "names": ["Cook"], "kind": "npc", "ids": [4626], "points": [[3209, 3215, 0]], "confidence": "manual", "scattered": false}
     destination: {"name": "Lumbridge Castle kitchen", "points": [[3209, 3215, 0]], "source": "manual"}
 
   # The Restless Ghost, start to skull. The guide names the people but not the
@@ -1137,7 +1142,7 @@ steps:
     target: {name: "Sir Amik Varze", names: ["Sir Amik Varze"], kind: object, ids: [12345], points: [[1865, 5321, 0]], wikiPage: "Sir Amik Varze", confidence: manual, scattered: false}
   # wiki Gout tuber: only from hacking jungle in the Tai Bwo Wannai Cleanup.
   5e89ead0ee:
-    target: {name: "Dense Jungle", names: ["Dense Jungle"], kind: object, ids: [9020, 9021, 9022, 9023], points: [[2795, 3064, 0]], wikiPage: "Dense Jungle", confidence: manual, scattered: false}
+    target: {"name": "Dense Jungle", "names": ["Dense Jungle"], "kind": "object", "ids": [9020, 9021, 9022, 9023], "points": [[2771, 3075, 0], [2772, 3082, 0], [2778, 3089, 0], [2813, 3087, 0]], "confidence": "manual", "scattered": true}
   # diary 1180:11, 1186 (Port Sarim manhole) and qh Bone Voyage's guild gate.
   8ab22c0a86:
     target: {name: "Altar", names: ["Altar"], kind: object, ids: [3521], points: [[3442, 9741, 1]], confidence: manual, scattered: false}
@@ -1330,7 +1335,7 @@ steps:
   # Complete RFD afterwards
   "274e2ef5e1": {"target": {"name": "Door", "names": ["Door"], "kind": "object", "ids": [12348], "points": [[3207, 3217, 0]], "confidence": "manual", "scattered": false}}
   # 70 Construction - Teak Logs from Kingdom. Use Butler in POH for planks. Mahogany homes until 70. 400-600 Oak Planks -> 50, 2,300 Teak Planks 50-70 (Th
-  "65e20475e1": {"target": {"name": "Amy", "names": ["Amy"], "kind": "npc", "ids": [7417], "points": [[2990, 3366, 0]], "confidence": "manual", "scattered": false}}
+  "65e20475e1": {"answers": ["I'd like a construction contract."], "target": {"name": "Amy", "names": ["Amy"], "kind": "npc", "ids": [7417], "points": [[2990, 3366, 0]], "confidence": "manual", "scattered": false}}
   # 70 Herblore - Do as many herbruns/medium farming contracts as possible. Moons will bank quite alot of the XP
   "f8e79aa0ff": {"target": {"name": "Guildmaster Jane", "names": ["Guildmaster Jane"], "kind": "npc", "ids": [8586, 8587], "points": [[1249, 3727, 0]], "confidence": "manual", "scattered": false}}
   # 70 Farming - Should be completed passively.
@@ -1486,6 +1491,7 @@ steps:
     target: {name: "Gerrant", names: ["Gerrant"], kind: npc, ids: [2891], points: [[3013, 3226, 0]], confidence: manual, scattered: false}
   # Get a task from Vannaka [Varrock Medium Diary] -- wiki
   "8d24cff641":
+    answers: ["I need another assignment.", "No that's okay, I'll take a task from you.", "Okay, great!"]
     target: {name: "Vannaka", names: ["Vannaka"], kind: npc, ids: [403], points: [[3147, 9914, 0]], confidence: manual, scattered: false}
   # Buy Karamja Rum -- wiki
   "e5a078c259":
@@ -2006,7 +2012,7 @@ steps:
   # Kill Scurrius on Defensive (You are aiming for 65 Attack, 65 Strength and 680,000 Defence Experience)
   "cadf43a813": {"target": {"name": "Broken bars", "names": ["Broken bars"], "kind": "object", "ids": [14203], "points": [[3282, 9867, 0]], "confidence": "manual", "scattered": false}}
   # Armoured Zombies drop the Zombie Axe which is an excellent mid tier weapon (used until Abyssal Whip). It is advised to hunt for this now using Ice Bur
-  "06b7ffc4e5": {"destination": {"name": "Trapdoor to Zemouregal's Base", "points": [[3343, 3515, 0]], "source": "manual"}}
+  "06b7ffc4e5": {"target": {"name": "Armoured zombie", "names": ["Armoured zombie"], "kind": "npc", "ids": [14113, 14114, 14115, 14116, 14117], "points": [], "confidence": "manual", "scattered": false}, "destination": {"name": "Trapdoor to Zemouregal's Base", "points": [[3343, 3515, 0]], "source": "manual"}}
   # All Bryophyta
   "1f832ca082": {"target": {"name": "Gate", "names": ["Gate"], "kind": "object", "ids": [32534], "points": [[3174, 9901, 0]], "confidence": "manual", "scattered": false}}
   # All Obor
@@ -2046,7 +2052,7 @@ steps:
   # Turn 27 Teak Logs into Planks at the Sawmill North-West. You will need roughly 8,000 Teak Planks for 83 Construction Banked
   "d80ae7b37c": {"target": {"name": "Sawmill operator", "names": ["Sawmill operator"], "kind": "npc", "ids": [14659], "points": [[1395, 3369, 0]], "confidence": "manual", "scattered": false}}
   # Alch your Rune & Dragon Items from Corrupted Gauntlet while training construction via Mahogany Homes until 83 Construction
-  "ff57ee4722": {"target": {"name": "Mahogany Homes contractor", "names": ["Mahogany Homes contractor"], "kind": "npc", "ids": [6439, 7417, 10408, 10409, 10410, 10411, 10412, 10413], "points": [[2988, 3368, 0], [3240, 3474, 0], [2636, 3293, 0], [1780, 3626, 0]], "confidence": "manual", "scattered": false}}
+  "ff57ee4722": {"answers": ["I'd like a construction contract."], "target": {"name": "Mahogany Homes contractor", "names": ["Mahogany Homes contractor"], "kind": "npc", "ids": [6439, 7417, 10408, 10409, 10410, 10411, 10412, 10413], "points": [[2988, 3368, 0], [3240, 3474, 0], [2636, 3293, 0], [1780, 3626, 0]], "confidence": "manual", "scattered": false}}
   # Repeat until you find a Pharaoh’s Sceptre (Roughly 4 hours)
   "10ebcde228": {"destination": {"name": "Pyramid Plunder", "points": [[3289, 2800, 0]], "source": "manual"}}
   # Buy the goggles/Amulet if you haven’t already.
@@ -2199,9 +2205,9 @@ steps:
   # Complete the Trial & Error puzzle
   "7ff87e486b": {"questHelper": "templeoftheeye", "questStep": true}
   # Astral Contact Duradel for a task. The only tasks you are looking for are
-  "a9c4720fce": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
+  "a9c4720fce": {"answers": ["I need another assignment.", "No that's okay, I'll take a task from you.", "Okay, great!"], "spell": {"name": "NPC_CONTACT", "widget": 14286961}}
   # If Duradel doesn’t offer any of these tasks, Astral Contact Aya and replace your task streak with a new assignment. You should be 
-  "ddb70afedc": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
+  "ddb70afedc": {"answers": ["I need another assignment.", "No that's okay, I'll take a task from you.", "Okay, great!"], "spell": {"name": "NPC_CONTACT", "widget": 14286961}}
   # You will be Astral Contacting Turael and completing 49 Turael Tasks and then 50th at Konar or Duradel (up to you). You then repeat
   "2c3a5df1a4": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
   # Superglass make all the Molten Glass with Giant Seaweed
@@ -2210,3 +2216,103 @@ steps:
   "127d9bd52c": {"spell": {"name": "SUPERHEAT", "widget": 14286884}}
   # Talk to Dark Mage
   "8589e518f4": {"target": {"name": "Dark Mage", "names": ["Dark Mage"], "kind": "npc", "ids": [2583], "points": [[3039, 4834, 0]], "confidence": "manual", "scattered": false}}
+
+  # Rides with nobody and nothing marked to click, 2026-12-25. Boarding tiles: Shortest Path (BSD-2).
+  # Take Ship to Karamja (Seamen dressed in blue) -- "Yes please." is the first answer
+  "75f2484b3d":
+    dialogue: [[1]]
+  # Take cart back to Shilo -- the travel cart in Brimhaven
+  "2656ac75dd":
+    target: {name: "Travel cart", names: ["Travel cart"], kind: object, ids: [2230], points: [[2777, 3211, 0]], confidence: manual, scattered: false}
+    destination: null
+  # Take the balloon to Lumberyard (Varrock) -- from Entrana, the step before
+  "78f058f40a":
+    target: {name: "Balloon", names: ["Balloon"], kind: object, ids: [19133], points: [[2806, 3355, 0]], confidence: manual, scattered: false}
+  # Take the Quetzal to Quetzacalli Gorge -- from Civitas illa Fortis, the step before
+  "c2b8313d77":
+    target: {name: "Renu", names: ["Renu"], kind: npc, ids: [13350, 13351, 13352, 13353, 13354], points: [[1697, 3140, 0]], confidence: manual, scattered: false}
+  # Take the Quetzal to Quetzacalli Gorge
+  "eff74f2bae":
+    target: {name: "Renu", names: ["Renu"], kind: npc, ids: [13350, 13351, 13352, 13353, 13354], points: [[1697, 3140, 0]], confidence: manual, scattered: false}
+  # Take the Quetzal to Tal Teklan -- from Civitas illa Fortis, the step before
+  "8e2848df1c":
+    target: {name: "Renu", names: ["Renu"], kind: npc, ids: [13350, 13351, 13352, 13353, 13354], points: [[1697, 3140, 0]], confidence: manual, scattered: false}
+  # Glider -> Feldip Hills -> Back to Al Kharid -- from Emir's Arena, the step before
+  "56b312927c":
+    target: {name: "Captain Dalbur", names: ["Captain Dalbur"], kind: npc, ids: [10452, 10453, 10454, 10455, 10456, 10457, 10458], points: [[3284, 3211, 0]], confidence: manual, scattered: false}
+  # Make sure to speak to Luthas again before heading to the boat -- worded as advice, but he pays for
+  # the crate and sends the rum off only then: Quest Helper, RumSmugglingStep.talkToLuthasAgain
+  "aec9ac1774":
+    advice: null
+  # Take Mushtree to Mushroom Meadow -- spots from the game map; three of the four stand on the ground floor
+  "9ea3afd8be":
+    target: {"name": "Magic Mushtree", "names": ["Magic Mushtree"], "kind": "object", "ids": [30920, 30922, 30924], "points": [[3764, 3880, 1], [3758, 3756, 0], [3677, 3755, 0], [3674, 3871, 0]], "confidence": "manual", "scattered": true}
+  # Unlock Mycelium Transportation System at Mushroom Meadow and then House on the Hill -- spots from the game map; three of the four stand on the ground floor
+  "5aa6d21d85":
+    target: {"name": "Magic Mushtree", "names": ["Magic Mushtree"], "kind": "object", "ids": [30920, 30922, 30924], "points": [[3764, 3880, 1], [3758, 3756, 0], [3677, 3755, 0], [3674, 3871, 0]], "confidence": "manual", "scattered": true}
+  # Head West around Ice Mountain and go towards the Mind Altar -- from outside it is the ruins that are entered
+  "db9589788b":
+    target: {"name": "Mysterious ruins", "names": ["Mysterious ruins"], "kind": "object", "ids": [34814, 29094, 29095], "points": [[2981, 3513, 0]], "confidence": "manual", "scattered": false}
+  # Enter Fire Altar -- from outside it is the ruins that are entered
+  "ebe3371532":
+    target: {"name": "Mysterious ruins", "names": ["Mysterious ruins"], "kind": "object", "ids": [34817, 30371, 30372], "points": [[3312, 3254, 0]], "confidence": "manual", "scattered": false}
+  # Take Glider to White Wolf Mountain -- the nearest glider to Emir's Arena is flown by Captain Dalbur
+  "3b29756bff":
+    target: {"name": "Captain Dalbur", "names": ["Captain Dalbur"], "kind": "npc", "ids": [10452, 10453, 10454, 10455, 10456, 10457, 10458], "points": [[3284, 3211, 0]], "confidence": "manual", "scattered": false}
+  # Make sure you bring the star amulet from the previous bank as well. -- it can be seen in the bag
+  "48b0975bbd":
+    advice: null
+  # If you haven't got a bronze spear, teleport to varrock and head to varlamore and buy a Bronze Spear from Black -- done once one is owned
+  "923986a00b":
+    advice: null
+  # NOTE: If you don't have Ogre Arrows make some now -- done once some are carried
+  "d3375888c1":
+    advice: null
+  # NOTE: Chop a Teak and Mahogany log while here for the Karamja Medium Diary to save 100 trading sticks. -- an errand, not a remark
+  "3a7d8a2f75":
+    advice: null
+  # [If you didn't get Yew Logs from Todt, Cut them] -- done once they are owned
+  "7c069ccaf3":
+    advice: null
+    target: {"name": "Yew tree", "names": ["Yew tree"], "kind": "object", "ids": [10822], "points": [[3184, 3226, 0], [3165, 3219, 0], [3151, 3230, 0]], "confidence": "manual", "scattered": true}
+  # IF YOU DIDN'T GET YEW LOGS FROM WINTERTODT: Cut 11 Yew Logs west of the Lumbridge castle -- done once they are owned
+  "84a87776bc":
+    advice: null
+    target: {"name": "Yew tree", "names": ["Yew tree"], "kind": "object", "ids": [10822], "points": [[3184, 3226, 0], [3165, 3219, 0], [3151, 3230, 0]], "confidence": "manual", "scattered": true}
+  # If you used steel bars during Mahogany homes, Superheat Item until you have 5 Steel bars -- done once they are owned
+  "8d2bc98870":
+    advice: null
+  # If you haven’t got 44 RuneCraft go to Guardians of the Rift and get this level quickly (This level varies on S -- level 44 is 55,649 experience
+  "ecdd5dc1c9":
+    advice: null
+  # Make sure your amulet of glory has 1 charge minimum -- any glory with a charge left
+  "3606465ee4":
+    advice: null
+  # Use the Deposit box by Entrana -- the one on the Entrana dock of Port Sarim
+  "9db1ac16c3": {"target": {"name": "Bank deposit box", "names": ["Bank deposit box"], "kind": "object", "ids": [26254], "points": [[3045, 3234, 0]], "confidence": "manual", "scattered": false}}
+  # Enter Fight Caves & wait for Wave 1 to start then leave
+  "fa24256d87": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # Pay to enter the Agility Arena
+  "df4ee4177c": {"target": {"name": "Cap'n Izzy No-Beard", "names": ["Cap'n Izzy No-Beard"], "kind": "npc", "ids": [5789], "points": [[2809, 3193, 0]], "confidence": "manual", "scattered": false}}
+  # Use Ibans to kill Glod
+  "8d8e5153b1": {"target": {"name": "Glod", "names": ["Glod"], "kind": "npc", "ids": [5129, 6358], "points": [], "confidence": "manual", "scattered": false}}
+  # Place the toads down (Kill a chompy when it appears)
+  "ced7255b0d": {"target": {"name": "Chompy bird", "names": ["Chompy bird"], "kind": "npc", "ids": [1475, 1476], "points": [], "confidence": "manual", "scattered": false}}
+  # Head to Pollnivneach and train thieving until 71
+  "872968fe49": {"target": {"name": "Bandit", "names": ["Bandit", "Menaphite Thug"], "kind": "npc", "ids": [734, 735, 736, 737, 3549, 3550], "points": [[3354, 2994, 0], [3346, 2954, 0]], "confidence": "manual", "scattered": false}}
+  # Right before the hellhounds room, Take shortcut to Giants den and kill each of the 3 giants
+  "544c53d873": {"target": {"name": "Fire giant", "names": ["Fire giant", "Hill Giant", "Moss giant"], "kind": "npc", "ids": [], "points": [[1442, 9884, 0], [1420, 3588, 0]], "confidence": "manual", "scattered": false}}
+  # Teleport to Miscellania and collect your resources
+  "7913d4ce7b": {"target": {"name": "Advisor Ghrim", "names": ["Advisor Ghrim"], "kind": "npc", "ids": [5447, 5448], "points": [[2500, 3857, 1]], "confidence": "manual", "scattered": false}}
+  # Change Spellbook to Lunars on Occult Altar
+  "5e9da3a998": {"target": {"name": "Altar of the Occult", "names": ["Altar of the Occult"], "kind": "object", "ids": [31858, 31859, 31860, 31861], "points": [], "confidence": "manual", "scattered": false}}
+  # Buy 3x Buckets & Shears -- Rimmington's general store and the charter crew at Port Sarim stock both
+  "1b277c2bf6": {"target": {"name": "Shop keeper", "names": ["Shop keeper", "Shop assistant", "Trader Crewmember", "Trader Stan"], "kind": "npc", "ids": [2823, 2824], "points": [[2949, 3215, 0], [3041, 3192, 0]], "confidence": "manual", "scattered": false}}
+  # Get a Mahogany Home Beginner Contract from Amy -- "Mahogany homes plugin ... to remember your tasks"
+  "208a36b884": {"hubPlugin": {"id": "mahogany-homes", "name": "Mahogany Homes"}}
+  # Teleport to Falador & get Beginner Mahogany Home contracts until 26 Construction
+  "a2312d14da": {"target": {"name": "Amy", "names": ["Amy"], "kind": "npc", "ids": [6439, 7417], "points": [[2988, 3368, 0]], "confidence": "manual", "scattered": false}, "answers": ["I'd like a construction contract.", "What's my current contract?", "Beginner Contract"], "hubPlugin": {"id": "mahogany-homes", "name": "Mahogany Homes"}}
+  # Get a slayer task from Mazchna
+  "940f9b9c64": {"answers": ["I need another assignment.", "No that's okay, I'll take a task from you.", "Okay, great!"]}
+  # Go to the Estate agent and move your house to Pollnivneach
+  "cc9791cbe7": {"answers": ["Can you move my house please?", "Pollnivneach"]}
