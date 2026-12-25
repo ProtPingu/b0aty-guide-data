@@ -20,8 +20,6 @@ steps:
   "38e84a687c": {"highlight": [{"name": "Staff of air", "ids": [1381]}]}
   # Buy Pink Skirt, Brown Apron & Silk. Wear Brown Apron & Pink Skirt in honour of Faux
   "ff702e072d": {"highlight": [{"name": "Pink skirt", "ids": [1013]}, {"name": "Brown apron", "ids": [1757]}]}
-  # Collect both buckets and fill one up downstairs. Use Bucket of Water on drain outside then refill it.
-  "40dc307ca8": {"highlight": [{"name": "Bucket", "ids": [1925]}, {"name": "Bucket of water", "ids": [1929]}], "on": {"name": "Sink", "kind": "object", "ids": [7422], "points": [[3224, 3495, 0]]}}
   # Light both logs in the house right next to the rune shop.
   "08e4afe002": {"highlight": [{"name": "Tinderbox", "ids": [590]}]}
   # Light 1 log & take the 1x log
@@ -302,8 +300,6 @@ steps:
   "15741e2ec4": {"highlight": [{"name": "Vial of water", "ids": [227]}, {"name": "Harralander", "ids": [255]}, {"name": "Harralander potion (unf)", "ids": [97]}, {"name": "Red spiders' eggs", "ids": [223]}, {"name": "Restore potion(3)", "ids": [127]}]}
   # Talk to Cook (3)
   "a32ad4015d": {"on": {"name": "Cook", "kind": "npc", "ids": [4626], "points": [[3209, 3214, 0]]}}
-  # Use the Sweetcorn at the Windmill to make Cornflour [Recipe for Disaster]
-  "abc4b64d21": {"highlight": [{"name": "Sweetcorn", "ids": [5986]}, {"name": "Pot", "ids": [1931]}], "on": {"name": "Hopper", "kind": "object", "ids": [24960, 24961, 24962, 24963], "points": [[2405, 4457, 0]]}}
   # Use the Raw Chicken on the Shrine North-East [Recipe for Disaster]
   "97701afb03": {"highlight": [{"name": "Raw chicken", "ids": [2138]}], "on": {"name": "Chicken Shrine", "kind": "object", "ids": [12093], "points": [[2453, 4477, 0]]}}
   # Use Ibans to kill Glod
@@ -467,3 +463,5 @@ steps:
   "4306189ad3": {"highlight": [{"name": "Shayzien gloves (5)", "ids": [13377]}, {"name": "Shayzien boots (5)", "ids": [13378]}, {"name": "Shayzien helm (5)", "ids": [13379]}, {"name": "Shayzien greaves (5)", "ids": [13380]}, {"name": "Shayzien body (5)", "ids": [13381]}]}
   # Blow all the glass until whatever level you are after (I’d recommend 87 minimum for Zulrah or push 90 for Yama)
   "85290c12b9": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}], "word": "Use"}
+  # Open the crate. [wiki] Marlo's crate, the reward of Daddy's Home
+  "e07bea62a5": {"highlight": [{"name": "Marlo's crate", "ids": [24940]}]}

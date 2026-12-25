@@ -1,0 +1,18 @@
+# The fairy ring a step says to take, to show its code. Read off the step's own words:
+# "Ardy Cloak -> CKS", "Fairy Ring DJR", "AJP Fairy Ring".
+#
+# codes: every ring there is, from shortest-path's fairy_rings table (BSD-2, see NOTICE.md).
+codes: [
+  AIQ, AIR, AIS, AJP, AJQ, AJR, AJS, AKP, AKQ, AKR, AKS, ALP, ALQ, ALR,
+  ALS, BIP, BIQ, BIS, BJP, BJR, BJS, BKP, BKQ, BKR, BKS, BLP, BLQ, BLR,
+  BLS, CIP, CIQ, CIR, CIS, CJQ, CJR, CKP, CKQ, CKR, CKS, CLP, CLR, CLS,
+  DIP, DIQ, DIR, DIS, DJP, DJQ, DJR, DKP, DKR, DKS, DLP, DLQ, DLR, DLS,
+]
+# Three letters that are not where this step goes: DKS is the Dagannoth Kings, the others only mention a ring.
+not:
+  # OPTIONAL: ... confident going to DKS in Rune Armour
+  - "3a5f38735d"
+  # Medium Farming Contracts are excellent for Irit seeds...
+  - "f2639fdd15"
+  # Teleport to Emir's Arena and run to Shantay Pass (You can also ardy cloak -> fairy ring DLQ)
+  - "bdbea1e76c"

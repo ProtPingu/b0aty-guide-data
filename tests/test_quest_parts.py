@@ -9,13 +9,6 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 OTHER_EVIDENCE = ("questDoneAtPanel", "doneWhen", "itemGoal", "completion", "questFinish", "questStopItems",
                   "questStopCondition", "questStopValue", "questStartOnly", "questStopUnresolved")
-# Nothing the game shows on its own separates these from the step before: ticked by hand.
-BY_HAND = {
-    "57a1db2f90",  # only if the Duke will talk of nothing else
-    "db72315353",  # Droalak twice, with Melina between
-    "f86a40f86a",  # three repairs below deck
-    "bc3613b036", "ec3510625c", "460d1939d9",  # patches, a vine and a statue in Garden of Tranquillity
-}
 
 
 @pytest.fixture(scope="module")
@@ -63,8 +56,7 @@ def test_no_step_waits_for_a_stage_the_quest_has_already_passed(guide, steps):
             for value in (due, step.get("questStopValue")):
                 if value is not None:
                     reached[quest] = max(reached.get(quest, -1), value)
-    # Blue Moon Inn: the chart is read there, and Redbeard Frank is where the step before leaves off.
-    assert stuck - {"7b273e0687"} == BY_HAND
+    assert not stuck
 
 
 def test_stopping_values_are_stages_of_the_quest(guide, steps):

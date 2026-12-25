@@ -39,8 +39,6 @@ steps:
   "ff702e072d": {"have": [{"name": "Silk", "ids": [950]}], "wear": [{"name": "Pink skirt", "ids": [1013]}, {"name": "Brown apron", "ids": [1757]}]}
   # Head North
   "e7e42b5eb3": {"at": [[3211, 3425, 0, 10]]}
-  # Search for book and talk to Reldo again (1)
-  "811c3bd7b5": {"have": [{"name": "Book", "ids": [757]}], "talk": ["Reldo"]}
   # Head East and up the stairs in the Kitchen.
   "0bb322cd46": {"at": [[3220, 3496, 1, 25]]}
   # Enter Varrock Museum and head downstairs and talk to Orlando Smith (1) and complete the Natural History Quiz for 9 slayer and hunter and 28 kudos.
@@ -1493,13 +1491,13 @@ steps:
   # Return & fish for Ring of Charos [Garden of Tranquility]
   "4ad5a7d5ca": {"have": [{"name": "Ring of charos(a)", "ids": [6465]}]}
   # Use Ring of Chaos on Edgeville Well [Garden of Tranquility]
-  "6837d13f7c": {"gone": [{"name": "Ring of charos", "ids": [4202]}]}
+  "6837d13f7c": {"var": {"kind": "varbit", "id": 966, "value": 1}}
   # Use Essence on Hammer, Shards with Pestle & Dust with Plant Cure [Garden of Tranquility]
   "a439c6525b": {"have": [{"name": "Plant cure", "ids": [6468]}]}
   # Use Plant Cure on Vines to get Vine Seeds [Garden of Tranquility]
   "4a25bbcd05": {"have": [{"name": "Vine seed", "ids": [6456]}]}
   # Make 2 Sapphire Amulets [Making History]
-  "5316a55d54": {"have": [{"name": "Sapphire amulet", "ids": [1694], "count": 2}]}
+  "5316a55d54": {"have": [{"name": "Sapphire amulet", "ids": [1675, 1694], "count": 2}]}
   # Talk to Ruantun for a Silver Pot [Desert Treasure]
   "ac33227ba0": {"have": [{"name": "Silver pot", "ids": [4658]}]}
   # Kill Dessous (Alternate between Pray Melee & Range and you take 0 damage) [Desert Treasure]
@@ -1543,7 +1541,7 @@ steps:
   # Talk to Betty (1) [Hand in the Sand]
   "6e03e32050": {"talk": ["Betty"]}
   # Talk to Sandy (1,2,3) [Hand in the Sand]
-  "e8e0b3bf33": {"talk": ["Sandy"]}
+  "e8e0b3bf33": {"var": {"kind": "varbit", "id": 1527, "value": 90}}
   # Talk to Malak in the Canifis Pub (5,1,3) [Desert Treasure]
   "2e06ce2eda": {"talk": ["Malak"]}
   # Talk to High Priest on Entrana [Desert Treasure]
@@ -1576,3 +1574,539 @@ steps:
   "7b84101455": {"var": {"kind": "varplayer", "id": 60, "value": 2}, "wear": [{"name": "Plague jacket", "ids": [284]}, {"name": "Plague trousers", "ids": [285]}]}
   # Use a games necklace to Games Room or Minigame Teleport
   "0f30887b3b": {"at": [[2898, 3554, 0, 12]]}
+  # Open the crate
+  "e07bea62a5": {"gone": [{"name": "Marlo's crate", "ids": [24940]}]}
+  # Collect both buckets ... on drain outside then refill it: the drain is DemonSlayer's varbit 2568
+  "40dc307ca8": {"var": {"kind": "varbit", "id": 2568, "value": 1}, "have": [{"name": "Bucket of water", "ids": [1929]}]}
+  # Go back to Edgeville and take the Lever ... (use the lever 4 times): in Ardougne, with the Ardougne lever's diary task done
+  "b6fe963559": {"var": {"kind": "varplayer", "id": 1196, "bit": 9}, "at": [[2561, 3311, 0, 8]]}
+  # Diary tasks, by the game's own record of them: RuneLite's ATJUN_* varbits for Karamja, as Quest Helper's
+  # diaries read them, and the diary varplayers' bits for the rest. Five of a kind counts up to 5.
+  # Enter Fight Caves & wait for Wave 1 to start then leave [Karamja Easy Diary]: entered, and back outside
+  "fa24256d87": {"var": {"kind": "varbit", "id": 3574, "value": 1}, "at": [[2439, 5172, 0, 30]]}
+  # Buy Seaweed from Charter. Drop this and pick it up 5x [Karamja Easy Diary]
+  "9cf3457fbf": {"var": {"kind": "varbit", "id": 3573, "value": 5}}
+  # When you climb down the rope at Crandor, climb up again [Karamja Medium Diary]
+  "88f79233ea": {"var": {"kind": "varbit", "id": 3581, "value": 1}}
+  # Trap a Horned Graahk before crossing to Cairn Isle[Karamja Medium Diary]
+  "e98db93770": {"var": {"kind": "varbit", "id": 3592, "value": 1}}
+  # Collect 1x Palm leaf Drop 5x [Karamja Hard Diary]
+  "50341d72f8": {"var": {"kind": "varbit", "id": 3607, "value": 5}}
+  # Kill 1 of each Elemental [Kandarian Easy Diary]
+  "34d4664e0d": {"var": {"kind": "varplayer", "id": 1178, "bit": 7}}
+  # Fish a fish [Kandarin Easy Diary]: "Get a Pet Fish"
+  "966bed2ea1": {"var": {"kind": "varplayer", "id": 1178, "bit": 8}}
+  # Drop and pick up the Potato Cactus five times [Desert East Diary]
+  "a5675311da": {"var": {"kind": "varplayer", "id": 1198, "bit": 7}}
+  # Check shoes at Yrsa [Fremmenik Easy Diary]
+  "fb0dad997a": {"var": {"kind": "varplayer", "id": 1184, "bit": 2}}
+  # Take the Balloon back to Entrana then back to Castle Wars [Ardougne Medium Diary]
+  "9be6095e78": {"var": {"kind": "varplayer", "id": 1196, "bit": 17}}
+  # Light both logs in the house right next to the rune shop.
+  "08e4afe002": {"xp": {"skill": "FIREMAKING", "amount": 80, "gained": true}}
+  # Talk to Old Man Yarlo, then destroy all the furniture in the house (can't destroy furniture until you speak to him)
+  "711ae4d841": {"vars": [{"kind": "varbit", "id": 10563, "value": 2}, {"kind": "varbit", "id": 10564, "value": 2}, {"kind": "varbit", "id": 10565, "value": 2}, {"kind": "varbit", "id": 10566, "value": 2}, {"kind": "varbit", "id": 10567, "value": 2}, {"kind": "varbit", "id": 10568, "value": 2}, {"kind": "varbit", "id": 10569, "value": 2}]}
+  # Light 1 log & take the 1x log
+  "e7c81d37a4": {"have": [{"name": "Logs", "ids": [1511]}], "xp": {"skill": "FIREMAKING", "amount": 40, "gained": true}}
+  # Go upstairs in Blue Moon inn and continue Pirate's Treasure
+  "7b273e0687": {"var": {"kind": "varplayer", "id": 71, "value": 3}}
+  # Give Chancy the Honey, Da Vinci Ethenea & Hops Sulhpuric Broline
+  "d9b197cd65": {"gone": [{"name": "Liquid honey", "ids": [416]}, {"name": "Ethenea", "ids": [415]}, {"name": "Sulphuric broline", "ids": [417]}]}
+  # Continue Knights Sword
+  "3b76779138": {"have": [{"name": "Portrait", "ids": [666]}]}
+  # Start the Barcrawl by talking to the Barbarian guard (1,2)
+  "9d1023cef9": {"var": {"kind": "varplayer", "id": 77, "bit": 0}}
+  # Talk to Blurberry and continue the Barcrawl
+  "a35ebde357": {"var": {"kind": "varplayer", "id": 77, "bit": 4}}
+  # Talk to Examiner (1) [Digsite Quest]
+  "a793a70737": {"var": {"kind": "varplayer", "id": 131, "value": 1}}
+  # Finish 15 Woodcutting & light all the logs
+  "a9cdb086d4": {"gone": [{"name": "Logs", "ids": [1511]}], "xp": {"skill": "WOODCUTTING", "amount": 2411}}
+  # Stay until 60 Marks of Grace for Graceful Legs if you want them
+  "0336a9cb2c": {"have": [{"name": "Mark of grace", "ids": [11849], "count": 60}]}
+  # Talk to Osman (1) [Prince Ali Rescue]
+  "189be57552": {"talk": ["Osman"]}
+  # Buy a few packs of each elemental rune as well (maybe 500 runes each)
+  "106e9159e3": {"have": [{"name": "Air rune", "ids": [556], "count": 500}, {"name": "Water rune", "ids": [555], "count": 500}, {"name": "Earth rune", "ids": [557], "count": 500}, {"name": "Fire rune", "ids": [554], "count": 500}]}
+  # Continue Barcrawl with Bartender (Blue Moon Inn) (4)
+  "19e2a4c793": {"var": {"kind": "varplayer", "id": 77, "bit": 3}}
+  # Heal and bring food if needed, then talk to the bee dealer at GE for the box of bees. While carrying the bees, shake the box only when the red chat me
+  "fa295acebd": {"have": [{"name": "Bee box", "ids": [34775]}], "at": [[3254, 3420, 0, 5]]}
+  # Head to the Museum, Take the Cleaning Kit and clean Uncleaned finds until you obtain a Ruby Necklace & the 5 unique items. (You should get 78 Kudos)
+  "260db8bd4e": {"have": [{"name": "Clean necklace (looks like a ruby necklace)", "ids": [11195, 1660]}], "var": {"kind": "varbit", "id": 3637, "value": 78}}
+  # Talk to Historian Minas to obtain 103 Kudos. Use lamps on Herblore
+  "29625e03a2": {"gone": [{"name": "Antique lamp (Varrock Museum)", "ids": [11185, 11186, 11187, 11188, 11189]}], "var": {"kind": "varbit", "id": 3637, "value": 103}}
+  # Head to Aubury and teleport to the essence mine. Mine 2 Inventories of Essence
+  "44435f1187": {"xp": {"skill": "MINING", "amount": 270, "gained": true}}
+  # Continue Priest in Peril
+  "0002ccc0df": {"have": [{"name": "Golden key", "ids": [2944]}]}
+  # Start Creature of Fenkenstrain quest by reading the sign post in the middle of Canifis
+  "96078ff9d1": {"var": {"kind": "varbit", "id": 203, "value": 1}}
+  # Continue Nature Spirit
+  "df1922d836": {"var": {"kind": "varplayer", "id": 307, "value": 75}}
+  # Kill Men/Women by Bob's Axes until 3x Grimy Guam, 2x Grimy Marrentil & 1x Harralander[Tick Manipulation/Bone Voyage/One Small Favour]
+  "15e5759aa8": {"have": [{"name": "Grimy guam leaf", "ids": [199], "count": 3}, {"name": "Grimy marrentill", "ids": [201], "count": 2}, {"name": "Grimy harralander", "ids": [205]}]}
+  # Start Lost City Quest
+  "2fc2b83e65": {"var": {"kind": "varplayer", "id": 147, "value": 2}}
+  # Continue Lost City
+  "3be278b24e": {"at": [[2861, 9735, 0, 8]]}
+  # Talk to Frizzy Skernip (1) [Fairy Tale Part I] (1/5 Farmers)
+  "202e4b517c": {"talk": ["Frizzy Skernip"]}
+  # Continue Porcine of Interest (1)
+  "ac95987b97": {"var": {"kind": "varbit", "id": 10582, "value": 10}}
+  # Talk to Elstan at Falador Allotment Patch (1) [Fairy Tale Part I] (2/5 Farmers)
+  "213f279a46": {"talk": ["Elstan"]}
+  # Talk to Treznor (1) [Fairy Tale Part I] (3/5 Farmers)
+  "067afc654c": {"talk": ["Treznor"]}
+  # Talk to Asyff (2) [Biohazard]
+  "faf95dc022": {"have": [{"name": "Priest gown (top)", "ids": [426]}, {"name": "Priest gown (bottom)", "ids": [428]}]}
+  # Talk to Heskel (1) [Fairy Tale Part I] (4/5 Farmers)
+  "0726a2f11d": {"talk": ["Heskel"]}
+  # Talk to Fayeth (1) [Fairy Tale Part I] (5/5 Farmers)
+  "2981ca706b": {"talk": ["Fayeth"]}
+  # Continue Fairy Tale Part I
+  "5875dc01f0": {"var": {"kind": "varbit", "id": 1803, "value": 50}}
+  # Teleport to BKQ and kill Tree Spirits until you have Mithril and Rune Axes. If below 41 Woodcutting, also get an Adamant Axe; otherwise use the Rune A
+  "107952d5e5": {"have": [{"name": "Mithril axe", "ids": [1355]}, {"name": "Rune axe", "ids": [1359]}, {"name": "Adamant axe", "ids": [1357]}]}
+  # Search the shelves in Seth's farmhouse for The groats principles book
+  "438bce61ea": {"have": [{"name": "The groats principles", "ids": [33126]}]}
+  # Keep 7 Iron Ore [Dorics Quest/Steel Bars]
+  "2f23be073d": {"have": [{"name": "Iron ore", "ids": [440], "count": 7}]}
+  # Inspect the Goblin & Pirate [Recipe for Disaster]
+  "8dffbd7f03": {"vars": [{"kind": "varbit", "id": 1867, "value": 5}, {"kind": "varbit", "id": 1895, "value": 10}]}
+  # Build Clockmaker's Bench 1 (Crafting table 1)
+  "77585cd532": {"xp": {"skill": "CONSTRUCTION", "amount": 240, "gained": true}}
+  # Upgrade to 2
+  "512c4da0a5": {"xp": {"skill": "CONSTRUCTION", "amount": 1, "gained": true}}
+  # Make Marrentil Potion (unf) [Bone Voyage]
+  "b6677cdc5d": {"have": [{"name": "Marrentill potion (unf)", "ids": [93]}]}
+  # Construct the bank chest
+  "59f6b0b2e9": {"xp": {"skill": "CONSTRUCTION", "amount": 250, "gained": true}}
+  # Plant 2x Seaweed Spores & use 2x Ultracompost
+  "ab30bd2684": {"at": [[3733, 10270, 1, 12]], "xp": {"skill": "FARMING", "amount": 110, "gained": true}, "vars": [{"kind": "varbit", "id": 4771, "value": 4}, {"kind": "varbit", "id": 4772, "value": 4}]}
+  # Fletch the rest of your Headless Arrows while looting more Seaweed Spores
+  "99d7845597": {"gone": [{"name": "Arrow shaft", "ids": [52]}]}
+  # Teleport to Varrock and walk to the Exam Centre to continue Elemental Workshop II
+  "b1d1d4a7a1": {"var": {"kind": "varbit", "id": 2639, "value": 3}}
+  # Deposit 10k in the coffer
+  "93ead35d09": {"var": {"kind": "varbit", "id": 5357, "value": 10000}}
+  # Enchant all these
+  "27d6666738": {"have": [{"name": "Games necklace", "ids": [3853]}, {"name": "Ring of recoil", "ids": [2550]}, {"name": "Ring of dueling", "ids": [2552]}, {"name": "Digsite pendant", "ids": [11194]}], "gone": [{"name": "Sapphire necklace", "ids": [1656]}, {"name": "Sapphire ring", "ids": [1637]}, {"name": "Emerald ring", "ids": [1639]}, {"name": "Ruby necklace", "ids": [1660]}]}
+  # Fish a few hundred Karambwanji [Kittens][Tai Bwo Wannai Trio]
+  "7ce7a1c663": {"have": [{"name": "Raw karambwanji", "ids": [3150], "count": 200}]}
+  # Do Rogue’s Minigame until you have all 5 pieces of the Rogue outfit (If you go dry you can Ferox->Burthorpe for run energy to speed up)
+  "fa99ce6a5f": {"have": [{"name": "Rogue mask", "ids": [5554]}, {"name": "Rogue top", "ids": [5553]}, {"name": "Rogue trousers", "ids": [5555]}, {"name": "Rogue gloves", "ids": [5556]}, {"name": "Rogue boots", "ids": [5557]}]}
+  # Buy Autoweed (Come back and buy herb sack from here after legends)
+  "ed77297330": {"var": {"kind": "varbit", "id": 5557, "value": 1}}
+  # Plant a Whiteberry Bush & Potato Cactus ASAP
+  "060c574610": {"gone": [{"name": "Whiteberry seed", "ids": [5105]}, {"name": "Potato cactus seed", "ids": [22873]}], "at": [[1260, 3733, 0, 6]], "var": {"kind": "varbit", "id": 4772, "value": 51}}
+  # Plant Hespori asap with Garden Pie. When this is fully grown the next day come in, pray magic (You may not have protect magic prayer unlocked yet by t
+  "10ee9647cc": {"var": {"kind": "varbit", "id": 12583, "value": 1}}
+  # Farm Limpwurts everytime you return (you need 20 for Temple of Ikov)
+  "7850db7aad": {"have": [{"name": "Limpwurt root", "ids": [225], "count": 20}]}
+  # Plant Belladonnas for Seren Fight
+  "50a0f1f260": {"at": [[3087, 3355, 0, 4]], "var": {"kind": "varbit", "id": 4771, "value": 4}}
+  # Plant Strawberries at Ardougne Patch
+  "59653a0852": {"gone": [{"name": "Strawberry seed", "ids": [5323]}], "at": [[2669, 3378, 0, 6], [2667, 3371, 0, 6]]}
+  # Hosidius Patch - Move house to Hosidius (Fastest)
+  "6af18bb0b8": {"at": [[1738, 3550, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Catherby Patch - Camelot Teleport (Faster)
+  "96902853ae": {"at": [[2813, 3463, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Ardougne Patch - Ardougne Teleport (Fast)
+  "6780ac28b3": {"at": [[2670, 3374, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Falador Patch - Falador Teleport (Slower)
+  "4aebd80562": {"at": [[3058, 3311, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Morytania Patch - ALQ Fairy Ring (Slower)
+  "2b0a6e02bb": {"at": [[3605, 3529, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Varlamore Patch - AJP Fairy Ring (Slow; only do if surplus seeds)
+  "9ca6196176": {"at": [[1581, 3094, 0, 4]], "var": {"kind": "varbit", "id": 4774, "value": 4}}
+  # Head West outside of McGrubers & talk to Sir Galahad (4) [Holy Grail]
+  "7b03f4e4d0": {"have": [{"name": "Holy table napkin", "ids": [15]}]}
+  # Blow Whistle & Continue Holy Grail
+  "aa7ebc46da": {"at": [[2791, 4722, 0, 25]]}
+  # Talk to Romeo [Romeo & Juliet]
+  "71a2a30aef": {"var": {"kind": "varplayer", "id": 144, "value": 30}}
+  # Make an Unfired Bowl [Dragon Slayer]
+  "c0c6c69829": {"have": [{"name": "Unfired bowl", "ids": [1791]}]}
+  # Talk to Elissa [The Golem]
+  "c3811d2108": {"var": {"kind": "varbit", "id": 347, "value": 2}}
+  # Talk to Father Lawrence [Romeo & Juliet]
+  "72d3765c0b": {"var": {"kind": "varplayer", "id": 144, "value": 40}}
+  # Continue The Golem
+  "cdcb01beda": {"have": [{"name": "Black mushroom ink", "ids": [4622]}], "var": {"kind": "varbit", "id": 346, "value": 7}}
+  # If Duke's dialogue is locked to Ides of Milk, bank for a Rune Sword, combat gear and enough food; complete Ides of Milk, use the lamp on Prayer, then 
+  "57a1db2f90": {"have": [{"name": "Anti-dragon shield", "ids": [1540]}]}
+  # Buy Full Initiate & rebank at West Bank
+  "6240769299": {"have": [{"name": "Initiate sallet", "ids": [5574]}, {"name": "Initiate hauberk", "ids": [5575]}, {"name": "Initiate cuisse", "ids": [5576]}]}
+  # Use Sunbeam Ale to use 70 Agility Shortcut
+  "6730d3353d": {"at": [[2893, 9799, 0, 2]]}
+  # Cabbage, potato and onion can be harvested in Pontaks backyard
+  "142783de77": {"have": [{"name": "Cabbage", "ids": [1965]}, {"name": "Potato", "ids": [1942]}, {"name": "Onion", "ids": [1957]}]}
+  # Sigli's task first first
+  "4fbf7f7db3": {"var": {"kind": "varplayer", "id": 347, "value": 2}}
+  # Sigmund's task Second
+  "5a65314ad0": {"var": {"kind": "varplayer", "id": 347, "value": 3}}
+  # Swenson's task third
+  "2df4a5e5c7": {"var": {"kind": "varplayer", "id": 347, "value": 4}}
+  # Do Olaf's and Manni's tasks together but before going back to Camelot to spin the wool for Olaf's task, progress Manni's task until you get the strang
+  "d775fe7a8d": {"have": [{"name": "Strange object", "ids": [3713]}, {"name": "Golden fleece", "ids": [3693]}]}
+  # Fletch Dramen Staff during Warrior Challenge. Die to 4th form (1t attacks)
+  "c16f9ce4f3": {"var": {"kind": "varplayer", "id": 347, "value": 7}}
+  # Do Thorvald's task fourth
+  "300bf2bc20": {"var": {"kind": "varplayer", "id": 347, "value": 7}}
+  # Do Peer the Seer's task last.
+  "af2e5953dc": {"var": {"kind": "varplayer", "id": 347, "value": 8}}
+  # Loot 3 Logs. Drop these (This is so they respawn and you can take 6)
+  "8ff8c8f7c4": {"gone": [{"name": "Logs", "ids": [1511], "count": 3}]}
+  # Upon entering, immediately drop all your food and studded chaps to reduce your weight below 0kg (drop it in front of the ladder)
+  "575a74153e": {"gone": [{"name": "Cooked karambwan", "ids": [3144]}, {"name": "Studded chaps", "ids": [1097]}], "at": [[2677, 9805, 0, 6]]}
+  # Pick up your items from the ground and continue the quest entering the south gate
+  "494c4d160f": {"have": [{"name": "Studded chaps", "ids": [1097]}, {"name": "Cooked karambwan", "ids": [3144]}], "at": [[2662, 9798, 0, 4]]}
+  # Go into the north room, then on the north side right-click search the lever there for traps, then pull it
+  "5045e111ea": {"var": {"kind": "varplayer", "id": 26, "value": 30}}
+  # Kill Scorpions for Book Page 1 [Between a Rock]
+  "6ffa875458": {"have": [{"name": "Book page 1", "ids": [4569, 4573]}]}
+  # Search Mine Carts for Book Page 2 [Between a Rock]
+  "7f1706ed6e": {"have": [{"name": "Book page 2", "ids": [4570, 4573]}]}
+  # Mine Clay for Book Page 3 [Between a Rock]
+  "b34c033c4a": {"have": [{"name": "Book page 3", "ids": [4571, 4573]}]}
+  # Return to Rolad [Between a Rock]
+  "d7e07df59d": {"var": {"kind": "varbit", "id": 299, "value": 40}}
+  # Read Dwarven Lore [Between a Rock]
+  "e0dff8c370": {"var": {"kind": "varbit", "id": 299, "value": 50}}
+  # Talk to Dr Fenkenstrain (1,4,4) [Creature of Fenkenstrain]
+  "5715ef7b92": {"talk": ["Dr Fenkenstrain"], "var": {"kind": "varplayer", "id": 399, "value": 1}}
+  # Find the Gardeners head [Creature of Fenkenstrain]
+  "c5417d046e": {"have": [{"name": "Decapitated head", "ids": [4197, 4198]}]}
+  # Use the key on the chest for the 1st map piece [Ghost's Ahoy]
+  "d9b2d8b22b": {"have": [{"name": "Map scrap", "ids": [4274]}]}
+  # Use Decapitated Head on the Pickled Brain [Creature of Fenkenstrain]
+  "0420166e40": {"have": [{"name": "Decapitated head (with brain)", "ids": [4198]}]}
+  # Talk to Gravingas (1) [Ghost's Ahoy]
+  "755b0537f4": {"have": [{"name": "Petition form", "ids": [4283]}]}
+  # When getting the signatures, find 2 ghosts near each other and if they ask for Ectotokens or deny you, return the other and repeat until 10 signatures
+  "11d409af93": {"var": {"kind": "varbit", "id": 209, "value": 11}}
+  # Talk to Droalak -> Melina -> Droalak [Making History]
+  "db72315353": {"have": [{"name": "Scroll", "ids": [6758]}]}
+  # Talk to Necrovarus (1) [Ghost's Ahoy]
+  "a8163f58c2": {"var": {"kind": "varbit", "id": 217, "value": 7}}
+  # Bless both Symbols at Monastery by talking to Brother Jered (1, 1) [Animal Magnetism]
+  "c9483be256": {"have": [{"name": "Holy symbol", "ids": [1718], "count": 2}]}
+  # Use the Runite Spear on Stab/Slash/Crush for Golems. Safespot & Flinch them
+  "84b8c6176d": {"kill": {"names": ["White golem", "Grey golem", "Black golem"], "count": 3}}
+  # Plant Bittercap Mushroom in the patch (If this isn’t in your seed vault, return to this step when you get one from a contract). Keep 1x Weeds. Farm th
+  "4c904facec": {"at": [[3452, 3473, 0, 4]], "var": {"kind": "varbit", "id": 4771, "value": 4}}
+  # Find your tunnel (Enter a Melee brother Mound, search the mound and click the stairs instantly. You won't get hit but you cent get 1 banged anyway so 
+  "406a12aea2": {"at": [[3551, 9695, 0, 30]]}
+  # Use Compost on Empty Plant Pots (North of the Picnic Bench) [Garden of Tranquility]
+  "8d9cc00dba": {"gone": [{"name": "Compost", "ids": [6032]}], "var": {"kind": "varbit", "id": 986, "value": 1}}
+  # Board the ship, climb down the ladder and repair the hole 3 times [Dragon Slayer]
+  "f86a40f86a": {"var": {"kind": "varbit", "id": 1837, "value": 1}}
+  # Talk to Ned (1) [Dragon Slayer]
+  "41f743e7c5": {"var": {"kind": "varplayer", "id": 176, "value": 7}}
+  # Talk to Elstan (1,2,3,2,2,1) [Garden of Tranquility]
+  "2352b2db1f": {"var": {"kind": "varbit", "id": 967, "value": 1}}
+  # Plant the marigold. Deposit tools. Pick up food. [Garden of Tranquility]
+  "147802159d": {"var": {"kind": "varbit", "id": 967, "value": 2}}
+  # Plant Onions in both patches with Ultra Compost [Garden of Tranquility]
+  "bc3613b036": {"gone": [{"name": "Onion seed", "ids": [5319]}], "var": {"kind": "varbit", "id": 970, "value": 1}}
+  # Talk to Kragen (1,2,2,2,2,2,1) [Garden of Tranquility]
+  "3e972f820d": {"var": {"kind": "varbit", "id": 971, "value": 1}}
+  # Plant Cabbages in both patches with Ultra Compost [Garden of Tranquility]
+  "1a2cbae29f": {"gone": [{"name": "Cabbage seed", "ids": [5324]}], "var": {"kind": "varbit", "id": 975, "value": 1}}
+  # Talk to Dantaera (1,2,2,2) [Garden of Tranquility]
+  "f6a165043d": {"var": {"kind": "varbit", "id": 976, "value": 1}}
+  # Cook 1x Tuna [Family Crest Quest]
+  "482b78fcc1": {"have": [{"name": "Tuna", "ids": [361]}]}
+  # Talk to Gem Trader (3) [Family Crest Quest]
+  "94233c925b": {"var": {"kind": "varplayer", "id": 148, "value": 5}}
+  # Head North and go to the Ice Mountain There use Secateurs on White Tree [Garden of Tranquility]
+  "e1bc3b4685": {"var": {"kind": "varbit", "id": 976, "value": 2}}
+  # Plant the White Tree Shoot in the Plant pot & water it [Garden of Tranquility]
+  "6f06545979": {"have": [{"name": "White tree shoot (watered)", "ids": [6463, 6464]}]}
+  # Plant the Roses & White Tree Sapling in Varrock Garden [Garden of Tranquility]
+  "bff379d5be": {"gone": [{"name": "White rose seed", "ids": [6453]}, {"name": "Red rose seed", "ids": [6454]}, {"name": "Pink rose seed", "ids": [6455]}], "var": {"kind": "varbit", "id": 985, "value": 4}}
+  # Use Plant Cure on the Vine [Garden of Tranquility]
+  "ec3510625c": {"var": {"kind": "varbit", "id": 988, "value": 2}}
+  # Use Trolley on Statue & push it North. Place it Correctly in Varrock [Garden of Tranquility]
+  "460d1939d9": {"var": {"kind": "varbit", "id": 963, "value": 2}}
+  # Teleport With Wizard Comperty [Enter the Abyss]
+  "35390ba725": {"at": [[2911, 4832, 0, 30]]}
+  # Head south & continue Eagles Peak
+  "6551307c58": {"var": {"kind": "varbit", "id": 3110, "value": 3}}
+  # Use Gold Bar on him [Between a Rock]
+  "f35dc16881": {"var": {"kind": "varbit", "id": 301, "value": 1}}
+  # Make Golden Cannonball [Between a Rock]
+  "26e2ec6a15": {"have": [{"name": "Cannon ball", "ids": [4579]}]}
+  # Read Dwarven Lore (1) [Between a Rock]
+  "76aaa70b9a": {"have": [{"name": "Base schematics", "ids": [4574]}]}
+  # Talk to Dwarven Engineer [Between a Rock]
+  "42172c1356": {"have": [{"name": "Schematics", "ids": [4576]}]}
+  # Talk to Sir Tiffy Cashien (2,1) [Wanted!]
+  "f44486188b": {"var": {"kind": "varbit", "id": 1051, "value": 8}}
+  # Use Contact on the Commorb (1) [Wanted!]
+  "4f4257fa13": {"var": {"kind": "varbit", "id": 1053, "value": 1}}
+  # Use Trolley on Statue and place in Varrock [Garden of Tranquility]
+  "dcc0604e35": {"var": {"kind": "varbit", "id": 964, "value": 2}}
+  # Talk to Grimesquit [Ratcatchers]
+  "0cc70469fa": {"var": {"kind": "varbit", "id": 1404, "value": 10}}
+  # Catch 8 rats [Ratcatchers]
+  "e5519ff2b5": {"var": {"kind": "varbit", "id": 1404, "value": 15}}
+  # Talk to Grimesquit [Ratcatchers]
+  "a01eea5746": {"var": {"kind": "varbit", "id": 1404, "value": 20}}
+  # Read Directions to the Mansion & catch the rats (Ratcatchers)
+  "0496bee6b3": {"var": {"kind": "varbit", "id": 1404, "value": 35}}
+  # Talk to Ignisia [Forsaken Tower]
+  "36c4efbe97": {"talk": ["Ignisia"]}
+  # Find the Device [Ascent of Acreuus]
+  "21f9d6e70e": {"var": {"kind": "varbit", "id": 7856, "value": 13}}
+  # Head to Arceuus Chuch & dig in the center courtyard to obtain Damaged Soul Bearer [Bear your Soul]
+  "48ee5aaec8": {"have": [{"name": "Damaged soul bearer", "ids": [19636]}]}
+  # Option 1: Scout Guardians first room, complete Dancing with Statues. (4 Points)
+  "9e6e3d1e5a": {"var": {"kind": "varbit", "id": 12769, "value": 1}}
+  # Option 2: Scout Crabs first room, complete Playing with Lasers. (5 Points)
+  "aeac870334": {"var": {"kind": "varbit", "id": 12773, "value": 1}}
+  # Use Sunbeam Ale to use the agility shortcut towards Blue Dragons
+  "79ad236ad2": {"at": [[2892, 9799, 0, 3]]}
+  # Talk to Lord Daquarias again [Wanted!]
+  "74195dd5f5": {"var": {"kind": "varbit", "id": 1058, "value": 1}}
+  # Drink tea and make Guthix rest Use Bowl of hot water on Empty Cup Any herb > Cup of hot water [One Small Favour]
+  "74721b4da2": {"have": [{"name": "Guthix rest", "ids": [4417, 4419, 4421, 4423]}]}
+  # Get 45 Woodcutting on Oak Trees if not already. Cut 2 Maple Logs [Eyes of Glouphrie][Enakra's Lament]
+  "f28b238266": {"have": [{"name": "Maple logs", "ids": [1517], "count": 2}], "xp": {"skill": "WOODCUTTING", "amount": 61512}}
+  # Talk to Auguste (1,1,1) to start Enlightened Journey
+  "d16f36d6ff": {"var": {"kind": "varbit", "id": 2866, "value": 5}}
+  # Plant Willow Sapling [Enlightened Journey](Trim 18 Willow Branches over time)
+  "830b71b018": {"gone": [{"name": "Willow sapling", "ids": [5371, 9932]}], "at": [[3193, 3231, 0, 8]], "xp": {"skill": "FARMING", "amount": 25, "gained": true}}
+  # Free Eadger at the end
+  "4f914a4acd": {"var": {"kind": "varbit", "id": 0, "value": 1}}
+  # Talk to Dunstan again (2,1) to create Spiked Boots [Desert Treasure]
+  "e369742f9a": {"have": [{"name": "Spiked boots", "ids": [3107]}]}
+  # Exit to the kitchen and talk to the cook about Pirate Pete and go through all the options [Recipe for Disaster]
+  "8d2ac532b9": {"talk": ["Cook"], "var": {"kind": "varbit", "id": 1876, "value": 1}}
+  # Talk to Gnormadium Avlafrim (4,1) [One Small Favour]
+  "d604af59ab": {"var": {"kind": "varplayer", "id": 416, "value": 120}}
+  # Search the landling lights and cut the gems. If you crush you can rebuy. If you crush too many times yer in the bin lad (Shilo Village gem rocks back 
+  "724ff44c2d": {"var": {"kind": "varplayer", "id": 416, "value": 125}}
+  # Continue One Small Favour and kill Slagilith with your pickaxe
+  "5ffafb9f3a": {"var": {"kind": "varplayer", "id": 416, "value": 152}}
+  # Continue One Small Favour up to and including Tassie's favour
+  "531b99b2ef": {"have": [{"name": "Pot lid", "ids": [4440, 4436]}], "var": {"kind": "varplayer", "id": 416, "value": 235}}
+  # Talk to Apothecary (3,1) [Romeo & Juliet]
+  "417aa20695": {"have": [{"name": "Cadava potion", "ids": [756]}]}
+  # Talk to the Cook in Blue moon Inn (1) [Below Ice Mountain]
+  "8ea4935ce6": {"var": {"kind": "varbit", "id": 12064, "value": 10}}
+  # Drink the milk sample infront of Gillie Groats who will offer you a permit for dealing with the bull [The Ides of Milk]
+  "de25e56d9b": {"var": {"kind": "varbit", "id": 20106, "value": 18}}
+  # Head to Mad Eadger at the top of Trollheim and continue Eadger's Ruse (1)
+  "e3589f7b31": {"var": {"kind": "varplayer", "id": 335, "value": 30}}
+  # Ardy Cloak -> Recharge Prayer
+  "bd8782e9ac": {"at": [[2606, 3210, 0, 2]]}
+  # Use a coin in his pot (2,3,2,2,1) [Ratcatchers]
+  "94fdb7f956": {"var": {"kind": "varbit", "id": 1404, "value": 120}}
+  # Talk to Auguste & continue Enlightened Journey
+  "116c0a394d": {"var": {"kind": "varbit", "id": 2866, "value": 80}}
+  # Talk to Juliet [Romeo & Juliet]
+  "afb7695ca4": {"var": {"kind": "varplayer", "id": 144, "value": 60}}
+  # After you make the Greegree at Zooknook
+  "7a9d679e82": {"have": [{"name": "Karamjan monkey greegree", "ids": [4031]}]}
+  # Use Experience on Strength & Stamina
+  "3059a391b6": {"talk": ["Daero"]}
+  # Give beer to the Guard Captain [Hand in the Sand]
+  "c98551db4c": {"var": {"kind": "varbit", "id": 1527, "value": 20}}
+  # Talk to Zavistic Rarve (2) [Hand in the Sand]
+  "e9d64431c7": {"var": {"kind": "varbit", "id": 1527, "value": 30}}
+  # Talk to Watchtower Wizard (1,1,1) [Watchtower Quest]
+  "b9509ae3ec": {"var": {"kind": "varplayer", "id": 212, "value": 1}}
+  # Search far North-West bush for Fingernails [Watchtower Quest]
+  "0ae240f22e": {"have": [{"name": "Fingernails", "ids": [2384]}]}
+  # Talk to Watchtower Wizard (1,1) [Watchtower Quest]
+  "6608eda459": {"var": {"kind": "varplayer", "id": 212, "value": 2}}
+  # Talk to Bert to get the Rota [Hand in the Sand]
+  "a01c6753c0": {"var": {"kind": "varbit", "id": 1527, "value": 40}}
+  # Talk to Og (1) [Watchtower Quest]
+  "ca049c9516": {"have": [{"name": "Toban's key", "ids": [2378]}]}
+  # Talk to Grew (1) [Watchtower Quest]
+  "f465326b65": {"talk": ["Grew"]}
+  # Talk to Toban [Watchtower Quest]
+  "0843a8978f": {"have": [{"name": "Relic part 3", "ids": [2375]}]}
+  # Talk to Og [Watchtower Quest]
+  "7a1a98dcee": {"have": [{"name": "Relic part 1", "ids": [2373]}]}
+  # Talk to Grew [Watchtower Quest]
+  "5510e45aef": {"have": [{"name": "Relic part 2", "ids": [2374]}]}
+  # Talk to Zavistic Rarve [Hand in the Sand]
+  "e3d58dc05f": {"var": {"kind": "varbit", "id": 1527, "value": 70}}
+  # Talk to Betty (1) [Hand in the Sand]
+  "6c68f3d668": {"var": {"kind": "varbit", "id": 1532, "value": 1}}
+  # Dye the Lantern Lense [Hand in the Sand]
+  "4f148d13b3": {"have": [{"name": "Rose-tinted lens", "ids": [6956]}]}
+  # Use the truth serum on his mug [Hand in the Sand]
+  "22816fd9dc": {"var": {"kind": "varbit", "id": 1527, "value": 100}}
+  # Talk to Sandy (1,1,1) [Hand in the Sand]
+  "c77513e2ab": {"var": {"kind": "varbit", "id": 1527, "value": 120}}
+  # Talk to Zavistic Rarve again [Hand in the Sand]
+  "3c82090637": {"var": {"kind": "varbit", "id": 1527, "value": 140}}
+  # Continue Regicide (take extra coal to make 2x Barrels of Naptha)
+  "6fbbeea0f0": {"var": {"kind": "varplayer", "id": 328, "value": 11}}
+  # Make 2x Barrels of Naptha [Mournings End Pt 1]
+  "49fd7d410a": {"have": [{"name": "Barrel of naphtha", "ids": [3221], "count": 2}]}
+  # Choose the shield upon completion
+  "dea33e2058": {"have": [{"name": "Crystal shield", "ids": [4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 23991, 24127]}]}
+  # Trade Oronwen 2x Red, Yellow, Blue, Green dye [Mournings End Pt 1]
+  "2111f18d93": {"have": [{"name": "Red dye", "ids": [1763], "count": 2}, {"name": "Yellow dye", "ids": [1765], "count": 2}, {"name": "Blue dye", "ids": [1767], "count": 2}, {"name": "Green dye", "ids": [1771], "count": 2}]}
+  # Wield: Plague Outfit pieces & deposit relevant combat items
+  "ed56799a81": {"wear": [{"name": "Mourner gloves", "ids": [6068]}, {"name": "Mourner boots", "ids": [6069]}, {"name": "Mourner cloak", "ids": [6070]}]}
+  # Talk to Grimnash (1,1,2,4,4,3,1) [Grim Tales]
+  "b78eb4c1b4": {"var": {"kind": "varbit", "id": 3717, "value": 1}}
+  # Grab mourner letter from the bank if you banked it
+  "c6ba4dd788": {"have": [{"name": "Mourner letter", "ids": [6071]}]}
+  # ADVISED: Stay until all Combat Achievements are completed. (9 solo games, 1 world 309 mass)
+  "83ae748efe": {"var": {"kind": "varbit", "id": 12919, "value": 8}}
+  # Inspect Awowogei & Sir Amik Varze [Recipe for Disaster]
+  "1d1a442c41": {"vars": [{"kind": "varbit", "id": 1914, "value": 5}, {"kind": "varbit", "id": 1910, "value": 5}]}
+  # Run North & Dig for Chest [Making History]
+  "c5bd17c9e8": {"have": [{"name": "Chest", "ids": [6759, 6755]}]}
+  # To begin the fight use blessed pot mixture on the grave
+  "ffa47c6f52": {"var": {"kind": "varbit", "id": 373, "value": 3}}
+  # Talk to Malak [Desert Treasure]
+  "ecba2b2549": {"var": {"kind": "varbit", "id": 373, "value": 4}}
+  # Continue RFD Sir Amik Varze
+  "992208797d": {"have": [{"name": "Brulee supreme", "ids": [7476]}]}
+  # Right before the hellhounds room, Take shortcut to Giants den and kill each of the 3 giants (Fire, Hill, Moss). (1 Point)
+  "544c53d873": {"var": {"kind": "varbit", "id": 12856, "value": 1}}
+  # Wintertodt 13 points
+  "b82207e1e1": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Tempoross 11 points
+  "dc1649f92a": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # CoX 4 points
+  "6cf8099954": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Hespori 3 points
+  "f1719621b6": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Greater demon 2 points
+  "1a2fcb3d02": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Barrows 1 point
+  "b245491e7d": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Fire Giant 1 point
+  "9935893b36": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Hellhound 1 point
+  "bdda122d7d": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Giants Den 1 point
+  "96abf94b3a": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Black Dragon 1 point
+  "4332697d4e": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Brutus 3 points
+  "2b816ecee6": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Total 41
+  "987e42eb17": {"var": {"kind": "varbit", "id": 14815, "value": 41}}
+  # Talk to Tea Seller (3) [Temple of the Eye]
+  "580e206a17": {"have": [{"name": "Strong cup of tea", "ids": [26904]}]}
+  # Use Eye Amulet on Dark Mage
+  "31090fd61a": {"var": {"kind": "varbit", "id": 13738, "value": 35}}
+  # Complete the Trial & Error puzzle
+  "7ff87e486b": {"var": {"kind": "varbit", "id": 13738, "value": 40}}
+  # Collect Easy CA's from Ghommal. Lamp on herblore. Get a Dragon Defender at Warriors Guild, training on Defensive
+  "2cc4a7a436": {"have": [{"name": "Dragon defender", "ids": [12954, 19722, 24143, 27008]}], "var": {"kind": "varbit", "id": 12869, "value": 1}}
+  # Start A Great Brain Robbery & plant Watermelons in the patch on Harmony Island
+  "7f8a0f8c81": {"gone": [{"name": "Watermelon seed", "ids": [5321]}], "at": [[3794, 2836, 0, 6]], "var": {"kind": "varplayer", "id": 980, "value": 10}}
+  # Complete Fire Cape if you're confident Meleeing after Defender
+  "fb30fe7ec6": {"var": {"kind": "varbit", "id": 12605, "value": 1}}
+  # Fight Caves Veteran
+  "575c068c68": {"var": {"kind": "varbit", "id": 12605, "value": 1}}
+  # Facing Jad Head-on
+  "0c37537251": {"var": {"kind": "varbit", "id": 12611, "value": 1}}
+  # A Near Miss
+  "87b8768092": {"var": {"kind": "varbit", "id": 12607, "value": 1}}
+  # You Didn't Say Anything About a Bat (I also gargled this)
+  "571ee3e99e": {"var": {"kind": "varbit", "id": 12610, "value": 1}}
+  # Complete Scurrius Combat Achievements
+  "7ca3d0e6ed": {"var": {"kind": "varbit", "id": 9580, "value": 5}}
+  # Complete Obor Combat Achievements - You need 1 key to do all of the CA's aside from the 5 KC task. You can farm 5 keys here.
+  "b51e7f4289": {"var": {"kind": "varbit", "id": 12920, "value": 5}}
+  # Complete Bryophyta Combat Achievements - You need 1 key to do all of the CA's aside from the 5 KC task. You can farm 5 keys here.
+  "7bfd104d5f": {"var": {"kind": "varbit", "id": 12925, "value": 6}}
+  # Armoured Zombies drop the Zombie Axe which is an excellent mid tier weapon (used until Abyssal Whip). It is advised to hunt for this now using Ice Bur
+  "06b7ffc4e5": {"have": [{"name": "Zombie axe", "ids": [28810, 28813]}]}
+  # All Bryophyta
+  "1f832ca082": {"var": {"kind": "varbit", "id": 12925, "value": 7}}
+  # All Obor
+  "be201379cd": {"var": {"kind": "varbit", "id": 12920, "value": 6}}
+  # All Wintertodt
+  "250fb43cca": {"var": {"kind": "varbit", "id": 12919, "value": 8}}
+  # All Tempoross (except Angler outfit)
+  "2b5fa0bbdc": {"var": {"kind": "varbit", "id": 12936, "value": 7}}
+  # ALL Scurrius
+  "a06c8aff90": {"var": {"kind": "varbit", "id": 9580, "value": 5}}
+  # Giant Mole; (No damage kill)
+  "ccd50c8fb5": {"var": {"kind": "varbit", "id": 12640, "value": 1}}
+  # Complete barrows until you have Tank helm, Plate, Legs
+  "b75ce135d3": {"have": [{"name": "Barrows tank helm", "ids": [4716, 4880, 4881, 4882, 4883, 4724, 4904, 4905, 4906, 4907, 4745, 4952, 4953, 4954, 4955, 4753, 4976, 4977, 4978, 4979]}, {"name": "Barrows tank body", "ids": [4720, 4892, 4893, 4894, 4895, 4728, 4916, 4917, 4918, 4919, 4749, 4964, 4965, 4966, 4967, 4757, 4988, 4989, 4990, 4991]}, {"name": "Barrows tank legs", "ids": [4722, 4898, 4899, 4900, 4901, 4730, 4922, 4923, 4924, 4925, 4751, 4970, 4971, 4972, 4973, 4759, 4994, 4995, 4996, 4997]}]}
+  # Camp Perilous Moons until Eclipse & Blood (Green logging optional) [I don't recommend Birdhouse runs/Farm contracts while there]
+  "0d73ecb105": {"have": [{"name": "Eclipse moon helm", "ids": [29010, 29035]}, {"name": "Eclipse moon chestplate", "ids": [29004, 29031]}, {"name": "Eclipse moon tassets", "ids": [29007, 29033]}, {"name": "Eclipse atlatl", "ids": [29000]}, {"name": "Blood moon helm", "ids": [29028, 29047]}, {"name": "Blood moon chestplate", "ids": [29022, 29043]}, {"name": "Blood moon tassets", "ids": [29025, 29045]}, {"name": "Dual macuahuitl", "ids": [28997]}]}
+  # Head north and catch around 5,000 Red Chinchompas
+  "6685d958c5": {"have": [{"name": "Red chinchompa", "ids": [10034], "count": 5000}]}
+  # Teleport to Miscellania and collect your resources (check allocation before to make sure they are atleast on x10 teaks)
+  "7913d4ce7b": {"have": [{"name": "Teak logs", "ids": [6333], "count": 100}]}
+  # Depending on Coal/Iron in the bank, buy 300 coal+Iron & make 300 Steel Bars at the Blast Furnace
+  "14f8e91d6a": {"xp": {"skill": "SMITHING", "amount": 5250, "gained": true}}
+  # Build a Marble portal nexus. Upgrade it to Gilded portal nexus
+  "6bd086d23b": {"xp": {"skill": "CONSTRUCTION", "amount": 4600, "gained": true}}
+  # Build a Mahogany EAGLE Lecturn in the Study
+  "540e400d02": {"xp": {"skill": "CONSTRUCTION", "amount": 580, "gained": true}}
+  # Build a Basic Jewellery Box in the Achievement Gallery
+  "6eefb7e517": {"xp": {"skill": "CONSTRUCTION", "amount": 605, "gained": true}}
+  # Build a Dark Altar in the Achievement Gallery
+  "0863e01919": {"xp": {"skill": "CONSTRUCTION", "amount": 3888, "gained": true}}
+  # When you get a +5 boost (88), pick up your cat and teleport to POH and make the Occult Altar in the Achievement Gallery
+  "408c05dc4e": {"xp": {"skill": "CONSTRUCTION", "amount": 3445, "gained": true}}
+  # Buy the goggles/Amulet if you haven’t already.
+  "0cd0e2314f": {"have": [{"name": "Prescription goggles", "ids": [29974, 29976]}, {"name": "Alchemist's amulet", "ids": [29988, 29990]}]}
+  # Make a Restoration Pool then upgrade it to a Revitalisation Pool
+  "87a3edc03f": {"xp": {"skill": "CONSTRUCTION", "amount": 1556, "gained": true}}
+  # Upgrade your pool to a Fancy Rejuvination Pool. (You need 82 Herblore so it will take a while)
+  "7df3c8d301": {"xp": {"skill": "CONSTRUCTION", "amount": 2850, "gained": true}}
+  # Put the Humidify Runes in the Rune Pouch
+  "7e0a7f8016": {"have": [{"name": "Rune pouch", "ids": [12791, 24416, 27281, 27509]}], "gone": [{"name": "Astral rune", "ids": [9075]}, {"name": "Fire rune", "ids": [554]}, {"name": "Water rune", "ids": [555]}]}
+  # Use the Amulets of Chemistry on your Alchemist’s Amulet
+  "0ca44db793": {"have": [{"name": "Alchemist's amulet (charged)", "ids": [29990]}], "gone": [{"name": "Amulet of chemistry", "ids": [21163]}]}
+  # Make some Divine Super Strength Potions & Divine Magic Potions (if under 94 magic)
+  "b822b605f6": {"have": [{"name": "Divine super strength potion", "ids": [23709, 23712, 23715, 23718]}, {"name": "Divine magic potion", "ids": [23745, 23748, 23751, 23754]}]}
+  # Teleport to POH and make house tabs with all the soft clay from Perilous Moons. Talk to Demon Butler when there are 3 clay left in your inventory for 
+  "4ac3723d6f": {"have": [{"name": "Teleport to house", "ids": [8013]}], "gone": [{"name": "Soft clay", "ids": [1761]}]}
+  # You only need to kill 1 Kalphite Queen for Diary completion. I would advise standing beneath her every time you need to heal. This may take 2 trips as
+  "f5e507fd3d": {"var": {"kind": "varplayer", "id": 1516, "value": 1}}
+  # Astral Contact Duradel for a task. The only tasks you are looking for are
+  "a9c4720fce": {"talk": ["Kuradal", "Duradel"]}
+  # If Duradel doesn’t offer any of these tasks, Astral Contact Aya and replace your task streak with a new assignment. You should be in your Turael slaye
+  "ddb70afedc": {"talk": ["Aya", "Turael"]}
+  # Drops wise we are ideally after 4 Zenyte Shards & 3 Tormented Synapses. On drop rate and including all other tasks, we will probably see 87 Slayer at 
+  "62c4d70944": {"have": [{"name": "Zenyte shard", "ids": [19529], "count": 4}, {"name": "Tormented synapse", "ids": [29580], "count": 3}]}
+  # Inspect Empty Display Case (1) [Ethically Acquired Antiques]
+  "8dd27b01b7": {"var": {"kind": "varbit", "id": 11193, "value": 2}}
+  # Continue Ethically Acquired Antiques until shaming Haig Halen [Ethically Acquired Antiques]
+  "c7e46066de": {"var": {"kind": "varbit", "id": 11193, "value": 36}}
+  # Head South & talk to Spice Merchant (2) [Meat and Greet]
+  "17907c93b6": {"talk": ["Spice Merchant"]}
+  # Open the box code 2546
+  "ee2d91da9c": {"var": {"kind": "varbit", "id": 11183, "value": 4}}
+  # Head South-West & talk to Guildmaster Fox[At First Light]
+  "462d70b316": {"var": {"kind": "varbit", "id": 9835, "value": 5}}
+  # Talk to Alba [Meat and Greet]
+  "97fbd4c612": {"var": {"kind": "varbit", "id": 11184, "value": 2}}
+  # Talk to Atza [At First Light]
+  "4ccc5df734": {"var": {"kind": "varbit", "id": 9835, "value": 8}}
+  # Talk to Servius (1) [The Final Dawn]
+  "9fb6b33115": {"var": {"kind": "varbit", "id": 16663, "value": 3}}
+  # Once you get it, continue The Final Dawn until needing after killing the Emissary
+  "596c86aa38": {"var": {"kind": "varbit", "id": 16663, "value": 10}}
+  # Talk to Bartender [Shadows of Custodia]
+  "3304d4dd33": {"var": {"kind": "varbit", "id": 16633, "value": 1}}
+  # Talk to Ictus [Shadows of Custodia]
+  "aab1f9eb8d": {"var": {"kind": "varbit", "id": 16639, "value": 1}}
+  # Run East & activate statue
+  "714a1b1725": {"var": {"kind": "varbit", "id": 16752, "value": 1}}
+  # Sell Chaos & Death Runes for Onyx’s (260,000 tokkul per onyx)
+  "123baf55de": {"have": [{"name": "Onyx", "ids": [6571, 6573], "count": 4}]}
+  # Infuse the Zenyte’s and Onyx’s together
+  "14b035aea8": {"have": [{"name": "Uncut zenyte", "ids": [19496]}], "gone": [{"name": "Zenyte shard", "ids": [19529]}]}
+  # Excellent for many PvM encounters and you will use this to grind an Elder Maul over time. I would highly recommend the 2 alt red X method using a Bow 
+  "d1f8783fc9": {"have": [{"name": "Dragon warhammer", "ids": [13576]}]}

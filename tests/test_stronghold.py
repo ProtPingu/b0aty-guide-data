@@ -46,6 +46,16 @@ STANDS = {
     23707: [(2120, 5258, 1, 1)], 23709: [(2144, 5280, 1, 1)], 26645: [(3127, 3626, 3, 1)],
     26646: [(3326, 4749, 4, 2)], 30386: [(3146, 3638, 1, 3)],
     40476: [(2205, 2857, 1, 3), (2013, 5929, 1, 3)],
+    # Varrock Castle's kitchen. The drain is 2843 on the map, which turns into these two.
+    7422: [(3224, 3494, 1, 2)], 11789: [(3218, 3496, 2, 2)], 11793: [(3218, 3496, 2, 2)],
+    17423: [(3225, 3496, 1, 1)], 17424: [(3225, 3496, 1, 1)],
+    # The levers to the deep Wilderness: Edgeville, the Wilderness end and Ardougne. Its many faces share a tile.
+    26761: [(3090, 3475, 1, 1)], 1814: [(2561, 3311, 1, 1)],
+    **{lever: [(3153, 3923, 1, 1)] for lever in (1815, 9472, 9738, 46438)},
+    # The mill at Zanaris. Hoppers, controls and flour bins change id with what is in them.
+    12112: [(2403, 4458, 1, 1)], 12113: [(2403, 4458, 1, 1)],
+    **{hopper: [(2405, 4457, 1, 1)] for hopper in (24960, 24961, 24962, 24963, 1781, 1782)},
+    **{controls: [(2404, 4456, 1, 1)] for controls in (24964, 24965, 24966, 24967)},
 }
 
 

@@ -5,6 +5,13 @@
 #   a1b2c3d4e5:
 #     target: {name: "Foo", kind: npc, ids: [123], points: [[3200,3200,0]], confidence: manual}
 steps:
+  # The spirit trees one can leave from without planting any: Grand Exchange, Khazard Battlefield and
+  # Tree Gnome Village, where the game's map has them. Not the Stronghold's, which is where they lead.
+  '3dab9ac3e1': {target: {name: Spirit Tree, names: [Spirit Tree, Spirit tree], kind: object, ids: [26259, 26260, 26261, 26262, 26263], points: [[3184, 3509, 0], [2555, 3260, 0], [2543, 3168, 0]], wikiPage: Spirit tree, confidence: manual, scattered: false}}
+  'd27664ccda': {target: {name: Spirit Tree, names: [Spirit Tree, Spirit tree], kind: object, ids: [26259, 26260, 26261, 26262, 26263], points: [[3184, 3509, 0], [2555, 3260, 0], [2543, 3168, 0]], wikiPage: Spirit tree, confidence: manual, scattered: false}}
+  'fb1d1c2cd0': {target: {name: Spirit Tree, names: [Spirit Tree, Spirit tree], kind: object, ids: [26259, 26260, 26261, 26262, 26263], points: [[3184, 3509, 0], [2555, 3260, 0], [2543, 3168, 0]], wikiPage: Spirit tree, confidence: manual, scattered: false}}
+  'a45623779c': {target: {name: Spirit Tree, names: [Spirit Tree, Spirit tree], kind: object, ids: [26259, 26260, 26261, 26262, 26263], points: [[3184, 3509, 0], [2555, 3260, 0], [2543, 3168, 0]], wikiPage: Spirit tree, confidence: manual, scattered: false}}
+  '542ba93fed': {target: {name: Spirit Tree, names: [Spirit Tree, Spirit tree], kind: object, ids: [26259, 26260, 26261, 26262, 26263], points: [[3184, 3509, 0], [2555, 3260, 0], [2543, 3168, 0]], wikiPage: Spirit tree, confidence: manual, scattered: false}}
   # Bank 26: neither quest proves the second objective (egg or outlaw).
   ee16ae4463: {questStopUnresolved: true}
   c293f64c10: {questStopUnresolved: true}
@@ -453,8 +460,9 @@ steps:
   698efdb311:
     spawns:
       - {name: Beer, ids: [1917], points: [[3077, 3443, 0], [3077, 3439, 0], [3080, 3441, 0]], places: ["Barbarian Village"]}
-  # [spawn] Varrock Swordshop, upstairs
+  # [spawn] Varrock Swordshop, upstairs. [map] the ladder inside the shop
   81e3343b7f:
+    approach: {ids: [11794], point: [3205, 3395, 0], constant: LADDER, source: map}
     spawns:
       - {name: Lit candle, ids: [33], points: [[3208, 3395, 1]], places: ["Varrock Swordshop"]}
   # [qh] VARROCK_SPIRALSTAIRS, "Get a bucket from above the Varrock Castle kitchen"
@@ -703,8 +711,9 @@ steps:
   # [spawn] Barbarian Village long hall
   "88325f6a2a":
     spawns: [{"name": "Cooked meat", "ids": [2142], "points": [[3077, 3441, 0], [3080, 3443, 0]], "places": ["Barbarian Village"]}, {"name": "Beer", "ids": [1917], "points": [[3077, 3443, 0], [3077, 3439, 0], [3080, 3441, 0]], "places": ["Barbarian Village"]}]
-  # [spawn] Edgeville Monastery
+  # [spawn] Edgeville Monastery, upstairs. [map] its ladder
   "8df8cd8325":
+    approach: {ids: [2641], point: [3057, 3483, 0], constant: LADDER, source: map}
     spawns: [{"name": "Monk's robe top", "ids": [544], "points": [[3059, 3487, 1]], "places": ["Edgeville Monastery"]}, {"name": "Monk's robe", "ids": [542], "points": [[3059, 3488, 1]], "places": ["Edgeville Monastery"]}]
   # [qh] MORTMYRE_METALGATECLOSED
   "37d8d7efea":
@@ -948,6 +957,7 @@ steps:
   'ea1e2508e3':
     drops: [{name: "Hammer", ids: [2347]}]
   '50e3e275f7':
+    destination: {"name": "Wolf bones", "points": [[3501, 3488, 0]], "source": "manual"}
     drops: [{name: "Wolfbane", ids: [2952]}]
   '9dfeeea6de':
     drops: [{name: "Blurite Limbs", ids: [9422]}]
@@ -963,8 +973,10 @@ steps:
   'd313aeea58':
     drops: [{name: "Bones", ids: [526]}]
   '8ff8c8f7c4':
+    destination: {"name": "Logs", "points": [[3106, 3159, 0]], "source": "manual"}
     drops: [{name: "Logs", ids: [1511]}]
   '575a74153e':
+    destination: {"name": "Temple of Ikov ladder", "points": [[2677, 9805, 0]], "source": "manual"}
     drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}, {name: "Studded chaps", ids: [1097]}]
   '065ffbb4d1':
     drops: [{name: "Thin snail meat", ids: [3369]}]
@@ -973,6 +985,7 @@ steps:
   'a5675311da':
     drops: [{name: "Potato Cactus", ids: [3138]}]
   'e7e6349cae':
+    target: {"name": "Tool Leprechaun", "names": ["Tool Leprechaun"], "kind": "npc", "ids": [0, 12109], "points": [[3053, 3305, 0]], "confidence": "manual", "scattered": false}
     drops: [{name: "Food", ids: [315, 333, 329, 373, 379, 385, 1891, 1893, 1895, 1993, 2003, 3144, 7946]}]
   '700b7d7e06':
     drops: [{name: "Giant Seaweed", ids: [21504]}]
@@ -1005,8 +1018,10 @@ steps:
   7456a1b3b5:
     sells: [{name: "Bone key", ids: [605]}, {name: "Stone-plaque", ids: [606]}, {name: "Tattered scroll", ids: [607]}, {name: "Crumpled scroll", ids: [608]}, {name: "Locating crystal", ids: [611, 612, 613, 614, 615]}, {name: "Beads of the Dead", ids: [616]}, {name: "Bervirius notes", ids: [624]}]
   d88580074d:
+    target: {"name": "TzHaar-Mej-Roh", "names": ["TzHaar-Mej-Roh"], "kind": "npc", "ids": [2185], "points": [[2462, 5125, 0]], "confidence": "manual", "scattered": false}
     sells: [{name: "Chaos rune", ids: [562]}]
   123baf55de:
+    target: {"name": "TzHaar-Mej-Roh", "names": ["TzHaar-Mej-Roh"], "kind": "npc", "ids": [2185], "points": [[2462, 5125, 0]], "confidence": "manual", "scattered": false}
     sells: [{name: "Chaos rune", ids: [562]}, {name: "Death rune", ids: [560]}]
   # VampyreSlayer: Harlow hands over the stake. Bank 50 kills the Count.
   8c44826480:
@@ -1497,8 +1512,503 @@ steps:
   # If it's woefully bad, only get 18 Slayer [Animal Magnetism]
   "a326915c8a": {questStep: false}
   # Thieve atleast 6 Limpwurt seeds & Plant them [Temple of Ikov]
-  "30db8fa13a": {questStep: false}
+  "30db8fa13a": {questStep: false, target: {"name": "Master Farmer", "names": ["Master Farmer"], "kind": "npc", "ids": [5730, 5731, 11940, 11941], "points": [[1236, 3727, 0], [1247, 3750, 0], [1264, 3725, 0]], "confidence": "manual", "scattered": false}}
   # Start Creature of Fenkenstrain quest by reading the sign post in the middle of Canifis
-  "96078ff9d1": {questStep: false}
+  "96078ff9d1": {questStep: false, target: {"name": "Signpost", "names": ["Signpost"], "kind": "object", "ids": [5164], "points": [[3488, 3485, 0]], "confidence": "manual", "scattered": false}}
   # Dig for 1x Red Vine Worms [Fishing Contest]
-  "678d5303d9": {questStep: false}
+  "678d5303d9": {questStep: false, target: {"name": "Vine", "names": ["Vine"], "kind": "object", "ids": [2990, 2013, 2991, 2992, 2994, 58, 2993, 2989], "points": [[2631, 3496, 0]], "confidence": "manual", "scattered": false}}
+  # [spawn] Under the Clock Tower. [map] the ladder down inside it
+  "7b40c498a7":
+    approach: {ids: [46717], point: [2570, 3267, 0], constant: LADDER, source: map}
+  # [spawn] Temple of Ikov basement. [map] the ladder down north of East Ardougne
+  "7461d7e5c1":
+    approach: {ids: [17384], point: [2677, 3405, 0], constant: LADDER, source: map}
+  # "Go down North West 2x Stairs". [map] the staircase from the roof of Varrock Castle
+  "165b838a2f":
+    approach: {ids: [11793], point: [3202, 3497, 2], constant: VARROCK_SPIRALSTAIRSTOP, source: map}
+  # "Search for book and talk to Reldo again": ShieldOfArrav 1 bookcase, 2 Reldo, 3 Baraek
+  "811c3bd7b5":
+    questHelper: shieldofarravphoenixgang
+    questStep: true
+    questFollow: true
+    questStopValue: 3
+  # Temple of Ikov, which the guide walks through itself. [qh] TempleOfIkov, [map] places
+  # Pull the lever
+  "74893dc225":
+    target: {name: "Lever", names: ["Lever"], kind: object, ids: [87], points: [[2671, 9804, 0]], confidence: manual, scattered: false}
+  # the south gate
+  "494c4d160f":
+    target: {name: "Gate", names: ["Gate"], kind: object, ids: [89, 90], points: [[2662, 9803, 0], [2661, 9803, 0]], confidence: manual, scattered: false}
+  # Search the chests for Ice Arrows
+  "c3cebc90bd":
+    target: {name: "Closed chest", names: ["Closed chest"], kind: object, ids: [103, 104], points: [[2710, 9850, 0], [2719, 9838, 0], [2729, 9850, 0], [2738, 9835, 0], [2745, 9821, 0], [2747, 9848, 0]], confidence: manual, scattered: false}
+  # the lever in the north room
+  "5045e111ea":
+    target: {name: "Lever", names: ["Lever"], kind: object, ids: [91], points: [[2665, 9855, 0]], confidence: manual, scattered: false}
+  # the far north door
+  "307023bdde":
+    target: {name: "Door", names: ["Door"], kind: object, ids: [93], points: [[2646, 9870, 0]], confidence: manual, scattered: false}
+  # Collect Ashes
+  "08f1329ea4": {"destination": {"name": "Old Man Yarlo's house", "points": [[3244, 3397, 0]], "source": "manual"}}
+  # Head East after selling Eclipse reds and buy 3 Sunbeam ales from the Bartender in the pub. These give you a +1 agility boost to use the Taverley Dunge
+  "dcccfc8512": {"target": {"name": "Bartender", "names": ["Bartender"], "kind": "npc", "ids": [13917], "points": [[1376, 2927, 0]], "confidence": "manual", "scattered": false}}
+  # Walk back to Falador after you get the sword.
+  "83cf754325": {"destination": {"name": "Falador (White Knights' Castle)", "points": [[2977, 3342, 0]], "source": "manual"}}
+  # Collect Glarials Pebble [Waterfall Quest]
+  "66b02d266f": {"target": {"name": "Golrie", "names": ["Golrie"], "kind": "npc", "ids": [4183, 892], "points": [[2514, 9580, 0]], "confidence": "manual", "scattered": false}}
+  # Take the bones [Demon Slayer]
+  "27011adecc": {"destination": {"name": "Khazard warlord", "points": [[2456, 3301, 0]], "source": "manual"}}
+  # Buy Toad crunchies (Premade t'd crunch) [Mournings End Pt 1]
+  "2307ddc79b": {"target": {"name": "Gnome Waiter", "names": ["Gnome Waiter"], "kind": "npc", "ids": [2657], "points": [[2448, 3503, 1], [2450, 3503, 1]], "confidence": "manual", "scattered": false}}
+  # Continue Mudfoot at the windmill and defeat the ranger, then the mage south of the H.A.M. hideout. Use food as needed; reserve the banked shrimp for F
+  "2a443caf2c": {"destination": {"name": "Outlaw (ranger)", "points": [[3166, 3288, 0]], "source": "manual"}}
+  # Buy inventory of sardines north for Kittens
+  "3d447c62e7": {"target": {"name": "Frankie", "names": ["Frankie"], "kind": "npc", "ids": [6963], "points": [[1830, 3722, 0]], "confidence": "manual", "scattered": false}}
+  # Collect 4x Redberry & 1x Cadavaberry (West of East Varrock mine)
+  "77df1efb2c": {"target": {"name": "Redberry and Cadava bushes", "names": ["Redberry and Cadava bushes"], "kind": "object", "ids": [23628, 23625], "points": [[3272, 3375, 0], [3277, 3371, 0], [3271, 3367, 0], [3268, 3370, 0]], "confidence": "manual", "scattered": false}}
+  # Cut trees heading towards the Digsite
+  "61de3a50d0": {"destination": {"name": "Exam Centre", "points": [[3360, 3342, 0]], "source": "manual"}}
+  # Cut trees heading towards the Varlamore Quetzin
+  "81c5ada3f4": {"destination": {"name": "Varrock quetzal (Regulus Cento)", "points": [[3280, 3412, 0]], "source": "manual"}}
+  # Head South
+  "926b514010": {"destination": {"name": "Marcellus (Locus Oasis)", "points": [[1684, 2974, 0]], "source": "manual"}}
+  # Search the South-western Fountain outside
+  "97da2e08fb": {"target": {"name": "Fountain", "names": ["Fountain"], "kind": "object", "ids": [54740], "points": [[1436, 2920, 0]], "confidence": "manual", "scattered": false}}
+  # Leave the Tzhaar cave
+  "ecd82562e4": {"target": {"name": "Cave exit", "names": ["Cave exit"], "kind": "object", "ids": [11836], "points": [[2479, 5176, 0]], "confidence": "manual", "scattered": false}}
+  # Quickly climb the Rope
+  "288a64e4f5": {"target": {"name": "Climbing rope", "names": ["Climbing rope"], "kind": "object", "ids": [18969], "points": [[2856, 9569, 0]], "confidence": "manual", "scattered": false}}
+  # Cross the rope swing and Pillars South
+  "0706de56d0": {"target": {"name": "Rope swing", "names": ["Rope swing"], "kind": "object", "ids": [3566], "points": [[2806, 9585, 3], [2804, 9584, 3]], "confidence": "manual", "scattered": false}}
+  # Deposit 15 Pineapples into the Compost Bin North and close Compost Bin.
+  "b23c93c54a": {"target": {"name": "Compost Bin", "names": ["Compost Bin"], "kind": "object", "ids": [7837], "points": [[2804, 3464, 0]], "confidence": "manual", "scattered": false}}
+  # AFTER 65 Agility:
+  "f72a450845": {"target": {"name": "Wall (Seers' Village Rooftop Course)", "names": ["Wall (Seers' Village Rooftop Course)"], "kind": "object", "ids": [14927], "points": [[2729, 3489, 0]], "confidence": "manual", "scattered": false}}
+  # Buy a few packs of each elemental rune as well (maybe 500 runes each)
+  "106e9159e3": {"target": {"name": "Aubury", "names": ["Aubury"], "kind": "npc", "ids": [2886, 11434, 11435, 10681], "points": [[3250, 3403, 0]], "confidence": "manual", "scattered": false}}
+  # During the quest, collect 10x Ugthanki dung [My Arms Big Adventure + Camulet]
+  "c4ecd0ff34": {"target": {"name": "Trough", "names": ["Trough"], "kind": "object", "ids": [6256], "points": [[3342, 2960, 0]], "confidence": "manual", "scattered": false}}
+  # Safespot the Tough Guy in the Camel pen. Take the Willow Blackjack & bones [Demon Slayer]
+  "d3a0404ce3": {"target": {"name": "Menaphite Leader", "names": ["Menaphite Leader"], "kind": "npc", "ids": [3547], "points": [[3334, 2956, 0]], "confidence": "manual", "scattered": false}}
+  # Safespot the Bandit Champion over a chair. Take the bones & Adamant Scimitar[Demon Slayer]
+  "51a3288f95": {"target": {"name": "Bandit Leader", "names": ["Bandit Leader"], "kind": "npc", "ids": [733], "points": [[3353, 3002, 0]], "confidence": "manual", "scattered": false}}
+  # After you obtain Specimen Jar during quest, search Specimen tray until you obtain Charcoal
+  "ecdea202d8": {"target": {"name": "Specimen tray", "names": ["Specimen tray"], "kind": "object", "ids": [2375], "points": [[3353, 3386, 0], [3367, 3387, 0]], "confidence": "manual", "scattered": false}}
+  # Collect Iron Pickaxe near Doug Deeping (He is in the cave) [Mournings End Pt 2]
+  "b27f72e5b1": {"destination": {"name": "Iron pickaxe", "points": [[3347, 9753, 0], [3348, 9752, 0], [3350, 9751, 0]], "source": "manual"}}
+  # Buy a Mud Rune with your Pizazz points [Eyes of Glouphrie]
+  "bb75ad1be1": {"target": {"name": "Rewards Guardian", "names": ["Rewards Guardian"], "kind": "npc", "ids": [5984], "points": [[3363, 3318, 1]], "confidence": "manual", "scattered": false}}
+  # Blackjack to 50 Thieving
+  "07cb234767": {"target": {"name": "Bandit (bearded)", "names": ["Bandit (bearded)"], "kind": "npc", "ids": [736, 737], "points": [[3354, 2987, 0], [3354, 2994, 0], [3354, 3000, 0], [3357, 3001, 0], [3360, 2999, 0], [3362, 2988, 0]], "confidence": "manual", "scattered": false}}
+  # Buy wines from the bar to heal. Don’t die here, it’s possible, but only if you’re not paying attention.
+  "5d4124dc28": {"target": {"name": "Faisal the Barman", "names": ["Faisal the Barman"], "kind": "npc", "ids": [11874, 3535], "points": [[3361, 2956, 0]], "confidence": "manual", "scattered": false}}
+  # Take Jogre Bones [Tai Bwo Wannai Trio]
+  "1166af5344": {"destination": {"name": "Jogre bones", "points": [[2832, 9517, 0]], "source": "manual"}}
+  # Buy your 100 Soda Ash/Sand if you haven't yet
+  "72919d2751": {"target": {"name": "Trader Crewmember", "names": ["Trader Crewmember"], "kind": "npc", "ids": [9317, 9329, 9341, 9353, 9365, 9377], "points": [[2673, 3144, 0], [2675, 3144, 0]], "confidence": "manual", "scattered": false}}
+  # Right click House Teleport spell in spellbook and chose Outside House, then head east to Port Sarim
+  "e7bf1525db": {"destination": {"name": "Port Sarim (Grum's Gold Exchange)", "points": [[3013, 3247, 0]], "source": "manual"}}
+  # Collect 4x Super Antipoison (1) and decant into 4 dose potion
+  "afac0c296d": {"destination": {"name": "Superantipoison(1)", "points": [[2467, 3176, 0]], "source": "manual"}}
+  # Take 15 Bones while passing by looting the South chests near the stairs [Demon Slayer]
+  "5589caf387": {"destination": {"name": "Bones", "points": [[2326, 9357, 0], [2326, 9359, 0], [2327, 9357, 0], [2348, 9359, 0], [2349, 9361, 0], [2350, 9360, 0]], "source": "manual"}}
+  # Mine a limestone as you pass
+  "4fb6ab3456": {"target": {"name": "Limestone rock", "names": ["Limestone rock"], "kind": "object", "ids": [11382, 11383], "points": [[3371, 3501, 0], [3371, 3499, 0], [3373, 3502, 0], [3373, 3499, 0], [3369, 3499, 0], [3372, 3497, 0]], "confidence": "manual", "scattered": false}}
+  # Take Golden Key & bones [Demon Slayer]
+  "1de0815066": {"target": {"name": "Monk of Zamorak", "names": ["Monk of Zamorak"], "kind": "npc", "ids": [3486], "points": [[3412, 3488, 0]], "confidence": "manual", "scattered": false}}
+  # Telegrab the Pickled brain
+  "6e23d9e741": {"destination": {"name": "Pickled brain", "points": [[3492, 3474, 0]], "source": "manual"}}
+  # Buy an Ice Cooler [Desert Medium Diary]
+  "4333b17a1a": {"target": {"name": "Mazchna", "names": ["Mazchna"], "kind": "npc", "ids": [13620], "points": [[3511, 3509, 0]], "confidence": "manual", "scattered": false}}
+  # Collect 19 Swamp Tar
+  "d1cc44875d": {"destination": {"name": "Swamp tar", "points": [[3435, 3402, 0], [3432, 3401, 0], [3441, 3413, 0], [3442, 3412, 0], [3445, 3404, 0], [3451, 3402, 0]], "source": "manual"}}
+  # Buy at least 4x Jute seeds, 1x Marigold seeds, 6x Onion seeds, 6x Cabbage seeds for [Kandarin Easy Diary and Garden of Tranquility]
+  "6cb4b9782f": {"target": {"name": "Olivia", "names": ["Olivia"], "kind": "npc", "ids": [500, 2121], "points": [[3079, 3250, 0]], "confidence": "manual", "scattered": false}}
+  # Safespot the Tree Spirit behind a mushroom
+  "dd150d74fd": {"target": {"name": "Tree spirit", "names": ["Tree spirit"], "kind": "npc", "ids": [1163], "points": [[2859, 9734, 0]], "confidence": "manual", "scattered": false}}
+  # Chop 5 Branches [Fremennik Trials/RFD]
+  "cbc043c1d6": {"target": {"name": "Dramen tree", "names": ["Dramen tree"], "kind": "object", "ids": [1292], "points": [[2860, 9734, 0]], "confidence": "manual", "scattered": false}}
+  # Trade & buy a seed Dibber & 2 Watering Cans
+  "13bf09ac91": {"target": {"name": "Sarah", "names": ["Sarah"], "kind": "npc", "ids": [501], "points": [[3036, 3294, 0]], "confidence": "manual", "scattered": false}}
+  # Deposit 15 Pineapple into compost bin
+  "47ddb1b24e": {"target": {"name": "Compost Bin", "names": ["Compost Bin"], "kind": "object", "ids": [7836], "points": [[3056, 3312, 0]], "confidence": "manual", "scattered": false}}
+  # You take a spade from the ground during Ernest the Chicken, dig the skull
+  "479173d76b": {"destination": {"name": "Skull dig spot", "points": [[3106, 3383, 0]], "source": "manual"}}
+  # Teleport to BKQ and kill Tree Spirits until you have Mithril and Rune Axes. If below 41 Woodcutting, also get an Adamant Axe; otherwise use the Rune A
+  "107952d5e5": {"destination": {"name": "Enchanted Valley (fairy ring BKQ)", "points": [[3041, 4532, 0]], "source": "manual"}}
+  # Powermine to 50 Mining at the Iron Ore
+  "bc857e835d": {"target": {"name": "Iron rocks", "names": ["Iron rocks"], "kind": "object", "ids": [11364, 11365], "points": [[2692, 3328, 0], [2691, 3329, 0], [2693, 3329, 0]], "confidence": "manual", "scattered": false}}
+  # Keep 7 Iron Ore [Dorics Quest/Steel Bars]
+  "2f23be073d": {"target": {"name": "Iron rocks", "names": ["Iron rocks"], "kind": "object", "ids": [11364, 11365], "points": [[2692, 3328, 0], [2691, 3329, 0], [2693, 3329, 0]], "confidence": "manual", "scattered": false}}
+  # Mine 12 Coal [Steel Bars]
+  "804a492bef": {"target": {"name": "Coal rocks", "names": ["Coal rocks"], "kind": "object", "ids": [11366, 11367], "points": [[2694, 3331, 0], [2694, 3332, 0], [2694, 3336, 0], [2691, 3336, 0]], "confidence": "manual", "scattered": false}}
+  # Cut 25 Oak Logs
+  "200e7c69c6": {"target": {"name": "Oak tree", "names": ["Oak tree"], "kind": "object", "ids": [10820], "points": [[2732, 3491, 0], [2734, 3484, 0], [2719, 3481, 0], [2712, 3501, 0]], "confidence": "manual", "scattered": false}}
+  # Cut 2 Inventories of Willows logs
+  "ef83bcd0fc": {"target": {"name": "Willow tree", "names": ["Willow tree"], "kind": "object", "ids": [10819], "points": [[2711, 3511, 0], [2709, 3510, 0], [2708, 3513, 0], [2712, 3508, 0], [2704, 3506, 0], [2719, 3505, 0]], "confidence": "manual", "scattered": false}}
+  # Buy your 100 Soda Ash/Sand if you haven't yet
+  "c41d8d883b": {"target": {"name": "Trader Crewmember", "names": ["Trader Crewmember"], "kind": "npc", "ids": [9317, 9329, 9341, 9353, 9365, 9377], "points": [[2673, 3144, 0], [2675, 3144, 0]], "confidence": "manual", "scattered": false}}
+  # Take cat out of ardy south bank
+  "892b55ba86": {"destination": {"name": "Ardougne South Bank", "points": [[2654, 3284, 0]], "source": "manual"}}
+  # Construct the bank chest
+  "59f6b0b2e9": {"target": {"name": "Chest pieces", "names": ["Chest pieces"], "kind": "object", "ids": [31427, 30927], "points": [[3742, 3805, 0]], "confidence": "manual", "scattered": false}}
+  # Pet Dog opposite side of bank chest
+  "ce7e8ce45f": {"target": {"name": "Dog", "names": ["Dog"], "kind": "npc", "ids": [7771], "points": [[3739, 3805, 0]], "confidence": "manual", "scattered": false}}
+  # Dive without Apparatus and collect 2-4 Seaweed Spores while fletching Headless Arrows
+  "4acac3ac92": {"target": {"name": "Rowboat", "names": ["Rowboat"], "kind": "object", "ids": [30919], "points": [[3761, 3898, 0]], "confidence": "manual", "scattered": false}}
+  # Take out your supercompost from the Tool Leprechaun if you've stored it there
+  "cae2ef4b7b": {"target": {"name": "Tool Leprechaun", "names": ["Tool Leprechaun"], "kind": "npc", "ids": [7757], "points": [[3732, 10270, 1]], "confidence": "manual", "scattered": false}}
+  # ^ These will be your main method until 34 Farming. Stay until the 1st set of Seaweed are ready to be plucked
+  "9862f47776": {"target": {"name": "Seaweed patch", "names": ["Seaweed patch"], "kind": "object", "ids": [30500, 30501], "points": [[3733, 10273, 1], [3733, 10267, 1]], "confidence": "manual", "scattered": false}}
+  # Buy an extra Steel warhammer [In Search of Myreque]
+  "e6418560ba": {"target": {"name": "Vigr", "names": ["Vigr"], "kind": "npc", "ids": [2356], "points": [[2873, 10209, 0]], "confidence": "manual", "scattered": false}}
+  # Blast Furnace all Gold Ore
+  "1cbeb3fb6a": {"target": {"name": "Conveyor belt", "names": ["Conveyor belt"], "kind": "object", "ids": [9100], "points": [[1943, 4967, 0]], "confidence": "manual", "scattered": false}}
+  # Blast Furnace 5 Silver Bars, 10 Iron Bars, 12 Steel Bars
+  "0c1369906e": {"target": {"name": "Conveyor belt", "names": ["Conveyor belt"], "kind": "object", "ids": [9100], "points": [[1943, 4967, 0]], "confidence": "manual", "scattered": false}}
+  # Make all Molten Glass (Keep 1 Sand). Blow Vials and cut your gems until 40 Crafting. Save 10 or so molten glass for later
+  "a43c5df4a8": {"target": {"name": "Furnace", "names": ["Furnace"], "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]], "confidence": "manual", "scattered": false}}
+  # Do a Birdhouse Run & Seaweed Run
+  "106df19628": {"target": {"name": "Bird house", "names": ["Bird house"], "kind": "object", "ids": [30565, 30566, 30567, 30568], "points": [[3677, 3882, 0], [3679, 3815, 0], [3768, 3761, 0], [3763, 3755, 0]], "confidence": "manual", "scattered": false}}
+  # Fish Salmon & Trout until 46 Fishing
+  "3958bb4dbc": {"target": {"name": "Rod Fishing spot", "names": ["Rod Fishing spot"], "kind": "npc", "ids": [394, 1506, 1507, 1508, 1509, 1512, 1513, 1515, 1516, 1526, 1527, 1529, 3417, 3418, 7463, 7464, 7468, 8524], "points": [[2855, 2974, 0], [2855, 2977, 0], [2856, 2974, 0]], "confidence": "manual", "scattered": false}}
+  # Birdhouse Run & Seaweed Run (you may get 34 Farming)
+  "e0a0f16b71": {"target": {"name": "Bird house", "names": ["Bird house"], "kind": "object", "ids": [30565, 30566, 30567, 30568], "points": [[3677, 3882, 0], [3679, 3815, 0], [3768, 3761, 0], [3763, 3755, 0]], "confidence": "manual", "scattered": false}}
+  # Buy 25 more Lockpicks after you get the outfit
+  "d2d464cc52": {"target": {"name": "Martin Thwait", "names": ["Martin Thwait"], "kind": "npc", "ids": [3193], "points": [[3051, 4974, 1]], "confidence": "manual", "scattered": false}}
+  # Birdhouse Run & Seaweed Run (you should get 34 Farming)
+  "c067a29e32": {"target": {"name": "Bird house", "names": ["Bird house"], "kind": "object", "ids": [30565, 30566, 30567, 30568], "points": [[3677, 3882, 0], [3679, 3815, 0], [3768, 3761, 0], [3763, 3755, 0]], "confidence": "manual", "scattered": false}}
+  # Buy Autoweed (Come back and buy herb sack from here after legends)
+  "ed77297330": {"target": {"name": "Farmer Gricoller", "names": ["Farmer Gricoller"], "kind": "npc", "ids": [6920], "points": [[1800, 3502, 0]], "confidence": "manual", "scattered": false}}
+  # Buy Seedbox from Tithe Farm
+  "d3452c6dd6": {"target": {"name": "Farmer Gricoller", "names": ["Farmer Gricoller"], "kind": "npc", "ids": [6920], "points": [[1800, 3502, 0]], "confidence": "manual", "scattered": false}}
+  # Medium Farming Contracts are excellent for Irit seeds. Song of the Elves has a hard requirement of 70 herblore so you will want to complete as many Fa
+  "f2639fdd15": {"target": {"name": "Guildmaster Jane", "names": ["Guildmaster Jane"], "kind": "npc", "ids": [8586, 8587], "points": [[1249, 3727, 0]], "confidence": "manual", "scattered": false}}
+  # Farm Limpwurts everytime you return (you need 20 for Temple of Ikov)
+  "7850db7aad": {"target": {"name": "Flower Patch", "names": ["Flower Patch"], "kind": "object", "ids": [33649], "points": [[1260, 3725, 0]], "confidence": "manual", "scattered": false}}
+  # Farming Guild - CIR Fairy Ring (Garden Pie until 65) (Priority for contracts)
+  "7834f2dce7": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [33979], "points": [[1238, 3726, 0]], "confidence": "manual", "scattered": false}}
+  # Hosidius Patch - Move house to Hosidius (Fastest)
+  "6af18bb0b8": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [27115], "points": [[1738, 3550, 0]], "confidence": "manual", "scattered": false}}
+  # Catherby Patch - Camelot Teleport (Faster)
+  "96902853ae": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [8151], "points": [[2813, 3463, 0]], "confidence": "manual", "scattered": false}}
+  # Ardougne Patch - Ardougne Teleport (Fast)
+  "6780ac28b3": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [8152], "points": [[2670, 3374, 0]], "confidence": "manual", "scattered": false}}
+  # Falador Patch - Falador Teleport (Slower)
+  "4aebd80562": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [8150], "points": [[3058, 3311, 0]], "confidence": "manual", "scattered": false}}
+  # Morytania Patch - ALQ Fairy Ring (Slower)
+  "2b0a6e02bb": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [8153], "points": [[3605, 3529, 0]], "confidence": "manual", "scattered": false}}
+  # Varlamore Patch - AJP Fairy Ring (Slow; only do if surplus seeds)
+  "9ca6196176": {"target": {"name": "Herb patch", "names": ["Herb patch"], "kind": "object", "ids": [50697], "points": [[1581, 3094, 0]], "confidence": "manual", "scattered": false}}
+  # Mine a Gold Ore to complete Karamja Easy Diary
+  "03c7e6fba6": {"target": {"name": "Gold rocks", "names": ["Gold rocks"], "kind": "object", "ids": [11370, 11371], "points": [[2731, 3225, 0], [2731, 3224, 0], [2732, 3223, 0], [2734, 3223, 0], [2732, 3227, 0], [2734, 3227, 0]], "confidence": "manual", "scattered": false}}
+  # Flinch Black Knight titan
+  "45c8e39e46": {"target": {"name": "Black Knight Titan", "names": ["Black Knight Titan"], "kind": "npc", "ids": [4067], "points": [[2791, 4722, 0]], "confidence": "manual", "scattered": false}}
+  # After Finding Percival use Fairy Ring BJR to return
+  "b8b84c5ed6": {"destination": {"name": "BJR", "points": [[2650, 4730, 0]], "source": "manual"}}
+  # Cut Oak Logs until 45 woodcutting. Skip if you're already 45 [50 Construction later]
+  "baa871c9e4": {"target": {"name": "Oak tree", "names": ["Oak tree"], "kind": "object", "ids": [10820], "points": [[2732, 3491, 0], [2734, 3484, 0], [2719, 3481, 0], [2720, 3478, 0]], "confidence": "manual", "scattered": false}}
+  # Telegrab a Skull from the Wilderness (Next to the Oak tree) [Mournings End Pt 2]
+  "a7ef6555a7": {"destination": {"name": "Skull", "points": [[2977, 3529, 0], [2978, 3531, 0]], "source": "manual"}}
+  # Fairy Ring - AJR
+  "c0184e45f3": {"destination": {"name": "AJR", "points": [[2780, 3613, 0]], "source": "manual"}}
+  # Teleport to Essence Mine [Enter the Abyss]
+  "a73a85396c": {"target": {"name": "Archmage Sedridor", "names": ["Archmage Sedridor"], "kind": "npc", "ids": [11432, 11433, 11450, 16904], "points": [[3103, 9571, 0]], "confidence": "manual", "scattered": false}}
+  # Loot 6x Logs
+  "2bbb8fc8c1": {"destination": {"name": "Logs", "points": [[3106, 3159, 0]], "source": "manual"}}
+  # Inspect RFD Dwarf & Evil Dave
+  "d12d78b82d": {"target": {"name": "Door", "names": ["Door"], "kind": "object", "ids": [12348], "points": [[3207, 3217, 0]], "confidence": "manual", "scattered": false}}
+  # Return back to the entry room when you have some ice arrows
+  "98e83f4357": {"destination": {"name": "Temple of Ikov entry room", "points": [[2677, 9805, 0]], "source": "manual"}}
+  # Unequip your pendant of Lucien at Gaurdians of Armadyl and talk (1,1,3,1)
+  "568e82aefa": {"target": {"name": "Guardian of Armadyl", "names": ["Guardian of Armadyl"], "kind": "npc", "ids": [3445, 3446], "points": [[2636, 9910, 0], [2638, 9899, 0], [2646, 9906, 0], [2648, 9901, 0], [2649, 9912, 0]], "confidence": "manual", "scattered": false}}
+  # Buy an Ammo Mould [Between a Rock]
+  "7d0a171b0f": {"target": {"name": "Nulodion", "names": ["Nulodion"], "kind": "npc", "ids": [1400], "points": [[3012, 3452, 0]], "confidence": "manual", "scattered": false}}
+  # Create 9 bonemeal to collect 45 ectotokens
+  "86d9f5a11f": {"target": {"name": "Loader", "names": ["Loader"], "kind": "object", "ids": [16654], "points": [[3660, 3525, 1]], "confidence": "manual", "scattered": false}}
+  # Get the Obsidian Star
+  "14a4021e4b": {"target": {"name": "Bookcase", "names": ["Bookcase"], "kind": "object", "ids": [5166], "points": [[3555, 3558, 1], [3542, 3558, 1]], "confidence": "manual", "scattered": false}}
+  # When getting the signatures, find 2 ghosts near each other and if they ask for Ectotokens or deny you, return the other and repeat until 10 signatures
+  "11d409af93": {"target": {"name": "Ghost villager", "names": ["Ghost villager"], "kind": "npc", "ids": [2998], "points": [[3662, 3502, 0], [3661, 3497, 0], [3661, 3494, 0], [3665, 3493, 0], [3672, 3503, 0], [3675, 3496, 0]], "confidence": "manual", "scattered": false}}
+  # Buy Slime at Charter boat
+  "920e8977b8": {"target": {"name": "Trader Crewmember", "names": ["Trader Crewmember"], "kind": "npc", "ids": [9318, 9330, 9342, 9354, 9366, 9378], "points": [[3701, 3502, 0], [3701, 3503, 0]], "confidence": "manual", "scattered": false}}
+  # Worship all the bones
+  "19b68ccba1": {"target": {"name": "Ectofuntus", "names": ["Ectofuntus"], "kind": "object", "ids": [16648], "points": [[3658, 3518, 0]], "confidence": "manual", "scattered": false}}
+  # Collect an Iron Axe [Mournings End Pt 2]
+  "fc43f4d2fe": {"destination": {"name": "Iron axe", "points": [[3162, 9888, 0]], "source": "manual"}}
+  # Teleport Outside POH
+  "55f8186735": {"destination": {"name": "Pollnivneach house portal", "points": [[3340, 3004, 0]], "source": "manual"}}
+  # Kill Ahrim with protect from magic, bring jangerberries to restore 1 prayer point if you get drained and 1-tick/lazy flick.
+  "0f5b549d5e": {"destination": {"name": "Ahrim's mound", "points": [[3566, 3289, 0]], "source": "manual"}}
+  # Open Crypt doors to force spawn the Melee brothers. Safespot approprietly until all 4 are dead.
+  "47373a5494": {"destination": {"name": "Barrows tunnels", "points": [[3551, 9695, 0]], "source": "manual"}}
+  # Complete The pandemonium quest while you are here to get sailing xp from Tears of Guthix
+  "e533e09336": {"target": {"name": "Will", "names": ["Will"], "kind": "npc", "ids": [14957, 14959], "points": [[3025, 3208, 0]], "confidence": "manual", "scattered": false}}
+  # Discover the wall for Diary [Karamja Medium Diary]
+  "a6a48aaae7": {"target": {"name": "Wall", "names": ["Wall"], "kind": "object", "ids": [2606], "points": [[2836, 9600, 0]], "confidence": "manual", "scattered": false}}
+  # Pick up some Red Spider Eggs [Varrock Medium Diary]
+  "b26b65a8eb": {"destination": {"name": "Red spiders' eggs", "points": [[2832, 9586, 0]], "source": "manual"}}
+  # Talk again (1)
+  "9942dc10c0": {"target": {"name": "Caleb", "names": ["Caleb"], "kind": "npc", "ids": [4317, 5433], "points": [[2819, 3451, 0]], "confidence": "manual", "scattered": false}}
+  # And talk again
+  "cc8d626dea": {"target": {"name": "Caleb", "names": ["Caleb"], "kind": "npc", "ids": [4317, 5433], "points": [[2819, 3451, 0]], "confidence": "manual", "scattered": false}}
+  # Rake all the patches
+  "4110838995": {"destination": {"name": "Varrock Palace garden", "points": [[3229, 3479, 0]], "source": "manual"}}
+  # Pick the Marigold
+  "b68fbb32da": {"target": {"name": "Flower Patch", "names": ["Flower Patch"], "kind": "object", "ids": [7847], "points": [[3054, 3307, 0]], "confidence": "manual", "scattered": false}}
+  # Take 10 Eagle Feathers
+  "0831c39fb8": {"target": {"name": "Eagle feather pile", "names": ["Eagle feather pile"], "kind": "object", "ids": [19922], "points": [[2005, 4972, 3]], "confidence": "manual", "scattered": false}}
+  # Grab a barb-tailed harpoon quickly before heading to tempoross. Run south and set dead-fall trap. 100% chance to obtain a harpoon. Useful to have as i
+  "37e1948129": {"target": {"name": "Boulder", "names": ["Boulder"], "kind": "object", "ids": [19215], "points": [[2572, 2930, 0], [2576, 2925, 0]], "confidence": "manual", "scattered": false}}
+  # Take all 5 Coloured Balls [Death Plateau]
+  "62a11e7cd0": {"destination": {"name": "Stone balls", "points": [[2893, 3563, 0]], "source": "manual"}}
+  # Create Molten glass + blow into best option until 50 Crafting. Optionally finish 55 Crafting here.
+  "00e95411a9": {"target": {"name": "Furnace", "names": ["Furnace"], "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]], "confidence": "manual", "scattered": false}}
+  # Head North
+  "4c51eb2e80": {"destination": {"name": "North of Lovakengj", "points": [[1438, 3868, 0]], "source": "manual"}}
+  # Find the Device [Ascent of Acreuus]
+  "21f9d6e70e": {"target": {"name": "Rocks", "names": ["Rocks"], "kind": "object", "ids": [34626, 34627], "points": [[1713, 3875, 0], [1722, 3881, 0], [1706, 3888, 0], [1713, 3892, 0]], "confidence": "manual", "scattered": false}}
+  # Option 1: Scout Guardians first room, complete Dancing with Statues. (4 Points)
+  "9e6e3d1e5a": {"destination": {"name": "Chambers of Xeric", "points": [[1232, 3573, 0]], "source": "manual"}}
+  # Option 2: Scout Crabs first room, complete Playing with Lasers. (5 Points)
+  "aeac870334": {"destination": {"name": "Chambers of Xeric", "points": [[1232, 3573, 0]], "source": "manual"}}
+  # Option 3: Scout Ice Demon first room, complete Cryo No More, Blizzard Dodger, or Kill it with Fire. (12 points if you get all 3)
+  "5a0c0b50ab": {"destination": {"name": "Chambers of Xeric", "points": [[1232, 3573, 0]], "source": "manual"}}
+  # Kill 3x Unicorns as you pass (at the magic trees) and take the unicorn horns
+  "853008a6cc": {"target": {"name": "Unicorn", "names": ["Unicorn"], "kind": "npc", "ids": [2837], "points": [[1792, 3617, 0]], "confidence": "manual", "scattered": false}}
+  # Head West
+  "419f47af5d": {"destination": {"name": "West of Shayzien, fishing spot", "points": [[1369, 3639, 0]], "source": "manual"}}
+  # Head North-West
+  "651f6aa3d5": {"destination": {"name": "Kourend Woodland chinchompas", "points": [[1484, 3505, 0]], "source": "manual"}}
+  # Cook Raw Salmon until 53 Cooking
+  "c384f2bb8e": {"target": {"name": "Fire", "names": ["Fire"], "kind": "object", "ids": [43475], "points": [[3043, 4973, 1]], "confidence": "manual", "scattered": false}}
+  # Kill Jail Guard & take the Jail Key [Mourning’s End Pt 2]
+  "5d653f1146": {"target": {"name": "Jailer", "names": ["Jailer"], "kind": "npc", "ids": [300], "points": [[2930, 9692, 0]], "confidence": "manual", "scattered": false}}
+  # Talk Again (1,1,1)
+  "00c54cd4b0": {"target": {"name": "Auguste", "names": ["Auguste"], "kind": "npc", "ids": [4715], "points": [[2809, 3354, 0]], "confidence": "manual", "scattered": false}}
+  # Talk Again (1,1,1)
+  "0afa66bc4a": {"target": {"name": "Auguste", "names": ["Auguste"], "kind": "npc", "ids": [4715], "points": [[2809, 3354, 0]], "confidence": "manual", "scattered": false}}
+  # Kill Fire Bird and take Fire Feather
+  "b31f9a7c78": {"target": {"name": "Entrana firebird", "names": ["Entrana firebird"], "kind": "npc", "ids": [4927], "points": [[2840, 3374, 0]], "confidence": "manual", "scattered": false}}
+  # Once you have Pete's Candlestick
+  "55e80408af": {"target": {"name": "Chest", "names": ["Chest"], "kind": "object", "ids": [2632], "points": [[2766, 3199, 0]], "confidence": "manual", "scattered": false}}
+  # Free Eadger at the end
+  "4f914a4acd": {"target": {"name": "Cell Door", "names": ["Cell Door"], "kind": "object", "ids": [3765], "points": [[2832, 10082, 0]], "confidence": "manual", "scattered": false}}
+  # Set up Miscellania with the information below
+  "68db44a488": {"target": {"name": "Advisor Ghrim", "names": ["Advisor Ghrim"], "kind": "npc", "ids": [5447, 5448], "points": [[2500, 3857, 1]], "confidence": "manual", "scattered": false}}
+  # 10x Teak/Mahogany + 5 Maples for 1 day then 10x Teaks [70 Construction][50 Firemaking] 5x Herb [70 Herblore]
+  "b54196ee86": {"target": {"name": "Advisor Ghrim", "names": ["Advisor Ghrim"], "kind": "npc", "ids": [5447, 5448], "points": [[2500, 3857, 1]], "confidence": "manual", "scattered": false}}
+  # Ardy cloak teleport and head to Port Khazard
+  "38eddfa4d6": {"destination": {"name": "Port Khazard", "points": [[2673, 3150, 0]], "source": "manual"}}
+  # Inspect all at the RFD table
+  "9dc90b1307": {"target": {"name": "Door", "names": ["Door"], "kind": "object", "ids": [12348], "points": [[3207, 3217, 0]], "confidence": "manual", "scattered": false}}
+  # Head South East
+  "05c0a98abe": {"destination": {"name": "Toad spot south-east of Rantz", "points": [[2635, 2966, 0]], "source": "manual"}}
+  # Buy Karamja Rum
+  "e1466f4618": {"target": {"name": "Zembo", "names": ["Zembo"], "kind": "npc", "ids": [13655], "points": [[2927, 3145, 0]], "confidence": "manual", "scattered": false}}
+  # Pick Banana. Use Knife on Banana. Use Banana on Rum.
+  "abc929ee83": {"target": {"name": "Banana tree", "names": ["Banana tree"], "kind": "object", "ids": [2073], "points": [[2918, 3155, 0], [2915, 3158, 0], [2918, 3161, 0], [2912, 3158, 0]], "confidence": "manual", "scattered": false}}
+  # Head West
+  "ee74234fdf": {"destination": {"name": "Arrow tree west of Cairn Isle", "points": [[2760, 3080, 0]], "source": "manual"}}
+  # Head South & buy Machete, Spade, 4x Antipoisons (3), 3x Papyrus, 3x Charcoal
+  "39f363c483": {"target": {"name": "Jiminua", "names": ["Jiminua"], "kind": "npc", "ids": [2893], "points": [[2767, 3122, 0]], "confidence": "manual", "scattered": false}}
+  # Take Empty Bucket when collecting the Goutweedy Lump
+  "d56e8fdfe9": {"destination": {"name": "Bucket beside the Death Plateau cooking pot", "points": [[2864, 3585, 0]], "source": "manual"}}
+  # After returning to Ardougne with the Hardy Gout Tubers
+  "0148d9d1f0": {"destination": {"name": "Ardougne", "points": [[2662, 3305, 0]], "source": "manual"}}
+  # Cross the lava [Karamja Medium Diary]
+  "44e47fe739": {"target": {"name": "Stepping stone", "names": ["Stepping stone"], "kind": "object", "ids": [21738], "points": [[2649, 9561, 0]], "confidence": "manual", "scattered": false}}
+  # Climb the stairs [Karamja Medium Diary]
+  "2c7cff6448": {"target": {"name": "Stairs", "names": ["Stairs"], "kind": "object", "ids": [21725], "points": [[2635, 9514, 0]], "confidence": "manual", "scattered": false}}
+  # Blessing > Kourend Woodland
+  "ddf0615d52": {"destination": {"name": "Kourend Woodland", "points": [[1554, 3456, 0]], "source": "manual"}}
+  # Take the balloon to Taverley or Entrana [Varrock Medium Diary]
+  "f68c8cd51c": {"target": {"name": "Varrock balloon basket", "names": ["Varrock balloon basket"], "kind": "object", "ids": [19143], "points": [[3296, 3481, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Gnome Cooking Tutorial
+  "da7670fffe": {"target": {"name": "Gianne jnr.", "names": ["Gianne jnr."], "kind": "npc", "ids": [2547], "points": [[2439, 3502, 1]], "confidence": "manual", "scattered": false}}
+  # Take the Northern Yanille shortcut
+  "c7fc3ab962": {"target": {"name": "Castle wall", "names": ["Castle wall"], "kind": "object", "ids": [16519], "points": [[2575, 3108, 0]], "confidence": "manual", "scattered": false}}
+  # Take the Yanille Shortcut
+  "5ca88907f1": {"target": {"name": "Hole", "names": ["Hole"], "kind": "object", "ids": [16520], "points": [[2575, 3111, 0]], "confidence": "manual", "scattered": false}}
+  # Head South West of Gu-tanoth and take the hole (North of the Death Rune Spawn)
+  "1d3095760c": {"target": {"name": "Hole to Toban's island", "names": ["Hole to Toban's island"], "kind": "object", "ids": [2811], "points": [[2500, 2990, 0]], "confidence": "manual", "scattered": false}}
+  # Take a Jangerberry [Watchtower Quest]
+  "d0c799604f": {"destination": {"name": "Jangerberries", "points": [[2510, 3090, 0], [2512, 3080, 0], [2516, 3086, 0], [2517, 3082, 0]], "source": "manual"}}
+  # Talk again and be teleported to Port Sarim (4,1)
+  "25c52bce1c": {"target": {"name": "Bell", "names": ["Bell"], "kind": "object", "ids": [6847], "points": [[2598, 3085, 0]], "confidence": "manual", "scattered": false}}
+  # Leave the cave to the north
+  "d9cfea0c9d": {"target": {"name": "Ogre enclave exit", "names": ["Ogre enclave exit"], "kind": "object", "ids": [2813], "points": [[2600, 9469, 0]], "confidence": "manual", "scattered": false}}
+  # Get the Wizards Head
+  "5d19f7c985": {"target": {"name": "Mazion", "names": ["Mazion"], "kind": "npc", "ids": [5386], "points": [[2815, 3340, 0]], "confidence": "manual", "scattered": false}}
+  # Free some inventory at castle wars: Keep Chicken, Swordfish, Hammer, Saw, Beer
+  "a4eef7a8bd": {"target": {"name": "Bank chest", "names": ["Bank chest"], "kind": "object", "ids": [4483], "points": [[2444, 3083, 0]], "confidence": "manual", "scattered": false}}
+  # Kill a Swordchick [Ardounge Medium Diary]
+  "cd91d25f63": {"target": {"name": "Symbol of life", "names": ["Symbol of life"], "kind": "object", "ids": [21893], "points": [[3034, 4361, 0]], "confidence": "manual", "scattered": false}}
+  # Collect 4x Barrel of coal tar
+  "499f17e691": {"target": {"name": "Coal Tar", "names": ["Coal Tar"], "kind": "object", "ids": [3975], "points": [[2263, 3127, 0]], "confidence": "manual", "scattered": false}}
+  # Choose the shield upon completion
+  "dea33e2058": {"target": {"name": "Islwyn", "names": ["Islwyn"], "kind": "npc", "ids": [7780], "points": [[2207, 3159, 0]], "confidence": "manual", "scattered": false}}
+  # After 60 woodcutting your Magic Log drop rate is DRASTICALLY increased. Once you get them finish 677,627 Woodcutting experience at Teak Trees
+  "d219744d6b": {"target": {"name": "Teak tree", "names": ["Teak tree"], "kind": "object", "ids": [40758], "points": [[2185, 2988, 0], [2185, 2990, 0], [2187, 2992, 0]], "confidence": "manual", "scattered": false}}
+  # ADVISED: Stay until all Combat Achievements are completed. (9 solo games, 1 world 309 mass)
+  "83ae748efe": {"target": {"name": "Doors of Dinh", "names": ["Doors of Dinh"], "kind": "object", "ids": [29322], "points": [[1630, 3965, 0]], "confidence": "manual", "scattered": false}}
+  # Unlock the Balloon transport system to Castle Wars
+  "a1773903ce": {"target": {"name": "Entrana balloon basket", "names": ["Entrana balloon basket"], "kind": "object", "ids": [19133], "points": [[2806, 3355, 0]], "confidence": "manual", "scattered": false}}
+  # Necklace of passage > The Outpost
+  "3297ec907c": {"destination": {"name": "The Outpost", "points": [[2430, 3349, 0]], "source": "manual"}}
+  # Head west then south through the Huge Gate Follow the path and collect 6x Red Spider Eggs
+  "989e00a9a8": {"destination": {"name": "Red spiders' eggs", "points": [[2346, 3310, 0], [2343, 3313, 0], [2340, 3312, 0], [2338, 3313, 0], [2339, 3309, 0], [2336, 3316, 0]], "source": "manual"}}
+  # Buy Ancient Staff off Eblis for 80,000GP
+  "1f29c7190a": {"target": {"name": "Eblis", "names": ["Eblis"], "kind": "npc", "ids": [688], "points": [[3184, 2989, 0]], "confidence": "manual", "scattered": false}}
+  # Make & cook a fish cake
+  "8a3d5b9192": {"target": {"name": "Cooking range", "names": ["Cooking range"], "kind": "object", "ids": [114], "points": [[3212, 3215, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Pirate & Evil Dave
+  "4ee97df1d2": {"target": {"name": "Door", "names": ["Door"], "kind": "object", "ids": [12348], "points": [[3207, 3217, 0]], "confidence": "manual", "scattered": false}}
+  # Make an Amulet of strength & Buy Rune Gloves
+  "d6c8048f9c": {"target": {"name": "Culinaromancer's Chest", "names": ["Culinaromancer's Chest"], "kind": "object", "ids": [12308, 12309], "points": [[3219, 9623, 0]], "confidence": "manual", "scattered": false}}
+  # Buy Barrows Gloves
+  "2c14d1d2a2": {"target": {"name": "Culinaromancer's Chest", "names": ["Culinaromancer's Chest"], "kind": "object", "ids": [12308, 12309], "points": [[3219, 9623, 0]], "confidence": "manual", "scattered": false}}
+  # Wintertodt 13 points
+  "b82207e1e1": {"target": {"name": "Doors of Dinh", "names": ["Doors of Dinh"], "kind": "object", "ids": [29322], "points": [[1630, 3965, 0]], "confidence": "manual", "scattered": false}}
+  # Tempoross 11 points
+  "dc1649f92a": {"target": {"name": "Rope ladder", "names": ["Rope ladder"], "kind": "object", "ids": [41305], "points": [[3135, 2840, 0]], "confidence": "manual", "scattered": false}}
+  # CoX 4 points
+  "6cf8099954": {"destination": {"name": "Chambers of Xeric", "points": [[1232, 3573, 0]], "source": "manual"}}
+  # Hespori 3 points
+  "f1719621b6": {"destination": {"name": "Farming Guild", "points": [[1249, 3737, 0]], "source": "manual"}}
+  # Barrows 1 point
+  "b245491e7d": {"destination": {"name": "Barrows", "points": [[3567, 3291, 0]], "source": "manual"}}
+  # Giants Den 1 point
+  "96abf94b3a": {"destination": {"name": "Giants' Den", "points": [[1420, 3588, 0]], "source": "manual"}}
+  # Accept being teleported to the Abyss
+  "d083c8eb0c": {"target": {"name": "Mage of Zamorak", "names": ["Mage of Zamorak"], "kind": "npc", "ids": [2582], "points": [[3258, 3383, 0]], "confidence": "manual", "scattered": false}}
+  # Use Eye Amulet on Dark Mage
+  "31090fd61a": {"target": {"name": "Dark Mage", "names": ["Dark Mage"], "kind": "npc", "ids": [2583], "points": [[3039, 4834, 0]], "confidence": "manual", "scattered": false}}
+  # Leave Fire Altar
+  "0f6f111c17": {"target": {"name": "Portal", "names": ["Portal"], "kind": "object", "ids": [34752], "points": [[2574, 4850, 0]], "confidence": "manual", "scattered": false}}
+  # Complete 1-2 Guardians of the Rift minigame until 35 RuneCrafting
+  "7601c7460e": {"target": {"name": "Barrier", "names": ["Barrier"], "kind": "object", "ids": [43700], "points": [[3613, 9483, 0]], "confidence": "manual", "scattered": false}}
+  # Loot if you have any points (If 4,000 people follow the guide, there is a chance one of you pulls a 1kc pet)
+  "8d3c697eaf": {"target": {"name": "Rewards Guardian", "names": ["Rewards Guardian"], "kind": "object", "ids": [43695], "points": [[3610, 9479, 0]], "confidence": "manual", "scattered": false}}
+  # 70 Mining - 3t Sand and deposit in the grinder for future grinds. Leave for Herb Runs and use Camulet to return
+  "4bd1ef42ad": {"target": {"name": "Sandstone rocks", "names": ["Sandstone rocks"], "kind": "object", "ids": [11386], "points": [[3169, 2922, 0], [3170, 2922, 0], [3176, 2922, 0], [3177, 2922, 0], [3175, 2919, 0], [3179, 2916, 0]], "confidence": "manual", "scattered": false}}
+  # Train on Sulpha Naguas until 60 Attack (If you ever want to AFK, the Naguas are vastly superior to most things as you also passively get RuneCrafting 
+  "fa3409660f": {"target": {"name": "Sulphur Nagua", "names": ["Sulphur Nagua"], "kind": "npc", "ids": [13033], "points": [[1351, 9574, 0], [1358, 9573, 0], [1352, 9568, 0], [1359, 9567, 0], [1355, 9563, 0], [1350, 9558, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Fire Cape if you're confident Meleeing after Defender
+  "fb30fe7ec6": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # Fight Caves Veteran
+  "575c068c68": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # Facing Jad Head-on
+  "0c37537251": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # Denying the Healers I & II (I gargled Healers I)
+  "32c52ad149": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # A Near Miss
+  "87b8768092": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # You Didn't Say Anything About a Bat (I also gargled this)
+  "571ee3e99e": {"target": {"name": "Cave entrance", "names": ["Cave entrance"], "kind": "object", "ids": [11833], "points": [[2437, 5166, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Scurrius Combat Achievements
+  "7ca3d0e6ed": {"target": {"name": "Broken bars", "names": ["Broken bars"], "kind": "object", "ids": [14203], "points": [[3282, 9867, 0]], "confidence": "manual", "scattered": false}}
+  # Kill Scurrius on Defensive (You are aiming for 65 Attack, 65 Strength and 680,000 Defence Experience)
+  "cadf43a813": {"target": {"name": "Broken bars", "names": ["Broken bars"], "kind": "object", "ids": [14203], "points": [[3282, 9867, 0]], "confidence": "manual", "scattered": false}}
+  # Armoured Zombies drop the Zombie Axe which is an excellent mid tier weapon (used until Abyssal Whip). It is advised to hunt for this now using Ice Bur
+  "06b7ffc4e5": {"destination": {"name": "Trapdoor to Zemouregal's Base", "points": [[3343, 3515, 0]], "source": "manual"}}
+  # All Bryophyta
+  "1f832ca082": {"target": {"name": "Gate", "names": ["Gate"], "kind": "object", "ids": [32534], "points": [[3174, 9901, 0]], "confidence": "manual", "scattered": false}}
+  # All Obor
+  "be201379cd": {"target": {"name": "Gate", "names": ["Gate"], "kind": "object", "ids": [29486, 29487], "points": [[3095, 9832, 0]], "confidence": "manual", "scattered": false}}
+  # All Wintertodt
+  "250fb43cca": {"target": {"name": "Doors of Dinh", "names": ["Doors of Dinh"], "kind": "object", "ids": [29322], "points": [[1630, 3965, 0]], "confidence": "manual", "scattered": false}}
+  # All Tempoross (except Angler outfit)
+  "2b5fa0bbdc": {"target": {"name": "Rope ladder", "names": ["Rope ladder"], "kind": "object", "ids": [41305], "points": [[3135, 2840, 0]], "confidence": "manual", "scattered": false}}
+  # ALL Scurrius
+  "a06c8aff90": {"target": {"name": "Broken bars", "names": ["Broken bars"], "kind": "object", "ids": [14203], "points": [[3282, 9867, 0]], "confidence": "manual", "scattered": false}}
+  # Barrows; (All but 10/25 KC tasks)
+  "f18360a067": {"destination": {"name": "Barrows", "points": [[3567, 3291, 0]], "source": "manual"}}
+  # Deranged Archaeologist; (Magic only & dodging books) [GENUINELY BE CAREFUL ON THIS ONE. HE CAN HIT HARD]
+  "00b35a84f5": {"target": {"name": "Deranged archaeologist", "names": ["Deranged archaeologist"], "kind": "npc", "ids": [7806], "points": [[3683, 3706, 0]], "confidence": "manual", "scattered": false}}
+  # Giant Mole; (No damage kill)
+  "ccd50c8fb5": {"target": {"name": "Mole hill", "names": ["Mole hill"], "kind": "object", "ids": [12202], "points": [[2996, 3377, 0], [2999, 3375, 0], [2989, 3378, 0], [3005, 3376, 0], [2984, 3387, 0], [2987, 3387, 0]], "confidence": "manual", "scattered": false}}
+  # Hespori; (Hesporisn't, Weed Whacker, Plant-Based Diet)
+  "6bbadc732e": {"destination": {"name": "Farming Guild", "points": [[1249, 3737, 0]], "source": "manual"}}
+  # Jad Challenges; (Second Challenge + only melee) [This one is challenging so attempt for fun or skip]
+  "28cb5d8eac": {"target": {"name": "TzHaar-Ket-Rak", "names": ["TzHaar-Ket-Rak"], "kind": "npc", "ids": [10621, 10622], "points": [[2545, 5111, 0]], "confidence": "manual", "scattered": false}}
+  # Chambers of Xeric: (No Falling Rocks Guardians, Long Range safespot a Shaman, Ice demon with no prayer, damage & fire spells, Tightrope Skip) [Scout t
+  "3cd8e3a91a": {"target": {"name": "Chambers of Xeric", "names": ["Chambers of Xeric"], "kind": "object", "ids": [29777], "points": [[1232, 3573, 0]], "confidence": "manual", "scattered": false}}
+  # We are now going to do some Barrows. There are many ways to get there so choose which you want or unlock it before starting. We are only after tank ge
+  "6820c4f1a7": {"destination": {"name": "Barrows", "points": [[3567, 3291, 0]], "source": "manual"}}
+  # Complete barrows until you have Tank helm, Plate, Legs
+  "b75ce135d3": {"destination": {"name": "Barrows", "points": [[3567, 3291, 0]], "source": "manual"}}
+  # Camp Perilous Moons until Eclipse & Blood (Green logging optional) [I don't recommend Birdhouse runs/Farm contracts while there]
+  "0d73ecb105": {"target": {"name": "Neypotzli entrance", "names": ["Neypotzli entrance"], "kind": "object", "ids": [51375], "points": [[1439, 9600, 1]], "confidence": "manual", "scattered": false}}
+  # I recommend killing all 3 until 70 prayer is banked, then you can do 1kc runs if only 1 outstanding set
+  "d054590fc1": {"target": {"name": "Neypotzli entrance", "names": ["Neypotzli entrance"], "kind": "object", "ids": [51375], "points": [[1439, 9600, 1]], "confidence": "manual", "scattered": false}}
+  # Supercompost: Mine 2:1 Volcanic Ash:Compost and turn them into Ultra Compost
+  "de66cc030d": {"target": {"name": "Ash pile", "names": ["Ash pile"], "kind": "object", "ids": [30985, 30986], "points": [[3804, 3826, 0], [3785, 3823, 0], [3794, 3818, 0], [3812, 3818, 0], [3802, 3813, 0], [3786, 3810, 0]], "confidence": "manual", "scattered": false}}
+  # Head north and catch around 5,000 Red Chinchompas
+  "6685d958c5": {"target": {"name": "Red chinchompa", "names": ["Red chinchompa"], "kind": "npc", "ids": [2911], "points": [[2266, 3411, 0], [2268, 3409, 0], [2269, 3413, 0], [2271, 3411, 0], [2273, 3404, 0], [2275, 3407, 0]], "confidence": "manual", "scattered": false}}
+  # Kill Royal Titans until both Prayer Scrolls
+  "65d113d650": {"target": {"name": "Tunnel to the Royal Titans", "names": ["Tunnel to the Royal Titans"], "kind": "object", "ids": [55986], "points": [[2948, 9573, 0]], "confidence": "manual", "scattered": false}}
+  # Turn 27 Teak Logs into Planks at the Sawmill North-West. You will need roughly 8,000 Teak Planks for 83 Construction Banked
+  "d80ae7b37c": {"target": {"name": "Sawmill operator", "names": ["Sawmill operator"], "kind": "npc", "ids": [14659], "points": [[1395, 3369, 0]], "confidence": "manual", "scattered": false}}
+  # Alch your Rune & Dragon Items from Corrupted Gauntlet while training construction via Mahogany Homes until 83 Construction
+  "ff57ee4722": {"target": {"name": "Mahogany Homes contractor", "names": ["Mahogany Homes contractor"], "kind": "npc", "ids": [6439, 7417, 10408, 10409, 10410, 10411, 10412, 10413], "points": [[2988, 3368, 0], [3240, 3474, 0], [2636, 3293, 0], [1780, 3626, 0]], "confidence": "manual", "scattered": false}}
+  # Repeat until you find a Pharaoh’s Sceptre (Roughly 4 hours)
+  "10ebcde228": {"destination": {"name": "Pyramid Plunder", "points": [[3289, 2800, 0]], "source": "manual"}}
+  # Buy the goggles/Amulet if you haven’t already.
+  "0cd0e2314f": {"target": {"name": "Supervisor Lalo", "names": ["Supervisor Lalo"], "kind": "npc", "ids": [13920, 13921], "points": [[1394, 9313, 0]], "confidence": "manual", "scattered": false}}
+  # When you get it, teleport to Edgeville and make the Onyx Amulet of the Furnace
+  "ae0dd1a2a6": {"target": {"name": "Furnace", "names": ["Furnace"], "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]], "confidence": "manual", "scattered": false}}
+  # Teleport on your Karamja Gloves
+  "d829ddf87d": {"destination": {"name": "Shilo Village gem mine", "points": [[2840, 9387, 0]], "source": "manual"}}
+  # Buy and smelt 150+ Silver Bars
+  "bbc941258d": {"target": {"name": "Conveyor belt", "names": ["Conveyor belt"], "kind": "object", "ids": [9100], "points": [[1943, 4967, 0]], "confidence": "manual", "scattered": false}}
+  # Buy an Isafdor Painting from Ser Renitee
+  "ed93cffac9": {"target": {"name": "Sir Renitee", "names": ["Sir Renitee"], "kind": "npc", "ids": [3100], "points": [[2982, 3341, 1]], "confidence": "manual", "scattered": false}}
+  # Harvest Watermelons
+  "13df2fb2db": {"target": {"name": "Harmony Island allotment", "names": ["Harmony Island allotment"], "kind": "object", "ids": [21950], "points": [[3794, 2836, 0]], "confidence": "manual", "scattered": false}}
+  # You only need to kill 1 Kalphite Queen for Diary completion. I would advise standing beneath her every time you need to heal. This may take 2 trips as
+  "f5e507fd3d": {"target": {"name": "Tunnel to the Kalphite Queen", "names": ["Tunnel to the Kalphite Queen"], "kind": "object", "ids": [23609], "points": [[3510, 9498, 2]], "confidence": "manual", "scattered": false}}
+  # Head North then East
+  "3e630ffd60": {"destination": {"name": "Shayzien Combat Ring", "points": [[1544, 3624, 0]], "source": "manual"}}
+  # Ankou (Barrage in Catacombs, no alt needed)
+  "17a5ee0754": {"target": {"name": "Ankou", "names": ["Ankou"], "kind": "npc", "ids": [7257], "points": [[1637, 9991, 0], [1638, 9995, 0], [1640, 9990, 0], [1640, 9997, 0], [1641, 9993, 0], [1643, 9996, 0]], "confidence": "manual", "scattered": false}}
+  # Bloodvelds (Barrage with Alts in Catacombs or Saeldor them. Extend if barraging)
+  "dd44dd1423": {"target": {"name": "Mutated Bloodveld", "names": ["Mutated Bloodveld"], "kind": "npc", "ids": [7276], "points": [[1625, 10033, 0], [1628, 10030, 0], [1629, 10035, 0], [1631, 10032, 0], [1633, 10028, 0], [1634, 10031, 0]], "confidence": "manual", "scattered": false}}
+  # Dagannoth (Barrage with Alts in Catacombats or Saeldor them)
+  "a264717341": {"target": {"name": "Dagannoth", "names": ["Dagannoth"], "kind": "npc", "ids": [7259, 7260], "points": [[1664, 10000, 0], [1666, 9997, 0], [1668, 9994, 0], [1670, 9999, 0], [1671, 10002, 0], [1674, 9996, 0]], "confidence": "manual", "scattered": false}}
+  # Black Demons (Demonic Gorillas with Saeldor & Bow of Faerdhinen (Arclight/Zombie Axe if no Blade))
+  "5e0ab0c2a4": {"target": {"name": "Demonic gorilla", "names": ["Demonic gorilla"], "kind": "npc", "ids": [7144, 7145, 7146, 7147, 7148, 7149, 7152], "points": [[2072, 5651, 0], [2072, 5673, 0], [2072, 5681, 0], [2073, 5645, 0], [2079, 5644, 0], [2080, 5651, 0]], "confidence": "manual", "scattered": false}}
+  # Greater Demons (Tormented Demons with Dark Demonbane (Ahrim Staff or Blue Moon staff) and Arclight))
+  "26aeb4b177": {"target": {"name": "Tormented Demon", "names": ["Tormented Demon"], "kind": "npc", "ids": [13599, 13600, 13601, 13602], "points": [[4136, 4372, 0], [4117, 4385, 0], [4149, 4430, 0], [4088, 4379, 0], [4038, 4379, 0], [4039, 4391, 0]], "confidence": "manual", "scattered": false}}
+  # Dust Devils (Ice Barrage in Catacombs. Extend ASAP)
+  "e97371ca9c": {"target": {"name": "Dust devil", "names": ["Dust devil"], "kind": "npc", "ids": [7249], "points": [[1708, 10014, 0], [1709, 10018, 0], [1711, 10011, 0], [1712, 10016, 0], [1712, 10034, 0], [1713, 10013, 0]], "confidence": "manual", "scattered": false}}
+  # Nechryaeel (Ice Barrage in Catacombs. Extend Asap)
+  "133643f962": {"target": {"name": "Greater Nechryael", "names": ["Greater Nechryael"], "kind": "npc", "ids": [7278], "points": [[1691, 10081, 0], [1692, 10078, 0], [1692, 10083, 0], [1694, 10082, 0], [1694, 10084, 0], [1695, 10079, 0]], "confidence": "manual", "scattered": false}}
+  # Open the box code 2546
+  "ee2d91da9c": {"target": {"name": "Spice Merchant", "names": ["Spice Merchant"], "kind": "npc", "ids": [13337], "points": [[1685, 3101, 0]], "confidence": "manual", "scattered": false}}
+  # AJP Fairy Ring
+  "7c48d40e2c": {"destination": {"name": "AJP", "points": [[1651, 3010, 0]], "source": "manual"}}
+  # AJP Fairy Ring
+  "756b99a140": {"destination": {"name": "AJP", "points": [[1651, 3010, 0]], "source": "manual"}}
+  # Kill Frost Nagua’s until you get Pendant of Ates (OPTIONAL: Glacial Temotli’s)
+  "54d01adb3e": {"target": {"name": "Frost Nagua", "names": ["Frost Nagua"], "kind": "npc", "ids": [13728, 13787, 13788], "points": [[1627, 9623, 0], [1627, 9638, 0], [1631, 9618, 0], [1631, 9643, 0], [1633, 9623, 0], [1634, 9638, 0]], "confidence": "manual", "scattered": false}}
+  # Head North over the bridge & bank
+  "58d1db49a1": {"target": {"name": "Bank booth", "names": ["Bank booth"], "kind": "object", "ids": [57330], "points": [[1416, 3351, 0], [1414, 3353, 0], [1418, 3353, 0], [1416, 3355, 0]], "confidence": "manual", "scattered": false}}
+  # Take North Quetzal to Teklan
+  "a7009f5710": {"target": {"name": "Renu", "names": ["Renu"], "kind": "npc", "ids": [13350, 13351, 13352, 13353, 13354], "points": [[1410, 3363, 0]], "confidence": "manual", "scattered": false}}
+  # Take the shortcut to the surface
+  "bda60f807d": {"target": {"name": "Shortcut lift", "names": ["Shortcut lift"], "kind": "object", "ids": [56647], "points": [[1311, 9428, 2]], "confidence": "manual", "scattered": false}}
+  # Run East & activate statue
+  "714a1b1725": {"target": {"name": "Statue", "names": ["Statue"], "kind": "object", "ids": [56917, 56918, 56919], "points": [[1368, 3087, 0]], "confidence": "manual", "scattered": false}}
+  # Run West & restock food & potions at the bank
+  "fe5b1247e5": {"target": {"name": "Bank booth", "names": ["Bank booth"], "kind": "object", "ids": [57330], "points": [[1244, 3121, 0]], "confidence": "manual", "scattered": false}}
+  # Return to the shortcut & descend
+  "ca670766a0": {"target": {"name": "Shortcut lift", "names": ["Shortcut lift"], "kind": "object", "ids": [56650], "points": [[1310, 3103, 0]], "confidence": "manual", "scattered": false}}
+  # Camulet to inside. Upgrade to infinite charges then camulet outside
+  "8ceb6c67e2": {"target": {"name": "Lazim", "names": ["Lazim"], "kind": "npc", "ids": [3580], "points": [[3191, 2926, 0]], "confidence": "manual", "scattered": false}}
+  # Mine however many sand your calculations have shown
+  "6081d2880b": {"target": {"name": "Sandstone rocks", "names": ["Sandstone rocks"], "kind": "object", "ids": [11386], "points": [[3163, 2906, 0], [3164, 2905, 0], [3166, 2905, 0], [3166, 2906, 0], [3164, 2914, 0], [3163, 2915, 0]], "confidence": "manual", "scattered": false}}
+  # Infuse the Zenyte’s and Onyx’s together
+  "14b035aea8": {"target": {"name": "Wall of flame", "names": ["Wall of flame"], "kind": "object", "ids": [4765, 4766], "points": [[2810, 9209, 0]], "confidence": "manual", "scattered": false}}
+  # As we have no good way to cure venom right now we will use the ‘Cure Me’ Lunar spell. Using this we want to camp only range (which is very effective) 
+  "eb8b47969e": {"target": {"name": "Sacrificial boat", "names": ["Sacrificial boat"], "kind": "object", "ids": [10068, 46241, 46242], "points": [[2215, 3057, 0]], "confidence": "manual", "scattered": false}}

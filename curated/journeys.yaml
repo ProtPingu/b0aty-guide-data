@@ -11,6 +11,9 @@
 # The Soul Wars lobby has a second copy, where the minigame teleport lands: the same rooms,
 # 192 tiles west and 3072 north.
 #
+# have, lack: items that have to be carried, or must not be. use: items to ring, by the word to put on them.
+# zone is optional where one of these decides. kind: npc for a person; an object otherwise.
+#
 # var: a varbit that has to hold as well as the zone. The four SOS_EMOTE_* varbits say which of
 # the Stronghold of Security's rewards are claimed.
 # Its chests, ladders, portals and start rooms are Quest Helper's StrongholdOfSecurity (BSD-2);
@@ -130,3 +133,35 @@ steps:
     ids: [20790]
     point: [3081, 3420, 0]
     then: [*war_portal, *war_down, *famine_portal, *famine_down, *pest_portal, *pest_down]
+  # Collect both buckets and fill one up downstairs. Use Bucket of Water on drain outside then refill it.
+  # Quest Helper's DemonSlayer: varbit 2568 is 1 once the key has been washed into the sewer.
+  "40dc307ca8":
+    text: "Go up the stairs in the kitchen and take both buckets."
+    ids: [11789]
+    point: [3219, 3497, 0]
+    then:
+      - {zone: [3207, 3487, 1, 3225, 3497, 1], have: [{name: Bucket, ids: [1925, 1929], count: 2}], ids: [11793], point: [3219, 3497, 1], text: "Go back down to the kitchen."}
+      - {var: {id: 2568, value: 1, op: ">="}, have: [{name: Bucket, ids: [1925]}], ids: [7422], point: [3224, 3495, 0], use: {Fill: [1925]}, text: "Fill the bucket at the sink again."}
+      - {zone: [3207, 3487, 1, 3225, 3497, 1], text: "Take both buckets."}
+      - {have: [{name: Bucket, ids: [1925, 1929], count: 2}, {name: Bucket of water, ids: [1929]}], ids: [17424, 17423], point: [3225, 3496, 0], use: {Use: [1929]}, text: "Use a bucket of water on the drain outside the kitchen."}
+      - {have: [{name: Bucket, ids: [1925, 1929], count: 2}], ids: [7422], point: [3224, 3495, 0], use: {Fill: [1925]}, text: "Fill a bucket at the sink."}
+  # Go back to Edgeville and take the Lever to the Wilderness, then to Ardougne, then back to the Wilderness, and then back to Ardougne (use the lever 4 times)
+  # The wilderness lever's ids are the wiki's, Lever (Deserted Keep); the other two are RuneLite's WILDINLEVER and EDGEVILLE_WILDY_LEVER.
+  "b6fe963559":
+    text: "Pull the lever in Edgeville."
+    ids: [26761]
+    point: [3090, 3475, 0]
+    then:
+      - {zone: [3130, 3900, 0, 3180, 3950, 0], ids: [1815, 9472, 9738, 46438], point: [3153, 3923, 0], text: "Pull the lever again, to Ardougne."}
+      - {zone: [2540, 3290, 0, 2580, 3330, 0], ids: [1814], point: [2561, 3311, 0], text: "Pull the lever back to the Wilderness."}
+  # Use the Sweetcorn at the Windmill to make Cornflour [Recipe for Disaster]
+  # Ladders, hopper, controls and bin as the game's map has them; varbit 4923 is RuneLite's MILL_CORNFLOUR.
+  "abc4b64d21":
+    text: "Climb up the mill's ladder."
+    ids: [12112]
+    point: [2403, 4458, 0]
+    then:
+      - {zone: [2395, 4447, 1, 2415, 4467, 1], var: {id: 4923, value: 1, op: ">="}, ids: [12113], point: [2403, 4458, 1], text: "Climb back down the ladder."}
+      - {var: {id: 4923, value: 1, op: ">="}, ids: [1781, 1782], point: [2405, 4457, 0], use: {Use: [1931]}, text: "Empty the flour bin with a pot."}
+      - {zone: [2395, 4447, 1, 2415, 4467, 1], have: [{name: Sweetcorn, ids: [5986]}], ids: [24960, 24961, 24962, 24963], point: [2405, 4457, 1], use: {Use: [5986]}, text: "Put the sweetcorn in the hopper."}
+      - {zone: [2395, 4447, 1, 2415, 4467, 1], ids: [24964, 24965, 24966, 24967], point: [2404, 4456, 1], text: "Operate the hopper controls."}

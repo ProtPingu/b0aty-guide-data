@@ -90,6 +90,14 @@ BANK_PLAN = {
 
 NAMES = {"type": "array", "minItems": 1, "uniqueItems": True, "items": {"type": "string", "minLength": 1}}
 
+DONE_VAR = {"type": "object", "required": ["kind", "id"], "additionalProperties": False,
+        "properties": {"kind": {"enum": ["varbit", "varplayer"]},
+                       # TROLL_FREED_EADGAR is varbit 0
+                       "id": {"type": "integer", "minimum": 0},
+                       "value": {"type": "integer", "minimum": 1},
+                       "bit": {"type": "integer", "minimum": 0, "maximum": 31}},
+        "oneOf": [{"required": ["value"]}, {"required": ["bit"]}]}
+
 # What the game shows once a step is done; see curated/done_when.yaml.
 DONE_WHEN = {
     "type": "object", "additionalProperties": False, "minProperties": 1,
@@ -104,11 +112,10 @@ DONE_WHEN = {
         "gone": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
         "xp": {"type": "object", "required": ["skill", "amount"], "additionalProperties": False,
                "properties": {"skill": {"type": "string", "pattern": "^[A-Z]+$"},
-                              "amount": {"type": "integer", "minimum": 1, "maximum": 200000000}}},
-        "var": {"type": "object", "required": ["kind", "id", "value"], "additionalProperties": False,
-                "properties": {"kind": {"enum": ["varbit", "varplayer"]},
-                               "id": {"type": "integer", "minimum": 1},
-                               "value": {"type": "integer", "minimum": 1}}},
+                              "amount": {"type": "integer", "minimum": 1, "maximum": 200000000},
+                              "gained": {"const": True}}},
+        "var": DONE_VAR,
+        "vars": {"type": "array", "minItems": 2, "items": DONE_VAR},
         "house": {"const": True},
         "orHolding": {"type": "object", "required": ["zone", "have"], "additionalProperties": False,
                       "properties": {"zone": {"type": "array", "minItems": 6, "maxItems": 6,
@@ -118,31 +125,38 @@ DONE_WHEN = {
 }
 
 JOURNEY_PART = {
-    "kind": {"const": "object"}, "text": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["object", "npc"]}, "text": {"type": "string", "minLength": 1},
     "dialogue": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
     "ids": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
     "point": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "integer", "minimum": 0}},
+    "inventoryHighlightIds": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
+    "inventoryLabels": {"type": "object", "minProperties": 1, "additionalProperties": {
+        "type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}}},
 }
 ZONE = {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "integer", "minimum": 0}}
 
-IN_ZONE = {"type": "object", "required": ["zone"], "additionalProperties": False,
-           "properties": {"zone": {"type": "array", "minItems": 1, "items": ZONE}}}
 
-# What to do next by where the player stands; see curated/journeys.yaml.
+def only(name: str, value: dict) -> dict:
+    return {"type": "object", "required": [name], "additionalProperties": False, "properties": {name: value}}
+
+
+IN_ZONE = only("zone", {"type": "array", "minItems": 1, "items": ZONE})
+HOLDS = only("item", COUNTED_ITEM)
+JOURNEY_TEST = {"oneOf": [IN_ZONE, HOLDS, only("not", HOLDS), only("var", {
+    "type": "object", "required": ["kind", "id", "value", "op"], "additionalProperties": False,
+    "properties": {"kind": {"enum": ["varbit", "varplayer"]}, "op": {"enum": ["==", ">=", "<"]},
+                   "id": {"type": "integer", "minimum": 1},
+                   "value": {"type": "integer", "minimum": 0}}})]}
+
+# What to do next by where the player stands and what they carry; see curated/journeys.yaml.
 JOURNEY = {
     "type": "object", "required": ["kind", "text", "whenIn"], "additionalProperties": False,
     "dependentRequired": {"ids": ["point"]},
     "properties": {**JOURNEY_PART, "whenIn": {"type": "array", "minItems": 1, "items": {
-        "type": "object", "required": ["kind", "text", "ids", "point", "when"], "additionalProperties": False,
-        "properties": {**JOURNEY_PART, "when": {"oneOf": [IN_ZONE, {
-            "type": "object", "required": ["all"], "additionalProperties": False,
-            "properties": {"all": {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [IN_ZONE, {
-                "type": "object", "required": ["var"], "additionalProperties": False,
-                "properties": {"var": {
-                    "type": "object", "required": ["kind", "id", "value", "op"], "additionalProperties": False,
-                    "properties": {"kind": {"const": "varbit"}, "op": {"const": "=="},
-                                   "id": {"type": "integer", "minimum": 1},
-                                   "value": {"type": "integer", "minimum": 0}}}}}]}}}]}}}}},
+        "type": "object", "required": ["kind", "text", "when"], "additionalProperties": False,
+        "dependentRequired": {"ids": ["point"]},
+        "properties": {**JOURNEY_PART, "when": {"oneOf": [JOURNEY_TEST, only("all", {
+            "type": "array", "minItems": 2, "items": JOURNEY_TEST})]}}}}},
 }
 
 SETUP = {"type": "array", "minItems": 1, "items": {
@@ -231,6 +245,7 @@ SCHEMA = {
                                     "type": "object", "required": ["name", "ids"], "additionalProperties": False,
                                     "properties": {**NAMED_ITEMS["items"]["properties"], "wear": {"const": True}}}},
                                 "minigame": {"type": "string", "minLength": 1},
+                                "fairyRing": {"type": "string", "pattern": "^[A-D][I-L][P-S]$"},
                                 "journey": JOURNEY,
                                 "setup": SETUP,
                                 "doneWhen": DONE_WHEN,

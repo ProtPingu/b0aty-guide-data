@@ -45,6 +45,11 @@ notice is reproduced here and in the plugin repo accordingly.
 descriptions. That is free-text matching, which this pipeline forbids, so its
 output goes to `docs/curation-worklist.md` for a person to approve.
 
+## Shortest Path
+
+The list of fairy ring codes in `curated/fairy_rings.yaml` is from
+[Shortest Path](https://github.com/Skretzo/shortest-path), BSD 2-Clause.
+
 ## RuneLite ID constants
 
 `build/ids.json` holds numeric values of `ItemID`, `NpcID`, `ObjectID` and

@@ -1773,6 +1773,20 @@ def attach_courses(doc: dict, curated: Path) -> int:
     return count
 
 
+def attach_fairy_rings(doc: dict, curated: Path) -> int:
+    """The one ring a step says to take, by its code."""
+    source = load_yaml(curated / "fairy_rings.yaml")
+    code = "|".join(source["codes"])
+    named = re.compile(rf"(?:->|\bto|\bring|(?<=ring)\s-)\s*({code})\b|\b({code}) fairy ring", re.I)
+    skip, count = set(source["not"]), 0
+    for step in (step for section in doc["sections"] for step in section["steps"]):
+        found = {(a or b) for a, b in named.findall(step["raw"].replace("[", "").replace("]", "")) if (a or b).isupper()}
+        if len(found) == 1 and step["kind"] == "step" and step["id"] not in skip:
+            step["merged"]["fairyRing"] = found.pop()
+            count += 1
+    return count
+
+
 def attach_journeys(doc: dict, curated: Path) -> int:
     """Several journeys in one step, as the same branch-by-zone instructions the courses use."""
     rows = step_keyed(load_yaml(curated / "journeys.yaml").get("steps"))
@@ -1782,11 +1796,20 @@ def attach_journeys(doc: dict, curated: Path) -> int:
         raise ValueError(f"journeys.yaml: steps that no longer exist: {stale}")
 
     def instruction(part: dict) -> dict:
-        return {"kind": "object", "text": part["text"], **{k: part[k] for k in ("ids", "point", "dialogue") if k in part}}
+        out = {"kind": part.get("kind", "object"), "text": part["text"],
+               **{k: part[k] for k in ("ids", "point", "dialogue") if k in part}}
+        if "use" in part:
+            out["inventoryHighlightIds"] = sorted({i for ids in part["use"].values() for i in ids})
+            out["inventoryLabels"] = part["use"]
+        return out
 
     def when(part: dict) -> dict:
-        zone = {"zone": [part["zone"]]}
-        return {"all": [zone, {"var": {"kind": "varbit", "op": "==", **part["var"]}}]} if "var" in part else zone
+        tests = [{"zone": [part["zone"]]}] if "zone" in part else []
+        if "var" in part:
+            tests.append({"var": {"kind": "varbit", "op": "==", **part["var"]}})
+        tests += [{"item": {"count": 1, **item}} for item in part.get("have", [])]
+        tests += [{"not": {"item": {"count": 1, **item}}} for item in part.get("lack", [])]
+        return tests[0] if len(tests) == 1 else {"all": tests}
     for step_id, row in rows.items():
         steps[step_id]["journey"] = {**instruction(row), "whenIn": [
             {**instruction(part), "when": when(part)} for part in row.get("then", [])]}
@@ -2913,6 +2936,7 @@ def main() -> int:
     print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
     print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
           "  (arrived, talked, killed, made)")
+    print(f"fairy ring codes     {attach_fairy_rings(doc, args.curated):5}")
     print(f"several journeys     {attach_journeys(doc, args.curated):5}  (teleport, then a portal, then a walk)")
     print(f"to have on you       {attach_by_step(doc, args.curated, 'bring.yaml', 'steps', 'bring'):5}"
           "  (banked by the guide and never asked for again)")

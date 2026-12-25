@@ -78,7 +78,7 @@ def test_every_step_through_the_soul_wars_portal_ticks_where_it_comes_out():
     # shortest-path's teleportation_portals table: Portal 40476, choice 1, Edgeville.
     x, y = 3081, 3475
     through = [s for s in STEPS.values()
-               if any(40476 in p["ids"] for p in s.get("journey", {}).get("whenIn", []))]
+               if any(40476 in p.get("ids", []) for p in s.get("journey", {}).get("whenIn", []))]
     assert len(through) == 6
     for step in through:
         places = list(step.get("doneWhen", {}).get("at", []))

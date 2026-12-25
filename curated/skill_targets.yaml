@@ -25,7 +25,6 @@ targets:
   "c4bb68d9d4": {skill: FISHING, level: 65}         # Tempoross until 65
   "c384f2bb8e": {skill: COOKING, level: 53}         # Cook Raw Salmon until 53
   "baa871c9e4": {skill: WOODCUTTING, level: 45}     # Cut Oak Logs until 45
-  "f28b238266": {skill: WOODCUTTING, level: 45}     # Get 45 Woodcutting on Oaks
   "4a953b88e3": {skill: WOODCUTTING, level: 50}     # Teak Trees until 50
   "5e88ade2b8": {skill: FLETCHING, level: 45}       # Fletch the logs to 45
   "a43c5df4a8": {skill: CRAFTING, level: 40}        # Blow Vials until 40
@@ -70,3 +69,18 @@ targets:
 #   a326915c8a  "If it's woefully bad, only get 18 Slayer"
 #       Conditional on how a previous drop went. A player who skips it would
 #       still be ticked once they passed 18 some other way.
+#
+#   f28b238266  "Get 45 Woodcutting on Oak Trees if not already. Cut 2 Maple Logs"
+#       The level is half of it. curated/done_when.yaml asks for the logs too.
+  # Jump over the Floor Spikes indefinitely. Tag close by Pillars that are within three obstacles (level 1 and 20 obstacles only)
+  "958ac65b61": {"skill": "AGILITY", "level": 55}
+  # Cook all Trout then Salmon while recharging energy (You want 32 Cooking)
+  "21254b418f": {"skill": "COOKING", "level": 32}
+  # Boost from 51 Farming using Garden pies to plant level 54 seeds. One full pie lets you plant 25 seeds. Continue with bank 74 to stock on garden pies
+  "6a4f35847d": {"skill": "FARMING", "level": 54}
+  # Craft 14/14 on the Furnace until 0 energy then blow them recharging energy. Repeat
+  "e286a51a2d": {"skill": "CRAFTING", "level": 50}
+  # While doing Perilous Moons you should hopefully bank and finish off 70 herblore if not already
+  "617d141e3b": {"skill": "HERBLORE", "level": 70}
+  # Blow the glass into the best option for XP until 80/85 Crafting.
+  "6c8d1e3bf9": {"skill": "CRAFTING", "level": 85}

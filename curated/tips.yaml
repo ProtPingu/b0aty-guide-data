@@ -215,3 +215,65 @@ tips:
   "7995606faf": above
   # Continue Temple of Ikov Quest (the steps are written out below it)
   "809be07ddd": below
+  # Run between both stalls as it is faster. Once you are 0 energy, recharge at 1 stall.
+  "f48a178dd8": "above"
+  # Use Fire Strike & Safespot behind a plant
+  "e712898e10": "above"
+  # Ardougne: Ardy Cloak 1 -> Run North
+  "4f2a3d08cc": "above"
+  # Hosidius: Ardy Cloak 1 -> AKR Fairy Ring
+  "36e6ea67b4": "above"
+  # Medium preplant is Maple, Irit, Cactus, Jangerberries, Watermelon, Limpwurt
+  "7dcb45a09c": "above"
+  # Herb Seed Farm Run Methods (Priority Harralanders & Irits due to easy secondary)
+  "a374588707": "below"
+  # Do the tasks in this order so you prevent walking back and fourth from Camelot multiple times.
+  "d9f554364a": "below"
+  # Mould Order: Flamberge Blade -> Stiletto Fortre -> Serpent Blade -> Defender Base -> Defenders Tip -> Claymore Blade -> Serrated Tip -> Juggernaut For
+  "8887638d9a": "above"
+  # Inventory should be: 1 Law, 5 Air, Steel knives, Studded Chaps, Recoil Ring, 23 Karambwan, And knives you bought earlier in the guide.
+  "05814315ba": "above"
+  # Royal Trouble is mandatory if you don't plan to bank your own teak logs at Fossil Island. Else you can get 10x Herbs with only Throne done for 50k a d
+  "f144ed96c4": "below"
+  # Once you find your Crypt we are going to safespot them to avoid any mistakes. You can safespot them on the ladder, invisible ladders & on rocks.
+  "7b0fcff2ed": "both"
+  # Safe Spot by the Earth Obelisk (Make sure no spiders are trapped here)
+  "e93e8fdbf6": "above"
+  # Only stay until around enough sand for 50 crafting (Should be no more than 1,000)
+  "3ebe62bb40": "above"
+  # Green North-East, Yellow South-East, Blue South-West, Red North of Blue, Purple east of Red
+  "8984501b4b": "above"
+  # Use ultracompost instead of supercompost if you don't have any
+  "6e3ff09ead": "below"
+  # Use your best air spell on the Giant Roc as it has a 35% air magic weakness
+  "220d84201c": "below"
+  # Use Protect from Missiles on the Giant Roc
+  "ed997ad183": "below"
+  # Only attack the Dagannoth with the correct magic spells
+  "e6b77f3c9c": "above"
+  # Safespot the Demons
+  "cc83bcdee4": "above"
+  # Pray Melee on Kamil and eat/restore accordingly. No real tricks & only hard fight
+  "ee79fe70df": "above"
+  # IF 78+ Magic
+  "f45cedd965": "below"
+  # Zombie Axe Eclipse on Slash (Step under every hit)
+  "94627f8e7c": "above"
+  # Zombie Axe Blue Moon on Crush (Use the Boppers if you get them, step under every hit)
+  "c24c4fa19d": "above"
+  # Zombie Axe Blood Moon on Slash (Use DDS specials for this one. Steps under only when you see the blood leave your character)
+  "53beca4128": "above"
+  # Perilous Moons Loot:
+  "7b6e8f57ff": "below"
+  # Depending how spooned your Enhanced(s) were depends on how much outstanding Mining we will need to do later for crafting as we will want an amulet of 
+  "e5dc45c087": "above"
+  # Here we are going to start setting up the Slayer blocklist. The meta of Slayer these days is to ignore Slayer points entirely outside of buying items 
+  "0ad1287cf3": "below"
+  # Similar to before we are going to be Turael skipping but now that we have hopefully bought everything, slayer points are no longer needed & instead of
+  "d3bc97cbeb": "below"
+  # Zenyte Order: Anguish -> Suffering -> Tormented Bracelet -> Torture Amulet
+  "de4f50520a": "above"
+  # This unlocks Doom of Mokhaiotl which is accessible after you obtain all 3 Demonbane weapons down the line (and void elite). It has 3 direct upgrades t
+  "7a7a1b68b1": "above"
+  # When fighting Zulrah, the Green Phase & Red phase are straight forward, but the Tanz phase I would recommending eating whenever you lose health above 
+  "5613ac9942": "above"
