@@ -1704,7 +1704,29 @@
      "questHelper": "therestlessghost",
      "questStep": true,
      "questStopValue": 2,
-     "questPart": "THE_RESTLESS_GHOST"
+     "questPart": "THE_RESTLESS_GHOST",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       552
+      ]
+     },
+     "doneWhen": {
+      "var": {
+       "kind": "varplayer",
+       "id": 107,
+       "value": 2
+      },
+      "wear": [
+       {
+        "name": "Ghostspeak amulet",
+        "ids": [
+         552,
+         4250
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "9980900ea7",
@@ -2258,6 +2280,14 @@
         "ids": [
          23069
         ]
+       },
+       {
+        "name": "Ghostspeak amulet",
+        "ids": [
+         552,
+         4250
+        ],
+        "why": "for the Restless Ghost"
        }
       ]
      }
@@ -2661,6 +2691,12 @@
         ]
        }
       ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       23072
+      ]
      }
     },
     {
@@ -2678,8 +2714,8 @@
       "ids": [],
       "points": [
        [
-        1803,
-        3752,
+        1824,
+        3691,
         0
        ]
       ],
@@ -2692,8 +2728,8 @@
       "name": "Port Piscarilius",
       "points": [
        [
-        1803,
-        3752,
+        1824,
+        3691,
         0
        ]
       ],
@@ -2701,13 +2737,33 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Port Piscarilius"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      1803,
-      3752,
+      1824,
+      3691,
       0
-     ]
+     ],
+     "travel": {
+      "place": "Port Piscarilius",
+      "kind": "ships",
+      "departures": [
+       {
+        "origin": [
+         3055,
+         3245,
+         0
+        ],
+        "id": 8630,
+        "action": "Port Piscarilius Veos"
+       }
+      ],
+      "destination": [
+       1824,
+       3691,
+       0
+      ]
+     }
     },
     {
      "id": "2611bf97b9",
@@ -3398,7 +3454,17 @@
      ],
      "questStep": true,
      "questStopValue": 3,
-     "questPart": "THE_RESTLESS_GHOST"
+     "questPart": "THE_RESTLESS_GHOST",
+     "bring": [
+      {
+       "name": "Ghostspeak amulet",
+       "ids": [
+        552,
+        4250
+       ],
+       "wear": true
+      }
+     ]
     },
     {
      "id": "fc8df693ad",
@@ -3428,13 +3494,112 @@
      "doneWhen": {
       "at": [
        [
+        3083,
+        3474,
+        0,
+        12
+       ],
+       [
         3081,
         3421,
         0,
         10
        ]
       ]
-     }
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Cast the Minigame Teleport and pick Soul Wars. If it is on cooldown, walk to the Stronghold of Security.",
+      "ids": [
+       20790
+      ],
+      "point": [
+       3081,
+       3420,
+       0
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2205,
+         2858,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           2090,
+           2750,
+           0,
+           2360,
+           3020,
+           3
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Walk to the Stronghold of Security, in the middle of Barbarian Village.",
+        "ids": [
+         20790
+        ],
+        "point": [
+         3081,
+         3420,
+         0
+        ],
+        "when": {
+         "zone": [
+          [
+           3040,
+           3405,
+           0,
+           3135,
+           3520,
+           0
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     "minigame": "Soul Wars"
     },
     {
      "id": "5405a57b1e",
@@ -3460,6 +3625,563 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1993
+      ],
+      "word": "Drink"
+     },
+     "doneWhen": {
+      "var": {
+       "kind": "varbit",
+       "id": 2311,
+       "value": 1
+      },
+      "orHolding": {
+       "zone": [
+        2111,
+        5248,
+        0,
+        2176,
+        5310,
+        0
+       ],
+       "have": [
+        {
+         "name": "Coins",
+         "ids": [
+          995
+         ],
+         "count": 10000
+        }
+       ]
+      }
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Climb down into the Stronghold of Security.",
+      "ids": [
+       20790
+      ],
+      "point": [
+       3081,
+       3420,
+       0
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Use the portal to skip to the end of this floor.",
+        "ids": [
+         20786
+        ],
+        "point": [
+         1863,
+         5238,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "all": [
+          {
+           "zone": [
+            [
+             1855,
+             5239,
+             0,
+             1866,
+             5246,
+             0
+            ]
+           ]
+          },
+          {
+           "var": {
+            "kind": "varbit",
+            "op": "==",
+            "id": 2309,
+            "value": 1
+           }
+          }
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Floor 1: go through the doors to the Gift of Peace and open it for 2,000 coins.",
+        "ids": [
+         20656
+        ],
+        "point": [
+         1907,
+         5222,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "all": [
+          {
+           "zone": [
+            [
+             1855,
+             5184,
+             0,
+             1920,
+             5248,
+             0
+            ]
+           ]
+          },
+          {
+           "var": {
+            "kind": "varbit",
+            "op": "==",
+            "id": 2309,
+            "value": 0
+           }
+          }
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb down the ladder to floor 2.",
+        "ids": [
+         20785
+        ],
+        "point": [
+         1902,
+         5222,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1855,
+           5184,
+           0,
+           1920,
+           5248,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Use the portal to skip to the end of this floor.",
+        "ids": [
+         19005
+        ],
+        "point": [
+         2039,
+         5240,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "all": [
+          {
+           "zone": [
+            [
+             2040,
+             5240,
+             0,
+             2046,
+             5245,
+             0
+            ]
+           ]
+          },
+          {
+           "var": {
+            "kind": "varbit",
+            "op": "==",
+            "id": 2310,
+            "value": 1
+           }
+          }
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Floor 2: go through the doors to the Grain of Plenty and search it for 3,000 coins.",
+        "ids": [
+         19000
+        ],
+        "point": [
+         2021,
+         5216,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "all": [
+          {
+           "zone": [
+            [
+             1983,
+             5184,
+             0,
+             2048,
+             5248,
+             0
+            ]
+           ]
+          },
+          {
+           "var": {
+            "kind": "varbit",
+            "op": "==",
+            "id": 2310,
+            "value": 0
+           }
+          }
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb down the ladder to floor 3.",
+        "ids": [
+         19004
+        ],
+        "point": [
+         2026,
+         5218,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1983,
+           5184,
+           0,
+           2048,
+           5248,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Floor 3: take the east doors and go round to the Box of Health. Open it for 5,000 coins.",
+        "ids": [
+         23709
+        ],
+        "point": [
+         2144,
+         5280,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2111,
+           5248,
+           0,
+           2176,
+           5310,
+           0
+          ]
+         ]
+        }
+       }
+      ]
      }
     },
     {
@@ -3473,7 +4195,8 @@
       "highlightIds": [
        1993
       ]
-     }
+     },
+     "tip": "above"
     },
     {
      "id": "0d2ffd5660",
@@ -3509,7 +4232,8 @@
       "highlightIds": [
        1993
       ]
-     }
+     },
+     "tip": "above"
     },
     {
      "id": "b2738b149e",
@@ -3534,6 +4258,276 @@
         0,
         8
        ]
+      ]
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Take the 5,000 coins from the Box of Health on floor 3, then climb out by the ropes.",
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Climb up the dripping vine to floor 2.",
+        "ids": [
+         23705
+        ],
+        "point": [
+         2123,
+         5251,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2117,
+           5251,
+           0,
+           2133,
+           5258,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb up the goo covered vine by the Box of Health.",
+        "ids": [
+         23703
+        ],
+        "point": [
+         2150,
+         5278,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2111,
+           5248,
+           0,
+           2176,
+           5310,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb up the ladder to floor 1.",
+        "ids": [
+         19003
+        ],
+        "point": [
+         2042,
+         5246,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1983,
+           5184,
+           0,
+           2048,
+           5248,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb up the ladder and out of the Stronghold.",
+        "ids": [
+         20784
+        ],
+        "point": [
+         1859,
+         5244,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1855,
+           5184,
+           0,
+           1920,
+           5248,
+           0
+          ]
+         ]
+        }
+       }
       ]
      }
     },
@@ -5644,6 +6638,18 @@
       3298,
       3518,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3299,
+       3482,
+       0
+      ],
+      [
+       3302,
+       3487,
+       0
+      ]
      ]
     },
     {
@@ -6632,6 +7638,13 @@
       1559,
       3048,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1585,
+       3053,
+       0
+      ]
      ]
     },
     {
@@ -11963,6 +12976,18 @@
       3087,
       3496,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3081,
+       3475,
+       0
+      ],
+      [
+       3095,
+       3469,
+       0
+      ]
      ]
     },
     {
@@ -13086,6 +14111,23 @@
       3029,
       3221,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3048,
+       3231,
+       1
+      ],
+      [
+       3038,
+       3192,
+       0
+      ],
+      [
+       3055,
+       3245,
+       0
+      ]
      ]
     },
     {
@@ -13726,6 +14768,13 @@
       3304,
       3123,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3311,
+       3109,
+       0
+      ]
      ]
     },
     {
@@ -14798,7 +15847,38 @@
         63
        ]
       ]
-     }
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Cast the Minigame Teleport and pick Last Man Standing.",
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Enter the Free-for-all portal.",
+        "ids": [
+         26645
+        ],
+        "point": [
+         3128,
+         3626,
+         0
+        ],
+        "when": {
+         "zone": [
+          [
+           3110,
+           3600,
+           0,
+           3165,
+           3650,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     "minigame": "Last Man Standing"
     },
     {
      "id": "3fff52c3f6",
@@ -14829,7 +15909,45 @@
       2441,
       3090,
       0
-     ]
+     ],
+     "journey": {
+      "kind": "object",
+      "text": "Enter the Castle Wars portal in Ferox Enclave.",
+      "ids": [
+       30386
+      ],
+      "point": [
+       3146,
+       3639,
+       0
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Leave through the portal.",
+        "ids": [
+         26646
+        ],
+        "point": [
+         3327,
+         4750,
+         0
+        ],
+        "when": {
+         "zone": [
+          [
+           3265,
+           4737,
+           0,
+           3391,
+           4863,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     }
     },
     {
      "id": "6312dad595",
@@ -14875,6 +15993,13 @@
       2544,
       3095,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2584,
+       3097,
+       0
+      ]
      ]
     },
     {
@@ -16348,7 +17473,35 @@
       ]
      ],
      "questDoneAt": 2,
-     "questPart": "SHEEP_HERDER"
+     "questPart": "SHEEP_HERDER",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       284,
+       285
+      ]
+     },
+     "doneWhen": {
+      "var": {
+       "kind": "varplayer",
+       "id": 60,
+       "value": 2
+      },
+      "wear": [
+       {
+        "name": "Plague jacket",
+        "ids": [
+         284
+        ]
+       },
+       {
+        "name": "Plague trousers",
+        "ids": [
+         285
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "ced9b7d639",
@@ -16828,6 +17981,18 @@
       2520,
       3571,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2531,
+       3577,
+       0
+      ],
+      [
+       2543,
+       3569,
+       0
+      ]
      ]
     },
     {
@@ -18785,7 +19950,8 @@
         10
        ]
       ]
-     }
+     },
+     "minigame": "Castle Wars"
     },
     {
      "id": "808eae0a7f",
@@ -18831,6 +19997,13 @@
       2544,
       3095,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2584,
+       3097,
+       0
+      ]
      ]
     },
     {
@@ -19083,8 +20256,8 @@
       "ids": [],
       "points": [
        [
-        2570,
-        3300,
+        2683,
+        3271,
         0
        ]
       ],
@@ -19097,8 +20270,8 @@
       "name": "Ardougne",
       "points": [
        [
-        2664,
-        3306,
+        2683,
+        3271,
         0
        ]
       ],
@@ -19106,7 +20279,7 @@
        "teleport"
       ],
       "ambiguous": false,
-      "source": "runelite/TeleportLocationData"
+      "source": "shortest-path/landing"
      },
      "tags": [
       {
@@ -19115,10 +20288,30 @@
       }
      ],
      "arrivesAt": [
-      2664,
-      3306,
+      2683,
+      3271,
       0
-     ]
+     ],
+     "travel": {
+      "place": "Ardougne",
+      "kind": "ships",
+      "departures": [
+       {
+        "origin": [
+         2772,
+         3234,
+         0
+        ],
+        "id": 8764,
+        "action": "Ardougne Captain Barnaby"
+       }
+      ],
+      "destination": [
+       2683,
+       3271,
+       0
+      ]
+     }
     },
     {
      "id": "7563452209",
@@ -20441,7 +21634,8 @@
         15
        ]
       ]
-     }
+     },
+     "minigame": "Soul Wars"
     },
     {
      "id": "2e2c15b67c",
@@ -20484,7 +21678,63 @@
       3083,
       3474,
       0
-     ]
+     ],
+     "arrivesAlso": [
+      [
+       3081,
+       3475,
+       0
+      ],
+      [
+       3095,
+       3469,
+       0
+      ]
+     ],
+     "journey": {
+      "kind": "object",
+      "text": "Click the Portal and choose Edgeville.",
+      "ids": [
+       40476
+      ],
+      "point": [
+       2205,
+       2858,
+       0
+      ],
+      "dialogue": [
+       "Edgeville."
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     }
     }
    ]
   },
@@ -22371,7 +23621,20 @@
      "questFinish": [
       "MUDFOOTS_BIG_ADVENTURE"
      ],
-     "questFinishManual": true
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       34751
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (Mudfoot's Big Adventure)",
+       "ids": [
+        34751
+       ]
+      }
+     ]
     },
     {
      "id": "fb47f086a6",
@@ -23051,7 +24314,23 @@
       "scattered": false
      },
      "advice": true,
-     "questHelper": "xmarksthespot"
+     "questHelper": "xmarksthespot",
+     "itemGoal": {
+      "gone": [
+       {
+        "name": "Antique lamp",
+        "ids": [
+         23072
+        ]
+       }
+      ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       23072
+      ]
+     }
     },
     {
      "id": "18d9417a9b",
@@ -25603,8 +26882,8 @@
       "name": "Varlamore",
       "points": [
        [
-        1580,
-        3120,
+        1700,
+        3141,
         0
        ]
       ],
@@ -25612,11 +26891,11 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Varlamore"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      1580,
-      3120,
+      1700,
+      3141,
       0
      ]
     },
@@ -26078,6 +27357,18 @@
       1422,
       2966,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1389,
+       2901,
+       0
+      ],
+      [
+       1455,
+       2968,
+       0
+      ]
      ]
     },
     {
@@ -26375,7 +27666,8 @@
         10
        ]
       ]
-     }
+     },
+     "minigame": "TzHaar Fight Pit"
     },
     {
      "id": "fa24256d87",
@@ -29137,6 +30429,13 @@
       2802,
       3449,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2792,
+       3414,
+       0
+      ]
      ]
     },
     {
@@ -29246,7 +30545,8 @@
        ]
       }
      ],
-     "advice": true
+     "advice": true,
+     "minigame": "Burthorpe Games Room"
     },
     {
      "id": "e94578b192",
@@ -29919,6 +31219,13 @@
       3304,
       3123,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3311,
+       3109,
+       0
+      ]
      ]
     }
    ]
@@ -31204,6 +32511,13 @@
       3304,
       3123,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3311,
+       3109,
+       0
+      ]
      ]
     },
     {
@@ -31234,8 +32548,8 @@
       "ids": [],
       "points": [
        [
-        3358,
-        2974,
+        3350,
+        3001,
         0
        ]
       ],
@@ -31248,8 +32562,8 @@
       "name": "Pollnivneach",
       "points": [
        [
-        3340,
-        3004,
+        3350,
+        3001,
         0
        ]
       ],
@@ -31257,13 +32571,33 @@
        "teleport"
       ],
       "ambiguous": false,
-      "source": "runelite/TeleportLocationData"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      3340,
-      3004,
+      3350,
+      3001,
       0
-     ]
+     ],
+     "travel": {
+      "place": "Pollnivneach",
+      "kind": "magic_carpets",
+      "departures": [
+       {
+        "origin": [
+         3311,
+         3109,
+         0
+        ],
+        "id": 17,
+        "action": "Travel Rug Merchant"
+       }
+      ],
+      "destination": [
+       3350,
+       3001,
+       0
+      ]
+     }
     },
     {
      "id": "c4ecd0ff34",
@@ -35424,7 +36758,38 @@
         12
        ]
       ]
-     }
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Cast the Minigame Teleport and pick Last Man Standing.",
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Enter the Castle Wars portal.",
+        "ids": [
+         30386
+        ],
+        "point": [
+         3146,
+         3639,
+         0
+        ],
+        "when": {
+         "zone": [
+          [
+           3110,
+           3600,
+           0,
+           3165,
+           3650,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     "minigame": "Last Man Standing"
     }
    ]
   },
@@ -36587,7 +37952,8 @@
      "questHelper": "alfredgrimhandsbarcrawl",
      "questFinish": [
       "ALFRED_GRIMHANDS_BARCRAWL"
-     ]
+     ],
+     "minigame": "Barbarian Assault"
     },
     {
      "id": "fee910ab7c",
@@ -42902,7 +44268,8 @@
         8
        ]
       ]
-     }
+     },
+     "minigame": "Fishing Trawler"
     },
     {
      "id": "c41d8d883b",
@@ -43097,7 +44464,133 @@
      "ordinal": 2,
      "depth": 1,
      "kind": "step",
-     "text": "Drop this sword"
+     "text": "Drop this sword",
+     "drops": [
+      {
+       "name": "Bronze shortsword",
+       "ids": [
+        1277
+       ]
+      },
+      {
+       "name": "Iron shortsword",
+       "ids": [
+        1279
+       ]
+      },
+      {
+       "name": "Steel shortsword",
+       "ids": [
+        1281
+       ]
+      },
+      {
+       "name": "Black shortsword",
+       "ids": [
+        1283
+       ]
+      },
+      {
+       "name": "Mithril shortsword",
+       "ids": [
+        1285
+       ]
+      },
+      {
+       "name": "Bronze longsword",
+       "ids": [
+        1291
+       ]
+      },
+      {
+       "name": "Iron longsword",
+       "ids": [
+        1293
+       ]
+      },
+      {
+       "name": "Steel longsword",
+       "ids": [
+        1295
+       ]
+      },
+      {
+       "name": "Black longsword",
+       "ids": [
+        1297
+       ]
+      },
+      {
+       "name": "Mithril longsword",
+       "ids": [
+        1299
+       ]
+      }
+     ],
+     "itemGoal": {
+      "gone": [
+       {
+        "name": "Bronze shortsword",
+        "ids": [
+         1277
+        ]
+       },
+       {
+        "name": "Iron shortsword",
+        "ids": [
+         1279
+        ]
+       },
+       {
+        "name": "Steel shortsword",
+        "ids": [
+         1281
+        ]
+       },
+       {
+        "name": "Black shortsword",
+        "ids": [
+         1283
+        ]
+       },
+       {
+        "name": "Mithril shortsword",
+        "ids": [
+         1285
+        ]
+       },
+       {
+        "name": "Bronze longsword",
+        "ids": [
+         1291
+        ]
+       },
+       {
+        "name": "Iron longsword",
+        "ids": [
+         1293
+        ]
+       },
+       {
+        "name": "Steel longsword",
+        "ids": [
+         1295
+        ]
+       },
+       {
+        "name": "Black longsword",
+        "ids": [
+         1297
+        ]
+       },
+       {
+        "name": "Mithril longsword",
+        "ids": [
+         1299
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "afa3c4c833",
@@ -48328,7 +49821,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Giants' Foundry"
     },
     {
      "id": "19e051e255",
@@ -48653,7 +50147,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Blast Furnace"
     }
    ]
   },
@@ -49260,8 +50755,8 @@
       "ids": [],
       "points": [
        [
-        2570,
-        3300,
+        2662,
+        3305,
         0
        ]
       ],
@@ -49274,8 +50769,8 @@
       "name": "Ardy",
       "points": [
        [
-        2570,
-        3300,
+        2662,
+        3305,
         0
        ]
       ],
@@ -49283,11 +50778,11 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Ardougne"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      2570,
-      3300,
+      2662,
+      3305,
       0
      ]
     },
@@ -50079,7 +51574,18 @@
        3865,
        3867
       ]
-     }
+     },
+     "doneWhen": {
+      "at": [
+       [
+        2898,
+        3554,
+        0,
+        12
+       ]
+      ]
+     },
+     "minigame": "Burthorpe Games Room"
     },
     {
      "id": "2ff86641c0",
@@ -50880,7 +52386,8 @@
        2554,
        2552
       ]
-     }
+     },
+     "minigame": "Tithe Farm"
     },
     {
      "id": "ed77297330",
@@ -53369,6 +54876,18 @@
       2772,
       3234,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2758,
+       3178,
+       0
+      ],
+      [
+       2760,
+       3238,
+       0
+      ]
      ]
     },
     {
@@ -53679,7 +55198,14 @@
      "questStep": true,
      "questDoneAt": 9,
      "questDoneAtPanel": 27,
-     "questPart": "HOLY_GRAIL"
+     "questPart": "HOLY_GRAIL",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       16
+      ],
+      "word": "Blow"
+     }
     },
     {
      "id": "45c8e39e46",
@@ -54630,6 +56156,13 @@
       3080,
       3427,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3109,
+       3415,
+       0
+      ]
      ]
     },
     {
@@ -59291,6 +60824,18 @@
       2520,
       3571,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2531,
+       3577,
+       0
+      ],
+      [
+       2543,
+       3569,
+       0
+      ]
      ]
     },
     {
@@ -59993,7 +61538,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Giants' Foundry"
     },
     {
      "id": "d2df966c1f",
@@ -60097,7 +61643,8 @@
        "name": "as many Claws/Warhammers as you can",
        "ids": []
       }
-     ]
+     ],
+     "minigame": "Giants' Foundry"
     },
     {
      "id": "c9ad4ceafc",
@@ -60943,8 +62490,8 @@
       "ids": [],
       "points": [
        [
-        3480,
-        3095,
+        3467,
+        3110,
         0
        ]
       ],
@@ -60957,8 +62504,8 @@
       "name": "Ruins of Uzer",
       "points": [
        [
-        3480,
-        3095,
+        3467,
+        3110,
         0
        ]
       ],
@@ -60966,13 +62513,33 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Ruins of Uzer"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      3480,
-      3095,
+      3467,
+      3110,
       0
      ],
+     "travel": {
+      "place": "Ruins of Uzer",
+      "kind": "magic_carpets",
+      "departures": [
+       {
+        "origin": [
+         3311,
+         3109,
+         0
+        ],
+        "id": 17,
+        "action": "Travel Rug Merchant"
+       }
+      ],
+      "destination": [
+       3467,
+       3110,
+       0
+      ]
+     },
      "questContext": "shadowofthestorm"
     },
     {
@@ -62123,6 +63690,18 @@
       2772,
       3234,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2758,
+       3178,
+       0
+      ],
+      [
+       2760,
+       3238,
+       0
+      ]
      ]
     },
     {
@@ -64840,6 +66419,14 @@
          1931
         ],
         "count": 4
+       },
+       {
+        "name": "Ghostspeak amulet",
+        "ids": [
+         552,
+         4250
+        ],
+        "why": "for Necrovarus and Velorina"
        }
       ],
       "openKinds": [
@@ -64998,7 +66585,17 @@
       "talk": [
        "Ghost disciple"
       ]
-     }
+     },
+     "bring": [
+      {
+       "name": "Ghostspeak amulet",
+       "ids": [
+        552,
+        4250
+       ],
+       "wear": true
+      }
+     ]
     },
     {
      "id": "12dcf63ace",
@@ -65031,7 +66628,17 @@
       "talk": [
        "Necrovarus"
       ]
-     }
+     },
+     "bring": [
+      {
+       "name": "Ghostspeak amulet",
+       "ids": [
+        552,
+        4250
+       ],
+       "wear": true
+      }
+     ]
     },
     {
      "id": "64ed9ae50c",
@@ -65069,7 +66676,17 @@
       "talk": [
        "Velorina"
       ]
-     }
+     },
+     "bring": [
+      {
+       "name": "Ghostspeak amulet",
+       "ids": [
+        552,
+        4250
+       ],
+       "wear": true
+      }
+     ]
     },
     {
      "id": "7ad14178c2",
@@ -65383,7 +67000,13 @@
      "questHelper": "ghostsahoy",
      "questStep": true,
      "questDoneAt": 4,
-     "questPart": "GHOSTS_AHOY"
+     "questPart": "GHOSTS_AHOY",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       4273
+      ]
+     }
     },
     {
      "id": "87d661d692",
@@ -65924,8 +67547,8 @@
       "ids": [],
       "points": [
        [
-        3806,
-        3549,
+        3792,
+        3560,
         0
        ]
       ],
@@ -65938,8 +67561,8 @@
       "name": "Dragontooth Island",
       "points": [
        [
-        3806,
-        3549,
+        3792,
+        3560,
         0
        ]
       ],
@@ -65947,7 +67570,7 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Dragontooth Island"
+      "source": "shortest-path/landing"
      },
      "tags": [
       {
@@ -65957,10 +67580,30 @@
       }
      ],
      "arrivesAt": [
-      3806,
-      3549,
+      3792,
+      3560,
       0
-     ]
+     ],
+     "travel": {
+      "place": "Dragontooth Island",
+      "kind": "boats",
+      "departures": [
+       {
+        "origin": [
+         3703,
+         3487,
+         0
+        ],
+        "id": 3005,
+        "action": "Travel Ghost captain"
+       }
+      ],
+      "destination": [
+       3792,
+       3560,
+       0
+      ]
+     }
     },
     {
      "id": "265b354f76",
@@ -66006,8 +67649,8 @@
       "ids": [],
       "points": [
        [
-        3679,
-        3486,
+        3703,
+        3487,
         0
        ]
       ],
@@ -66020,8 +67663,8 @@
       "name": "Port Phasmatys",
       "points": [
        [
-        3679,
-        3486,
+        3703,
+        3487,
         0
        ]
       ],
@@ -66029,13 +67672,33 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Port Phasmatys"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      3679,
-      3486,
+      3703,
+      3487,
       0
-     ]
+     ],
+     "travel": {
+      "place": "Port Phasmatys",
+      "kind": "boats",
+      "departures": [
+       {
+        "origin": [
+         3792,
+         3560,
+         0
+        ],
+        "id": 3005,
+        "action": "Travel Ghost captain"
+       }
+      ],
+      "destination": [
+       3703,
+       3487,
+       0
+      ]
+     }
     },
     {
      "id": "84b88caee0",
@@ -67263,6 +68926,13 @@
       3080,
       3427,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3109,
+       3415,
+       0
+      ]
      ]
     },
     {
@@ -68637,6 +70307,13 @@
       3425,
       2928,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3401,
+       2918,
+       0
+      ]
      ]
     },
     {
@@ -72656,7 +74333,8 @@
         20
        ]
       ]
-     }
+     },
+     "minigame": "Soul Wars"
     }
    ]
   },
@@ -72883,7 +74561,63 @@
       3087,
       3496,
       0
-     ]
+     ],
+     "arrivesAlso": [
+      [
+       3081,
+       3475,
+       0
+      ],
+      [
+       3095,
+       3469,
+       0
+      ]
+     ],
+     "journey": {
+      "kind": "object",
+      "text": "Click the Portal and choose Edgeville.",
+      "ids": [
+       40476
+      ],
+      "point": [
+       2205,
+       2858,
+       0
+      ],
+      "dialogue": [
+       "Edgeville."
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     }
     },
     {
      "id": "1b3321d411",
@@ -73781,6 +75515,13 @@
      "questHelper": "recipefordisasterstart",
      "questStep": true,
      "questPart": "RECIPE_FOR_DISASTER",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1775,
+       1785
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -75919,6 +77660,18 @@
      "questStep": true,
      "questDoneAt": 40,
      "questPart": "GARDEN_OF_TRANQUILLITY",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       233,
+       1436,
+       2347,
+       6036,
+       6466,
+       6467,
+       7936
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -77429,7 +79182,8 @@
         20
        ]
       ]
-     }
+     },
+     "minigame": "Soul Wars"
     },
     {
      "id": "c27e9a6541",
@@ -77452,6 +79206,50 @@
         0,
         8
        ]
+      ]
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Click the Portal and choose Edgeville.",
+      "ids": [
+       40476
+      ],
+      "point": [
+       2205,
+       2858,
+       0
+      ],
+      "dialogue": [
+       "Edgeville."
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       }
       ]
      }
     },
@@ -79532,7 +81330,13 @@
       ]
      ],
      "questDoneAt": 80,
-     "questPart": "BETWEEN_A_ROCK"
+     "questPart": "BETWEEN_A_ROCK",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       4579
+      ]
+     }
     },
     {
      "id": "5c92294ed5",
@@ -79578,6 +81382,18 @@
       2879,
       10176,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2909,
+       10174,
+       0
+      ],
+      [
+       2892,
+       10225,
+       0
+      ]
      ]
     },
     {
@@ -80379,6 +82195,13 @@
       2894,
       3465,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2941,
+       3420,
+       0
+      ]
      ]
     },
     {
@@ -82304,6 +84127,13 @@
       3172,
       2912,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3191,
+       2924,
+       0
+      ]
      ]
     },
     {
@@ -82428,7 +84258,8 @@
         4
        ]
       ]
-     }
+     },
+     "minigame": "Burthorpe Games Room"
     },
     {
      "id": "62a11e7cd0",
@@ -82673,7 +84504,80 @@
       3087,
       3496,
       0
-     ]
+     ],
+     "arrivesAlso": [
+      [
+       3081,
+       3475,
+       0
+      ],
+      [
+       3095,
+       3469,
+       0
+      ]
+     ],
+     "journey": {
+      "kind": "object",
+      "text": "Cast the Minigame Teleport and pick Soul Wars, or take a fairy ring to DKR.",
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2205,
+         2858,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           2090,
+           2750,
+           0,
+           2360,
+           3020,
+           3
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     "minigame": "Soul Wars"
     },
     {
      "id": "00e95411a9",
@@ -83276,7 +85180,8 @@
         15
        ]
       ]
-     }
+     },
+     "minigame": "Tithe Farm"
     },
     {
      "id": "a3d25a63e8",
@@ -83562,7 +85467,14 @@
      "questHelper": "bearyoursoul",
      "questStep": true,
      "questDoneAt": 1,
-     "questPart": "BEAR_YOUR_SOUL"
+     "questPart": "BEAR_YOUR_SOUL",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       19637
+      ],
+      "word": "Read"
+     }
     },
     {
      "id": "8571ac8b12",
@@ -83737,6 +85649,13 @@
       1628,
       3673,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1641,
+       3673,
+       0
+      ]
      ]
     },
     {
@@ -86849,6 +88768,13 @@
       1643,
       3672,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1629,
+       3673,
+       0
+      ]
      ]
     },
     {
@@ -87627,7 +89553,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Blast Furnace"
     },
     {
      "id": "0e33bfd18f",
@@ -89637,7 +91564,19 @@
      "questStep": true,
      "questDoneAt": 80,
      "questDoneAtPanel": 13,
-     "questPart": "ONE_SMALL_FAVOUR"
+     "questPart": "ONE_SMALL_FAVOUR",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       249,
+       251,
+       255,
+       1980,
+       4456,
+       4460
+      ],
+      "word": "Use"
+     }
     },
     {
      "id": "3ea1214a80",
@@ -91045,6 +92984,18 @@
       2772,
       3234,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2758,
+       3178,
+       0
+      ],
+      [
+       2760,
+       3238,
+       0
+      ]
      ]
     },
     {
@@ -91084,7 +93035,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       11137
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (Karamja easy diary)",
+       "ids": [
+        11137
+       ]
+      }
+     ]
     },
     {
      "id": "55e80408af",
@@ -94472,7 +96437,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Fishing Trawler"
     },
     {
      "id": "bdc485b003",
@@ -96185,7 +98151,14 @@
      "questStep": true,
      "questDoneAt": 18,
      "questDoneAtPanel": 8,
-     "questPart": "THE_IDES_OF_MILK"
+     "questPart": "THE_IDES_OF_MILK",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       33128,
+       33130
+      ]
+     }
     },
     {
      "id": "ff5133b1bd",
@@ -96866,6 +98839,20 @@
      "questCompletes": true,
      "questFinish": [
       "ONE_SMALL_FAVOUR"
+     ],
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       4447
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (One Small Favour)",
+       "ids": [
+        4447
+       ]
+      }
      ]
     }
    ]
@@ -98130,6 +100117,13 @@
      "questHelper": "recipefordisasterstart",
      "questStep": true,
      "questPart": "RECIPE_FOR_DISASTER",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       7230
+      ],
+      "word": "Use"
+     },
      "doneWhen": {
       "var": {
        "kind": "varbit",
@@ -102082,7 +104076,28 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13145,
+       13146
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (easy diary)",
+       "ids": [
+        13145
+       ]
+      },
+      {
+       "name": "Antique lamp (medium diary)",
+       "ids": [
+        13146
+       ]
+      }
+     ]
     },
     {
      "id": "d3cac1e2cd",
@@ -102104,35 +104119,17 @@
       "departures": [
        {
         "origin": [
-         3401,
-         2918,
+         3311,
+         3109,
          0
         ],
-        "id": 22,
-        "action": "Travel Rug Merchant"
-       },
-       {
-        "origin": [
-         3287,
-         2813,
-         0
-        ],
-        "id": 1321,
-        "action": "Travel Rug Merchant"
-       },
-       {
-        "origin": [
-         3243,
-         2813,
-         0
-        ],
-        "id": 1322,
+        "id": 17,
         "action": "Travel Rug Merchant"
        }
       ],
       "destination": [
-       3348,
-       2942,
+       3350,
+       3001,
        0
       ]
      },
@@ -102140,8 +104137,8 @@
       "name": "Pollnivneach",
       "points": [
        [
-        3340,
-        3004,
+        3350,
+        3001,
         0
        ]
       ],
@@ -102149,11 +104146,11 @@
        "teleport"
       ],
       "ambiguous": false,
-      "source": "runelite/TeleportLocationData"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      3348,
-      2942,
+      3350,
+      3001,
       0
      ]
     },
@@ -102230,7 +104227,13 @@
      ],
      "questDoneAt": 125,
      "questDoneAtPanel": 36,
-     "questPart": "RATCATCHERS"
+     "questPart": "RATCATCHERS",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       995
+      ]
+     }
     },
     {
      "id": "e36b2d9c28",
@@ -102288,7 +104291,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Pest Control"
     },
     {
      "id": "c8a6df7fc5",
@@ -102945,6 +104949,13 @@
       2834,
       3331,
       1
+     ],
+     "arrivesAlso": [
+      [
+       2808,
+       3354,
+       0
+      ]
      ]
     },
     {
@@ -103069,6 +105080,23 @@
       3029,
       3221,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3048,
+       3231,
+       1
+      ],
+      [
+       3038,
+       3192,
+       0
+      ],
+      [
+       3055,
+       3245,
+       0
+      ]
      ]
     },
     {
@@ -103746,6 +105774,13 @@
       2834,
       3331,
       1
+     ],
+     "arrivesAlso": [
+      [
+       2808,
+       3354,
+       0
+      ]
      ]
     },
     {
@@ -103781,6 +105816,18 @@
       3298,
       3518,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3299,
+       3482,
+       0
+      ],
+      [
+       3302,
+       3487,
+       0
+      ]
      ]
     },
     {
@@ -104276,6 +106323,13 @@
       3080,
       3427,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3109,
+       3415,
+       0
+      ]
      ]
     },
     {
@@ -104299,6 +106353,416 @@
         0,
         30
        ]
+      ]
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Climb down into the Stronghold of Security, in Barbarian Village.",
+      "ids": [
+       20790
+      ],
+      "point": [
+       3081,
+       3420,
+       0
+      ],
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Use the portal to skip to the end of this floor.",
+        "ids": [
+         20786
+        ],
+        "point": [
+         1863,
+         5238,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1855,
+           5239,
+           0,
+           1866,
+           5246,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb down the ladder to floor 2.",
+        "ids": [
+         20785
+        ],
+        "point": [
+         1902,
+         5222,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1855,
+           5184,
+           0,
+           1920,
+           5248,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Use the portal to skip to the end of this floor.",
+        "ids": [
+         19005
+        ],
+        "point": [
+         2039,
+         5240,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2040,
+           5240,
+           0,
+           2046,
+           5245,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb down the ladder to floor 3.",
+        "ids": [
+         19004
+        ],
+        "point": [
+         2026,
+         5218,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           1983,
+           5184,
+           0,
+           2048,
+           5248,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Use the portal to skip to the end of this floor.",
+        "ids": [
+         23707
+        ],
+        "point": [
+         2120,
+         5258,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2117,
+           5251,
+           0,
+           2133,
+           5258,
+           0
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Climb down the dripping vine to floor 4.",
+        "ids": [
+         23706
+        ],
+        "point": [
+         2148,
+         5284,
+         0
+        ],
+        "dialogue": [
+         "No.",
+         "Me.",
+         "Nobody.",
+         "Talk to any banker.",
+         "Nothing, it's a fake.",
+         "Delete it - it's a fake!",
+         "Delete it - it is fake!",
+         "Don't give them my password.",
+         "Report the player for phishing.",
+         "Use the Account Recovery system.",
+         "No way! I'm reporting you to Jagex!",
+         "No, you should never buy an account.",
+         "Secure my device and reset my password.",
+         "Decline the offer and report that player.",
+         "The birthday of a famous person or event.",
+         "Only on the Old School RuneScape website.",
+         "Read the text and follow the advice given.",
+         "Virus scan my device then change my password.",
+         "Report the incident and do not click any links.",
+         "Don't share your information and report the player.",
+         "Set up two-factor authentication with my email provider.",
+         "No, you should never allow anyone to level your account.",
+         "No, you should never allow anyone to use your account.",
+         "Authenticator and two-step login on my registered email.",
+         "No way! You'll just take my gold for your own! Reported!",
+         "Don't type in my password backwards and report the player.",
+         "Don't give them the information and send an 'Abuse report'.",
+         "Don't tell them anything and click the 'Report Abuse' button.",
+         "Politely tell them no and then use the 'Report Abuse' button.",
+         "Politely tell them no, then use the 'Report Abuse' button.",
+         "Don't give out your password to anyone. Not even close friends.",
+         "Do not visit the website and report the player who messaged you.",
+         "Report the stream as a scam. Real Jagex streams have a 'verified' mark.",
+         "Report the stream. Real Jagex streams have a 'varified' mark.",
+         "Report the stream. Real Jagex streams have a 'verified' mark.",
+         "Two-factor authentication on your account and your registered email.",
+         "Nope, you're tricking me into going somewhere dangerous.",
+         "It's never used on other websites or accounts.",
+         "It's never reused on other websites or accounts.",
+         "Through account settings on oldschool.runescape.com."
+        ],
+        "when": {
+         "zone": [
+          [
+           2111,
+           5248,
+           0,
+           2176,
+           5310,
+           0
+          ]
+         ]
+        }
+       }
       ]
      }
     },
@@ -104606,6 +107070,20 @@
      "tags": [
       {
        "tag": "Use lamps on Herblore"
+      }
+     ],
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13146
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (medium diary)",
+       "ids": [
+        13146
+       ]
       }
      ]
     },
@@ -107893,7 +110371,68 @@
         12
        ]
       ]
-     }
+     },
+     "journey": {
+      "kind": "object",
+      "text": "Cast the Minigame Teleport and pick Soul Wars.",
+      "whenIn": [
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2205,
+         2858,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           2090,
+           2750,
+           0,
+           2360,
+           3020,
+           3
+          ]
+         ]
+        }
+       },
+       {
+        "kind": "object",
+        "text": "Click the Portal and choose Edgeville.",
+        "ids": [
+         40476
+        ],
+        "point": [
+         2013,
+         5930,
+         0
+        ],
+        "dialogue": [
+         "Edgeville."
+        ],
+        "when": {
+         "zone": [
+          [
+           1984,
+           5888,
+           0,
+           2047,
+           5951,
+           3
+          ]
+         ]
+        }
+       }
+      ]
+     },
+     "minigame": "Soul Wars"
     },
     {
      "id": "d7b38fccab",
@@ -107982,6 +110521,12 @@
      ],
      "questHelper": "entertheabyss",
      "questStep": true,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       247
+      ]
+     },
      "doneWhen": {
       "at": [
        [
@@ -108186,7 +110731,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13145
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (easy diary)",
+       "ids": [
+        13145
+       ]
+      }
+     ]
     },
     {
      "id": "7d8869521e",
@@ -108287,7 +110846,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13145
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (easy diary)",
+       "ids": [
+        13145
+       ]
+      }
+     ]
     },
     {
      "id": "c05d7bd312",
@@ -108354,7 +110927,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13145
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (easy diary)",
+       "ids": [
+        13145
+       ]
+      }
+     ]
     }
    ]
   },
@@ -109334,6 +111921,13 @@
       2803,
       2706,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2797,
+       2798,
+       1
+      ]
      ],
      "questContext": "monkeymadnessi"
     },
@@ -110483,7 +113077,62 @@
      "depth": 1,
      "kind": "step",
      "text": "ALL LAMPS ON HERBLORE",
-     "advice": true
+     "advice": true,
+     "itemGoal": {
+      "gone": [
+       {
+        "name": "Antique lamp (Legends' Quest)",
+        "ids": [
+         27543
+        ]
+       },
+       {
+        "name": "Antique lamp (easy diary)",
+        "ids": [
+         13145
+        ]
+       },
+       {
+        "name": "Antique lamp (medium diary)",
+        "ids": [
+         13146
+        ]
+       },
+       {
+        "name": "Antique lamp (hard diary)",
+        "ids": [
+         13147
+        ]
+       },
+       {
+        "name": "Antique lamp (elite diary)",
+        "ids": [
+         13148
+        ]
+       },
+       {
+        "name": "Antique lamp (Karamja diary)",
+        "ids": [
+         11137,
+         11139,
+         11141
+        ]
+       }
+      ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       11137,
+       11139,
+       11141,
+       13145,
+       13146,
+       13147,
+       13148,
+       27543
+      ]
+     }
     },
     {
      "id": "fb23b777ed",
@@ -111329,6 +113978,13 @@
       2544,
       3095,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2584,
+       3097,
+       0
+      ]
      ]
     },
     {
@@ -112480,6 +115136,18 @@
       2772,
       3234,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2758,
+       3178,
+       0
+      ],
+      [
+       2760,
+       3238,
+       0
+      ]
      ]
     },
     {
@@ -113588,7 +116256,13 @@
      "questStep": true,
      "questDoneAt": 80,
      "questDoneAtPanel": 16,
-     "questPart": "THE_HAND_IN_THE_SAND"
+     "questPart": "THE_HAND_IN_THE_SAND",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       6952
+      ]
+     }
     },
     {
      "id": "10e96632b3",
@@ -113596,6 +116270,13 @@
      "depth": 1,
      "kind": "step",
      "text": "Activate Magic Orb",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       6950
+      ],
+      "word": "Activate"
+     },
      "doneWhen": {
       "have": [
        {
@@ -114134,6 +116815,13 @@
       2544,
       3095,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2584,
+       3097,
+       0
+      ]
      ]
     },
     {
@@ -114450,6 +117138,13 @@
       2834,
       3331,
       1
+     ],
+     "arrivesAlso": [
+      [
+       2808,
+       3354,
+       0
+      ]
      ]
     },
     {
@@ -117701,6 +120396,13 @@
       2894,
       3465,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2941,
+       3420,
+       0
+      ]
      ]
     },
     {
@@ -118161,6 +120863,16 @@
          6092
         ]
        }
+      ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1763,
+       1765,
+       1767,
+       1771,
+       2871
       ]
      }
     },
@@ -120823,6 +123535,13 @@
       2834,
       3331,
       1
+     ],
+     "arrivesAlso": [
+      [
+       2808,
+       3354,
+       0
+      ]
      ]
     },
     {
@@ -121018,8 +123737,8 @@
       "ids": [],
       "points": [
        [
-        2570,
-        3300,
+        2662,
+        3305,
         0
        ]
       ],
@@ -121032,8 +123751,8 @@
       "name": "Ardounge",
       "points": [
        [
-        2570,
-        3300,
+        2662,
+        3305,
         0
        ]
       ],
@@ -121041,11 +123760,11 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Ardougne"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      2570,
-      3300,
+      2662,
+      3305,
       0
      ]
     },
@@ -125015,7 +127734,13 @@
      ],
      "questFinish": [
       "RECIPE_FOR_DISASTER__SIR_AMIK_VARZE"
-     ]
+     ],
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       7476
+      ]
+     }
     },
     {
      "id": "cf60535a6f",
@@ -126153,6 +128878,13 @@
       1628,
       3673,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1641,
+       3673,
+       0
+      ]
      ]
     },
     {
@@ -126198,7 +128930,23 @@
      "ordinal": 5,
      "depth": 1,
      "kind": "step",
-     "text": "Lamp on Herblore"
+     "text": "Lamp on Herblore",
+     "itemGoal": {
+      "gone": [
+       {
+        "name": "Antique lamp (medium diary)",
+        "ids": [
+         13146
+        ]
+       }
+      ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13146
+      ]
+     }
     },
     {
      "id": "a681a9cc8d",
@@ -127489,8 +130237,8 @@
       "name": "Varlamore",
       "points": [
        [
-        1580,
-        3120,
+        1700,
+        3141,
         0
        ]
       ],
@@ -127498,11 +130246,11 @@
        "place"
       ],
       "ambiguous": false,
-      "source": "wiki/Varlamore"
+      "source": "shortest-path/landing"
      },
      "arrivesAt": [
-      1580,
-      3120,
+      1700,
+      3141,
       0
      ]
     },
@@ -127808,7 +130556,13 @@
        "ids": []
       }
      ],
-     "collects": true
+     "collects": true,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       25920
+      ]
+     }
     },
     {
      "id": "86a3a32ef5",
@@ -128088,7 +130842,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Trouble Brewing"
     },
     {
      "id": "1bec1dba76",
@@ -129329,6 +132084,13 @@
       1628,
       3673,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1641,
+       3673,
+       0
+      ]
      ]
     },
     {
@@ -129655,6 +132417,18 @@
       3263,
       6083,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3264,
+       6066,
+       0
+      ],
+      [
+       3274,
+       6123,
+       0
+      ]
      ]
     },
     {
@@ -129994,6 +132768,13 @@
       1559,
       3048,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1585,
+       3053,
+       0
+      ]
      ]
     },
     {
@@ -130614,6 +133395,13 @@
       3724,
       3807,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3763,
+       3869,
+       1
+      ]
      ]
     },
     {
@@ -130998,7 +133786,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Blast Furnace"
     },
     {
      "id": "14f8e91d6a",
@@ -131391,7 +134180,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Blast Furnace"
     },
     {
      "id": "f23396001f",
@@ -131494,6 +134284,13 @@
       2544,
       3095,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2584,
+       3097,
+       0
+      ]
      ]
     },
     {
@@ -133122,6 +135919,13 @@
       3304,
       3123,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3311,
+       3109,
+       0
+      ]
      ]
     },
     {
@@ -133527,6 +136331,13 @@
       3425,
       2928,
       0
+     ],
+     "arrivesAlso": [
+      [
+       3401,
+       2918,
+       0
+      ]
      ]
     },
     {
@@ -133601,7 +136412,14 @@
        "tag": "Desert Hard Diary",
        "diary": true
       }
-     ]
+     ],
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       590
+      ],
+      "word": "Use"
+     }
     },
     {
      "id": "6a9f0e1dd0",
@@ -134404,6 +137222,18 @@
       2117,
       3903,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2113,
+       3915,
+       0
+      ],
+      [
+       2094,
+       3913,
+       0
+      ]
      ]
     },
     {
@@ -135357,6 +138187,18 @@
       2772,
       3234,
       0
+     ],
+     "arrivesAlso": [
+      [
+       2758,
+       3178,
+       0
+      ],
+      [
+       2760,
+       3238,
+       0
+      ]
      ]
     },
     {
@@ -136622,7 +139464,15 @@
      "ordinal": 8,
      "depth": 1,
      "kind": "step",
-     "text": "Blow the glass into the best option for XP until 80/85 Crafting."
+     "text": "Blow the glass into the best option for XP until 80/85 Crafting.",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1775,
+       1785
+      ],
+      "word": "Use"
+     }
     },
     {
      "id": "293e465523",
@@ -137252,6 +140102,13 @@
         ]
        }
       ]
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1755,
+       6571
+      ]
      }
     },
     {
@@ -137827,7 +140684,8 @@
         12
        ]
       ]
-     }
+     },
+     "minigame": "Blast Furnace"
     },
     {
      "id": "bbc941258d",
@@ -140106,7 +142964,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13147
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (hard diary)",
+       "ids": [
+        13147
+       ]
+      }
+     ]
     },
     {
      "id": "372fc1d18d",
@@ -140489,6 +143361,18 @@
       1540,
       3464,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1554,
+       3461,
+       0
+      ],
+      [
+       1572,
+       3466,
+       0
+      ]
      ]
     },
     {
@@ -142032,7 +144916,17 @@
        "tag": "Kourend Hard Diary",
        "diary": true
       }
-     ]
+     ],
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13377,
+       13378,
+       13379,
+       13380,
+       13381
+      ]
+     }
     },
     {
      "id": "0a6eb0c39c",
@@ -142114,6 +145008,13 @@
       1311,
       3807,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1310,
+       3796,
+       0
+      ]
      ]
     },
     {
@@ -142241,7 +145142,21 @@
        }
       ],
       "kind": "diary"
-     }
+     },
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       13147
+      ]
+     },
+     "usesUp": [
+      {
+       "name": "Antique lamp (hard diary)",
+       "ids": [
+        13147
+       ]
+      }
+     ]
     },
     {
      "id": "1c67b28957",
@@ -143658,6 +146573,13 @@
       1505,
       3232,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1510,
+       3222,
+       0
+      ]
      ]
     },
     {
@@ -143767,6 +146689,13 @@
       1505,
       3232,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1510,
+       3222,
+       0
+      ]
      ]
     },
     {
@@ -144355,6 +147284,18 @@
       1223,
       3111,
       0
+     ],
+     "arrivesAlso": [
+      [
+       1226,
+       3091,
+       0
+      ],
+      [
+       1257,
+       3126,
+       0
+      ]
      ]
     },
     {
@@ -145732,7 +148673,15 @@
      "ordinal": 6,
      "depth": 1,
      "kind": "step",
-     "text": "Blow all the glass until whatever level you are after (I’d recommend 87 minimum for Zulrah or push 90 for Yama)"
+     "text": "Blow all the glass until whatever level you are after (I’d recommend 87 minimum for Zulrah or push 90 for Yama)",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1775,
+       1785
+      ],
+      "word": "Use"
+     }
     },
     {
      "id": "db1006c4ae",
@@ -785460,6 +788409,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "00be19627cda858e",
- "generatedAt": "2026-12-25T00:22:31+00:00"
+ "contentHash": "ec40e2be7147ccf1",
+ "generatedAt": "2026-12-25T01:28:18+00:00"
 }

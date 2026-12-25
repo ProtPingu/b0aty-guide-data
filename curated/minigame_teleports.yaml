@@ -1,0 +1,32 @@
+# The minigame to pick in the Minigame Teleport menu, by the name the menu gives it.
+# Names: https://oldschool.runescape.wiki/w/Minigame_Teleport
+# Notes that tick themselves are left out: there is no time to click anything on them.
+steps:
+  "fc8df693ad": "Soul Wars"  # On a non-PvP world, use the Soul Wars minigame teleport
+  "f3aaafeb65": "Last Man Standing"
+  "7a568f589d": "Castle Wars"
+  "8bdb9e9709": "Soul Wars"
+  "2db1637f48": "TzHaar Fight Pit"
+  "3785bbdf37": "Burthorpe Games Room"
+  "1c519868ba": "Last Man Standing"
+  "70db9ae3de": "Barbarian Assault"
+  "c4d270096e": "Fishing Trawler"
+  "211827b42f": "Giants' Foundry"
+  "ee06dbb86a": "Blast Furnace"
+  "0f30887b3b": "Burthorpe Games Room"
+  "afe4f77f8a": "Tithe Farm"
+  "7b3df2e09c": "Giants' Foundry"
+  "64b03c25ba": "Giants' Foundry"
+  "234bc89809": "Soul Wars"
+  "0fdb57185c": "Soul Wars"
+  "b9d0e73998": "Burthorpe Games Room"
+  "49efb2111d": "Soul Wars"
+  "63631569d8": "Tithe Farm"
+  "a4f4f688b8": "Blast Furnace"
+  "289d733c50": "Fishing Trawler"
+  "e36b2d9c28": "Pest Control"
+  "e094f34d34": "Soul Wars"
+  "5b90fc7545": "Trouble Brewing"
+  "36ed2ab27c": "Blast Furnace"
+  "8f70eb8c27": "Blast Furnace"
+  "0169e8e6c9": "Blast Furnace"

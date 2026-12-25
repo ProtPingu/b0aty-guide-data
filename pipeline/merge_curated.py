@@ -1773,6 +1773,68 @@ def attach_courses(doc: dict, curated: Path) -> int:
     return count
 
 
+def attach_journeys(doc: dict, curated: Path) -> int:
+    """Several journeys in one step, as the same branch-by-zone instructions the courses use."""
+    rows = step_keyed(load_yaml(curated / "journeys.yaml").get("steps"))
+    steps = {step["id"]: step["merged"] for section in doc["sections"] for step in section["steps"]}
+    stale = sorted(set(rows) - set(steps))
+    if stale:
+        raise ValueError(f"journeys.yaml: steps that no longer exist: {stale}")
+
+    def instruction(part: dict) -> dict:
+        return {"kind": "object", "text": part["text"], **{k: part[k] for k in ("ids", "point", "dialogue") if k in part}}
+
+    def when(part: dict) -> dict:
+        zone = {"zone": [part["zone"]]}
+        return {"all": [zone, {"var": {"kind": "varbit", "op": "==", **part["var"]}}]} if "var" in part else zone
+    for step_id, row in rows.items():
+        steps[step_id]["journey"] = {**instruction(row), "whenIn": [
+            {**instruction(part), "when": when(part)} for part in row.get("then", [])]}
+    return len(rows)
+
+
+def attach_landings(doc: dict, curated: Path, transports: dict) -> int:
+    """Where a journey really sets you down, against the middle of the town.
+
+    `steps` replaces the arrival for one journey, `places` adds every other way in.
+    A ride is looked up by its two ends, so whoever runs it comes from the table.
+    """
+    source = load_yaml(curated / "landings.yaml")
+    rows, places = step_keyed(source.get("steps")), source.get("places") or {}
+    steps = {step["id"]: step["merged"] for section in doc["sections"] for step in section["steps"]}
+    stale = sorted(set(rows) - set(steps))
+    for step_id in set(rows) & set(steps):
+        row, merged = rows[step_id], steps[step_id]
+        where = row.get("at")
+        if row.get("ride"):
+            ride = row["ride"]
+            runs = {(r["id"], r["action"]) for r in transports.get("routes") or []
+                    if r["kind"] == ride["kind"] and r["origin"] == ride["from"] and r["destination"] == ride["to"]}
+            if len(runs) != 1:
+                raise ValueError(f"landings.yaml: {step_id}: {len(runs)} routes from {ride['from']} to {ride['to']}")
+            who, action = next(iter(runs))
+            where = ride["to"]
+            merged["travel"] = {"place": (merged.get("destination") or {}).get("name", ""), "kind": ride["kind"],
+                                "departures": [{"origin": ride["from"], "id": who, "action": action}],
+                                "destination": where}
+        merged["arrivesAt"] = list(where)
+        merged["destination"] = {**(merged.get("destination") or {}), "points": [list(where)],
+                                 "ambiguous": False, "source": "shortest-path/landing"}
+        # A town is where it is; a person to click stays the one to click.
+        if (merged.get("target") or {}).get("kind") == "place":
+            merged["target"]["points"] = [list(where)]
+    used = set()
+    for merged in steps.values():
+        name = (merged.get("destination") or {}).get("name")
+        if merged.get("arrivesAt") and name in places:
+            used.add(name)
+            merged["arrivesAlso"] = [p for p in places[name] if p != merged["arrivesAt"]]
+    stale += sorted(set(places) - used)
+    if stale:
+        raise ValueError(f"landings.yaml: names nothing in the guide: {stale}")
+    return len(rows) + sum(1 for merged in steps.values() if merged.get("arrivesAlso"))
+
+
 def attach_item_use(doc: dict, curated: Path) -> int:
     """Every item a step has you click, and what to use them on.
 
@@ -1789,6 +1851,10 @@ def attach_item_use(doc: dict, curated: Path) -> int:
         if row.get("highlight") and (merged.get("inventoryAction") or {}).get("kind") != "recipe":
             merged["inventoryAction"] = {"kind": "interact", "highlightIds": sorted(
                 {i for item in row["highlight"] for i in item["ids"]})}
+            if row.get("word"):
+                merged["inventoryAction"]["word"] = row["word"]
+            if row.get("usesUp"):
+                merged["usesUp"] = row["highlight"]
         if row.get("on"):
             on = row["on"]
             merged["target"] = {"name": on["name"], "names": [on["name"]], "kind": on["kind"],
@@ -2775,6 +2841,7 @@ def main() -> int:
     }
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
+    print(f"landings             {attach_landings(doc, args.curated, transports):5}  (where the ship or teleport sets you down)")
     borrowed = lend_targets_forward(doc)
     if borrowed:
         print(f"borrowed target      {borrowed:5}  (a bare direction, aimed at the next step)")
@@ -2846,6 +2913,11 @@ def main() -> int:
     print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
     print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
           "  (arrived, talked, killed, made)")
+    print(f"several journeys     {attach_journeys(doc, args.curated):5}  (teleport, then a portal, then a walk)")
+    print(f"to have on you       {attach_by_step(doc, args.curated, 'bring.yaml', 'steps', 'bring'):5}"
+          "  (banked by the guide and never asked for again)")
+    print(f"minigame teleports   {attach_by_step(doc, args.curated, 'minigame_teleports.yaml', 'steps', 'minigame'):5}"
+          "  (which one to pick in the menu)")
     print(f"tips                 {attach_by_step(doc, args.curated, 'tips.yaml', 'tips', 'tip'):5}"
           "  (nothing to do, so they tick themselves)")
     print(f"agility courses      {attach_courses(doc, args.curated):5}  (the next obstacle to click)")

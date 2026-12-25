@@ -1,4 +1,6 @@
 # Every item a step has you click, and the thing or person they are used on. Read by hand, checked twice.
+# word: what the menu calls it, where the sentence says some other verb first.
+# usesUp: handed out by the step itself, which is not done until they are used.
 steps:
   # Fill the jug & bowl on the sink in the kitchen [Monk's Friend]
   "9a570ec093": {"highlight": [{"name": "Jug", "ids": [1935]}, {"name": "Bowl", "ids": [1923]}], "on": {"name": "Sink", "kind": "object", "ids": [14868], "points": [[3205, 3215, 0]]}}
@@ -8,6 +10,8 @@ steps:
   "a778106253": {"highlight": [{"name": "Leather boots", "ids": [1061]}]}
   # Use your Feather on the Enchanted scroll in your inventory
   "9f351f5a5a": {"highlight": [{"name": "Feather", "ids": [314]}, {"name": "Enchanted scroll", "ids": [21259]}]}
+  # Complete 3 Floors of Stronghold of Security. (Answer the questions or spam click doors)
+  "5405a57b1e": {"highlight": [{"name": "Jug of wine", "ids": [1993]}], "word": "Drink"}
   # On Floor 3, Spider max is 7 so if you take 3 or more damage, drink a wine before going through the door to avoid being stacked. Take the east doors.
   "3c394b81d3": {"highlight": [{"name": "Jug of wine", "ids": [1993]}]}
   # Catablepon Max is 9 so drink on any damage.
@@ -388,3 +392,78 @@ steps:
   "871cc229d7": {"highlight": [{"name": "Crystal helm", "ids": [23971]}, {"name": "Crystal body", "ids": [23975]}, {"name": "Crystal legs", "ids": [23979]}]}
   # As mentioned earlier, you can blow this glass at Auburn & complete 2 totems nearby for passive fletching experience while bank standing & also unlocki
   "db1006c4ae": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}]}
+  # --- Acting on something already in the bag: destroy, use, wear, blow, drink.
+  # Destroy the lamp. You can collect this later as you can't bank it.
+  "90957d3c70": {"highlight": [{"name": "Antique lamp", "ids": [23072]}]}
+  # Talk to Father Urhney in the lumbridge swamp for Ghost Speak Amulet. (2,1) Wield this.
+  "ce4913f789": {"highlight": [{"name": "Ghostspeak amulet", "ids": [552]}]}
+  # Head North to the church then start Sheep Herder (1,1) Wear Plague outfit
+  "7b84101455": {"highlight": [{"name": "Plague jacket", "ids": [284]}, {"name": "Plague trousers", "ids": [285]}]}
+  # Return to Captain Harlan to complete Mudfoot's Big Adventure. Use all four lamps on Prayer.
+  "ad25a5c3c8": {"highlight": [{"name": "Antique lamp (Mudfoot's Big Adventure)", "ids": [34751]}], "usesUp": true}
+  # You will receive your X Marks the Spot Lamp, use on Herblore
+  "706f604a29": {"highlight": [{"name": "Antique lamp", "ids": [23072]}]}
+  # Blow Whistle & Continue Holy Grail
+  "aa7ebc46da": {"highlight": [{"name": "Magic whistle", "ids": [16]}], "word": "Blow"}
+  # Use the key on the chest for the 1st map piece [Ghost's Ahoy]
+  "d9b2d8b22b": {"highlight": [{"name": "Chest key", "ids": [4273]}]}
+  # Blow 2x Fishbowl [Kandarin Easy Diary][Recipe for Disaster]
+  "a4845a93b1": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}]}
+  # Use Essence on Hammer, Shards with Pestle & Dust with Plant Cure [Garden of Tranquility]
+  "a439c6525b": {"highlight": [{"name": "Rune essence", "ids": [1436, 7936]}, {"name": "Hammer", "ids": [2347]}, {"name": "Rune shards", "ids": [6466]}, {"name": "Pestle and mortar", "ids": [233]}, {"name": "Rune dust", "ids": [6467]}, {"name": "Plant cure", "ids": [6036]}]}
+  # Use Gold Cannonball on Dondakan (1,1,2) [Between a Rock]
+  "7a73fea12b": {"highlight": [{"name": "Gold cannonball", "ids": [4579]}]}
+  # Find 'Soul Journey' book & read it [Bear Your Soul]
+  "956fb789f6": {"highlight": [{"name": "The soul journey", "ids": [19637]}], "word": "Read"}
+  # Drink tea and make Guthix rest Use Bowl of hot water on Empty Cup  Any herb > Cup of hot water [One Small Favour]
+  "74721b4da2": {"highlight": [{"name": "Bowl of hot water", "ids": [4456]}, {"name": "Empty cup", "ids": [1980]}, {"name": "Cup of hot water", "ids": [4460]}, {"name": "Guam leaf", "ids": [249]}, {"name": "Marrentill", "ids": [251]}, {"name": "Harralander", "ids": [255]}], "word": "Use"}
+  # Talk to Pirate Jackie the Fruit to complete Karamja Easy Diary (Lamp on Herblore)
+  "26a8b99a23": {"highlight": [{"name": "Antique lamp (Karamja easy diary)", "ids": [11137]}], "usesUp": true}
+  # Drink the milk sample infront of Gillie Groats who will offer you a permit for dealing with the bull [The Ides of Milk]
+  "de25e56d9b": {"highlight": [{"name": "Milk sample", "ids": [33128, 33130]}]}
+  # Talk to Yanni to Complete One Small Favour [Lamps on Herblore]
+  "9d5e8c3092": {"highlight": [{"name": "Antique lamp (One Small Favour)", "ids": [4447]}], "usesUp": true}
+  # Light a fire & use Skewered Chompy on it by the tree with the arrow in [Recipe for Disaster]
+  "eb25fc96ef": {"highlight": [{"name": "Skewered chompy", "ids": [7230]}], "word": "Use"}
+  # Talk to Jarr to complete both Desert Easy & Medium diary (Lamps on Herblore)
+  "7b0250cd46": {"highlight": [{"name": "Antique lamp (easy diary)", "ids": [13145]}, {"name": "Antique lamp (medium diary)", "ids": [13146]}], "usesUp": true}
+  # Use a coin in his pot (2,3,2,2,1) [Ratcatchers]
+  "94fdb7f956": {"highlight": [{"name": "Coins", "ids": [995]}]}
+  # Talk to Toby and complete Varrock Medium Diary [Use lamps on Herblore]
+  "78ffa161a6": {"highlight": [{"name": "Antique lamp (medium diary)", "ids": [13146]}], "usesUp": true}
+  # Enter the Abyss [Eat a jangerberry for 1 prayer point to 1 tick flick melee prayer]
+  "9a246c5cb2": {"highlight": [{"name": "Jangerberries", "ids": [247]}]}
+  # Complete Falador Easy Diary [Lamp on Herblore]
+  "ce775cbcd8": {"highlight": [{"name": "Antique lamp (easy diary)", "ids": [13145]}], "usesUp": true}
+  # Complete Morytania Easy Diary [Lamp on Herblore]
+  "24e1b238e5": {"highlight": [{"name": "Antique lamp (easy diary)", "ids": [13145]}], "usesUp": true}
+  # Complete Lumbridge Easy Diary [Lamp on Herblore]
+  "e087004b89": {"highlight": [{"name": "Antique lamp (easy diary)", "ids": [13145]}], "usesUp": true}
+  # ALL LAMPS ON HERBLORE
+  "2c8fc9996c": {"highlight": [{"name": "Antique lamp (Legends' Quest)", "ids": [27543]}, {"name": "Antique lamp (easy diary)", "ids": [13145]}, {"name": "Antique lamp (medium diary)", "ids": [13146]}, {"name": "Antique lamp (hard diary)", "ids": [13147]}, {"name": "Antique lamp (elite diary)", "ids": [13148]}, {"name": "Antique lamp (Karamja diary)", "ids": [11137, 11139, 11141]}]}
+  # Use the truth serum on his mug [Hand in the Sand]
+  "22816fd9dc": {"highlight": [{"name": "Truth serum", "ids": [6952]}]}
+  # Activate Magic Orb
+  "10e96632b3": {"highlight": [{"name": "Magical orb", "ids": [6950]}], "word": "Activate"}
+  # Use all dyes on Empty Ogre Bellows & catch 4 coloured toads
+  "f7b962a71c": {"highlight": [{"name": "Empty ogre bellows", "ids": [2871]}, {"name": "Red dye", "ids": [1763]}, {"name": "Yellow dye", "ids": [1765]}, {"name": "Blue dye", "ids": [1767]}, {"name": "Green dye", "ids": [1771]}]}
+  # Use Creme Brule on Sir Amik Varze
+  "e5b39a57aa": {"highlight": [{"name": "Brulee supreme", "ids": [7476]}]}
+  # Lamp on Herblore
+  "886aea85bb": {"highlight": [{"name": "Antique lamp (medium diary)", "ids": [13146]}]}
+  # Collect Easy CA's from Ghommal. Lamp on herblore. Get a Dragon Defender at Warriors Guild, training on Defensive
+  "2cc4a7a436": {"highlight": [{"name": "Antique lamp (easy combat achievements)", "ids": [25920]}]}
+  # Light a fire on the Mayor’s Balcony [Desert Hard Diary]
+  "7d711a7cca": {"highlight": [{"name": "Tinderbox", "ids": [590]}], "word": "Use"}
+  # Blow the glass into the best option for XP until 80/85 Crafting.
+  "6c8d1e3bf9": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}], "word": "Use"}
+  # Cut the onyx
+  "8a9f27f955": {"highlight": [{"name": "Chisel", "ids": [1755]}, {"name": "Uncut onyx", "ids": [6571]}]}
+  # Complete Desert Hard Diary at Jarr (Lamp on Herblore)
+  "c6a73dd66a": {"highlight": [{"name": "Antique lamp (hard diary)", "ids": [13147]}], "usesUp": true}
+  # Talk to Tyss to complete Kourend Hard Diary (Lamp on Herblore)
+  "b644d4460b": {"highlight": [{"name": "Antique lamp (hard diary)", "ids": [13147]}], "usesUp": true}
+  # Head West and kill 1 Lizardman Shaman (Wear the Shayzien armour. You can just stand still by a wall if you want you only need 1 kill) [Kourend Hard Diary]
+  "4306189ad3": {"highlight": [{"name": "Shayzien gloves (5)", "ids": [13377]}, {"name": "Shayzien boots (5)", "ids": [13378]}, {"name": "Shayzien helm (5)", "ids": [13379]}, {"name": "Shayzien greaves (5)", "ids": [13380]}, {"name": "Shayzien body (5)", "ids": [13381]}]}
+  # Blow all the glass until whatever level you are after (I’d recommend 87 minimum for Zulrah or push 90 for Yama)
+  "85290c12b9": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}], "word": "Use"}

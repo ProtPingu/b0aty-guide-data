@@ -2,7 +2,8 @@
 # checked a second time. Ids are plain items; several ids are alternatives.
 #
 # take:     to withdraw. `count` only where the guide gives a number, `all` for
-#           "all" or "the rest", `noted`, `optional`
+#           "all" or "the rest", `noted`, `optional`. `why` marks one the guide leaves
+#           out although a step before the next bank cannot be done without it
 # open:     what the text leaves to the player ("Food", "Combat gear"). While there
 #           is any, nothing is called unneeded and the bank is not narrowed
 # loadout:  the list is the whole inventory, so the rest can be deposited
@@ -72,6 +73,7 @@ plans:
       - {name: "Spade", ids: [952]}
       - {name: "Feather", ids: [314]}
       - {name: "Mysterious orb", ids: [23069]}
+      - {name: "Ghostspeak amulet", ids: [552, 4250], why: "for the Restless Ghost"}
   # Bank at Draynor and deposit the Garlic & Cheese
   "9db23d849e":
     deposit: items
@@ -1293,6 +1295,7 @@ plans:
       - {name: "Axe", ids: [1351, 1349, 1353, 1361, 1355, 1357, 1359, 6739, 25378, 23279, 13241, 13242, 25066, 25371, 20011, 23673, 25110, 28196, 28199, 28202, 28205, 28208, 28211, 28214, 28217, 28220]}
       - {name: "Dragon bones", ids: [536], count: 4}
       - {name: "Pot", ids: [1931], count: 4}
+      - {name: "Ghostspeak amulet", ids: [552, 4250], why: "for Necrovarus and Velorina"}
   # Bank at Port Phasmatys and deposit all
   "ce5f98f9e4":
     deposit: all

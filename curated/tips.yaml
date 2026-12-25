@@ -17,6 +17,10 @@ tips:
   "27f443e14a": above
   # Safe spot everything over the closest Corpse.
   "4817f73fa7": above
+  # On Floor 3, Spider max is 7 so if you take 3 or more damage, drink a wine before going through the door to avoid being stacked. Take the east doors.
+  "3c394b81d3": above
+  # Catablepon Max is 9 so drink on any damage.
+  "0d2ffd5660": above
   # Quick escape on the door when fighting General Khazard
   "ac118f7d3b": above
   # (WARNING: RIGHT CLICK INVESTIGATE STAIRS AFTER OPENING DOOR WITH CODE KURT)

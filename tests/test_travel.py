@@ -76,13 +76,18 @@ def test_walking_steps_are_left_alone():
     a coordinate in open water. Those places are named in curated/crossings.yaml
     rather than inferred, because whether a place can be walked to is a fact
     about the map: Catherby, Ardougne and Rimmington are ship endpoints too.
+
+    Rides listed one by one in curated/landings.yaml were read by hand, such as
+    "via Veos", which names the captain and not the ship.
     """
+    named = yaml.safe_load(
+        (ROOT / "curated" / "landings.yaml").read_text(encoding="utf-8"))["steps"]
     crossings = yaml.safe_load(
         (ROOT / "curated" / "crossings.yaml").read_text(encoding="utf-8"))["crossings"]
     islands = tuple(place.lower() for place in crossings)
     for section in GUIDE["sections"]:
         for found in section["steps"]:
-            if not found.get("travel"):
+            if not found.get("travel") or "ride" in (named.get(found["id"]) or {}):
                 continue
             text = found["text"].lower()
             if any(word in text for word in (

@@ -9,6 +9,8 @@ steps:
   "9a570ec093": {"have": [{"name": "Jug of water", "ids": [1937]}, {"name": "Bowl of water", "ids": [1921]}]}
   # Complete 2nd Step of X Marks The Spot
   "09f979095a": {"var": {"kind": "varbit", "id": 8063, "value": 4}}
+  # Talk to Father Urhney in the lumbridge swamp for Ghost Speak Amulet. (2,1) Wield this.
+  "ce4913f789": {"var": {"kind": "varplayer", "id": 107, "value": 2}, "wear": [{"name": "Ghostspeak amulet", "ids": [552, 4250]}]}
   # Take Leather Gloves on the table inside his house & wield
   "9980900ea7": {"wear": [{"name": "Leather gloves", "ids": [1059]}]}
   # Take Leather Boots off the table & wield
@@ -24,7 +26,11 @@ steps:
   # Head west to the General store, Talk to Jennifer_(Shayzien) for Client of Kourend (3,2)
   "fbcec19516": {"talk": ["Jennifer"]}
   # On a non-PvP world, use the Soul Wars minigame teleport, take the Edgeville portal and head south-west to the Stronghold of Security. If the teleport 
-  "fc8df693ad": {"at": [[3081, 3421, 0, 10]]}
+  # Out of the portal is enough: the next step leads on to the Stronghold.
+  "fc8df693ad": {"at": [[3083, 3474, 0, 12], [3081, 3421, 0, 10]]}
+  # Complete 3 Floors of Stronghold of Security. Varbit SOS_EMOTE_IDEA: the third floor's reward is claimed.
+  # orHolding: standing in that zone with those things on you proves it as well.
+  "5405a57b1e": {"var": {"kind": "varbit", "id": 2311, "value": 1}, "orHolding": {"zone": [2111, 5248, 0, 2176, 5310, 0], "have": [{"name": "Coins", "ids": [995], "count": 10000}]}}
   # Once you have 10,000GP from Floor 3, leave via the ropes
   "b2738b149e": {"have": [{"name": "Coins", "ids": [995], "count": 10000}], "at": [[3081, 3421, 0, 8]]}
   # Head East and buy an Air Staff from Zaff. Equip it.
@@ -1566,3 +1572,7 @@ steps:
   "509219e1c2": {"talk": ["Silver Merchant"]}
   # Make 6x Bronze Wires [Creature of Fenkenstrain, Pirate RFD]
   "f8df2cedad": {"have": [{"name": "Bronze wire", "ids": [1794], "count": 6}]}
+  # Head North to the church then start Sheep Herder (1,1) Wear Plague outfit
+  "7b84101455": {"var": {"kind": "varplayer", "id": 60, "value": 2}, "wear": [{"name": "Plague jacket", "ids": [284]}, {"name": "Plague trousers", "ids": [285]}]}
+  # Use a games necklace to Games Room or Minigame Teleport
+  "0f30887b3b": {"at": [[2898, 3554, 0, 12]]}

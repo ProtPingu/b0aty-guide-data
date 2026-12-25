@@ -316,6 +316,9 @@ def main() -> int:
         if not point_ok(step["arrivesAt"]) or step["arrivesAt"] not in points:
             found.fail("a step that ticks on arriving has somewhere to arrive",
                        where(section, step))
+        if any(not point_ok(p) for p in step.get("arrivesAlso") or []):
+            found.fail("a step that ticks on arriving has somewhere to arrive",
+                       "a landing spot off the map: " + where(section, step))
 
     # --- things that will silently point at nothing ------------------------
     print("\nguidance")

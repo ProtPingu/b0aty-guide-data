@@ -928,8 +928,11 @@ steps:
   # What a step says to drop, ringed in the inventory while it is carried. Ids
   # checked by name against RuneLite's ItemID. "Food" is the fish, cake, stew and
   # wine this route eats. Left out on purpose, because the guide does not say
-  # which item: 4e73db2b56 (unneeded quest equipment), f161a44111 (whichever
-  # sword was identified) and acca8df03b (obsolete Shayzien sets).
+  # which item: 4e73db2b56 (unneeded quest equipment)
+  # and acca8df03b (obsolete Shayzien sets).
+  # Whatever Tindel Marchant made of the rusty sword. [wiki] Rusty sword, possible rewards
+  'f161a44111':
+    drops: [{name: "Bronze shortsword", ids: [1277]}, {name: "Iron shortsword", ids: [1279]}, {name: "Steel shortsword", ids: [1281]}, {name: "Black shortsword", ids: [1283]}, {name: "Mithril shortsword", ids: [1285]}, {name: "Bronze longsword", ids: [1291]}, {name: "Iron longsword", ids: [1293]}, {name: "Steel longsword", ids: [1295]}, {name: "Black longsword", ids: [1297]}, {name: "Mithril longsword", ids: [1299]}]
   'c5c5f87741':
     drops: [{name: "Poisoned Sheep feed", ids: [279]}, {name: "Plague jacket", ids: [284]}, {name: "Plague trousers", ids: [285]}, {name: "Cattleprod", ids: [278]}]
   'a1d7a37d6f':

@@ -1,0 +1,12 @@
+# What has to be on you at a step, where the guide had you bank it and never says to take it back.
+# Quest Helper lists the amulet for each of these; the guide's own withdraw lists do not.
+# wear: carrying it is not enough.
+steps:
+  # Search the Coffin, south-east in the graveyard. Talk to Restless Ghost (1)
+  "64c83f7e13": [{"name": "Ghostspeak amulet", "ids": [552, 4250], "wear": true}]
+  # Worship the Buckets and collect 20 Ecto tokens from the Ghost Disciples (Drop Empty Buckets+ Pots (Keep 2 Pots))
+  "6487442209": [{"name": "Ghostspeak amulet", "ids": [552, 4250], "wear": true}]
+  # Talk to Necrovarus
+  "12dcf63ace": [{"name": "Ghostspeak amulet", "ids": [552, 4250], "wear": true}]
+  # Go back into port phasmatys and Talk to Velorina again. (1) ...
+  "64ed9ae50c": [{"name": "Ghostspeak amulet", "ids": [552, 4250], "wear": true}]

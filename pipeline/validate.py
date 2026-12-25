@@ -27,6 +27,7 @@ INVENTORY_ACTION = {
         "kind": {"enum": ["interact", "recipe"]}, "highlightIds": ACTION_IDS,
         "source": {"type": "string", "minLength": 1},
         "count": {"type": "integer", "minimum": 1},
+        "word": {"type": "string", "minLength": 1},
         "consumed": {"type": "array", "minItems": 1, "items": ACTION_ITEM},
         "produced": ACTION_ITEM,
     },
@@ -63,7 +64,8 @@ ITEM_GOAL = {
 COUNTED_ITEM = {
     "type": "object", "required": ["name", "ids"], "additionalProperties": False,
     "properties": {**NAMED_ITEMS["items"]["properties"], "count": {"type": "integer", "minimum": 1},
-                   "all": {"const": True}, "noted": {"const": True}, "optional": {"const": True}},
+                   "all": {"const": True}, "noted": {"const": True}, "optional": {"const": True},
+                   "why": {"type": "string", "minLength": 1}},
     "not": {"required": ["count", "all"]},
 }
 
@@ -108,7 +110,39 @@ DONE_WHEN = {
                                "id": {"type": "integer", "minimum": 1},
                                "value": {"type": "integer", "minimum": 1}}},
         "house": {"const": True},
+        "orHolding": {"type": "object", "required": ["zone", "have"], "additionalProperties": False,
+                      "properties": {"zone": {"type": "array", "minItems": 6, "maxItems": 6,
+                                              "items": {"type": "integer", "minimum": 0}},
+                                     "have": {"type": "array", "minItems": 1, "items": COUNTED_ITEM}}},
     },
+}
+
+JOURNEY_PART = {
+    "kind": {"const": "object"}, "text": {"type": "string", "minLength": 1},
+    "dialogue": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "ids": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
+    "point": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "integer", "minimum": 0}},
+}
+ZONE = {"type": "array", "minItems": 6, "maxItems": 6, "items": {"type": "integer", "minimum": 0}}
+
+IN_ZONE = {"type": "object", "required": ["zone"], "additionalProperties": False,
+           "properties": {"zone": {"type": "array", "minItems": 1, "items": ZONE}}}
+
+# What to do next by where the player stands; see curated/journeys.yaml.
+JOURNEY = {
+    "type": "object", "required": ["kind", "text", "whenIn"], "additionalProperties": False,
+    "dependentRequired": {"ids": ["point"]},
+    "properties": {**JOURNEY_PART, "whenIn": {"type": "array", "minItems": 1, "items": {
+        "type": "object", "required": ["kind", "text", "ids", "point", "when"], "additionalProperties": False,
+        "properties": {**JOURNEY_PART, "when": {"oneOf": [IN_ZONE, {
+            "type": "object", "required": ["all"], "additionalProperties": False,
+            "properties": {"all": {"type": "array", "minItems": 2, "maxItems": 2, "prefixItems": [IN_ZONE, {
+                "type": "object", "required": ["var"], "additionalProperties": False,
+                "properties": {"var": {
+                    "type": "object", "required": ["kind", "id", "value", "op"], "additionalProperties": False,
+                    "properties": {"kind": {"const": "varbit"}, "op": {"const": "=="},
+                                   "id": {"type": "integer", "minimum": 1},
+                                   "value": {"type": "integer", "minimum": 0}}}}}]}}}]}}}}},
 }
 
 SETUP = {"type": "array", "minItems": 1, "items": {
@@ -189,8 +223,15 @@ SCHEMA = {
                                 "drops": NAMED_ITEMS,
                                 "pickUps": NAMED_ITEMS,
                                 "sells": NAMED_ITEMS,
+                                # A reward of this step, to be used before it is done.
+                                "usesUp": NAMED_ITEMS,
                                 "itemGoal": ITEM_GOAL,
                                 "bankPlan": BANK_PLAN,
+                                "bring": {"type": "array", "minItems": 1, "items": {
+                                    "type": "object", "required": ["name", "ids"], "additionalProperties": False,
+                                    "properties": {**NAMED_ITEMS["items"]["properties"], "wear": {"const": True}}}},
+                                "minigame": {"type": "string", "minLength": 1},
+                                "journey": JOURNEY,
                                 "setup": SETUP,
                                 "doneWhen": DONE_WHEN,
                                 # Key into the guide's agility courses.

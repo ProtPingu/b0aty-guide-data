@@ -1,0 +1,132 @@
+# Steps that are several journeys in one: what to do next, by where the player stands.
+#
+# text, ids, point: as long as none of `then` holds. Each part of `then` has the zone it is for,
+# [x, y, plane] of two corners, and the first that holds is shown.
+# dialogue: the choice to pick when the portal asks, in the game's words.
+# point: a tile the object itself stands on, never the one beside it that a transport table names:
+# the plugin marks only what is on that very tile.
+# Portals and where they lead are from shortest-path's teleportation_portals table (BSD-2, see
+# NOTICE.md); the ids agree with https://oldschool.runescape.wiki/w/Portal_(Isle_of_Souls).
+#
+# The Soul Wars lobby has a second copy, where the minigame teleport lands: the same rooms,
+# 192 tiles west and 3072 north.
+#
+# var: a varbit that has to hold as well as the zone. The four SOS_EMOTE_* varbits say which of
+# the Stronghold of Security's rewards are claimed.
+# Its chests, ladders, portals and start rooms are Quest Helper's StrongholdOfSecurity (BSD-2);
+# the ropes back up are shortest-path's transports table.
+#
+# answers: every right answer at the Stronghold's doors, in Quest Helper's words and in the
+# wiki's where the two differ. https://oldschool.runescape.wiki/w/Stronghold_of_Security#Doors
+# lists the 33 questions with all their options: none of these is a wrong option of any of them.
+# "never reused" and "Through account settings" are the wording the Stronghold of Security plugin has.
+answers: &answers
+  - "No."
+  - "Me."
+  - "Nobody."
+  - "Talk to any banker."
+  - "Nothing, it's a fake."
+  - "Delete it - it's a fake!"
+  - "Delete it - it is fake!"
+  - "Don't give them my password."
+  - "Report the player for phishing."
+  - "Use the Account Recovery system."
+  - "No way! I'm reporting you to Jagex!"
+  - "No, you should never buy an account."
+  - "Secure my device and reset my password."
+  - "Decline the offer and report that player."
+  - "The birthday of a famous person or event."
+  - "Only on the Old School RuneScape website."
+  - "Read the text and follow the advice given."
+  - "Virus scan my device then change my password."
+  - "Report the incident and do not click any links."
+  - "Don't share your information and report the player."
+  - "Set up two-factor authentication with my email provider."
+  - "No, you should never allow anyone to level your account."
+  - "No, you should never allow anyone to use your account."
+  - "Authenticator and two-step login on my registered email."
+  - "No way! You'll just take my gold for your own! Reported!"
+  - "Don't type in my password backwards and report the player."
+  - "Don't give them the information and send an 'Abuse report'."
+  - "Don't tell them anything and click the 'Report Abuse' button."
+  - "Politely tell them no and then use the 'Report Abuse' button."
+  - "Politely tell them no, then use the 'Report Abuse' button."
+  - "Don't give out your password to anyone. Not even close friends."
+  - "Do not visit the website and report the player who messaged you."
+  - "Report the stream as a scam. Real Jagex streams have a 'verified' mark."
+  - "Report the stream. Real Jagex streams have a 'varified' mark."
+  - "Report the stream. Real Jagex streams have a 'verified' mark."
+  - "Two-factor authentication on your account and your registered email."
+  - "Nope, you're tricking me into going somewhere dangerous."
+  - "It's never used on other websites or accounts."
+  - "It's never reused on other websites or accounts."
+  - "Through account settings on oldschool.runescape.com."
+parts:
+  souls: &souls {zone: [2090, 2750, 0, 2360, 3020, 3], ids: [40476], point: [2205, 2858, 0], text: "Click the Portal and choose Edgeville.", dialogue: ["Edgeville."]}
+  lobby: &lobby {zone: [1984, 5888, 0, 2047, 5951, 3], ids: [40476], point: [2013, 5930, 0], text: "Click the Portal and choose Edgeville.", dialogue: ["Edgeville."]}
+  ferox_castle_wars: &castle_wars {zone: [3110, 3600, 0, 3165, 3650, 3], ids: [30386], point: [3146, 3639, 0], text: "Enter the Castle Wars portal."}
+  war_portal: &war_portal {zone: [1855, 5239, 0, 1866, 5246, 0], ids: [20786], point: [1863, 5238, 0], dialogue: *answers, text: "Use the portal to skip to the end of this floor."}
+  war_portal_claimed: &war_portal_claimed {zone: [1855, 5239, 0, 1866, 5246, 0], var: {id: 2309, value: 1}, ids: [20786], point: [1863, 5238, 0], dialogue: *answers, text: "Use the portal to skip to the end of this floor."}
+  war_chest: &war_chest {zone: [1855, 5184, 0, 1920, 5248, 0], var: {id: 2309, value: 0}, ids: [20656], point: [1907, 5222, 0], dialogue: *answers, text: "Floor 1: go through the doors to the Gift of Peace and open it for 2,000 coins."}
+  war_down: &war_down {zone: [1855, 5184, 0, 1920, 5248, 0], ids: [20785], point: [1902, 5222, 0], dialogue: *answers, text: "Climb down the ladder to floor 2."}
+  famine_portal: &famine_portal {zone: [2040, 5240, 0, 2046, 5245, 0], ids: [19005], point: [2039, 5240, 0], dialogue: *answers, text: "Use the portal to skip to the end of this floor."}
+  famine_portal_claimed: &famine_portal_claimed {zone: [2040, 5240, 0, 2046, 5245, 0], var: {id: 2310, value: 1}, ids: [19005], point: [2039, 5240, 0], dialogue: *answers, text: "Use the portal to skip to the end of this floor."}
+  famine_chest: &famine_chest {zone: [1983, 5184, 0, 2048, 5248, 0], var: {id: 2310, value: 0}, ids: [19000], point: [2021, 5216, 0], dialogue: *answers, text: "Floor 2: go through the doors to the Grain of Plenty and search it for 3,000 coins."}
+  famine_down: &famine_down {zone: [1983, 5184, 0, 2048, 5248, 0], ids: [19004], point: [2026, 5218, 0], dialogue: *answers, text: "Climb down the ladder to floor 3."}
+  pest_portal: &pest_portal {zone: [2117, 5251, 0, 2133, 5258, 0], ids: [23707], point: [2120, 5258, 0], dialogue: *answers, text: "Use the portal to skip to the end of this floor."}
+  pest_chest: &pest_chest {zone: [2111, 5248, 0, 2176, 5310, 0], ids: [23709], point: [2144, 5280, 0], dialogue: *answers, text: "Floor 3: take the east doors and go round to the Box of Health. Open it for 5,000 coins."}
+  pest_down: &pest_down {zone: [2111, 5248, 0, 2176, 5310, 0], ids: [23706], point: [2148, 5284, 0], dialogue: *answers, text: "Climb down the dripping vine to floor 4."}
+steps:
+  # On a non-PvP world, use the Soul Wars minigame teleport, take the Edgeville portal and head south-west to the Stronghold of Security.
+  "fc8df693ad":
+    text: "Cast the Minigame Teleport and pick Soul Wars. If it is on cooldown, walk to the Stronghold of Security."
+    ids: [20790]
+    point: [3081, 3420, 0]
+    then:
+      - *souls
+      - *lobby
+      - {zone: [3040, 3405, 0, 3135, 3520, 0], ids: [20790], point: [3081, 3420, 0], text: "Walk to the Stronghold of Security, in the middle of Barbarian Village."}
+  # Leave portal to Edgeville
+  "2e2c15b67c": {text: "Click the Portal and choose Edgeville.", dialogue: ["Edgeville."], ids: [40476], point: [2205, 2858, 0], then: [*lobby]}
+  # Head to Edgeville by right clicking the Soul Wars portal
+  "2a2c65a9f6": {text: "Click the Portal and choose Edgeville.", dialogue: ["Edgeville."], ids: [40476], point: [2205, 2858, 0], then: [*lobby]}
+  # Take portal to Edgeville
+  "c27e9a6541": {text: "Click the Portal and choose Edgeville.", dialogue: ["Edgeville."], ids: [40476], point: [2205, 2858, 0], then: [*lobby]}
+  # Head to Edgeville (Minigames Teleport > Soul Wars or Fairy Ring > DKR)
+  "49efb2111d": {text: "Cast the Minigame Teleport and pick Soul Wars, or take a fairy ring to DKR.", then: [*souls, *lobby]}
+  # Minigame teleport to Soul Wars > Edgeville
+  "e094f34d34": {text: "Cast the Minigame Teleport and pick Soul Wars.", then: [*souls, *lobby]}
+  # Minigame teleport to Last Man Standing/Clan Wars. Recharge Run Energy in the Free to Play portal by entering and leaving.
+  "f3aaafeb65":
+    text: "Cast the Minigame Teleport and pick Last Man Standing."
+    then:
+      - {zone: [3110, 3600, 0, 3165, 3650, 3], ids: [26645], point: [3128, 3626, 0], text: "Enter the Free-for-all portal."}
+  # Return to Minigame teleport location and take the green portal east to Castle Wars
+  "3fff52c3f6":
+    text: "Enter the Castle Wars portal in Ferox Enclave."
+    ids: [30386]
+    point: [3146, 3639, 0]
+    then:
+      - {zone: [3265, 4737, 0, 3391, 4863, 3], ids: [26646], point: [3327, 4750, 0], text: "Leave through the portal."}
+  # Minigame Teleport to Last Man Standing -> Castle Wars portal
+  "1c519868ba": {text: "Cast the Minigame Teleport and pick Last Man Standing.", then: [*castle_wars]}
+  # Complete 3 Floors of Stronghold of Security. (Answer the questions or spam click doors)
+  "5405a57b1e":
+    text: "Climb down into the Stronghold of Security."
+    ids: [20790]
+    point: [3081, 3420, 0]
+    then: [*war_portal_claimed, *war_chest, *war_down, *famine_portal_claimed, *famine_chest, *famine_down, *pest_chest]
+  # Once you have 10,000GP from Floor 3, leave via the ropes
+  "b2738b149e":
+    text: "Take the 5,000 coins from the Box of Health on floor 3, then climb out by the ropes."
+    then:
+      - {zone: [2117, 5251, 0, 2133, 5258, 0], ids: [23705], point: [2123, 5251, 0], dialogue: *answers, text: "Climb up the dripping vine to floor 2."}
+      - {zone: [2111, 5248, 0, 2176, 5310, 0], ids: [23703], point: [2150, 5278, 0], dialogue: *answers, text: "Climb up the goo covered vine by the Box of Health."}
+      - {zone: [1983, 5184, 0, 2048, 5248, 0], ids: [19003], point: [2042, 5246, 0], dialogue: *answers, text: "Climb up the ladder to floor 1."}
+      - {zone: [1855, 5184, 0, 1920, 5248, 0], ids: [20784], point: [1859, 5244, 0], dialogue: *answers, text: "Climb up the ladder and out of the Stronghold."}
+  # Take the shortcuts through Stronghold of security to the 4th floor
+  "5636b97737":
+    text: "Climb down into the Stronghold of Security, in Barbarian Village."
+    ids: [20790]
+    point: [3081, 3420, 0]
+    then: [*war_portal, *war_down, *famine_portal, *famine_down, *pest_portal, *pest_down]

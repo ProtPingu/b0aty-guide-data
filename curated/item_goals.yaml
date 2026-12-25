@@ -1282,3 +1282,37 @@ goals:
   "ee16ae4463":
     have:
       - {name: "Egg", ids: [1944]}
+  # You will receive your X Marks the Spot Lamp, use on Herblore
+  # used or dropped
+  "706f604a29":
+    gone:
+      - {name: "Antique lamp", ids: [23072]}
+  # Lamp on Herblore
+  # used or dropped
+  "886aea85bb":
+    gone:
+      - {name: "Antique lamp (medium diary)", ids: [13146]}
+  # ALL LAMPS ON HERBLORE
+  # used or dropped
+  "2c8fc9996c":
+    gone:
+      - {name: "Antique lamp (Legends' Quest)", ids: [27543]}
+      - {name: "Antique lamp (easy diary)", ids: [13145]}
+      - {name: "Antique lamp (medium diary)", ids: [13146]}
+      - {name: "Antique lamp (hard diary)", ids: [13147]}
+      - {name: "Antique lamp (elite diary)", ids: [13148]}
+      - {name: "Antique lamp (Karamja diary)", ids: [11137, 11139, 11141]}
+  # Drop this sword
+  # used or dropped
+  "f161a44111":
+    gone:
+      - {name: "Bronze shortsword", ids: [1277]}
+      - {name: "Iron shortsword", ids: [1279]}
+      - {name: "Steel shortsword", ids: [1281]}
+      - {name: "Black shortsword", ids: [1283]}
+      - {name: "Mithril shortsword", ids: [1285]}
+      - {name: "Bronze longsword", ids: [1291]}
+      - {name: "Iron longsword", ids: [1293]}
+      - {name: "Steel longsword", ids: [1295]}
+      - {name: "Black longsword", ids: [1297]}
+      - {name: "Mithril longsword", ids: [1299]}

@@ -27,8 +27,8 @@ finishes:
   "ee16ae4463": {quests: [SHEEP_SHEARER]}
   # Also an outlaw to defeat.
   "c293f64c10": {quests: [THE_RESTLESS_GHOST], manual: true}
-  # Also four lamps to use.
-  "ad25a5c3c8": {quests: [MUDFOOTS_BIG_ADVENTURE], manual: true}
+  # Also four lamps to use: item_use.yaml holds it open until they are.
+  "ad25a5c3c8": {quests: [MUDFOOTS_BIG_ADVENTURE]}
   # Also equipment to drop.
   "4e73db2b56": {quests: [THE_BIRDS_AND_THE_WASPS], manual: true}
 # The guide's last mention of a quest that does not end it.

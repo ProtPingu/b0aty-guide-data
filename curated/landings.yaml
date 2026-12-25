@@ -1,0 +1,67 @@
+# HUMAN-EDITED. Where a journey really sets you down.
+# Scripts read this file and must never write to it.
+#
+# A travel step ticks within ten tiles of its arrival point, and that point was
+# the middle of the town. Ships, carpets and teleports mostly drop you somewhere
+# else: the boat to Port Piscarilius docks 61 tiles from the town centre, so the
+# step stayed open and the route led on past the next thing to do.
+#
+# Every tile is a landing in Skretzo's Shortest Path transport tables.
+
+# One step, one way there: this replaces the arrival point.
+#   ride: the boarding tile in build/transports.json. The landing comes from that
+#         route, and whoever runs it is ringed.
+#   at:   the landing itself, where nobody has to be clicked in the world.
+steps:
+  # Travel to Port Piscarilius via Veos
+  "12c39282b4": {ride: {kind: ships, from: [3055, 3245, 0], to: [1824, 3691, 0]}}
+  # Return to Ardougne via Captain Barnaby [Karamja Easy Diary]
+  "80c67dd81a": {ride: {kind: ships, from: [2772, 3234, 0], to: [2683, 3271, 0]}}
+  # Travel to Pollnivneach via Magic Carpet -- from Shantay Pass
+  "24be4c0b42": {ride: {kind: magic_carpets, from: [3311, 3109, 0], to: [3350, 3001, 0]}}
+  # Take the Carpet to Pollnivneach -- also from Shantay Pass, straight after Jarr.
+  # The name alone found the southern carpets, from Nardah and Sophanem.
+  "d3cac1e2cd": {ride: {kind: magic_carpets, from: [3311, 3109, 0], to: [3350, 3001, 0]}}
+  # Take the Magic carpet to the Ruins of Uzer
+  "2e81f6bc7e": {ride: {kind: magic_carpets, from: [3311, 3109, 0], to: [3467, 3110, 0]}}
+  # Head to Dragontooth Island [Morytania Medum Diary]
+  "bc187a51d1": {ride: {kind: boats, from: [3703, 3487, 0], to: [3792, 3560, 0]}}
+  # Return to Port Phasmatys -- from Dragontooth Island
+  "3108159234": {ride: {kind: boats, from: [3792, 3560, 0], to: [3703, 3487, 0]}}
+  # Teleport to Ardy / Ardounge: the spell lands in East Ardougne, not the wiki's midpoint
+  "f075f20b09": {at: [2662, 3305, 0]}
+  "6d7f56651e": {at: [2662, 3305, 0]}
+  # Head to Varlamore, by Regulus Cento's quetzal
+  "2fe97854d4": {at: [1700, 3141, 0]}
+  "7508bab217": {at: [1700, 3141, 0]}
+
+# Every other way into a place, by the name the step's destination has. Any one
+# of these counts as arriving, beside the point the step already had.
+places:
+  Aldarin: [[1389, 2901, 0], [1455, 2968, 0]]            # quetzal, charter ship
+  Ape Atoll: [[2797, 2798, 1]]                           # teleport spell
+  Barbarian Assault: [[2531, 3577, 0], [2543, 3569, 0]]  # minigame teleport, Barbarian Teleport
+  Barbarian Village: [[3109, 3415, 0]]                   # canoe
+  Brimhaven: [[2758, 3178, 0], [2760, 3238, 0]]          # house portal, charter ship
+  Catherby: [[2792, 3414, 0]]                            # charter ship
+  Edgeville: [[3081, 3475, 0], [3095, 3469, 0]]          # Soul Wars portal, respawn teleport
+  Entrana: [[2808, 3354, 0]]                             # balloon
+  Fossil Island: [[3763, 3869, 1]]                       # digsite pendant
+  Hunter Guild: [[1585, 3053, 0]]                        # quetzal
+  "Hunter's Guild": [[1585, 3053, 0]]                        # quetzal
+  Keldagrim: [[2909, 10174, 0], [2892, 10225, 0]]        # mine cart, Dwarven Boatman
+  Kourend: [[1629, 3673, 0]]                             # ring of returning
+  Kourend Castle: [[1641, 3673, 0]]                      # teleport spell
+  Kourend Woodland: [[1554, 3461, 0], [1572, 3466, 0]]   # Rada's blessing, minecart
+  Lumber Yard: [[3299, 3482, 0], [3302, 3487, 0]]         # balloon, teleport scroll
+  Lunar Isle: [[2113, 3915, 0], [2094, 3913, 0]]         # home teleport, teleport scroll
+  Mount Karuulm: [[1310, 3796, 0]]                       # Rada's blessing
+  Nardah: [[3401, 2918, 0]]                              # magic carpet
+  Port Sarim: [[3048, 3231, 1], [3038, 3192, 0], [3055, 3245, 0]]  # Entrana boat, charter ship, Veos
+  Priffdinas: [[3264, 6066, 0], [3274, 6123, 0]]         # teleport crystal, spirit tree; the guide's spelling
+  Quarry: [[3191, 2924, 0]]                              # Camulet
+  Quetzacalli Gorge: [[1510, 3222, 0]]                   # quetzal
+  Shantay Pass: [[3311, 3109, 0]]                        # magic carpet
+  Tal Teklan: [[1226, 3091, 0], [1257, 3126, 0]]         # quetzal, boat
+  Taverley: [[2941, 3420, 0]]                            # balloon
+  Yanille: [[2584, 3097, 0]]                             # Watchtower teleport set to Yanille
