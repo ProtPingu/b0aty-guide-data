@@ -1577,6 +1577,8 @@ steps:
   "7b84101455": {"var": {"kind": "varplayer", "id": 60, "value": 2}, "wear": [{"name": "Plague jacket", "ids": [284]}, {"name": "Plague trousers", "ids": [285]}]}
   # Use a games necklace to Games Room or Minigame Teleport
   "0f30887b3b": {"at": [[2898, 3554, 0, 12]]}
+  # Repeat until you have 1 Magic Logs [Mournings End Pt 1]
+  "b0376990ee": {"have": [{"name": "Magic logs", "ids": [1513]}]}
   # Open the crate
   "e07bea62a5": {"gone": [{"name": "Marlo's crate", "ids": [24940]}]}
   # Collect both buckets ... on drain outside then refill it: the drain is DemonSlayer's varbit 2568

@@ -9,7 +9,6 @@
 # items: things to pick up or have. widgets: buttons, by RuneLite's InterfaceID name.
 # worn: items to take off, marked in the worn equipment.
 # puzzle: one of the solvers in pipeline/quest_puzzles.py, which marks the next thing to click.
-# also: true to add to an instruction Quest Helper already marks, whose own marks stay.
 # text: words for an instruction that has none; its key is then "".
 # replace: true for an instruction whose marks came from another step in the build; they are dropped.
 # from: branches. The marks of its own first branch, for a line that is only the words around them.
@@ -164,6 +163,3 @@ marks:
     "Equip either a full set of elite black knight or the squall outfit.": {ring: {Wear: [29560, 29562, 29564, 29566, 29568, 29570]}}
     # Quest Helper's own fallback line, shown because its statue puzzle did not survive the build.
     "Broken step state.": {puzzle: dolmens, kind: npc, ids: [13575, 13576], ring: {Use: [2958]}, text: "Use the druid pouch on nearby druid spirits for herblore ingredients."}
-  # The guide only links a video for the safe spot. Tiles: the wiki's words, on the game's own map of the shed.
-  witchshouse:
-    "Kill all four forms of the Witch's experiment*": {also: true, puzzle: shed}

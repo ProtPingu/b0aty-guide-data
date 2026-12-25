@@ -18446,6 +18446,18 @@
       "pointSource": "wiki",
       "scattered": false
      },
+     "approach": {
+      "ids": [
+       16671
+      ],
+      "point": [
+       2898,
+       3428,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "talk": [
        "Sanfew"
@@ -19659,9 +19671,19 @@
       }
      ],
      "questHelper": "plaguecity",
-     "questStep": true,
-     "questDoneAt": 28,
-     "questPart": "PLAGUE_CITY",
+     "questStep": false,
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "have": [
        {
@@ -29506,6 +29528,18 @@
       "pointSource": "wiki",
       "scattered": false
      },
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "at": [
        [
@@ -29598,6 +29632,18 @@
       "pointSource": "wiki",
       "scattered": false
      },
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "at": [
        [
@@ -29658,7 +29704,19 @@
        "via": "alias"
       }
      ],
-     "questHelper": "mourningsendparti"
+     "questHelper": "mourningsendparti",
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     },
     {
      "id": "afab8d1a27",
@@ -29687,6 +29745,18 @@
       "pointSource": "wiki",
       "borrowedFromNext": true,
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      },
      "doneWhen": {
       "at": [
@@ -29730,6 +29800,18 @@
      "questStep": true,
      "questDoneAtPanel": 11,
      "questPart": "ALFRED_GRIMHANDS_BARCRAWL",
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "var": {
        "kind": "varplayer",
@@ -29764,6 +29846,18 @@
       "confidence": "linked",
       "pointSource": "wiki",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      },
      "doneWhen": {
       "at": [
@@ -30118,8 +30212,15 @@
       }
      ],
      "questHelper": "recipefordisasterstart",
-     "questStep": true,
-     "questPart": "RECIPE_FOR_DISASTER",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       946,
+       2102,
+       2108
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -30166,8 +30267,16 @@
       }
      ],
      "questHelper": "recipefordisasterstart",
-     "questStep": true,
-     "questPart": "RECIPE_FOR_DISASTER",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       2025,
+       2026,
+       2106,
+       9568
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -30222,7 +30331,19 @@
        "count": 3
       }
      ],
-     "acquires": true
+     "acquires": true,
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     },
     {
      "id": "3a05ee84c0",
@@ -32367,17 +32488,22 @@
      "kind": "step",
      "text": "Make 13 Molten Glass on Furnace West of Chapel [Observatory Quest]",
      "target": {
-      "name": "Molten Glass",
+      "name": "Furnace",
       "names": [
-       "Molten Glass"
+       "Furnace"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       1775
+       24009
       ],
-      "points": [],
-      "wikiPage": "Molten glass",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        2602,
+        3310,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -32389,9 +32515,14 @@
       }
      ],
      "questHelper": "observatoryquest",
-     "questStep": true,
-     "questDoneAt": 6,
-     "questPart": "OBSERVATORY_QUEST",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1781,
+       1783
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -35070,6 +35201,18 @@
         "count": 2
        }
       ]
+     },
+     "approach": {
+      "ids": [
+       16675
+      ],
+      "point": [
+       2389,
+       3512,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      }
     },
     {
@@ -43319,6 +43462,18 @@
        3
       ]
      ],
+     "approach": {
+      "ids": [
+       26106
+      ],
+      "point": [
+       2750,
+       3509,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "talk": [
        "Sir Lancelot"
@@ -43909,6 +44064,18 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       25938
+      ],
+      "point": [
+       2715,
+       3470,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      },
      "doneWhen": {
       "have": [
@@ -52769,7 +52936,19 @@
        "via": "alias"
       }
      ],
-     "questHelper": "theeyesofglouphrie"
+     "questHelper": "theeyesofglouphrie",
+     "approach": {
+      "ids": [
+       10771
+      ],
+      "point": [
+       3367,
+       3306,
+       0
+      ],
+      "constant": "STAIRS",
+      "source": "map"
+     }
     },
     {
      "id": "6c9258ed21",
@@ -56116,17 +56295,22 @@
      "kind": "step",
      "text": "Make Bronze Wire [Shilo Village](An Anvil is South East drop hammer)",
      "target": {
-      "name": "Bronze Wire",
+      "name": "Anvil",
       "names": [
-       "Bronze Wire"
+       "Anvil"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       1794
+       2097
       ],
-      "points": [],
-      "wikiPage": "Bronze wire",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        2790,
+        3101,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -56138,7 +56322,7 @@
       }
      ],
      "questHelper": "shilovillage",
-     "questStep": true,
+     "questStep": false,
      "drops": [
       {
        "name": "Hammer",
@@ -56147,8 +56331,13 @@
        ]
       }
      ],
-     "questDoneAt": 14,
-     "questPart": "SHILO_VILLAGE",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       2347,
+       2349
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -56979,6 +57168,18 @@
         ]
        }
       ]
+     },
+     "approach": {
+      "ids": [
+       16683
+      ],
+      "point": [
+       2871,
+       2971,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      }
     },
     {
@@ -58503,6 +58704,18 @@
        1
       ]
      ],
+     "approach": {
+      "ids": [
+       26106
+      ],
+      "point": [
+       2750,
+       3509,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "var": {
        "kind": "varplayer",
@@ -59884,6 +60097,18 @@
        11189,
        28820
       ]
+     },
+     "approach": {
+      "ids": [
+       11798
+      ],
+      "point": [
+       3266,
+       3452,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      },
      "doneWhen": {
       "gone": [
@@ -72428,17 +72653,32 @@
      "kind": "step",
      "text": "Make Iron Spit on Anvil upstairs before entering the workshop [Recipe for Disaster]",
      "target": {
-      "name": "Iron Spit",
+      "name": "Anvil",
       "names": [
-       "Iron Spit"
+       "Anvil"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       7225
+       2097
       ],
-      "points": [],
-      "wikiPage": "Iron spit",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        2712,
+        3495,
+        0
+       ],
+       [
+        2713,
+        3492,
+        0
+       ],
+       [
+        2714,
+        3495,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -72450,8 +72690,15 @@
       }
      ],
      "questHelper": "recipefordisasterstart",
-     "questStep": true,
-     "questPart": "RECIPE_FOR_DISASTER",
+     "questStep": false,
+     "questContext": "elementalworkshopi",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       2347,
+       2351
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -72479,9 +72726,34 @@
       }
      ],
      "questHelper": "elementalworkshopii",
-     "questStep": true,
-     "questDoneAt": 10,
-     "questPart": "ELEMENTAL_WORKSHOP_II",
+     "questStep": false,
+     "questContext": "elementalworkshopi",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       453,
+       2892
+      ]
+     },
+     "target": {
+      "name": "Furnace",
+      "names": [
+       "Furnace"
+      ],
+      "kind": "object",
+      "ids": [
+       3410
+      ],
+      "points": [
+       [
+        2726,
+        9875,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     },
      "doneWhen": {
       "have": [
        {
@@ -74029,7 +74301,19 @@
        ]
       }
      ],
-     "acquires": true
+     "acquires": true,
+     "approach": {
+      "ids": [
+       11797
+      ],
+      "point": [
+       3188,
+       3355,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     }
     },
     {
      "id": "e3dd540147",
@@ -79376,10 +79660,14 @@
       }
      ],
      "questHelper": "bonevoyage",
-     "questStep": true,
-     "questDoneAt": 35,
-     "questDoneAtPanel": 17,
-     "questPart": "BONE_VOYAGE",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       227,
+       251
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -79578,6 +79866,18 @@
        "ids": []
       }
      ],
+     "approach": {
+      "ids": [
+       30727
+      ],
+      "point": [
+       3767,
+       3866,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "at": [
        [
@@ -82759,7 +83059,6 @@
       "widget": 14286874
      },
      "questDoneAt": 10,
-     "questDoneAtPanel": 45,
      "questPart": "ELEMENTAL_WORKSHOP_II",
      "doneWhen": {
       "var": {
@@ -84025,17 +84324,22 @@
      "kind": "step",
      "text": "Make 2 Sapphire Amulets [Making History]",
      "target": {
-      "name": "Sapphire Amulets",
+      "name": "Furnace",
       "names": [
-       "Sapphire Amulets"
+       "Furnace"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       1694
+       16469
       ],
-      "points": [],
-      "wikiPage": "Sapphire amulet",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        3110,
+        3499,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -84047,9 +84351,15 @@
       }
      ],
      "questHelper": "makinghistory",
-     "questStep": true,
-     "questDoneAt": 1,
-     "questPart": "MAKING_HISTORY",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1595,
+       1607,
+       2357
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -86809,17 +87119,32 @@
      "kind": "step",
      "text": "Fish a few hundred Karambwanji [Kittens][Tai Bwo Wannai Trio]",
      "target": {
-      "name": "Karambwanji",
+      "name": "Karambwanji fishing spot",
       "names": [
-       "Karambwanji"
+       "Karambwanji fishing spot"
       ],
-      "kind": "item",
+      "kind": "npc",
       "ids": [
-       21394
+       4710
       ],
-      "points": [],
-      "wikiPage": "Karambwanji",
-      "confidence": "linked",
+      "points": [
+       [
+        2791,
+        3019,
+        0
+       ],
+       [
+        2801,
+        3010,
+        0
+       ],
+       [
+        2807,
+        3021,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -86834,10 +87159,13 @@
       }
      ],
      "questHelper": "taibwowannaitrio",
-     "questStep": true,
-     "questDoneAt": 3,
-     "questDoneAtPanel": 2,
-     "questPart": "TAI_BWO_WANNAI_TRIO",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       303
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -88948,7 +89276,19 @@
      "questHelper": "romeojuliet",
      "questStep": true,
      "questDoneAt": 20,
-     "questPart": "ROMEO__JULIET"
+     "questPart": "ROMEO__JULIET",
+     "approach": {
+      "ids": [
+       11797
+      ],
+      "point": [
+       3156,
+       3435,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     }
     },
     {
      "id": "40803d88d2",
@@ -94960,17 +95300,27 @@
      "kind": "step",
      "text": "Make an Unfired Bowl [Dragon Slayer]",
      "target": {
-      "name": "Unfired Bowl",
+      "name": "Potter's Wheel",
       "names": [
-       "Unfired Bowl"
+       "Potter's Wheel"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       1791
+       14887
       ],
-      "points": [],
-      "wikiPage": "Unfired bowl",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        3087,
+        3409,
+        0
+       ],
+       [
+        3087,
+        3410,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -94982,10 +95332,13 @@
       }
      ],
      "questHelper": "dragonslayeri",
-     "questStep": true,
-     "questDoneAt": 2,
-     "questDoneAtPanel": 2,
-     "questPart": "DRAGON_SLAYER_I",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       1761
+      ]
+     },
      "doneWhen": {
       "have": [
        {
@@ -97976,6 +98329,18 @@
      ],
      "questDoneAt": 2,
      "questPart": "DRAGON_SLAYER_I",
+     "approach": {
+      "ids": [
+       56230
+      ],
+      "point": [
+       3204,
+       3229,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "have": [
        {
@@ -98028,7 +98393,19 @@
      "questHelper": "theidesofmilk",
      "questStep": true,
      "questDoneAt": 12,
-     "questPart": "THE_IDES_OF_MILK"
+     "questPart": "THE_IDES_OF_MILK",
+     "approach": {
+      "ids": [
+       56230
+      ],
+      "point": [
+       3204,
+       3229,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     }
     },
     {
      "id": "8627df2643",
@@ -98699,7 +99076,19 @@
        "diary": true
       }
      ],
-     "questHelper": "familycrest"
+     "questHelper": "familycrest",
+     "approach": {
+      "ids": [
+       24070
+      ],
+      "point": [
+       2983,
+       3351,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     },
     {
      "id": "f5f6b9aca7",
@@ -110792,9 +111181,43 @@
       }
      ],
      "questHelper": "creatureoffenkenstrain",
-     "questStep": true,
-     "questDoneAt": 3,
-     "questPart": "CREATURE_OF_FENKENSTRAIN",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       2347,
+       2349
+      ]
+     },
+     "target": {
+      "name": "Anvil",
+      "names": [
+       "Anvil"
+      ],
+      "kind": "object",
+      "ids": [
+       2097
+      ],
+      "points": [
+       [
+        3188,
+        3421,
+        0
+       ],
+       [
+        3188,
+        3424,
+        0
+       ],
+       [
+        3188,
+        3426,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     },
      "doneWhen": {
       "have": [
        {
@@ -110858,7 +111281,7 @@
       }
      ],
      "questHelper": "theeyesofglouphrie",
-     "questStep": true,
+     "questStep": false,
      "inventoryAction": {
       "kind": "interact",
       "highlightIds": [
@@ -110866,8 +111289,6 @@
        1925
       ]
      },
-     "questDoneAt": 50,
-     "questPart": "THE_EYES_OF_GLOUPHRIE",
      "doneWhen": {
       "have": [
        {
@@ -113313,6 +113734,18 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       16646
+      ],
+      "point": [
+       3666,
+       3518,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      }
     },
     {
@@ -114529,7 +114962,7 @@
       ]
      ],
      "questDoneAt": 3,
-     "questDoneAtPanel": 28,
+     "questStartOnly": true,
      "questPart": "CREATURE_OF_FENKENSTRAIN",
      "doneWhen": {
       "talk": [
@@ -114581,6 +115014,18 @@
         ]
        }
       ]
+     },
+     "approach": {
+      "ids": [
+       5206
+      ],
+      "point": [
+       3559,
+       3551,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      }
     },
     {
@@ -114736,6 +115181,18 @@
       "wikiPage": "Old man",
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       16111
+      ],
+      "point": [
+       3613,
+       3543,
+       0
+      ],
+      "constant": "SHIPS_LADDER",
+      "source": "map"
      },
      "doneWhen": {
       "have": [
@@ -118336,6 +118793,18 @@
      "questDoneAt": 230,
      "questDoneAtPanel": 22,
      "questPart": "ANIMAL_MAGNETISM",
+     "approach": {
+      "ids": [
+       2641
+      ],
+      "point": [
+       3057,
+       3483,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "have": [
        {
@@ -118396,6 +118865,18 @@
         ]
        }
       ]
+     },
+     "approach": {
+      "ids": [
+       2641
+      ],
+      "point": [
+       3057,
+       3483,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      }
     },
     {
@@ -125136,7 +125617,19 @@
        "tag": "Falador Easy Diary",
        "diary": true
       }
-     ]
+     ],
+     "approach": {
+      "ids": [
+       9558
+      ],
+      "point": [
+       3010,
+       3184,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     },
     {
      "id": "4a8d87675c",
@@ -128844,8 +129337,7 @@
       }
      ],
      "questHelper": "recipefordisasterstart",
-     "questStep": true,
-     "questPart": "RECIPE_FOR_DISASTER",
+     "questStep": false,
      "inventoryAction": {
       "kind": "interact",
       "highlightIds": [
@@ -128891,11 +129383,33 @@
       }
      ],
      "questHelper": "familycrest",
-     "questStep": true,
+     "questStep": false,
      "collects": true,
-     "questDoneAt": 5,
-     "questDoneAtPanel": 5,
-     "questPart": "FAMILY_CREST",
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       359
+      ]
+     },
+     "target": {
+      "name": "Range",
+      "names": [
+       "Range"
+      ],
+      "kind": "object",
+      "ids": [
+       26181
+      ],
+      "points": [
+       [
+        2817,
+        3444,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     },
      "doneWhen": {
       "have": [
        {
@@ -132309,6 +132823,18 @@
       "highlightIds": [
        3103
       ]
+     },
+     "approach": {
+      "ids": [
+       15645
+      ],
+      "point": [
+       2914,
+       3539,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      },
      "doneWhen": {
       "have": [
@@ -145641,7 +146167,19 @@
      "questHelper": "taleoftherighteous",
      "questStep": true,
      "questDoneAt": 7,
-     "questPart": "TALE_OF_THE_RIGHTEOUS"
+     "questPart": "TALE_OF_THE_RIGHTEOUS",
+     "approach": {
+      "ids": [
+       42207
+      ],
+      "point": [
+       1481,
+       3633,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     },
     {
      "id": "bdf5929a72",
@@ -147977,6 +148515,18 @@
        11188,
        11189
       ]
+     },
+     "approach": {
+      "ids": [
+       11798
+      ],
+      "point": [
+       3266,
+       3452,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      },
      "doneWhen": {
       "talk": [
@@ -151011,17 +151561,37 @@
      "kind": "step",
      "text": "Get 45 Woodcutting on Oak Trees if not already. Cut 2 Maple Logs [Eyes of Glouphrie][Enakra's Lament]",
      "target": {
-      "name": "Maple Logs",
+      "name": "Maple tree",
       "names": [
-       "Maple Logs"
+       "Maple tree"
       ],
-      "kind": "item",
+      "kind": "object",
       "ids": [
-       1517
+       10832
       ],
-      "points": [],
-      "wikiPage": "Maple logs",
-      "confidence": "wiki-redirect",
+      "points": [
+       [
+        2721,
+        3501,
+        0
+       ],
+       [
+        2727,
+        3501,
+        0
+       ],
+       [
+        2730,
+        3501,
+        0
+       ],
+       [
+        2732,
+        3499,
+        0
+       ]
+      ],
+      "confidence": "manual",
       "scattered": false
      },
      "tags": [
@@ -151036,9 +151606,7 @@
       }
      ],
      "questHelper": "theeyesofglouphrie",
-     "questStep": true,
-     "questDoneAt": 50,
-     "questPart": "THE_EYES_OF_GLOUPHRIE",
+     "questStep": false,
      "doneWhen": {
       "have": [
        {
@@ -154560,15 +155128,13 @@
       }
      ],
      "questHelper": "deserttreasure",
-     "questStep": true,
+     "questStep": false,
      "dialogue": [
       [
        2,
        1
       ]
      ],
-     "questDoneAt": 8,
-     "questPart": "DESERT_TREASURE_I",
      "doneWhen": {
       "have": [
        {
@@ -156040,6 +156606,18 @@
       "confidence": "manual",
       "scattered": false
      },
+     "approach": {
+      "ids": [
+       16675
+      ],
+      "point": [
+       2505,
+       3848,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "var": {
        "kind": "varbit",
@@ -156092,6 +156670,18 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       16675
+      ],
+      "point": [
+       2505,
+       3848,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      },
      "tip": "above"
     },
@@ -177097,6 +177687,18 @@
      "questDoneAt": 60,
      "questDoneAtPanel": 6,
      "questPart": "ROMEO__JULIET",
+     "approach": {
+      "ids": [
+       11797
+      ],
+      "point": [
+       3156,
+       3435,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
+     },
      "doneWhen": {
       "var": {
        "kind": "varplayer",
@@ -187019,6 +187621,18 @@
        "ids": []
       }
      ],
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     },
      "doneWhen": {
       "talk": [
        "Daero"
@@ -187556,6 +188170,18 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       4458
+      ],
+      "point": [
+       2466,
+       3495,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
      },
      "doneWhen": {
       "var": {
@@ -188342,17 +188968,30 @@
       }
      ],
      "questHelper": "mourningsendparti",
-     "questStep": true,
-     "questStopItems": [
-      {
-       "name": "Magic logs",
-       "count": 1,
-       "ids": [
-        1513
-       ]
-      }
-     ],
-     "questPart": "MOURNINGS_END_PART_I"
+     "questStep": false,
+     "target": {
+      "name": "Dead Yommi",
+      "names": [
+       "Dead Yommi"
+      ],
+      "kind": "object",
+      "ids": [
+       2949
+      ],
+      "points": [],
+      "confidence": "manual",
+      "scattered": false
+     },
+     "doneWhen": {
+      "have": [
+       {
+        "name": "Magic logs",
+        "ids": [
+         1513
+        ]
+       }
+      ]
+     }
     },
     {
      "id": "7dbd6ab1a2",
@@ -195982,10 +196621,33 @@
       }
      ],
      "questHelper": "mourningsendparti",
-     "questStep": true,
-     "questDoneAt": 3,
-     "questDoneAtPanel": 6,
-     "questPart": "MOURNINGS_END_PART_I",
+     "questStep": false,
+     "inventoryAction": {
+      "kind": "interact",
+      "highlightIds": [
+       453,
+       3220
+      ]
+     },
+     "target": {
+      "name": "Fractionalising still",
+      "names": [
+       "Fractionalising still"
+      ],
+      "kind": "object",
+      "ids": [
+       4026
+      ],
+      "points": [
+       [
+        2927,
+        3212,
+        0
+       ]
+      ],
+      "confidence": "manual",
+      "scattered": false
+     },
      "doneWhen": {
       "have": [
        {
@@ -198403,9 +199065,7 @@
       }
      ],
      "questHelper": "mourningsendparti",
-     "questStep": true,
-     "questDoneAt": 3,
-     "questPart": "MOURNINGS_END_PART_I",
+     "questStep": false,
      "doneWhen": {
       "have": [
        {
@@ -243016,7 +243676,19 @@
        ]
       }
      ],
-     "acquires": true
+     "acquires": true,
+     "approach": {
+      "ids": [
+       24070
+      ],
+      "point": [
+       2983,
+       3351,
+       0
+      ],
+      "constant": "LADDER",
+      "source": "map"
+     }
     }
    ]
   },
@@ -243986,6 +244658,18 @@
       ],
       "confidence": "manual",
       "scattered": false
+     },
+     "approach": {
+      "ids": [
+       16646
+      ],
+      "point": [
+       3666,
+       3518,
+       0
+      ],
+      "constant": "STAIRCASE",
+      "source": "map"
      },
      "doneWhen": {
       "have": [
@@ -912595,324 +913279,6 @@
         3997,
         3998,
         3999
-       ],
-       "whenIn": [
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2936,
-          3459,
-          0
-         ],
-         "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3998,
-              3999
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3998,
-          3999
-         ],
-         "tiles": [
-          [
-           2936,
-           3459,
-           0
-          ]
-         ],
-         "tileSays": "Safe spot",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2936,
-          3465,
-          0
-         ],
-         "text": "It is in the corner. Attack it with magic or ranged from the marked tile, and stay there.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3466,
-               0,
-               2937,
-               3466,
-               0
-              ]
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2936,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "Safe spot",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3465,
-          0
-         ],
-         "text": "Wait under it until it steps north into the corner. If it steps another way, go back to the corner and start again.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           },
-           {
-            "zone": [
-             [
-              2937,
-              3465,
-              0,
-              2937,
-              3465,
-              0
-             ]
-            ]
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "3. Wait here",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3464,
-          0
-         ],
-         "text": "It is just south of you. Run past it to the marked tile.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           },
-           {
-            "zone": [
-             [
-              2937,
-              3466,
-              0,
-              2937,
-              3466,
-              0
-             ]
-            ]
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3464,
-           0
-          ]
-         ],
-         "tileSays": "2. Run here",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3465,
-          0
-         ],
-         "text": "Walk onto the tile it is standing on.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "3. Walk under it",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3466,
-          0
-         ],
-         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it with magic or ranged, first stand in the north-east corner until it is just south of you.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3466,
-           0
-          ]
-         ],
-         "tileSays": "1. Stand here",
-         "panel": 11
-        }
        ]
       },
       {
@@ -913552,324 +913918,6 @@
         3997,
         3998,
         3999
-       ],
-       "whenIn": [
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2936,
-          3459,
-          0
-         ],
-         "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3998,
-              3999
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3998,
-          3999
-         ],
-         "tiles": [
-          [
-           2936,
-           3459,
-           0
-          ]
-         ],
-         "tileSays": "Safe spot",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2936,
-          3465,
-          0
-         ],
-         "text": "It is in the corner. Attack it with magic or ranged from the marked tile, and stay there.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3466,
-               0,
-               2937,
-               3466,
-               0
-              ]
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2936,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "Safe spot",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3465,
-          0
-         ],
-         "text": "Wait under it until it steps north into the corner. If it steps another way, go back to the corner and start again.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           },
-           {
-            "zone": [
-             [
-              2937,
-              3465,
-              0,
-              2937,
-              3465,
-              0
-             ]
-            ]
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "3. Wait here",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3464,
-          0
-         ],
-         "text": "It is just south of you. Run past it to the marked tile.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           },
-           {
-            "zone": [
-             [
-              2937,
-              3466,
-              0,
-              2937,
-              3466,
-              0
-             ]
-            ]
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3464,
-           0
-          ]
-         ],
-         "tileSays": "2. Run here",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3465,
-          0
-         ],
-         "text": "Walk onto the tile it is standing on.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ],
-             "zone": [
-              [
-               2937,
-               3465,
-               0,
-               2937,
-               3465,
-               0
-              ]
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3465,
-           0
-          ]
-         ],
-         "tileSays": "3. Walk under it",
-         "panel": 11
-        },
-        {
-         "kind": "npc",
-         "constant": null,
-         "point": [
-          2937,
-          3466,
-          0
-         ],
-         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it with magic or ranged, first stand in the north-east corner until it is just south of you.",
-         "when": {
-          "all": [
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
-              3996,
-              3997
-             ]
-            }
-           }
-          ]
-         },
-         "ids": [
-          3996,
-          3997
-         ],
-         "tiles": [
-          [
-           2937,
-           3466,
-           0
-          ]
-         ],
-         "tileSays": "1. Stand here",
-         "panel": 11
-        }
        ]
       },
       {
@@ -933569,6 +933617,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "38e6520e1445727c",
- "generatedAt": "2026-12-25T06:07:07+00:00"
+ "contentHash": "bbce9b90404e3f07",
+ "generatedAt": "2026-12-25T06:44:19+00:00"
 }

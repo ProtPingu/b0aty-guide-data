@@ -139,7 +139,7 @@ def test_all_shipped_item_goals_are_exact_quest_helper_items():
     # 17 since the author resolved Prince Ali Rescue to the Key print, 2026-09-08.
     # 18 with the stake Dr Harlow hands over, 2026-12-25.
     # 20 with the curator's statuette and Necrovarus' robes, 2026-12-25.
-    assert count == 20
+    assert count == 19
 
 
 def test_author_confirmed_family_crest_means_two_ores_not_bars():

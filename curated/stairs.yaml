@@ -1,0 +1,84 @@
+# The way up to somebody on a first floor, where Quest Helper's data has none.
+#
+# HUMAN-EDITED. Scripts read this and never write to it.
+#
+# Traced on the game's own map on 2026-12-25: every tile that can be walked to from where the
+# person stands, the way down nearest to them among those, and what stands below it. The nearest
+# ladder on the ground is often another building's.
+steps:
+  # Talk with Sanfew upstairs.
+  "9455408cda": {ids: [16671], point: [2898, 3428, 0], constant: STAIRCASE, source: map}
+  # Trade Heckel Funch or Hudo and buy Dwellberries, 2x Bucket of Milk, 2x Chocolate Dust [Plague City]
+  "6a6c86ab84": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Trade Heckel Funch East of Blurberry
+  "0611da40f4": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Buy 5 Buckets of Milk & 3 Vodka from Heckel Funch
+  "ceb8104a4e": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Trade Hudo North
+  "0adc5aec10": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Trade Gnome Waiter
+  "7a52a75fba": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Buy Toad crunchies (Premade t'd crunch) [Mournings End Pt 1]
+  "2307ddc79b": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Head East
+  "afab8d1a27": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Talk to Blurberry and continue the Barcrawl
+  "a35ebde357": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # When you go talk to Anita, take 2 Swamp toads [Tai Bwo Wannai Trio]
+  "30f3fe36a6": {ids: [16675], point: [2389, 3512, 0], constant: STAIRCASE, source: map}
+  # Talk to Sir Lancelot (3)
+  "f49c794833": {ids: [26106], point: [2750, 3509, 0], constant: STAIRCASE, source: map}
+  # Spin 4 Flax on first trip. Keep the bowstrings
+  "b42a840eeb": {ids: [25938], point: [2715, 3470, 0], constant: LADDER, source: map}
+  # Buy a Mud Rune with your Pizazz points [Eyes of Glouphrie]
+  "bb75ad1be1": {ids: [10771], point: [3367, 3306, 0], constant: STAIRS, source: map}
+  # Buy 5,300 Feathers from the Shilo Village fishing shop. Go up the ladder and buy a ticket from Seravel (1)
+  "c2f0c7016e": {ids: [16683], point: [2871, 2971, 0], constant: LADDER, source: map}
+  # Talk to Merlin (1)
+  "2896e4d60f": {ids: [26106], point: [2750, 3509, 0], constant: STAIRCASE, source: map}
+  # Talk to Historian Minas to obtain 103 Kudos. Use lamps on Herblore
+  "29625e03a2": {ids: [11798], point: [3266, 3452, 0], constant: STAIRCASE, source: map}
+  # Talk to Historian in Museum to obtain 2x 1,000XP Lamps. Use both on Herblore. Clean herbs in bank for 25.
+  "31b65edb5d": {ids: [11798], point: [3266, 3452, 0], constant: STAIRCASE, source: map}
+  # Enter the Champions' Guild, head upstairs and buy a Rune Sword, Green D hide Chaps, Vambs & Coif from Scavvo
+  "1ce5934a8b": {ids: [11797], point: [3188, 3355, 0], constant: STAIRCASE, source: map}
+  # Use the Magic Mushtree from House on the Hill to get back to Mushroom Meadow.
+  "cf754c2010": {ids: [30727], point: [3767, 3866, 0], constant: LADDER, source: map}
+  # Talk to Juliet [Romeo & Juliet]
+  "e1e8e66a45": {ids: [11797], point: [3156, 3435, 0], constant: STAIRCASE, source: map}
+  # Talk to Juliet [Romeo & Juliet]
+  "afb7695ca4": {ids: [11797], point: [3156, 3435, 0], constant: STAIRCASE, source: map}
+  # Talk to Duke Horacio (1,1,1,2) [Dragon Slayer]
+  "c5651c2d6b": {ids: [56230], point: [3204, 3229, 0], constant: STAIRCASE, source: map}
+  # Talk to Duke Horacio [The Ides of Milk]
+  "60c96c85c3": {ids: [56230], point: [3204, 3229, 0], constant: STAIRCASE, source: map}
+  # Find out Family Crest by talking to Sir Renitee [Falador Easy Diary]
+  "720fdc669d": {ids: [24070], point: [2983, 3351, 0], constant: LADDER, source: map}
+  # Buy an Isafdor Painting from Ser Renitee
+  "ed93cffac9": {ids: [24070], point: [2983, 3351, 0], constant: LADDER, source: map}
+  # Create 9 bonemeal to collect 45 ectotokens
+  "86d9f5a11f": {ids: [16646], point: [3666, 3518, 0], constant: STAIRCASE, source: map}
+  # Crush the Silver Bar
+  "774c7db7cb": {ids: [16646], point: [3666, 3518, 0], constant: STAIRCASE, source: map}
+  # Get the Obsidian Star
+  "14a4021e4b": {ids: [5206], point: [3559, 3551, 0], constant: STAIRCASE, source: map}
+  # Return the toy ship to the son called Old Man in return for a key
+  "444d998c06": {ids: [16111], point: [3613, 3543, 0], constant: SHIPS_LADDER, source: map}
+  # Bless both Symbols at Monastery by talking to Brother Jered (1, 1) [Animal Magnetism]
+  "c9483be256": {ids: [2641], point: [3057, 3483, 0], constant: LADDER, source: map}
+  # Catch the Scorpion, it should be upstairs around the ladder [Scorpion Catcher] (Use the cage on the scorpion)
+  "39a1f3489a": {ids: [2641], point: [3057, 3483, 0], constant: LADDER, source: map}
+  # Talk to the Security Guard upstairs for a Security book [Falador Easy Diary]
+  "5a531ffc59": {ids: [9558], point: [3010, 3184, 0], constant: LADDER, source: map}
+  # When you receive the IOU from Harold make sure to read it
+  "2050a1e115": {ids: [15645], point: [2914, 3539, 0], constant: STAIRCASE, source: map}
+  # Talk to Lord Shiro Shayzien [Tale of the Righteous]
+  "477062d44d": {ids: [42207], point: [1481, 3633, 0], constant: LADDER, source: map}
+  # Set up Miscellania with the information below
+  "68db44a488": {ids: [16675], point: [2505, 3848, 0], constant: STAIRCASE, source: map}
+  # 10x Teak/Mahogany + 5 Maples for 1 day then 10x Teaks [70 Construction][50 Firemaking] 5x Herb [70 Herblore]
+  "b54196ee86": {ids: [16675], point: [2505, 3848, 0], constant: STAIRCASE, source: map}
+  # Use Experience on Strength & Stamina
+  "3059a391b6": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}
+  # Complete Gnome Cooking Tutorial
+  "da7670fffe": {ids: [4458], point: [2466, 3495, 0], constant: LADDER, source: map}

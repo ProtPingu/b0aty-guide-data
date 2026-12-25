@@ -1101,6 +1101,17 @@ RE_WORKING_A_QUEST = re.compile(
     r"\b(?:start|continue|complete|finish|talk\s+to)\b", re.I)
 
 
+def demote_supplies(doc: dict, curated: Path) -> int:
+    """The shopping and making the two rules around this one cannot tell from the quest."""
+    rows = load_yaml(curated / "quest_supplies.yaml")["steps"]
+    steps = {step["id"]: step for section in doc["sections"] for step in section["steps"]}
+    for step_id in rows:
+        if step_id not in steps:
+            raise SystemExit(f"quest_supplies.yaml: no step {step_id}")
+        steps[step_id]["merged"]["questStep"] = False
+    return len(rows)
+
+
 def demote_fetches_to_preparation(doc: dict) -> int:
     """A bracket on a fetch says what the item is for, not what you are doing.
 
@@ -1690,12 +1701,7 @@ def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
         if found:
             record["widgets"] = found
         if row.get("puzzle"):
-            solved = SOLVERS[row["puzzle"]]()
-            if row.get("also") and record.get("panel") is not None:
-                # Still the same part of the quest, which is how a guide step knows where it has got to.
-                for part in solved:
-                    part["panel"] = record["panel"]
-            record["whenIn"] = (record.get("whenIn") or []) + solved
+            record["whenIn"] = (record.get("whenIn") or []) + SOLVERS[row["puzzle"]]()
 
     def walk(record: dict, rows: dict, used: set) -> None:
         nonlocal count
@@ -1708,8 +1714,7 @@ def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
             for key in (*marks, "constant", "text", "panel"):
                 record.pop(key, None)
             record["constant"] = None
-        # `also` adds to what Quest Helper marks itself, which stays as it is.
-        if said in rows and (rows[said].get("also") or not any(record.get(m) for m in marks)):
+        if said in rows and not any(record.get(m) for m in marks):
             give(record, rows[said])
             used.add(said)
             count += 1
@@ -3091,6 +3096,7 @@ def main() -> int:
 
     before_starts = demote_before_starts(doc, quest_steps, quest_step_aliases)
     print(f"supplies before start {before_starts:3}")
+    print(f"supplies, by hand    {demote_supplies(doc, args.curated):5}  (quest helper stays shut for these)")
     inherited = carry_quest_into_substeps(doc)
     if inherited:
         print(f"quest carried down   {inherited:5}  (a sub-step of a step doing a quest)")
@@ -3156,6 +3162,7 @@ def main() -> int:
     print(f"  done by depositing {attach_bank_goals(doc, args.curated):5}")
     print(f"to wear              {attach_wear(doc, args.curated):5}  (off the withdraw list, onto the player)")
     print(f"items to use         {attach_item_use(doc, args.curated):5}  (every ingredient, and what it is used on)")
+    print(f"stairs to somebody   {attach_by_step(doc, args.curated, 'stairs.yaml', 'steps', 'approach'):5}  (traced on the map)")
     print(f"done when            {attach_by_step(doc, args.curated, 'done_when.yaml', 'steps', 'doneWhen'):5}"
           "  (arrived, talked, killed, made)")
     print(f"fairy ring codes     {attach_fairy_rings(doc, args.curated):5}")

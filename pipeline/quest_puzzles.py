@@ -182,39 +182,4 @@ def rum():
     return [frank, hide, home, crate, job]
 
 
-# Witch's House, the shed. From the wiki, on the tiles the game's map leaves open: the last two forms are
-# two tiles wide and the gap between the crate and the sacks is one. The first two are led into the corner,
-# where the smashed chair stops them reaching somebody diagonally from it, a move at a time.
-def tile(x, y):
-    return {"zone": [[x, y, 0, x, y, 0]]}
-
-
-def shed():
-    corner, south, past, safe = (2937, 3466), (2937, 3465), (2937, 3464), (2936, 3465)
-
-    def fight(ids, text, at, says, *when):
-        row = branch("npc", text, {"all": [{"here": {"kind": "npc", "ids": ids}}, *when]}, ids, [*at, 0])
-        row["tiles"], row["tileSays"] = [[*at, 0]], says
-        return row
-
-    small = [3996, 3997]
-
-    def on(at):
-        return {"here": {"kind": "npc", "ids": small, **tile(*at)}}
-
-    return [
-        fight([3998, 3999], "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from "
-              "the marked tile by the south wall. Do not take the ball yet.", (2936, 3459), "Safe spot"),
-        fight(small, "It is in the corner. Attack it with magic or ranged from the marked tile, and stay there.",
-              safe, "Safe spot", on(corner)),
-        fight(small, "Wait under it until it steps north into the corner. If it steps another way, go back to the "
-              "corner and start again.", south, "3. Wait here", on(south), tile(*south)),
-        fight(small, "It is just south of you. Run past it to the marked tile.", past, "2. Run here",
-              on(south), tile(*corner)),
-        fight(small, "Walk onto the tile it is standing on.", south, "3. Walk under it", on(south)),
-        fight(small, "Kill the Witch's experiment (levels 19 and 30). To safe spot it with magic or ranged, first stand "
-              "in the north-east corner until it is just south of you.", corner, "1. Stand here"),
-    ]
-
-
-SOLVERS = {"shed": shed, "rum": rum, "numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}
+SOLVERS = {"rum": rum, "numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}

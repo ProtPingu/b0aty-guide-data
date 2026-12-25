@@ -1,0 +1,52 @@
+# Shopping and making for a quest, which is not the quest itself yet.
+#
+# HUMAN-EDITED. Scripts read this and never write to it.
+#
+# The bracket names the quest the things are for, and most of these come before the guide has it
+# started. Taken as the quest, they opened Quest Helper on "Talk to Edmond" while the guide was
+# sending the player to Heckel Funch for the dwellberries. Quest Helper opens with the next step
+# that does the quest.
+#
+# Getting something only the quest gives, or a part of it with a place of its own (the gardener's
+# head, the mourner's outfit), is the quest and does not belong here.
+steps:
+  # Trade Heckel Funch or Hudo and buy Dwellberries, 2x Bucket of Milk, 2x Chocolate Dust [Plague City]
+  "6a6c86ab84": true
+  # Cut the orange and lemon into slices [Recipe for Disaster]
+  "bc3925ef6c": true
+  # Make a Fruit Blast by clicking cocktail shaker [Recipe for Disaster]
+  "6e723b0117": true
+  # Make 13 Molten Glass on Furnace West of Chapel [Observatory Quest]
+  "97141e9a21": true
+  # Make Bronze Wire [Shilo Village](An Anvil is South East drop hammer)
+  "ea1e2508e3": true
+  # Make Iron Spit on Anvil upstairs before entering the workshop [Recipe for Disaster]
+  "b686936248": true
+  # Make 2 extra Elemental Bars (3 Total) [Elemental Workshop II]
+  "4d73959a9c": true
+  # Make Marrentil Potion (unf) [Bone Voyage]
+  "b6677cdc5d": true
+  # Make 2 Sapphire Amulets [Making History]
+  "5316a55d54": true
+  # Fish a few hundred Karambwanji [Kittens][Tai Bwo Wannai Trio]
+  "7ce7a1c663": true
+  # Make an Unfired Bowl [Dragon Slayer]
+  "c0c6c69829": true
+  # Make 6x Bronze Wires [Creature of Fenkenstrain, Pirate RFD]
+  "f8df2cedad": true
+  # Use Knife on Tree for 2x Bucket of Sap [Eyes of Glouphrie][Ichthlarin’s Little Helper]
+  "1b4e264147": true
+  # Blow 2x Fishbowl [Kandarin Easy Diary][Recipe for Disaster]
+  "a4845a93b1": true
+  # Cook 1x Tuna [Family Crest Quest]
+  "482b78fcc1": true
+  # Get 45 Woodcutting on Oak Trees if not already. Cut 2 Maple Logs [Eyes of Glouphrie][Enakra's Lament]
+  "f28b238266": true
+  # Talk to Dunstan again (2,1) to create Spiked Boots [Desert Treasure]
+  "e369742f9a": true
+  # Repeat until you have 1 Magic Logs [Mournings End Pt 1]
+  "b0376990ee": true
+  # Make 2x Barrels of Naptha [Mournings End Pt 1]
+  "49fd7d410a": true
+  # Trade Oronwen 2x Red, Yellow, Blue, Green dye [Mournings End Pt 1]
+  "2111f18d93": true

@@ -50,8 +50,7 @@ def test_every_shipped_helper_and_diary_branch_survives_merge_and_emit():
     # and the bits of its instructions that were words alone; quest_marks.yaml, quest_puzzles.py.
     #
     # 15373 -> 15378: the rum of Pirate's Treasure, which only said to open the journal.
-    # 15378 -> 15390: the safe spots of the fight in the Witch's House shed, a move at a time, in both its steps.
-    assert result['instructions'] == 15390
+    assert result['instructions'] == 15378
 
 
 def test_inventory_detects_lost_nested_branches_not_just_total_counts():

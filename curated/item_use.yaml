@@ -512,3 +512,35 @@ steps:
   "d3375888c1": {"highlight": [{"name": "Achey tree logs", "ids": [2862]}, {"name": "Ogre arrow shaft", "ids": [2864]}, {"name": "Flighted ogre arrow", "ids": [2865]}, {"name": "Wolfbone arrowtips", "ids": [2861]}]}
   # Make sure your amulet of glory has 1 charge minimum
   "3606465ee4": {"highlight": [{"name": "Amulet of glory", "ids": [1706, 1708, 1710, 1712, 11976, 11978]}], "word": "Bring"}
+  # Supplies for a quest, whose own marker went with the quest (quest_supplies.yaml). Objects off the game's map; the
+  # karambwanji spot is the wiki's, the still and the workshop's furnace Quest Helper's.
+  # Cut the orange and lemon into slices [Recipe for Disaster]
+  "bc3925ef6c": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Orange", "ids": [2108]}, {"name": "Lemon", "ids": [2102]}]}
+  # Make a Fruit Blast by clicking cocktail shaker [Recipe for Disaster]
+  "6e723b0117": {"highlight": [{"name": "Cocktail shaker", "ids": [2025]}, {"name": "Mixed blast", "ids": [9568]}, {"name": "Cocktail glass", "ids": [2026]}, {"name": "Lemon slices", "ids": [2106]}]}
+  # Make 13 Molten Glass on Furnace West of Chapel [Observatory Quest]
+  "97141e9a21": {"highlight": [{"name": "Soda ash", "ids": [1781]}, {"name": "Bucket of sand", "ids": [1783]}], "on": {"name": "Furnace", "kind": "object", "ids": [24009], "points": [[2602, 3310, 0]]}}
+  # Make Bronze Wire [Shilo Village](An Anvil is South East drop hammer)
+  "ea1e2508e3": {"highlight": [{"name": "Bronze bar", "ids": [2349]}, {"name": "Hammer", "ids": [2347]}], "on": {"name": "Anvil", "kind": "object", "ids": [2097], "points": [[2790, 3101, 0]]}}
+  # Make Iron Spit on Anvil upstairs before entering the workshop [Recipe for Disaster]
+  "b686936248": {"highlight": [{"name": "Iron bar", "ids": [2351]}, {"name": "Hammer", "ids": [2347]}], "on": {"name": "Anvil", "kind": "object", "ids": [2097], "points": [[2712, 3495, 0], [2713, 3492, 0], [2714, 3495, 0]]}}
+  # Make 2 extra Elemental Bars (3 Total) [Elemental Workshop II]
+  "4d73959a9c": {"highlight": [{"name": "Elemental ore", "ids": [2892]}, {"name": "Coal", "ids": [453]}], "on": {"name": "Furnace", "kind": "object", "ids": [3410], "points": [[2726, 9875, 0]]}}
+  # Make Marrentil Potion (unf) [Bone Voyage]
+  "b6677cdc5d": {"highlight": [{"name": "Marrentill", "ids": [251]}, {"name": "Vial of water", "ids": [227]}]}
+  # Make 2 Sapphire Amulets [Making History]
+  "5316a55d54": {"highlight": [{"name": "Gold bar", "ids": [2357]}, {"name": "Sapphire", "ids": [1607]}, {"name": "Amulet mould", "ids": [1595]}], "on": {"name": "Furnace", "kind": "object", "ids": [16469], "points": [[3110, 3499, 0]]}}
+  # Fish a few hundred Karambwanji [Kittens][Tai Bwo Wannai Trio]
+  "7ce7a1c663": {"highlight": [{"name": "Small fishing net", "ids": [303]}], "on": {"name": "Karambwanji fishing spot", "kind": "npc", "ids": [4710], "points": [[2791, 3019, 0], [2801, 3010, 0], [2807, 3021, 0]]}}
+  # Make an Unfired Bowl [Dragon Slayer]
+  "c0c6c69829": {"highlight": [{"name": "Soft clay", "ids": [1761]}], "on": {"name": "Potter's Wheel", "kind": "object", "ids": [14887], "points": [[3087, 3409, 0], [3087, 3410, 0]]}}
+  # Make 6x Bronze Wires [Creature of Fenkenstrain, Pirate RFD]
+  "f8df2cedad": {"highlight": [{"name": "Bronze bar", "ids": [2349]}, {"name": "Hammer", "ids": [2347]}], "on": {"name": "Anvil", "kind": "object", "ids": [2097], "points": [[3188, 3421, 0], [3188, 3424, 0], [3188, 3426, 0]]}}
+  # Cook 1x Tuna [Family Crest Quest]
+  "482b78fcc1": {"highlight": [{"name": "Raw tuna", "ids": [359]}], "on": {"name": "Range", "kind": "object", "ids": [26181], "points": [[2817, 3444, 0]]}}
+  # Get 45 Woodcutting on Oak Trees if not already. Cut 2 Maple Logs [Eyes of Glouphrie][Enakra's Lament]
+  "f28b238266": {"on": {"name": "Maple tree", "kind": "object", "ids": [10832], "points": [[2721, 3501, 0], [2727, 3501, 0], [2730, 3501, 0], [2732, 3499, 0]]}}
+  # Repeat until you have 1 Magic Logs [Mournings End Pt 1]
+  "b0376990ee": {"on": {"name": "Dead Yommi", "kind": "object", "ids": [2949], "points": []}}
+  # Make 2x Barrels of Naptha [Mournings End Pt 1]
+  "49fd7d410a": {"highlight": [{"name": "Barrel of coal-tar", "ids": [3220]}, {"name": "Coal", "ids": [453]}], "on": {"name": "Fractionalising still", "kind": "object", "ids": [4026], "points": [[2927, 3212, 0]]}}

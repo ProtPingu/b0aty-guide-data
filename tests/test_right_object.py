@@ -44,36 +44,17 @@ def test_a_sailor_is_known_before_and_after_pandemonium():
     assert ids == {3648, 14984, 14985}
 
 
-def test_each_form_in_the_witchs_shed_has_its_safe_spot():
+def test_the_witchs_shed_says_nothing_about_where_to_stand():
+    # Jagex's rules for third party clients: nothing may point out where to stand in a fight.
+    def tiles(x):
+        if isinstance(x, list):
+            return any(map(tiles, x))
+        return isinstance(x, dict) and (bool(x.get("tiles") or x.get("tileSays")) or any(map(tiles, x.values())))
+
     fights = [b for step in GUIDE["questHelpers"]["witchshouse"]["steps"].values()
               for b in step.get("whenIn", []) if b.get("ids") == [3996, 3997, 3998, 3999]]
     assert len(fights) == 2
-    small, big, corner, south = 3996, 3998, (2937, 3466), (2937, 3465)
-
-    def holds(when, form, it, you):
-        if "all" in when:
-            return all(holds(part, form, it, you) for part in when["all"])
-        if "here" in when:
-            return form in when["here"]["ids"] and inside(when["here"].get("zone"), it)
-        return inside(when["zone"], you)
-
-    def inside(zone, at):
-        return not zone or any(b[0] <= at[0] <= b[3] and b[1] <= at[1] <= b[4] for b in zone)
-
-    for fight in fights:
-        assert {b["panel"] for b in fight["whenIn"]} == {fight["panel"]}
-
-        def shown(form, it, you):
-            return next(b["tiles"][0][:2] for b in fight["whenIn"] if holds(b["when"], form, it, you))
-        assert shown(small, (2935, 3463), (2935, 3461)) == [2937, 3466]    # to the corner
-        assert shown(small, (2936, 3465), corner) == [2937, 3466]          # not there yet: stay
-        assert shown(small, south, corner) == [2937, 3464]                 # run past it
-        assert shown(small, south, (2937, 3464)) == [2937, 3465]           # onto its tile
-        assert shown(small, south, south) == [2937, 3465]                  # and wait
-        assert shown(small, (2936, 3465), south) == [2937, 3466]           # it stepped the wrong way
-        assert shown(small, corner, south) == [2936, 3465]                 # in the corner: one tile west
-        assert shown(small, corner, (2936, 3465)) == [2936, 3465]
-        assert shown(big, (2935, 3462), (2936, 3465)) == [2936, 3459]
+    assert not tiles(fights)
 
 
 def test_the_rum_is_carried_through_step_by_step():
