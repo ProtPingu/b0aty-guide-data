@@ -790,11 +790,6 @@ goals:
   # deposit all, nothing after
   "ce5f98f9e4":
     empty: true
-  # Talk to Necrovarus Take the key he drops & open the door upstairs for his robes
-  # robes are behind the door the key opens
-  "874cd6b5f1":
-    have:
-      - {name: "Mystical robes", ids: [4247]}
   # Withdraw: Coins, Remaining Dragon Bones, Pots, Ectophial, Ghostspeak Amulet
   # all pinned; unstated amounts accepted once bank is closed
   "bbb6983c02":

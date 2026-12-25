@@ -72,6 +72,37 @@ steps:
         - {var: {kind: varbit, id: 2234, value: 6}}
         - {var: {kind: varbit, id: 2232, value: 6}}
         - {var: {kind: varbit, id: 2231, value: 6}}
+  # "Talk to Old Man Yarlo, then destroy all the furniture". DaddysHome 1 -> talk,
+  # 2 -> removeItems, a branch for each piece; the main value waits for the talk after it.
+  711ae4d841:
+    questHelper: daddyshome
+    questStep: true
+    questFollow: true
+    questStopCondition:
+      all:
+        - {var: {kind: varbit, id: 10563, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10564, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10565, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10566, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10567, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10568, value: 2, op: ">="}}
+        - {var: {kind: varbit, id: 10569, value: 2, op: ">="}}
+  # "Talk to Curator Haig Halen, pickpocket him and open the display case".
+  # TheGolem: talkToCurator, pickpocketCurator, goUpInMuseum, openCabinet.
+  61f682ce39:
+    questHelper: thegolem
+    questStep: true
+    questFollow: true
+    questStopItems:
+      - {name: Statuette, count: 1, ids: [4618]}
+  # "Talk to Necrovarus Take the key he drops & open the door upstairs for his robes".
+  # GhostsAhoy: talkToNecrovarus, pickUpKey, goUpstairs, openDoor, searchCoffin.
+  874cd6b5f1:
+    questHelper: ghostsahoy
+    questStep: true
+    questFollow: true
+    questStopItems:
+      - {name: Mystical robes, count: 1, ids: [4247]}
   # DwarfCannon.loadSteps: 9 -> talkToNulodion at Ice Mountain.
   fe0dcd380a:
     questStopValue: 9
@@ -480,7 +511,7 @@ steps:
     approach: {ids: [882, 881], point: [3237, 3458, 0], constant: MANHOLEOPEN, source: quest-helper/demonslayer}
   # [wiki] Orlando Smith; [qh] VM_BASEMENT_WALL_STAIRS_DOWN
   b721b17da2:
-    # His basement is off the map, so the route is the stairs and he is outlined on arrival.
+    # His basement is off the map, so the place is the stairs. Once down, journeys.yaml leads on.
     target: {name: "Orlando Smith", names: ["Orlando Smith"], kind: npc, ids: [6001], points: [], wikiPage: "Orlando Smith", confidence: manual, scattered: false}
     destination: {name: "Varrock Museum stairs", points: [[3256, 3452, 0]], source: manual}
   # Old Man Yarlo's house. [spawn] Varrock - Old Man Yarlo's house
@@ -931,6 +962,7 @@ steps:
   64c83f7e13:
     questHelper: therestlessghost
     questStep: true
+    questFollow: true
     questStopValue: 3
     target: {name: Coffin, names: [Coffin], kind: object, ids: [2145, 15061], points: [[3250, 3193, 0]], confidence: manual, scattered: false}
 
@@ -1102,8 +1134,7 @@ steps:
   2e83d09181:
     target: {name: "Zombie", names: ["Zombie"], kind: npc, ids: [8068], points: [[1491, 9949, 3]], wikiPage: "Zombie (Shayzien Crypts)", confidence: manual, scattered: false}
   # A guard in Civitas illa Fortis, by name; the recorded one stands in Falador.
-  3d20324967:
-    target: {name: "Guard", names: ["Guard"], kind: npc, ids: [], points: [], confidence: manual, scattered: false}
+  "3d20324967": {"target": {"name": "Guard", "names": ["Guard"], "kind": "npc", "ids": [13100, 13101, 13102, 13103, 13104, 13105, 13106, 13107, 13108, 13109], "points": [[1682, 3134, 0], [1675, 3138, 0], [1686, 3140, 0], [1683, 3114, 0], [1712, 3138, 0], [1711, 3140, 0]], "confidence": "manual", "scattered": false}}
   # diary 1181:2, the Abandoned Mine. Was the Pirates' Hideout, level 53 Wilderness.
   eb23df1b8b:
     target: {name: "Mithril rocks", names: ["Mithril rocks"], kind: object, ids: [20419, 11372, 11373], points: [[2806, 4439, 0]], wikiPage: "Mithril rocks", confidence: manual, scattered: false}
@@ -1179,13 +1210,13 @@ steps:
     target: {name: "Guild Hunter Fox", names: ["Guild Hunter Fox"], kind: npc, ids: [12932], points: [[1623, 2982, 0]], confidence: manual, scattered: false}
   # Not things standing anywhere: a skill, a style, a mode, a word. Null removes them.
   9f351f5a5a: {target: null}
-  e4cb5d6ffb: {target: null}
+  "e4cb5d6ffb": {"target": {"name": "Irena", "names": ["Irena"], "kind": "npc", "ids": [4640, 4641], "points": [[3303, 3112, 0]], "confidence": "manual", "scattered": false}}
   b98bb4235b: {target: null}
   72399c1e0a: {target: null}
-  c5f35ae711: {target: null}
+  "c5f35ae711": {"target": {"name": "Ali Morrisane", "names": ["Ali Morrisane"], "kind": "npc", "ids": [3533], "points": [[3304, 3211, 0]], "confidence": "manual", "scattered": false}}
   84b8c6176d: {target: null}
-  406a12aea2: {target: null}
-  966bed2ea1: {target: null}
+  "406a12aea2": {"target": null, "destination": {"name": "Melee brothers' mounds", "points": [[3575, 3298, 0], [3577, 3283, 0], [3553, 3283, 0], [3557, 3298, 0]], "source": "manual"}}
+  "966bed2ea1": {"target": {"name": "Aquarium", "names": ["Aquarium"], "kind": "object", "ids": [10091], "points": [[2831, 3443, 0], [2831, 3445, 0]], "confidence": "manual", "scattered": false}}
   73751b6bd2: {target: null}
   57a1db2f90: {target: null}
   9cc328e867: {target: null}
@@ -1481,7 +1512,8 @@ steps:
   # Talk to Old Man Yarlo to continue Daddy's Home (2) -- the house is cleared; rebuilding is next
   "8023aa5c89": {questStopValue: 5}
   # Return to Old Man Yarlo & continue Daddy's Home -- the house is done; Marlo is next
-  "20b58298e1": {questStopValue: 10}
+  # He is only the end of it: DaddysHome 5 has a branch for each piece to build before he is spoken to.
+  "20b58298e1": {questStopValue: 10, questFollow: true}
   # WALK South to Thurgo and continue Knights Sword (2,1)  (you want run energy for next step) -- Thurgo has asked for a picture; the Squire is next
   "f7c99c56f7": {questStopValue: 4}
   # Talk to Hazelmere to continue Grand Tree -- Hazelmere is done; King Narnode is next
@@ -2012,3 +2044,106 @@ steps:
   "14b035aea8": {"target": {"name": "Wall of flame", "names": ["Wall of flame"], "kind": "object", "ids": [4765, 4766], "points": [[2810, 9209, 0]], "confidence": "manual", "scattered": false}}
   # As we have no good way to cure venom right now we will use the ‘Cure Me’ Lunar spell. Using this we want to camp only range (which is very effective) 
   "eb8b47969e": {"target": {"name": "Sacrificial boat", "names": ["Sacrificial boat"], "kind": "object", "ids": [10068, 46241, 46242], "points": [[2215, 3057, 0]], "confidence": "manual", "scattered": false}}
+  # Steps that showed nothing at all, 2026-12-25: wiki spawn tables, RuneLite ids and the game's own map.
+  # Bank at Ardy South bank for more wines when needed. Keep health low to take less damage
+  "1b63ba2302": {"destination": {"name": "Ardougne South bank", "points": [[2655, 3283, 0]], "source": "manual"}, "banking": true, "target": null}
+  # Grab mourner letter from the bank if you banked it
+  "c6ba4dd788": {"destination": {"name": "Lletya bank", "points": [[2353, 3163, 0]], "source": "manual"}, "banking": true}
+  # Withdraw remainder of cash from Blast Furnace
+  "29ed34a226": {"target": {"name": "Coffer", "names": ["Coffer"], "kind": "object", "ids": [29328, 29329, 29330], "points": [[1946, 4957, 0]], "confidence": "manual", "scattered": false}}
+  # Withdraw 1 Empty Bucket
+  "dc34dfdc3a": {"target": {"name": "Tool Leprechaun", "names": ["Tool Leprechaun"], "kind": "npc", "ids": [0, 12109], "points": [[2815, 3466, 0]], "confidence": "manual", "scattered": false}}
+  # Make a Workshop
+  "b904cfa14c": {"target": {"name": "Door hotspot", "names": ["Door hotspot"], "kind": "object", "ids": [15305, 15306, 15307, 15308, 15309, 15310, 15311, 15312, 15313, 15314, 15315, 15316, 15317, 15318, 15319, 15320, 15321, 15322, 27068, 27069, 37436, 37437, 37617, 37618, 40768, 40769, 56143, 56144, 56145, 56146], "points": [], "confidence": "manual", "scattered": false}}
+  # Build Clockmaker's Bench 1 (Crafting table 1)
+  "77585cd532": {"target": {"name": "Clockmaking space", "names": ["Clockmaking space"], "kind": "object", "ids": [15441], "points": [], "confidence": "manual", "scattered": false}}
+  # Upgrade to 2
+  "512c4da0a5": {"target": {"name": "Clockmaker's bench", "names": ["Clockmaker's bench"], "kind": "object", "ids": [6796], "points": [], "confidence": "manual", "scattered": false}}
+  # Build a Marble portal nexus. Upgrade it to Gilded portal nexus
+  "6bd086d23b": {"target": {"name": "Portal Nexus", "names": ["Portal Nexus", "Portal Nexus space"], "kind": "object", "ids": [33346, 33408], "points": [], "confidence": "manual", "scattered": false}}
+  # It is your choice what teleports to put in this. I personally had Kourend Castle & Lunar Isle as musts, and the rest were the stan
+  "a572c3d9d0": {"target": {"name": "Portal Nexus", "names": ["Portal Nexus"], "kind": "object", "ids": [33408, 33409, 33410], "points": [], "confidence": "manual", "scattered": false}}
+  # Build a Mahogany EAGLE Lecturn in the Study
+  "540e400d02": {"target": {"name": "Lectern space", "names": ["Lectern space"], "kind": "object", "ids": [15420], "points": [], "confidence": "manual", "scattered": false}}
+  # Build a Basic Jewellery Box in the Achievement Gallery
+  "6eefb7e517": {"target": {"name": "Jewellery box space", "names": ["Jewellery box space"], "kind": "object", "ids": [29142], "points": [], "confidence": "manual", "scattered": false}}
+  # Build a Dark Altar in the Achievement Gallery
+  "0863e01919": {"target": {"name": "Altar space", "names": ["Altar space"], "kind": "object", "ids": [29140], "points": [], "confidence": "manual", "scattered": false}}
+  # When you get a +5 boost (88), pick up your cat and teleport to POH and make the Occult Altar in the Achievement Gallery
+  "408c05dc4e": {"target": {"name": "Altar space", "names": ["Altar space"], "kind": "object", "ids": [29140, 29147, 29148, 29149], "points": [], "confidence": "manual", "scattered": false}}
+  # Make a Restoration Pool then upgrade it to a Revitalisation Pool
+  "87a3edc03f": {"target": {"name": "Pool space", "names": ["Pool space"], "kind": "object", "ids": [29122, 29237], "points": [], "confidence": "manual", "scattered": false}}
+  # Upgrade your pool to a Fancy Rejuvination Pool. (You need 82 Herblore so it will take a while)
+  "7df3c8d301": {"target": {"name": "Pool", "names": ["Pool"], "kind": "object", "ids": [29238, 29239], "points": [], "confidence": "manual", "scattered": false}}
+  # Kill 1 of each Elemental [Kandarian Easy Diary]
+  "34d4664e0d": {"target": {"name": "Elementals", "names": ["Fire elemental", "Earth elemental", "Air elemental", "Water elemental"], "kind": "npc", "ids": [1365, 1366, 1367, 1369, 1370], "points": [[2719, 9877, 0]], "confidence": "manual", "scattered": false}}
+  # When you climb down the rope at Crandor, climb up again [Karamja Medium Diary]
+  "88f79233ea": {"target": {"name": "Climbing rope", "names": ["Climbing rope"], "kind": "object", "ids": [25213], "points": [[2833, 9657, 0]], "confidence": "manual", "scattered": false}}
+  # Take the Balloon back to Entrana then back to Castle Wars [Ardougne Medium Diary]
+  "9be6095e78": {"target": {"name": "Balloon basket", "names": ["Basket"], "kind": "object", "ids": [19137, 19133], "points": [[2461, 3109, 0], [2806, 3355, 0]], "confidence": "manual", "scattered": false}}
+  # Nature Talisman: South-West of Abyss Leeches in safespot (teleport out if you don't spawn West or South-West)
+  "60afbe8efe": {"target": {"name": "Abyssal leech", "names": ["Abyssal leech"], "kind": "npc", "ids": [2584], "points": [], "confidence": "manual", "scattered": false}}
+  # BIS, AIR (the others are passive)
+  "0522f98c2b": {"destination": {"name": "Fairy rings BIS and AIR", "points": [[2635, 3266, 0], [2700, 3247, 0]], "source": "manual"}}
+  # Greater demon 2 points
+  "1a2fcb3d02": {"target": {"name": "Greater demon", "names": ["Greater demon"], "kind": "npc", "ids": [2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 7244, 7245, 7246], "points": [[1686, 10097, 0], [1691, 10096, 0], [1695, 10099, 0]], "confidence": "manual", "scattered": false}}
+  # Fire Giant 1 point
+  "9935893b36": {"target": {"name": "Fire giant", "names": ["Fire giant"], "kind": "npc", "ids": [7251, 7252], "points": [[1622, 10057, 0], [1624, 10048, 0], [1629, 10056, 0], [1632, 10054, 0]], "confidence": "manual", "scattered": false}}
+  # Hellhound 1 point
+  "bdda122d7d": {"target": {"name": "Hellhound", "names": ["Hellhound"], "kind": "npc", "ids": [104, 105, 7256], "points": [[1639, 10060, 0], [1639, 10063, 0], [1642, 10068, 0], [1643, 10063, 0]], "confidence": "manual", "scattered": false}}
+  # Black Dragon 1 point
+  "4332697d4e": {"target": {"name": "Black dragon", "names": ["Black dragon"], "kind": "npc", "ids": [252, 253, 254, 255, 256, 257, 258, 259], "points": [[2829, 9826, 0], [2835, 9824, 0]], "confidence": "manual", "scattered": false}}
+  # Brutus 3 points
+  "2b816ecee6": {"target": {"name": "Brutus", "names": ["Brutus"], "kind": "npc", "ids": [15626, 15627, 15625], "points": [[3262, 3294, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Obor Combat Achievements - You need 1 key to do all of the CA's aside from the 5 KC task. You can farm 5 keys here.
+  "b51e7f4289": {"target": {"name": "Hill Giant and Obor", "names": ["Hill Giant", "Obor"], "kind": "npc", "ids": [7416], "points": [], "confidence": "manual", "scattered": false}}
+  # Complete Bryophyta Combat Achievements - You need 1 key to do all of the CA's aside from the 5 KC task. You can farm 5 keys here.
+  "7bfd104d5f": {"target": {"name": "Moss giant and Bryophyta", "names": ["Moss giant", "Bryophyta"], "kind": "npc", "ids": [8195], "points": [], "confidence": "manual", "scattered": false}}
+  # Hueycoatl; (10kc, earth spells, Pillar Lover, Speed Trialist, Perfect Huey) [Can do on Mass world]
+  "fce49ed01e": {"target": {"name": "The Hueycoatl", "names": ["The Hueycoatl"], "kind": "npc", "ids": [14009, 14010, 14011, 14012, 14013], "points": [[1509, 3290, 0]], "confidence": "manual", "scattered": false}}
+  # Theatre of Blood
+  "83e2660d2c": {"destination": {"name": "Theatre of Blood", "points": [[3663, 3219, 0]], "source": "manual"}}
+  # Entry TOB has some easy CAs otherwise the above is what I did. Medium before barrows IS NOT MANDATORY BUT IS COZY.
+  "8700d73931": {"destination": {"name": "Theatre of Blood", "points": [[3663, 3219, 0]], "source": "manual"}}
+  # When the 'Adult Yommi Tree' becomes a 'Dead Yommi Tree' cut it down for a 1/3 chance for Magic Logs
+  "1be825b26a": {"target": {"name": "Dead Yommi", "names": ["Dead Yommi"], "kind": "object", "ids": [2949], "points": [], "confidence": "manual", "scattered": false}}
+  # Keep an inventory of Oak Logs [Sleeping Giants/Early Birdhouses]
+  "65f1a1edcc": {"target": {"name": "Oak tree", "names": ["Oak tree"], "kind": "object", "ids": [9734, 10820], "points": [], "confidence": "manual", "scattered": false}}
+  # Complete Falador Easy Diary [Lamp on Herblore]
+  "ce775cbcd8": {"target": {"name": "Sir Rebral", "names": ["Sir Rebral"], "kind": "npc", "ids": [5524], "points": [[2978, 3347, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Morytania Easy Diary [Lamp on Herblore]
+  "24e1b238e5": {"target": {"name": "Le-sabrè", "names": ["Le-sabrè"], "kind": "npc", "ids": [5521], "points": [[3465, 3478, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Lumbridge Easy Diary [Lamp on Herblore]
+  "e087004b89": {"target": {"name": "Hatius Cosaintus", "names": ["Hatius Cosaintus"], "kind": "npc", "ids": [16815], "points": [[2956, 3376, 0]], "confidence": "manual", "scattered": false}}
+  # Complete Desert Hard Diary at Jarr (Lamp on Herblore)
+  "c6a73dd66a": {"target": {"name": "Jarr", "names": ["Jarr"], "kind": "npc", "ids": [5520], "points": [[3302, 3122, 0]], "confidence": "manual", "scattered": false}}
+  # Complete the Karamja Hard Diary
+  "35211f7fcd": {"target": {"name": "Pirate Jackie the Fruit", "names": ["Pirate Jackie the Fruit"], "kind": "npc", "ids": [7650, 7651], "points": [[2809, 3193, 0]], "confidence": "manual", "scattered": false}}
+  # Collect trading sticks at 100% as you need roughly 1,300, SAVE 60% FAVOUR FOR MY ARM'S BIG ADVENTURE SOON (You can mine extra gems
+  "07eb4e47a8": {"target": {"name": "Murcaily", "names": ["Murcaily"], "kind": "npc", "ids": [755, 6430, 6431], "points": [[2816, 3084, 0]], "confidence": "manual", "scattered": false}}
+  # Boost with pie for Medium Contract. Thieve Masterfarmers for the correct Seeds and plant them
+  "3a9b832262": {"target": {"name": "Master Farmer", "names": ["Master Farmer"], "kind": "npc", "ids": [5730, 5731, 11940, 11941], "points": [[1236, 3727, 0], [1247, 3750, 0], [1264, 3725, 0]], "confidence": "manual", "scattered": false}}
+  # Plant Hespori asap with Garden Pie. When this is fully grown the next day come in, pray magic (You may not have protect magic pray
+  "10ee9647cc": {"target": {"name": "Hespori patch", "names": ["Hespori patch", "Hespori"], "kind": "object", "ids": [], "points": [], "confidence": "manual", "scattered": false}}
+  # Smith a Bullseye Lantern
+  "88e43726ce": {"target": {"name": "Anvil", "names": ["Anvil"], "kind": "object", "ids": [2097], "points": [[3188, 3421, 0], [3188, 3424, 0], [3188, 3426, 0]], "confidence": "manual", "scattered": false}}
+  # Eat the fish pie & catch a Karambwan [Karamja Medium Diary]
+  "2ed96347f7": {"target": {"name": "Karambwan fishing spot", "names": ["Fishing spot"], "kind": "npc", "ids": [4712, 4713, 4714], "points": [[2899, 3119, 0], [2912, 3119, 0]], "confidence": "manual", "scattered": false}}
+  # At Awowogei stand East of the Elder Guard and plant Mithril Seeds to skip a step
+  "e9f678d578": {"target": {"name": "Elder Guard", "names": ["Elder Guard"], "kind": "npc", "ids": [5277, 5278], "points": [[2802, 2759, 0]], "confidence": "manual", "scattered": false}}
+  # Hunt Orange spices for +5 boosts as necessary and create your Zenyte Jewellry
+  "66f21ea407": {"target": {"name": "Hell-Rat", "names": ["Hell-Rat"], "kind": "npc", "ids": [4809], "points": [[3076, 9881, 0]], "confidence": "manual", "scattered": false}}
+  # Complete the Trial & Error puzzle
+  "7ff87e486b": {"questHelper": "templeoftheeye", "questStep": true}
+  # Astral Contact Duradel for a task. The only tasks you are looking for are
+  "a9c4720fce": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
+  # If Duradel doesn’t offer any of these tasks, Astral Contact Aya and replace your task streak with a new assignment. You should be 
+  "ddb70afedc": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
+  # You will be Astral Contacting Turael and completing 49 Turael Tasks and then 50th at Konar or Duradel (up to you). You then repeat
+  "2c3a5df1a4": {"spell": {"name": "NPC_CONTACT", "widget": 14286961}}
+  # Superglass make all the Molten Glass with Giant Seaweed
+  "d0d7797289": {"spell": {"name": "SUPERGLASS", "widget": 14286974}}
+  # Superheat Steel bars if needed
+  "127d9bd52c": {"spell": {"name": "SUPERHEAT", "widget": 14286884}}
+  # Talk to Dark Mage
+  "8589e518f4": {"target": {"name": "Dark Mage", "names": ["Dark Mage"], "kind": "npc", "ids": [2583], "points": [[3039, 4834, 0]], "confidence": "manual", "scattered": false}}

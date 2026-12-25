@@ -126,7 +126,7 @@ def test_task_flags_are_supported_and_use_real_game_constants():
                 check(part)
 
     conditions = [s["questStopCondition"] for s in STEPS.values() if s.get("questStopCondition")]
-    assert len(conditions) == 6
+    assert len(conditions) == 7
     for condition in conditions:
         assert milestone_condition_ok(condition)
         check(condition)

@@ -28,6 +28,8 @@ steps:
   "a168930db1": {"highlight": [{"name": "Teleport card", "ids": [13658]}, {"name": "Chronicle", "ids": [13660]}]}
   # Head South-West and buy a Harpoon, 50 Bait (non-packs) and 10 Feather packs. Take Apron from the wall & wear.
   "2d2e048246": {"highlight": [{"name": "White apron", "ids": [1005, 7957]}]}
+  # Collect the Logs & fletch 2,100 Arrowshafts (hop between 2 worlds)
+  "acc8776385": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Logs", "ids": [1511]}]}
   # Make 454 Headless Arrows
   "7a92b7572a": {"highlight": [{"name": "Arrow shaft", "ids": [52]}, {"name": "Feather", "ids": [314]}, {"name": "Feather pack", "ids": [11881]}]}
   # Fill Crate with bananas and use Karamja rum on the crate
@@ -465,3 +467,27 @@ steps:
   "85290c12b9": {"highlight": [{"name": "Glassblowing pipe", "ids": [1785]}, {"name": "Molten glass", "ids": [1775]}], "word": "Use"}
   # Open the crate. [wiki] Marlo's crate, the reward of Daddy's Home
   "e07bea62a5": {"highlight": [{"name": "Marlo's crate", "ids": [24940]}]}
+  # Decant Antipoison [Family Crest Quest]
+  "8da11e199d": {"highlight": [{"name": "Antipoison", "ids": [175, 177, 179]}]}
+  # Decant the potions into 3 (4)
+  "1ae68ca0b4": {"highlight": [{"name": "Antipoison", "ids": [175, 177, 179]}]}
+  # Cut the pineapple into chunks
+  "94ed34eec7": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Pineapple", "ids": [2114]}]}
+  # Grind the Cod/Kelp & Crab Meat. Cut the bread into Chunks
+  "5662938196": {"highlight": [{"name": "Pestle and mortar", "ids": [233]}, {"name": "Cod", "ids": [339]}, {"name": "Kelp", "ids": [7516]}, {"name": "Crab meat", "ids": [7518]}, {"name": "Knife", "ids": [946]}, {"name": "Bread", "ids": [2309]}]}
+  # Create Salve Amulet (e)
+  "113eea6083": {"highlight": [{"name": "Tarn's diary", "ids": [10587]}, {"name": "Salve amulet", "ids": [4081]}]}
+  # House Tab to POH
+  "83a981a27d": {"highlight": [{"name": "Teleport to house", "ids": [8013]}]}
+  # Drop trick for roughly 30 Germinated Seeds
+  "20fcd003fe": {"highlight": [{"name": "Yommi tree seeds", "ids": [735, 736]}]}
+  # Throw the Chinchompas to get 75+ Range
+  "c3d26cd490": {"highlight": [{"name": "Chinchompa", "ids": [10033, 10034, 11959]}]}
+  # Fletch the logs & you should get 45 Fletching
+  "5e88ade2b8": {"highlight": [{"name": "Knife", "ids": [946]}, {"name": "Logs", "ids": [1511, 1521, 1519, 1517, 1515, 1513]}]}
+  # Train Woodcutting to 36 and firemake the logs you get. You should have at least 30 firemaking.
+  "9be7784536": {"highlight": [{"name": "Tinderbox", "ids": [590]}, {"name": "Logs", "ids": [1511, 1521, 1519]}]}
+  # Superheat Steel bars if needed
+  "127d9bd52c": {"highlight": [{"name": "Iron ore", "ids": [440]}, {"name": "Coal", "ids": [453]}]}
+  # Superglass make all the Molten Glass with Giant Seaweed
+  "d0d7797289": {"highlight": [{"name": "Giant seaweed", "ids": [21504]}, {"name": "Bucket of sand", "ids": [1783]}]}

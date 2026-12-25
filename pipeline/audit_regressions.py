@@ -11,7 +11,7 @@ import json
 from pathlib import Path
 
 from pipeline.audit import every_instruction
-from pipeline.merge_curated import choose_sides, attach_diary_dialogue
+from pipeline.merge_curated import attach_diary_dialogue, choose_sides, fill_missing_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -52,7 +52,10 @@ def inventory(guide, annotated, reference):
     # must survive intact. Comparing counts alone would miss swapped nodes.
     # inventoryHighlightIds is added by the separate interaction stage; its
     # exact emitted values are checked against that artifact in regression tests.
+    # Ids the extract could only name are added too, and those exactly.
     expected_helpers = copy.deepcopy(reference['quests'])
+    with gzip.open(ROOT / 'pinned/ids.json.gz', 'rt', encoding='utf-8') as stream:
+        fill_missing_ids(expected_helpers, json.load(stream))
     choose_sides({'sections': [{'steps': [{'merged': s} for s in steps]}],
                   'questHelpers': expected_helpers})
 

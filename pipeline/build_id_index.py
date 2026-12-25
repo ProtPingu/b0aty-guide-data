@@ -42,6 +42,7 @@ CLASSES = {
     "varclient": "net.runelite.api.gameval.VarClientID",
 }
 
+RE_NESTED = re.compile(r"\bclass net\.runelite\.api\.gameval\.InterfaceID\$(\w+)")
 RE_CONST = re.compile(r"\bint\s+([A-Z0-9_]+)\s*=\s*(-?\d+)")
 
 
@@ -66,7 +67,14 @@ def constants(jar: Path, class_name: str) -> dict[str, int]:
     )
     if result.returncode != 0:
         raise RuntimeError(f"javap failed for {class_name}: {result.stderr.strip()[:200]}")
-    return {m.group(1): int(m.group(2)) for m in RE_CONST.finditer(result.stdout)}
+    found = {m.group(1): int(m.group(2)) for m in RE_CONST.finditer(result.stdout)}
+    # ObjectID has more constants than one class file holds, so RuneLite keeps
+    # the first 32,000 in it and the rest in the ObjectID1 it extends. javap
+    # prints a class's own constants only.
+    parent = re.search(r"\bextends\s+(net\.runelite\.api\.gameval\.\w+)", result.stdout)
+    if parent:
+        found = {**constants(jar, parent.group(1)), **found}
+    return found
 
 
 def interface_ids(jar: Path) -> dict[str, int]:
@@ -92,15 +100,26 @@ def interface_ids(jar: Path) -> dict[str, int]:
             and entry.endswith(".class")
         }
 
-    for nested in sorted(nested_names):
-        try:
-            for name, value in constants(
-                    jar, "net.runelite.api.gameval.InterfaceID$" + nested).items():
-                out[nested + "." + name] = value
-        except RuntimeError:
-            # A class javap cannot read is one name that will not resolve, and
-            # a highlight that cannot resolve is dropped rather than guessed.
-            continue
+    # Many to a call: there are some nine hundred of them, and starting javap
+    # once for each takes minutes.
+    prefix = "net.runelite.api.gameval.InterfaceID$"
+    names = sorted(nested_names)
+    for start in range(0, len(names), 150):
+        # A class javap cannot read is one name that will not resolve, and
+        # a highlight that cannot resolve is dropped rather than guessed.
+        result = subprocess.run(
+            ["javap", "-constants", "-cp", str(jar), *(prefix + n for n in names[start:start + 150])],
+            capture_output=True, text=True, check=False,
+        )
+        nested = None
+        for line in result.stdout.splitlines():
+            header = RE_NESTED.search(line)
+            if header:
+                nested = header.group(1)
+                continue
+            constant = RE_CONST.search(line)
+            if constant and nested:
+                out[f"{nested}.{constant.group(1)}"] = int(constant.group(2))
     return out
 
 

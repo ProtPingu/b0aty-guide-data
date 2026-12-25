@@ -1,0 +1,131 @@
+# What to pick in a "What would you like to make?" menu, at the anvil or at the jewellery
+# furnace, where the step's own finish does not name it: parts made on the way, things that
+# are enchanted or used up afterwards, and steps that end on a level or a diary task.
+# level: of Crafting. Only the highest one the player can make is marked, for the steps
+# that say to blow glass into the best option. Levels from the wiki's Molten glass table.
+steps:
+  # Trade Wydin and buy Flour and Redberries and make an Uncooked berry pie
+  "82820d8d9a": [{name: Pastry dough, ids: [1953]}, {name: Pie shell, ids: [2315]}]
+  # Make Bread Dough & cook on the range [Lumbridge Easy Diary]
+  "4ecef32ce3": [{name: Bread dough, ids: [2307]}, {name: Bread, ids: [2309]}]
+  # Make Blurite Limbs [Falador Easy Diary] (drop these)
+  "9dfeeea6de": [{name: Blurite limbs, ids: [9422]}]
+  # Fletch the rest of your Headless Arrows while looting more Seaweed Spores
+  "99d7845597": [{name: Headless arrow, ids: [53]}]
+  # Make all Molten Glass (Keep 1 Sand). Blow Vials and cut your gems until 40 Crafting.
+  "a43c5df4a8": [{name: Molten glass, ids: [1775]}, {name: Vial, ids: [229]}, {name: Sapphire, ids: [1607]}, {name: Emerald, ids: [1605]}, {name: Ruby, ids: [1603]}, {name: Diamond, ids: [1601]}]
+  # Make 5+ games necklaces/5 Rings of Recoil/All Duelling Rings/All Ruby Necklaces
+  "793c0c81a5": [{name: Sapphire necklace, ids: [1656]}, {name: Sapphire ring, ids: [1637]}, {name: Emerald ring, ids: [1639]}, {name: Ruby necklace, ids: [1660]}]
+  # Cook all Trout then Salmon while recharging energy (You want 32 Cooking)
+  "21254b418f": [{name: Trout, ids: [333]}, {name: Salmon, ids: [329]}]
+  # Make a Bowl [Varrock Easy Diary] Drop this
+  "c1b8a7c9fb": [{name: Unfired bowl, ids: [1791]}, {name: Bowl, ids: [1923]}]
+  # Buy 2,100 Iron Arrowtips from Hickton's Archery Emporium (Optinally fletch while running and doing the next steps)
+  "5b154c453e": [{name: Iron arrow, ids: [884]}]
+  # Fletch Dramen Staff during Warrior Challenge. Die to 4th form (1t attacks)
+  "c16f9ce4f3": [{name: Dramen staff, ids: [772]}]
+  # Cook the thin snail on the Port Phasmatys range (Drop the snail) [Morytania Easy Diary]
+  "065ffbb4d1": [{name: Thin snail meat, ids: [3369]}]
+  # Make cannonballs on the Furnance [Morytania Medium Diary]
+  "2c57fd81ef": [{name: Cannonball, ids: [2]}]
+  # Fish for a Bass and cook it [Kandarin Medium Diary, Family Crest Quest]
+  "d5f308d73a": [{name: Bass, ids: [365]}]
+  # Cook Giant Seaweed into Soda Ash
+  "9edcf10e11": [{name: Soda ash, ids: [1781]}]
+  # Drop 3x Inventories of Giant Seaweed. Pick 1 up then left click 'Cook fire'
+  "700b7d7e06": [{name: Soda ash, ids: [1781]}]
+  # Create Molten glass + blow into best option until 50 Crafting.
+  "00e95411a9": &glass
+    - {name: Molten glass, ids: [1775]}
+    - {name: Beer glass, ids: [1919], level: 1}
+    - {name: Empty candle lantern, ids: [4527], level: 4}
+    - {name: Empty oil lamp, ids: [4525], level: 12}
+    - {name: Vial, ids: [229], level: 33}
+    - {name: Empty fishbowl, ids: [6667], level: 42}
+    - {name: Unpowered orb, ids: [567], level: 46}
+    - {name: Lantern lens, ids: [4542], level: 49}
+    - {name: Empty light orb, ids: [10980], level: 87}
+  # Craft 14/14 on the Furnace until 0 energy then blow them recharging energy. Repeat
+  "e286a51a2d": *glass
+  # Blow the glass into the best option for XP until 80/85 Crafting.
+  "6c8d1e3bf9": *glass
+  # Blow all the glass until whatever level you are after
+  "85290c12b9": *glass
+  # As mentioned earlier, you can blow this glass at Auburn
+  "db1006c4ae": *glass
+  # Head North East and make a Strength Potion in the Pub (Vial > Tarromin > Limpwurt)
+  "b9185f046a": [{name: Tarromin potion (unf), ids: [95]}, {name: Strength potion(3), ids: [115]}]
+  # Cook Raw Salmon until 53 Cooking
+  "c384f2bb8e": [{name: Salmon, ids: [329]}]
+  # Craft a coif in the Lumbridge Cow Pen [Lumbridge Medium Diary]
+  "5862eddad2": [{name: Coif, ids: [1169]}]
+  # Make 2 Agility Potions (3). Decant into (4)
+  "fffa2253cb": [{name: Toadflax potion (unf), ids: [3002]}, {name: Agility potion(3), ids: [3034]}]
+  # Make Combat Potion & drop it [Desert Medium Diary]
+  "211e83a031": [{name: Harralander potion (unf), ids: [97]}, {name: Combat potion(3), ids: [9741]}]
+  # Make a tiara at the furnace west[Fremennik Easy Diary](Keep this Tiara)
+  "278e6bc3b3": [{name: Tiara, ids: [5525]}]
+  # Cut Oak Tree & fletch Oak Shortbow. String it [Western Province Easy Diary]
+  "8574dd89ed": [{name: Oak shortbow (u), ids: [54]}, {name: Oak shortbow, ids: [843]}]
+  # Head South to the Falador Loom & craft a basket & Strip of Cloth [Falador Medium Diary]
+  "a5a0fe7f1d": [{name: Basket, ids: [5376]}, {name: Strip of cloth, ids: [3224]}]
+  # Make Necklace of Passage > Silver bar on furnace > Enchant with emerald spell
+  "19c3f018cc": [{name: Jade necklace, ids: [21093]}]
+  # Make some Prayer Potions
+  "769d38cbe3": [{name: Ranarr potion (unf), ids: [99]}, {name: Prayer potion(3), ids: [139]}]
+  # Make 6x Restore Potions & decant them
+  "15741e2ec4": [{name: Harralander potion (unf), ids: [97]}, {name: Restore potion(3), ids: [127]}]
+  # Make & cook a fish cake
+  "8a3d5b9192": [{name: Raw fishcake, ids: [7529]}]
+  # Make an Amulet of strength & Buy Rune Gloves
+  "d6c8048f9c": [{name: Ruby amulet (u), ids: [1679]}, {name: Ruby amulet, ids: [1698]}]
+  # Make 10+ Phoenix Necklaces
+  "d43afddefd": [{name: Diamond necklace, ids: [1662]}]
+  # Make some Super Attack, Super Strength & Prayer Potions
+  "658f96b3a2": [{name: Irit potion (unf), ids: [101]}, {name: Kwuarm potion (unf), ids: [105]}, {name: Ranarr potion (unf), ids: [99]}, {name: Super attack(3), ids: [145]}, {name: Super strength(3), ids: [157]}, {name: Prayer potion(3), ids: [139]}]
+  # Make Super Strengths & equal amount of Super Attack
+  "9ac8d58053": [{name: Irit potion (unf), ids: [101]}, {name: Kwuarm potion (unf), ids: [105]}, {name: Super attack(3), ids: [145]}, {name: Super strength(3), ids: [157]}]
+  # Water orbs: Make Battlestaffs & alch
+  "9c98a43fed": [{name: Water battlestaff, ids: [1395]}]
+  # Search the landling lights and cut the gems.
+  "724ff44c2d": [{name: Opal, ids: [1609]}, {name: Jade, ids: [1611]}, {name: Red topaz, ids: [1613]}, {name: Sapphire, ids: [1607]}, {name: Emerald, ids: [1605]}, {name: Ruby, ids: [1603]}, {name: Diamond, ids: [1601]}]
+  # Cut these Underwater while farming Seaweed Spores & Seaweed from the patches
+  "5d95924398": [{name: Sapphire, ids: [1607]}, {name: Emerald, ids: [1605]}, {name: Ruby, ids: [1603]}, {name: Diamond, ids: [1601]}]
+  # Fletch Arrowshafts from Maple Logs 45-52 Fletching in similar style
+  "7ecfaf67b3": [{name: Arrow shaft, ids: [52]}]
+  # Depending on Coal/Iron in the bank, buy 300 coal+Iron & make 300 Steel Bars at the Blast Furnace
+  "14f8e91d6a": [{name: Steel bar, ids: [2353]}]
+  # Make 3x Duelling Rings (8), 3x games necklace (8)
+  "b04d8a76bf": [{name: Emerald ring, ids: [1639]}, {name: Sapphire necklace, ids: [1656]}]
+  # Smith a Mithril Platebody [Desert Hard Diary]
+  "6a9f0e1dd0": [{name: Mithril platebody, ids: [1121]}]
+  # Boost if needed and make 10 Stamina Potions (4), 10 Super Restores (4), 10 Prayer Potions (4)
+  "70c7dd131d": [{name: Ranarr potion (unf), ids: [99]}, {name: Snapdragon potion (unf), ids: [3004]}, {name: Prayer potion(3), ids: [139]}, {name: Super restore(3), ids: [3026]}]
+  # Make the Dragonstone Amulet, string it and enchant it
+  "cb72c6b4b9": [{name: Dragonstone amulet (u), ids: [1683]}, {name: Dragonstone amulet, ids: [1702]}]
+  # Teleport to Falador and make all Opals into Expeditious Bracelets, Jades into Amulets of Chemistry, Topaz into Slaughter Bracelets
+  "07674530f6": [{name: Opal bracelet, ids: [21117]}, {name: Jade amulet (u), ids: [21102]}, {name: Jade amulet, ids: [21111]}, {name: Topaz bracelet, ids: [21123]}]
+  # Smelt an Adamant Bar [Kourend Hard Diary]
+  "036f952058": [{name: Adamantite bar, ids: [2361]}]
+  # Make 4 regular Birdhouses
+  "7b1278431b": [{"name": "Bird house", "ids": [21512]}]
+  # Build Clockmaker's Bench 1 (Crafting table 1)
+  "77585cd532": [{"name": "Crafting table 1", "ids": [8380]}]
+  # Upgrade to 2
+  "512c4da0a5": [{"name": "Crafting table 2", "ids": [8381]}]
+  # Build a Marble portal nexus. Upgrade it to Gilded portal nexus
+  "6bd086d23b": [{"name": "Marble portal nexus", "ids": [22705]}, {"name": "Gilded portal nexus", "ids": [22706]}]
+  # Build a Mahogany EAGLE Lecturn in the Study
+  "540e400d02": [{"name": "Mahogany eagle", "ids": [8340]}]
+  # Build a Basic Jewellery Box in the Achievement Gallery
+  "6eefb7e517": [{"name": "Basic jewellery box", "ids": [20626]}]
+  # Build a Dark Altar in the Achievement Gallery
+  "0863e01919": [{"name": "Dark altar", "ids": [20619]}]
+  # When you get a +5 boost (88), pick up your cat and teleport to POH and make the Occult Altar in the Achievement Gallery
+  "408c05dc4e": [{"name": "Occult altar", "ids": [20620, 20621, 20622]}]
+  # Make a Restoration Pool then upgrade it to a Revitalisation Pool
+  "87a3edc03f": [{"name": "Restoration pool", "ids": [20639]}, {"name": "Revitalisation pool", "ids": [20640]}]
+  # Upgrade your pool to a Fancy Rejuvination Pool. (You need 82 Herblore so it will take a while)
+  "7df3c8d301": [{"name": "Rejuvenation pool", "ids": [20641]}, {"name": "Fancy rejuvenation pool", "ids": [20642]}]
+  # Teleport to POH and make house tabs with all the soft clay from Perilous Moons. Talk to Demon Butler when there are 3 clay left in
+  "4ac3723d6f": [{"name": "Teleport to house", "ids": [8013]}]

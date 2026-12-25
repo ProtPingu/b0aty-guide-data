@@ -67,3 +67,5 @@ steps:
   "4596c32e75": [{"name": "Lobster pot", "ids": [301]}]
   # Head North and kill a Lizardmen until you get a Xerics Talisman Drop. Take all Fangs. Wear the Crystal
   "871cc229d7": [{"name": "Lizardman fang", "ids": [13391]}]
+  # Pick the bones back up
+  "c665fb95cb": [{"name": "Bones", "ids": [526]}]

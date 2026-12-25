@@ -10,6 +10,10 @@ under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 Step text is reproduced verbatim and never rewritten. Screenshots are loaded
 from their original host (i.ibb.co) and are not re-hosted.
 
+The questions and answers in `curated/quizzes.yaml` are from
+[Natural history quiz](https://oldschool.runescape.wiki/w/Natural_history_quiz), © the
+wiki's contributors, under the same licence.
+
 ## Coordinate data
 
 `curated/locations.generated.yaml` is derived from world map enums in

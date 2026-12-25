@@ -23,7 +23,9 @@ def test_both_guests_at_the_feast_have_to_be_inspected():
 
 
 def test_all_the_furniture_has_to_go():
-    assert [v["id"] for v in STEPS["711ae4d841"]["doneWhen"]["vars"]] == list(range(10563, 10570))
+    gone = STEPS["711ae4d841"]["questStopCondition"]["all"]
+    assert [v["var"]["id"] for v in gone] == list(range(10563, 10570))
+    assert all(v["var"]["value"] == 2 and v["var"]["op"] == ">=" for v in gone)
 
 
 @pytest.mark.parametrize("step", ["a9cdb086d4", "f28b238266"])

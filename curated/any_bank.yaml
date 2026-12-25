@@ -1,0 +1,56 @@
+# "Bank anywhere": every bank that will do, so the nearest or quickest to reach can be picked.
+# Each tile stands next to a booth or chest on the game's own map. Left out: banks behind a
+# skill or a quest of their own, guilds, and anything in or beside the Wilderness.
+banks:
+  "Varrock West": [3185, 3441, 0]
+  "Varrock East": [3253, 3420, 0]
+  "Grand Exchange": [3164, 3487, 0]
+  "Edgeville": [3094, 3493, 0]
+  "Lumbridge Castle": [3208, 3220, 2]
+  "Al Kharid": [3269, 3167, 0]
+  "Shantay Pass": [3308, 3120, 0]
+  "Draynor Village": [3092, 3243, 0]
+  "Falador West": [2946, 3368, 0]
+  "Falador East": [3013, 3355, 0]
+  "Seers' Village": [2725, 3493, 0]
+  "Catherby": [2808, 3441, 0]
+  "Ardougne North": [2615, 3332, 0]
+  "Ardougne South": [2655, 3283, 0]
+  "Yanille": [2613, 3093, 0]
+  "Castle Wars": [2443, 3083, 0]
+  "Kourend Castle": [1612, 3681, 2]
+  "Hosidius": [1749, 3599, 0]
+  "Land's End": [1511, 3421, 0]
+  "Civitas illa Fortis": [1647, 3118, 0]
+  "Nardah": [3428, 2892, 0]
+steps:
+  # Teleport Anywhere to bank
+  "10385cee5c": true
+  # Teleport to a bank to prepare barrows part now
+  "797f521fce": true
+  # Teleport anywhere and bank. 43 Prayer makes everything much easier now
+  "0bbf774a9a": true
+  # Bank anywhere
+  "150c54de55": true
+  # Teleport Anywhere & bank
+  "751cb51ac7": true
+  # Bank anywhere
+  "28d220aa6b": true
+  # Bank Anywhere
+  "4e0ad25079": true
+  # Bank anywhere
+  "98d907a24e": true
+  # Teleport Anywhere
+  "8d890bf342": true
+  # Bank anywhere
+  "df7c60a13f": true
+  # Teleport anywhere
+  "0d4c9bd8ee": true
+  # Bank anywhere
+  "cefd68d441": true
+  # Bank anywhere
+  "3f2f220783": true
+  # Bank Anywhere
+  "8fead0c8b7": true
+  # Bank anywhere
+  "849c1823e5": true

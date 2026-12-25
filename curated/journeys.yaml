@@ -165,3 +165,54 @@ steps:
       - {var: {id: 4923, value: 1, op: ">="}, ids: [1781, 1782], point: [2405, 4457, 0], use: {Use: [1931]}, text: "Empty the flour bin with a pot."}
       - {zone: [2395, 4447, 1, 2415, 4467, 1], have: [{name: Sweetcorn, ids: [5986]}], ids: [24960, 24961, 24962, 24963], point: [2405, 4457, 1], use: {Use: [5986]}, text: "Put the sweetcorn in the hopper."}
       - {zone: [2395, 4447, 1, 2415, 4467, 1], ids: [24964, 24965, 24966, 24967], point: [2404, 4456, 1], text: "Operate the hopper controls."}
+  # Enter Varrock Museum and head downstairs and talk to Orlando Smith (1) and complete the Natural History Quiz for 9 slayer and hunter and 28 kudos.
+  # Varbits are RuneLite's VM_NATHIS_*: 3671 once he has asked, then one for each display, which the game's
+  # own kudos window counts as finished at 3. Plaques stand where the game's map has them. The answers are in quizzes.yaml.
+  "b721b17da2":
+    text: "Go down the stairs in the Varrock Museum."
+    ids: [24428]
+    point: [3256, 3452, 0]
+    then:
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3671, value: 0}, kind: npc, ids: [6001], point: [1759, 4955, 0], dialogue: ["Sure thing."], text: "Talk to Orlando Smith and agree to help."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3676, value: 3, op: "<"}, ids: [24615], point: [1774, 4957, 0], text: "Study the monkey plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3682, value: 3, op: "<"}, ids: [24616], point: [1781, 4957, 0], text: "Study the sea slug plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3677, value: 3, op: "<"}, ids: [24614], point: [1783, 4963, 0], text: "Study the snake plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3674, value: 3, op: "<"}, ids: [24613], point: [1776, 4963, 0], text: "Study the snail plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3681, value: 3, op: "<"}, ids: [24608], point: [1778, 4978, 0], text: "Study the wyvern plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3672, value: 3, op: "<"}, ids: [24607], point: [1768, 4978, 0], text: "Study the dragon plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3680, value: 3, op: "<"}, ids: [24606], point: [1753, 4978, 0], text: "Study the battle tortoise plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3675, value: 3, op: "<"}, ids: [24605], point: [1743, 4978, 0], text: "Study the lizard plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3685, value: 3, op: "<"}, ids: [24610], point: [1744, 4963, 0], text: "Study the leech plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3679, value: 3, op: "<"}, ids: [24609], point: [1737, 4963, 0], text: "Study the camel plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3678, value: 3, op: "<"}, ids: [24611], point: [1735, 4957, 0], text: "Study the mole plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3673, value: 3, op: "<"}, ids: [24612], point: [1742, 4957, 0], text: "Study the penguin plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3683, value: 3, op: "<"}, ids: [24617], point: [1755, 4940, 0], text: "Study the terrorbird plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], var: {id: 3684, value: 3, op: "<"}, ids: [24618], point: [1762, 4938, 0], text: "Study the Kalphite Queen plaque and answer three questions."}
+      - {zone: [1728, 4931, 0, 1791, 4989, 3], kind: npc, ids: [6001], point: [1759, 4955, 0], text: "Talk to Orlando Smith again for your reward."}
+  # Collect 11 Logs & make 10 into Planks. Make the 3 Waxwood Planks.
+  # Short of planks and of logs: collect. Anything else is the operator's.
+  "5cfa279c9b":
+    kind: npc
+    ids: [3101]
+    point: [3302, 3492, 0]
+    text: "You have the logs. Right-click the Sawmill operator and Buy-plank: 10 planks and the 3 waxwood planks. Keep 1 log."
+    then:
+      - {lack: [{name: Logs, ids: [1511], count: 11}, {name: Plank, ids: [960]}], kind: walk, take: [{name: Logs, ids: [1511], count: 11}], text: "Pick up logs until you have 11."}
+  # Fish for a Bass and cook it [Kandarin Medium Diary, Family Crest Quest]
+  "d5f308d73a":
+    kind: npc
+    ids: [1520]
+    point: [2837, 3431, 0]
+    text: "Fish until you catch a bass."
+    then:
+      - {have: [{name: Raw bass, ids: [363]}], ids: [26181], point: [2817, 3444, 0], use: {Cook: [363]}, text: "Cook the bass on the range in Catherby."}
+  # Collect 15 Supercompost. Deposit in Leprechaun. Withdraw 2x Plant Cure)
+  # What the leprechaun holds is varbit FARMING_TOOLS_SUPERCOMPOST.
+  "a8bb1ceeeb":
+    ids: [7837]
+    point: [2804, 3464, 0]
+    use: {Use: [1925]}
+    text: "Use your empty buckets on the Compost Bin until you have 15 supercompost."
+    then:
+      - {have: [{name: Supercompost, ids: [6034], count: 15}], kind: npc, ids: [0, 12109], point: [2815, 3466, 0], use: {Deposit: [6034]}, text: "Use the supercompost on the Tool Leprechaun."}
+      - {var: {id: 1443, value: 15, op: ">="}, lack: [{name: Supercompost, ids: [6034]}], kind: npc, ids: [0, 12109], point: [2815, 3466, 0], text: "Take 2 plant cures out at the Tool Leprechaun."}

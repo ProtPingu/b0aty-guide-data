@@ -125,9 +125,10 @@ DONE_WHEN = {
 }
 
 JOURNEY_PART = {
-    "kind": {"enum": ["object", "npc"]}, "text": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["object", "npc", "walk"]}, "text": {"type": "string", "minLength": 1},
+    "items": {"type": "array", "minItems": 1, "items": COUNTED_ITEM},
     "dialogue": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
-    "ids": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
+    "ids": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 0}},
     "point": {"type": "array", "minItems": 3, "maxItems": 3, "items": {"type": "integer", "minimum": 0}},
     "inventoryHighlightIds": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 1}},
     "inventoryLabels": {"type": "object", "minProperties": 1, "additionalProperties": {
@@ -247,6 +248,21 @@ SCHEMA = {
                                 "minigame": {"type": "string", "minLength": 1},
                                 "fairyRing": {"type": "string", "pattern": "^[A-D][I-L][P-S]$"},
                                 "journey": JOURNEY,
+                                "quiz": {"type": "array", "minItems": 1, "items": {
+                                    "type": "object", "required": ["question", "options", "answer"],
+                                    "additionalProperties": False, "properties": {
+                                        "question": {"type": "string", "minLength": 1},
+                                        "answer": {"type": "string", "minLength": 1},
+                                        "options": {"type": "array", "minItems": 2,
+                                                    "items": {"type": "string", "minLength": 1}}}}},
+                                # What to pick in a make menu, besides what finishes the step.
+                                "makes": {"type": "array", "minItems": 1, "items": {
+                                    "type": "object", "required": ["name", "ids"], "additionalProperties": False,
+                                    "properties": {**NAMED_ITEMS["items"]["properties"],
+                                                   "level": {"type": "integer", "minimum": 1, "maximum": 99}}}},
+                                # Components of the game's menus to ring while they are open.
+                                "buttons": {"type": "array", "minItems": 1, "items": {"type": "integer", "minimum": 65536}},
+                                "slayerTask": {"const": True},
                                 "setup": SETUP,
                                 "doneWhen": DONE_WHEN,
                                 # Key into the guide's agility courses.

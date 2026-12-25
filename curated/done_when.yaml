@@ -244,7 +244,7 @@ steps:
   # Complete the Barcrawl during the quest
   "c5e48adb50": {"talk": ["Bartender"], "var": {"kind": "varplayer", "id": 77, "value": 5376}}
   # Collect 15 Supercompost. Deposit in Leprechaun. Withdraw 2x Plant Cure)
-  "a8bb1ceeeb": {"have": [{"name": "Supercompost", "ids": [6034], "count": 15}, {"name": "Plant cure", "ids": [6036], "count": 2}]}
+  "a8bb1ceeeb": {"have": [{"name": "Plant cure", "ids": [6036], "count": 2}], "var": {"kind": "varbit", "id": 1443, "value": 15}}
   # Buy Khardian Headpiece, Fake Beard & 3 Empty Pots. Make desert disguise and equip
   "b9bdbff9d8": {"have": [{"name": "Pot", "ids": [1931], "count": 3}], "wear": [{"name": "Desert disguise", "ids": [4611]}]}
   # Wield Desert Robes
@@ -455,8 +455,6 @@ steps:
   "758a247c1e": {"at": [[3315, 3235, 0, 12]]}
   # Digsite Pendant -> Digsite
   "6677116748": {"at": [[3339, 3445, 0, 10]]}
-  # Talk to Curator Haig Halen, pickpocket him and open the display case
-  "61f682ce39": {"have": [{"name": "Statuette", "ids": [4618]}]}
   # Teleport to Emir's Arena and run to Shantay Pass (You can also ardy cloak -> fairy ring DLQ)
   "bdbea1e76c": {"at": [[3304, 3123, 0, 10]]}
   # Teleport & Bank at Camelot
@@ -1604,8 +1602,6 @@ steps:
   "9be6095e78": {"var": {"kind": "varplayer", "id": 1196, "bit": 17}}
   # Light both logs in the house right next to the rune shop.
   "08e4afe002": {"xp": {"skill": "FIREMAKING", "amount": 80, "gained": true}}
-  # Talk to Old Man Yarlo, then destroy all the furniture in the house (can't destroy furniture until you speak to him)
-  "711ae4d841": {"vars": [{"kind": "varbit", "id": 10563, "value": 2}, {"kind": "varbit", "id": 10564, "value": 2}, {"kind": "varbit", "id": 10565, "value": 2}, {"kind": "varbit", "id": 10566, "value": 2}, {"kind": "varbit", "id": 10567, "value": 2}, {"kind": "varbit", "id": 10568, "value": 2}, {"kind": "varbit", "id": 10569, "value": 2}]}
   # Light 1 log & take the 1x log
   "e7c81d37a4": {"have": [{"name": "Logs", "ids": [1511]}], "xp": {"skill": "FIREMAKING", "amount": 40, "gained": true}}
   # Go upstairs in Blue Moon inn and continue Pirate's Treasure

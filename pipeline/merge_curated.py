@@ -35,6 +35,7 @@ sys.path.insert(0, str(REPO))
 
 from pipeline.annotate import strip_links  # noqa: E402
 from pipeline.build_locations import normalise  # noqa: E402
+from pipeline.build_quest_steps import every, resolve_ids  # noqa: E402
 from pipeline.quest_milestones import (  # noqa: E402
     attach_continuations, demote_before_starts, pin_conversations, pin_explicit_milestones)
 
@@ -425,6 +426,22 @@ def load_quest_steps(path: Path) -> tuple[dict, dict, dict]:
     doc = json.loads(path.read_text(encoding="utf-8"))
     return (doc.get("quests") or {}, doc.get("aliases") or {},
             doc.get("tasks") or {})
+
+
+def fill_missing_ids(quest_steps: dict, ids: dict) -> int:
+    """Numbers for the instructions build_quest_steps could only name.
+
+    It was run against an id list that stopped at object 31,999, so 464 newer
+    objects across 49 quests -- the furniture of Daddy's Home among them --
+    travelled without one and could only be matched by the tile they stand on.
+    An instruction keeps its name when that happens, so the numbers can still
+    be put in here. Those that have theirs are left alone: their alternates
+    have been used up and could not be read again.
+    """
+    return sum(resolve_ids({"0": record}, ids)
+               for quest in quest_steps.values()
+               for record in every(quest.get("steps") or {})
+               if record.get("constant") and not record.get("ids"))
 
 
 def load_quest_objects(path: Path) -> dict:
@@ -1395,14 +1412,16 @@ def attach_pick_ups(doc: dict, curated: Path) -> int:
     return done
 
 
-def keep_nearby_spawns(doc: dict) -> int:
+def keep_nearby_spawns(doc: dict, by_hand: set[str]) -> int:
     """Forget ground items that lie nowhere near the steps around them.
 
     "Kill a giant rat and collect the Raw Rat Meat" had no place of its own, so
     the route went to where rat meat lies on the ground: Darkmeyer, from
     Lumbridge. A spawn is only an answer when the guide is already passing it.
     A step that takes things out of the bank gets none: they are in the bank.
+    `by_hand` are the steps whose spawns a person wrote down; those stay.
     """
+    step_ids = [step["id"] for section in doc["sections"] for step in section["steps"] if step.get("merged")]
     flat = [step["merged"] for section in doc["sections"] for step in section["steps"]
             if step.get("merged")]
 
@@ -1430,6 +1449,8 @@ def keep_nearby_spawns(doc: dict) -> int:
         around = [p for points in known[max(0, i - SPAWN_NEIGHBOURS):i + SPAWN_NEIGHBOURS + 1]
                   for p in points]
         kept = []
+        if step_ids[i] in by_hand:
+            continue
         for spawn in [] if merged.get("withdraw") else merged["spawns"]:
             points = [p for p in spawn["points"] if any(near(p, q) for q in around)]
             if points:
@@ -1798,6 +1819,8 @@ def attach_journeys(doc: dict, curated: Path) -> int:
     def instruction(part: dict) -> dict:
         out = {"kind": part.get("kind", "object"), "text": part["text"],
                **{k: part[k] for k in ("ids", "point", "dialogue") if k in part}}
+        if "take" in part:
+            out["items"] = part["take"]
         if "use" in part:
             out["inventoryHighlightIds"] = sorted({i for ids in part["use"].values() for i in ids})
             out["inventoryLabels"] = part["use"]
@@ -1813,6 +1836,37 @@ def attach_journeys(doc: dict, curated: Path) -> int:
     for step_id, row in rows.items():
         steps[step_id]["journey"] = {**instruction(row), "whenIn": [
             {**instruction(part), "when": when(part)} for part in row.get("then", [])]}
+    return len(rows)
+
+
+def attach_menus(doc: dict, curated: Path, interfaces: dict) -> tuple[int, int]:
+    """Buttons of the game's menus to ring, by RuneLite's name for them, and the Slayer steps."""
+    source = load_yaml(curated / "menus.yaml")
+    steps = {step["id"]: step["merged"] for section in doc["sections"] for step in section["steps"]}
+    buttons, slayer = step_keyed(source.get("buttons")), step_keyed(source.get("slayer"))
+    stale = sorted((set(buttons) | set(slayer)) - set(steps))
+    unknown = sorted({name for names in buttons.values() for name in names} - set(interfaces))
+    if stale or unknown:
+        raise ValueError(f"menus.yaml: steps that no longer exist {stale}, names RuneLite does not have {unknown}")
+    for step_id, names in buttons.items():
+        steps[step_id]["buttons"] = [interfaces[name] for name in names]
+    for step_id in slayer:
+        steps[step_id]["slayerTask"] = True
+    return len(buttons), len(slayer)
+
+
+def attach_any_bank(doc: dict, curated: Path) -> int:
+    """"Bank anywhere" is every bank the player can surely use; the nearest is picked in game."""
+    source = load_yaml(curated / "any_bank.yaml")
+    steps = {step["id"]: step["merged"] for section in doc["sections"] for step in section["steps"]}
+    rows = step_keyed(source.get("steps"))
+    stale = sorted(set(rows) - set(steps))
+    if stale:
+        raise ValueError(f"any_bank.yaml: steps that no longer exist: {stale}")
+    for step_id in rows:
+        steps[step_id].pop("target", None)
+        steps[step_id].update(banking=True, destination={
+            "name": "Nearest bank", "points": list(source["banks"].values()), "source": "manual"})
     return len(rows)
 
 
@@ -1991,6 +2045,9 @@ def main() -> int:
     quest_objects = load_quest_objects(args.quest_objects)
     diary_signals = json.loads((REPO / "build" / "diary_tasks.json").read_text(encoding="utf-8")).get("completions", {})
     quest_steps, quest_step_aliases, diary_task_steps = load_quest_steps(args.quest_steps)
+    if args.ids.exists():
+        filled = fill_missing_ids(quest_steps, json.loads(args.ids.read_text(encoding="utf-8")))
+        print(f"quest ids filled in  {filled:5}")
     shop_sellers = load_shop_sellers(args.shops)
     item_spawns = load_item_spawns(args.spawns)
     transports = load_transports(args.transports)
@@ -2921,7 +2978,8 @@ def main() -> int:
                     step["merged"].pop("questStartOnly", None)
                 apply_override(step["merged"], override)
     print(f"drops to mark        {attach_pick_ups(doc, args.curated):5}")
-    print(f"far ground items     {keep_nearby_spawns(doc):5}"
+    spawns_by_hand = {step_id for step_id, row in overrides.items() if row.get("spawns")}
+    print(f"far ground items     {keep_nearby_spawns(doc, spawns_by_hand):5}"
           "  (lying nowhere near the steps around them)")
     print(f"quests to complete   {attach_quest_finishes(doc, args.curated, args.quests):5}"
           "  (waits for the game to report the quest complete)")
@@ -2938,6 +2996,12 @@ def main() -> int:
           "  (arrived, talked, killed, made)")
     print(f"fairy ring codes     {attach_fairy_rings(doc, args.curated):5}")
     print(f"several journeys     {attach_journeys(doc, args.curated):5}  (teleport, then a portal, then a walk)")
+    print(f"quizzes              {attach_by_step(doc, args.curated, 'quizzes.yaml', 'steps', 'quiz'):5}  (the answer to ring)")
+    print(f"things to make       {attach_by_step(doc, args.curated, 'makes.yaml', 'steps', 'makes'):5}"
+          "  (what to pick in the menu)")
+    print("menu buttons, slayer ", *attach_menus(doc, args.curated, json.loads(
+        (REPO / "build" / "ids.json").read_text(encoding="utf-8"))["interface"]))
+    print(f"any bank will do     {attach_any_bank(doc, args.curated):5}")
     print(f"to have on you       {attach_by_step(doc, args.curated, 'bring.yaml', 'steps', 'bring'):5}"
           "  (banked by the guide and never asked for again)")
     print(f"minigame teleports   {attach_by_step(doc, args.curated, 'minigame_teleports.yaml', 'steps', 'minigame'):5}"

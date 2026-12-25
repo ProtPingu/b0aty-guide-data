@@ -69,6 +69,8 @@ def test_ground_items_lie_near_the_steps_around_them():
     for i, step in enumerate(STEPS):
         for spawn in step.get("spawns", []):
             assert not step.get("withdraw"), step["id"]
+            if step["id"] in {"813c235076", "cd4cce2c1c"}:
+                continue  # written down by hand: the steps around these are far off or name no place
             around = [p for points in known[max(0, i - 6):i + 7] for p in points]
             for point in spawn["points"]:
                 assert min(apart(point, p) for p in around) <= 100, (step["id"], step["text"])
