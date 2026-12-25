@@ -182,4 +182,21 @@ def rum():
     return [frank, hide, home, crate, job]
 
 
-SOLVERS = {"rum": rum, "numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}
+# Witch's House, the shed. From the wiki, on the tiles the game's map leaves open: the last two forms are
+# two tiles wide and the gap between the crate and the sacks is one, and the smashed chair stops the first
+# two leaving the corner for somebody standing diagonally from it.
+def shed():
+    first = branch("npc", "Kill the Witch's experiment (levels 19 and 30). To safe spot it, wait in the north-east corner "
+                   "until it is just south of you. Run past it, walk onto its tile, then stand on the marked tile.",
+                   {"any": [{"here": {"kind": "npc", "ids": [i]}} for i in (3996, 3997)]}, [3996, 3997], [2935, 3463, 0])
+    first["tiles"] = [[2936, 3465, 0]]
+    last = branch("npc", "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the "
+                  "marked tile by the south wall. Do not take the ball yet.",
+                  {"any": [{"here": {"kind": "npc", "ids": [i]}} for i in (3998, 3999)]}, [3998, 3999], [2935, 3463, 0])
+    last["tiles"] = [[2936, 3459, 0]]
+    for row in (first, last):
+        row["tileSays"] = "Safe spot"
+    return [last, first]
+
+
+SOLVERS = {"shed": shed, "rum": rum, "numbers": numbers, "mimic": mimic, "dice": dice, "balloon": balloon, "cyrisus": cyrisus, "dolmens": dolmens}

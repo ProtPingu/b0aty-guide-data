@@ -912595,6 +912595,92 @@
         3997,
         3998,
         3999
+       ],
+       "whenIn": [
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2935,
+          3463,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
+         "when": {
+          "any": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3998
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3999
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3998,
+          3999
+         ],
+         "tiles": [
+          [
+           2936,
+           3459,
+           0
+          ]
+         ],
+         "tileSays": "Safe spot"
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2935,
+          3463,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it, wait in the north-east corner until it is just south of you. Run past it, walk onto its tile, then stand on the marked tile.",
+         "when": {
+          "any": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3997
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2936,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "Safe spot"
+        }
        ]
       },
       {
@@ -913234,6 +913320,92 @@
         3997,
         3998,
         3999
+       ],
+       "whenIn": [
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2935,
+          3463,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
+         "when": {
+          "any": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3998
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3999
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3998,
+          3999
+         ],
+         "tiles": [
+          [
+           2936,
+           3459,
+           0
+          ]
+         ],
+         "tileSays": "Safe spot"
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2935,
+          3463,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it, wait in the north-east corner until it is just south of you. Run past it, walk onto its tile, then stand on the marked tile.",
+         "when": {
+          "any": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3997
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2936,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "Safe spot"
+        }
        ]
       },
       {
@@ -932933,6 +933105,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "f7db150e20af34cb",
- "generatedAt": "2026-12-25T05:51:18+00:00"
+ "contentHash": "303cc3613c8e494a",
+ "generatedAt": "2026-12-25T05:58:38+00:00"
 }

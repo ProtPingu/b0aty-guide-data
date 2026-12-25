@@ -1703,7 +1703,8 @@ def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
             for key in (*marks, "constant", "text", "panel"):
                 record.pop(key, None)
             record["constant"] = None
-        if said in rows and not any(record.get(m) for m in marks):
+        # `also` adds to what Quest Helper marks itself, which stays as it is.
+        if said in rows and (rows[said].get("also") or not any(record.get(m) for m in marks)):
             give(record, rows[said])
             used.add(said)
             count += 1

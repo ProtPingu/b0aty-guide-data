@@ -44,6 +44,16 @@ def test_a_sailor_is_known_before_and_after_pandemonium():
     assert ids == {3648, 14984, 14985}
 
 
+def test_each_form_in_the_witchs_shed_has_its_safe_spot():
+    fights = [b for step in GUIDE["questHelpers"]["witchshouse"]["steps"].values()
+              for b in step.get("whenIn", []) if b.get("ids") == [3996, 3997, 3998, 3999]]
+    assert len(fights) == 2
+    for fight in fights:
+        spots = {i: b["tiles"] for b in fight["whenIn"] for i in b["ids"]}
+        assert spots == {3996: [[2936, 3465, 0]], 3997: [[2936, 3465, 0]],
+                         3998: [[2936, 3459, 0]], 3999: [[2936, 3459, 0]]}
+
+
 def test_the_rum_is_carried_through_step_by_step():
     said = []
 
