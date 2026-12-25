@@ -912601,25 +912601,18 @@
          "kind": "npc",
          "constant": null,
          "point": [
-          2935,
-          3463,
+          2936,
+          3459,
           0
          ],
          "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
          "when": {
-          "any": [
+          "all": [
            {
             "here": {
              "kind": "npc",
              "ids": [
-              3998
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
+              3998,
               3999
              ]
             }
@@ -912637,24 +912630,26 @@
            0
           ]
          ],
-         "tileSays": "Safe spot"
+         "tileSays": "Safe spot",
+         "panel": 11
         },
         {
          "kind": "npc",
          "constant": null,
          "point": [
-          2935,
-          3463,
+          2936,
+          3465,
           0
          ],
-         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it, wait in the north-east corner until it is just south of you. Run past it, walk onto its tile, then stand on the marked tile.",
+         "text": "It is in the corner. Attack it with magic or ranged from the marked tile, and stay there.",
          "when": {
-          "any": [
+          "all": [
            {
             "here": {
              "kind": "npc",
              "ids": [
-              3996
+              3996,
+              3997
              ]
             }
            },
@@ -912662,7 +912657,18 @@
             "here": {
              "kind": "npc",
              "ids": [
+              3996,
               3997
+             ],
+             "zone": [
+              [
+               2937,
+               3466,
+               0,
+               2937,
+               3466,
+               0
+              ]
              ]
             }
            }
@@ -912679,7 +912685,233 @@
            0
           ]
          ],
-         "tileSays": "Safe spot"
+         "tileSays": "Safe spot",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3465,
+          0
+         ],
+         "text": "Wait under it until it steps north into the corner. If it steps another way, go back to the corner and start again.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           },
+           {
+            "zone": [
+             [
+              2937,
+              3465,
+              0,
+              2937,
+              3465,
+              0
+             ]
+            ]
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "3. Wait here",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3464,
+          0
+         ],
+         "text": "It is just south of you. Run past it to the marked tile.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           },
+           {
+            "zone": [
+             [
+              2937,
+              3466,
+              0,
+              2937,
+              3466,
+              0
+             ]
+            ]
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3464,
+           0
+          ]
+         ],
+         "tileSays": "2. Run here",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3465,
+          0
+         ],
+         "text": "Walk onto the tile it is standing on.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "3. Walk under it",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3466,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it with magic or ranged, first stand in the north-east corner until it is just south of you.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3466,
+           0
+          ]
+         ],
+         "tileSays": "1. Stand here",
+         "panel": 11
         }
        ]
       },
@@ -913326,25 +913558,18 @@
          "kind": "npc",
          "constant": null,
          "point": [
-          2935,
-          3463,
+          2936,
+          3459,
           0
          ],
          "text": "Kill the Witch's experiment (levels 42 and 53). To safe spot it, use magic or ranged from the marked tile by the south wall. Do not take the ball yet.",
          "when": {
-          "any": [
+          "all": [
            {
             "here": {
              "kind": "npc",
              "ids": [
-              3998
-             ]
-            }
-           },
-           {
-            "here": {
-             "kind": "npc",
-             "ids": [
+              3998,
               3999
              ]
             }
@@ -913362,24 +913587,26 @@
            0
           ]
          ],
-         "tileSays": "Safe spot"
+         "tileSays": "Safe spot",
+         "panel": 11
         },
         {
          "kind": "npc",
          "constant": null,
          "point": [
-          2935,
-          3463,
+          2936,
+          3465,
           0
          ],
-         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it, wait in the north-east corner until it is just south of you. Run past it, walk onto its tile, then stand on the marked tile.",
+         "text": "It is in the corner. Attack it with magic or ranged from the marked tile, and stay there.",
          "when": {
-          "any": [
+          "all": [
            {
             "here": {
              "kind": "npc",
              "ids": [
-              3996
+              3996,
+              3997
              ]
             }
            },
@@ -913387,7 +913614,18 @@
             "here": {
              "kind": "npc",
              "ids": [
+              3996,
               3997
+             ],
+             "zone": [
+              [
+               2937,
+               3466,
+               0,
+               2937,
+               3466,
+               0
+              ]
              ]
             }
            }
@@ -913404,7 +913642,233 @@
            0
           ]
          ],
-         "tileSays": "Safe spot"
+         "tileSays": "Safe spot",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3465,
+          0
+         ],
+         "text": "Wait under it until it steps north into the corner. If it steps another way, go back to the corner and start again.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           },
+           {
+            "zone": [
+             [
+              2937,
+              3465,
+              0,
+              2937,
+              3465,
+              0
+             ]
+            ]
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "3. Wait here",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3464,
+          0
+         ],
+         "text": "It is just south of you. Run past it to the marked tile.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           },
+           {
+            "zone": [
+             [
+              2937,
+              3466,
+              0,
+              2937,
+              3466,
+              0
+             ]
+            ]
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3464,
+           0
+          ]
+         ],
+         "tileSays": "2. Run here",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3465,
+          0
+         ],
+         "text": "Walk onto the tile it is standing on.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           },
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ],
+             "zone": [
+              [
+               2937,
+               3465,
+               0,
+               2937,
+               3465,
+               0
+              ]
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3465,
+           0
+          ]
+         ],
+         "tileSays": "3. Walk under it",
+         "panel": 11
+        },
+        {
+         "kind": "npc",
+         "constant": null,
+         "point": [
+          2937,
+          3466,
+          0
+         ],
+         "text": "Kill the Witch's experiment (levels 19 and 30). To safe spot it with magic or ranged, first stand in the north-east corner until it is just south of you.",
+         "when": {
+          "all": [
+           {
+            "here": {
+             "kind": "npc",
+             "ids": [
+              3996,
+              3997
+             ]
+            }
+           }
+          ]
+         },
+         "ids": [
+          3996,
+          3997
+         ],
+         "tiles": [
+          [
+           2937,
+           3466,
+           0
+          ]
+         ],
+         "tileSays": "1. Stand here",
+         "panel": 11
         }
        ]
       },
@@ -933105,6 +933569,6 @@
   "7c396bee61": "ea173ac709",
   "366fc46af3": "024da5ddc7"
  },
- "contentHash": "303cc3613c8e494a",
- "generatedAt": "2026-12-25T05:58:38+00:00"
+ "contentHash": "38e6520e1445727c",
+ "generatedAt": "2026-12-25T06:07:07+00:00"
 }

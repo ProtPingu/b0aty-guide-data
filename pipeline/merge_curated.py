@@ -1690,7 +1690,12 @@ def attach_quest_marks(helpers: dict, curated: Path, interfaces: dict) -> int:
         if found:
             record["widgets"] = found
         if row.get("puzzle"):
-            record["whenIn"] = (record.get("whenIn") or []) + SOLVERS[row["puzzle"]]()
+            solved = SOLVERS[row["puzzle"]]()
+            if row.get("also") and record.get("panel") is not None:
+                # Still the same part of the quest, which is how a guide step knows where it has got to.
+                for part in solved:
+                    part["panel"] = record["panel"]
+            record["whenIn"] = (record.get("whenIn") or []) + solved
 
     def walk(record: dict, rows: dict, used: set) -> None:
         nonlocal count
